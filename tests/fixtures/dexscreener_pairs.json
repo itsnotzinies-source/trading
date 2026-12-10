@@ -1,0 +1,288 @@
+[
+ {
+  "chainId": "solana",
+  "dexId": "pumpswap",
+  "url": "https://dexscreener.com/solana/c4yscrwhf7ycmncjfnaua6jpcbuxzkv4krjkgyocacd8",
+  "pairAddress": "C4ySCRWhF7yCMNcJFNAua6jpCbUXzKV4KRJkGyoCACD8",
+  "baseToken": {
+   "address": "6wXyBKNPNCEFygKEFkL1yS726s8DaGTipfHmXG85m1BJ",
+   "name": "twodrawers",
+   "symbol": "TWODRAWERS"
+  },
+  "quoteToken": {
+   "address": "So11111111111111111111111111111111111111112",
+   "name": "Wrapped SOL",
+   "symbol": "SOL"
+  },
+  "priceNative": "0.0000004091",
+  "priceUsd": "0.00002453",
+  "txns": {
+   "m5": {
+    "buys": 298,
+    "sells": 185
+   },
+   "h1": {
+    "buys": 3061,
+    "sells": 2434
+   },
+   "h6": {
+    "buys": 3061,
+    "sells": 2434
+   },
+   "h24": {
+    "buys": 3061,
+    "sells": 2434
+   }
+  },
+  "volume": {
+   "h24": 148752.98,
+   "h6": 148752.98,
+   "h1": 148752.98,
+   "m5": 12620.86
+  },
+  "priceChange": {
+   "m5": -29,
+   "h1": 1.23,
+   "h6": 1.23,
+   "h24": 1.23
+  },
+  "liquidity": {
+   "base": 209502466,
+   "quote": 85.9003,
+   "usd": 10292.23
+  },
+  "fdv": 24510,
+  "marketCap": 24510,
+  "pairCreatedAt": 1796905155000,
+  "info": {
+   "imageUrl": "https://cdn.dexscreener.com/cms/images/s1z16r9HUlvwcYgr?width=800&height=800&quality=95&format=auto",
+   "header": "https://cdn.dexscreener.com/cms/images/u-cJR088AsC9KvMI?width=1500&height=500&quality=95&format=auto",
+   "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/6wXyBKNPNCEFygKEFkL1yS726s8DaGTipfHmXG85m1BJ?timestamp=1796907000000",
+   "websites": [
+    {
+     "url": "https://github.com/itsfriedpotato",
+     "label": "Website"
+    }
+   ],
+   "socials": [
+    {
+     "url": "https://x.com/rdbotato/status/2131000128261775710",
+     "type": "twitter"
+    }
+   ]
+  }
+ },
+ {
+  "chainId": "solana",
+  "dexId": "pumpswap",
+  "url": "https://dexscreener.com/solana/4xbsafhbh7zkaysj32pjvkhftvxhafa5aqua7jcflgjw",
+  "pairAddress": "4xbSafhbh7zkaYsj32PJVkHFtvXHafA5aQuA7JcfLGjW",
+  "baseToken": {
+   "address": "EEs92bG1KTFK3qTzWSd436MrBonJqbRs4wsnqMUepump",
+   "name": "Snowball",
+   "symbol": "Snowball"
+  },
+  "quoteToken": {
+   "address": "So11111111111111111111111111111111111111112",
+   "name": "Wrapped SOL",
+   "symbol": "SOL"
+  },
+  "priceNative": "0.0000002804",
+  "priceUsd": "0.00001681",
+  "txns": {
+   "m5": {
+    "buys": 63,
+    "sells": 73
+   },
+   "h1": {
+    "buys": 3509,
+    "sells": 2208
+   },
+   "h6": {
+    "buys": 3509,
+    "sells": 2208
+   },
+   "h24": {
+    "buys": 3509,
+    "sells": 2208
+   }
+  },
+  "volume": {
+   "h24": 112761.96,
+   "h6": 112761.96,
+   "h1": 112761.96,
+   "m5": 1707.99
+  },
+  "priceChange": {
+   "m5": -17.33,
+   "h1": -32.81,
+   "h6": -32.81,
+   "h24": -32.81
+  },
+  "liquidity": {
+   "base": 252277379,
+   "quote": 57.2778,
+   "usd": 7677.26
+  },
+  "fdv": 16779,
+  "marketCap": 16779,
+  "pairCreatedAt": 1796904202000,
+  "info": {
+   "imageUrl": "https://cdn.dexscreener.com/cms/images/WTbB45Tc96OwhISN?width=800&height=800&quality=95&format=auto",
+   "header": "https://cdn.dexscreener.com/cms/images/Y3m1WZsy8xDBSX0n?width=1500&height=500&quality=95&format=auto",
+   "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/EEs92bG1KTFK3qTzWSd436MrBonJqbRs4wsnqMUepump?timestamp=1796907000000",
+   "websites": [
+    {
+     "url": "https://snowballcall.fun/",
+     "label": "Website"
+    }
+   ],
+   "socials": [
+    {
+     "url": "https://x.com/n1neshards/status/2130994360552435934",
+     "type": "twitter"
+    }
+   ]
+  }
+ },
+ {
+  "chainId": "solana",
+  "dexId": "pumpswap",
+  "url": "https://dexscreener.com/solana/dvjjbeqgndwgeep2zf4yumvzetnsbkcbu8npek84ak3w",
+  "pairAddress": "DVJjBEQGNdWGeeP2zf4YumVZeTNSBkCBU8NPEK84ak3w",
+  "baseToken": {
+   "address": "4EGLtq4btMyUajdAsbgNLVUzvspCQkTogTfo7zPcETCH",
+   "name": "HypnoToad",
+   "symbol": "HYPNOTOAD"
+  },
+  "quoteToken": {
+   "address": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
+   "name": "Wrapped BTC (Wormhole)",
+   "symbol": "WBTC"
+  },
+  "priceNative": "0.0000000009926",
+  "priceUsd": "0.00004787",
+  "txns": {
+   "m5": {
+    "buys": 63,
+    "sells": 47
+   },
+   "h1": {
+    "buys": 1771,
+    "sells": 1132
+   },
+   "h6": {
+    "buys": 1791,
+    "sells": 1158
+   },
+   "h24": {
+    "buys": 1791,
+    "sells": 1158
+   }
+  },
+  "volume": {
+   "h24": 108798.11,
+   "h6": 108798.11,
+   "h1": 106809.33,
+   "m5": 4705.1
+  },
+  "priceChange": {
+   "m5": -12.29,
+   "h1": 25.54,
+   "h6": 6.01,
+   "h24": 6.01
+  },
+  "liquidity": {
+   "base": 205440731,
+   "quote": 0.1619,
+   "usd": 17646.89
+  },
+  "fdv": 47872,
+  "marketCap": 47872,
+  "pairCreatedAt": 1796903506000,
+  "info": {
+   "imageUrl": "https://cdn.dexscreener.com/cms/images/eXKXquA2FLmGLnGy?width=800&height=800&quality=95&format=auto",
+   "header": "https://cdn.dexscreener.com/cms/images/8zlM465KK44iPKEw?width=1500&height=500&quality=95&format=auto",
+   "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/4EGLtq4btMyUajdAsbgNLVUzvspCQkTogTfo7zPcETCH?timestamp=1796907000000",
+   "websites": [
+    {
+     "url": "https://ourbigbook.com/cirosantilli/cool-data-embedded-in-the-bitcoin-blockchain/ascii-art",
+     "label": "Website"
+    }
+   ],
+   "socials": [
+    {
+     "url": "https://x.com/theogdeveloper1/status/2130982978557796647?a=0wUud2kuSlqboAav1TU&s=20",
+     "type": "twitter"
+    }
+   ]
+  }
+ },
+ {
+  "chainId": "solana",
+  "dexId": "pumpfun",
+  "url": "https://dexscreener.com/solana/dnhh6ss84spwgyzcfqq4ebbzp7vhxglzo4rr4ki4vwv2",
+  "pairAddress": "DnHh6ss84SpwgyZcFQq4eBBZp7VhxGLZo4Rr4ki4VWV2",
+  "baseToken": {
+   "address": "2q35wTgndCx8gBXv6hKcQKU6d4Lj6gmmxpG9FBPUpump",
+   "name": "PUMPMAS",
+   "symbol": "PUMPMAS"
+  },
+  "quoteToken": {
+   "address": "So11111111111111111111111111111111111111112",
+   "name": "Wrapped SOL",
+   "symbol": "SOL"
+  },
+  "priceNative": "0.0000002585",
+  "priceUsd": "0.00001550",
+  "txns": {
+   "m5": {
+    "buys": 23,
+    "sells": 7
+   },
+   "h1": {
+    "buys": 104,
+    "sells": 59
+   },
+   "h6": {
+    "buys": 439,
+    "sells": 286
+   },
+   "h24": {
+    "buys": 638,
+    "sells": 418
+   }
+  },
+  "volume": {
+   "h24": 36267.51,
+   "h6": 26881.12,
+   "h1": 5929.68,
+   "m5": 959.81
+  },
+  "priceChange": {
+   "m5": 12.8,
+   "h1": 154,
+   "h6": 78.08,
+   "h24": 152
+  },
+  "fdv": 15503.81,
+  "marketCap": 15503.81,
+  "info": {
+   "imageUrl": "https://cdn.dexscreener.com/cms/images/S2J5VkldeJtyj19V?width=800&height=800&quality=95&format=auto",
+   "header": "https://cdn.dexscreener.com/cms/images/kKRZ2cdl4I417Mcs?width=1500&height=500&quality=95&format=auto",
+   "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/2q35wTgndCx8gBXv6hKcQKU6d4Lj6gmmxpG9FBPUpump?timestamp=1796907000000",
+   "websites": [
+    {
+     "url": "https://pumpmas.netlify.app",
+     "label": "Website"
+    }
+   ],
+   "socials": [
+    {
+     "url": "https://x.com/PumpMas_OG",
+     "type": "twitter"
+    }
+   ]
+  }
+ }
+]

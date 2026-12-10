@@ -1,0 +1,19 @@
+# Segredos — NUNCA fazer commit
+.env
+*.key
+wallet*.json
+id.json
+
+# Dados locais do bot
+data/
+config.yaml
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+build/
+dist/
