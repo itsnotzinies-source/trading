@@ -27,7 +27,7 @@ from .sources.prices import Prices
 from .sources.security import GoPlus, RugCheck
 from .stats import max_drawdown_pct, position_return_pct, trade_stats
 from .storage import Storage
-from .trading.paper import PaperExecutor
+from .trading.paper import ExecutionError, PaperExecutor
 
 console = Console()
 log = logging.getLogger("memebot")
@@ -519,6 +519,9 @@ def main(argv: list[str] | None = None) -> int:
     setup_logging(cfg, args.verbose)
     try:
         return args.func(cfg, args)
+    except ExecutionError as e:
+        console.print(f"[red]Erro:[/] {e}")
+        return 1
     except KeyboardInterrupt:
         return 130
 
