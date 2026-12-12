@@ -115,7 +115,7 @@ def resolve(v, words, dur, sid):
     return round((w['e'] if at_end else w['s']) + off, 3)
 
 
-TIME_KEYS = ('at', 'in', 'out', 'cleanAt', 'freezeAt', 'unfreezeAt')
+TIME_KEYS = ('at', 'in', 'out', 'cleanAt', 'freezeAt', 'unfreezeAt', 'back')
 
 
 CUE_ERRORS: list[str] = []

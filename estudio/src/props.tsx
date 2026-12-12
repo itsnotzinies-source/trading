@@ -1853,6 +1853,71 @@ const Scale: PropFC = ({it, k}) => {
   );
 };
 
+// ---------------- invisível ----------------
+// olho grande; (0,0) no centro. look: deslocamento da íris; closed; color da íris
+const Eye: PropFC = ({it, k}) => {
+  const col = str(it.color, '#4e8fd6');
+  const look = num(it.look, 0);
+  const blink = it.closed === true;
+  if (blink) return <RCurve pts={[[-120, 0], [0, 40], [120, 0]]} o={{strokeWidth: 8}} k={k} />;
+  return (
+    <g>
+      <RPath d="M -130 0 Q 0 -110 130 0 Q 0 110 -130 0 Z" o={SOLID('#ffffff', {strokeWidth: 7})} k={k} />
+      <RCircle cx={look} cy={0} d={110} o={SOLID(col, {strokeWidth: 5})} k={k + 1} />
+      <circle cx={look} cy={0} r={26} fill={INK} />
+      <circle cx={look + 16} cy={-18} r={9} fill="#ffffff" />
+    </g>
+  );
+};
+
+// camisola a flutuar; (0,0) no centro
+const Shirt: PropFC = ({it, t, k}) => {
+  const col = str(it.color, '#5b8def');
+  const bob = it.still ? 0 : Math.sin(t * 3) * 6;
+  return (
+    <g transform={`translate(0 ${bob})`}>
+      <RPath d="M -45 -90 Q 0 -70 45 -90 L 110 -55 L 85 -10 L 60 -25 L 60 90 L -60 90 L -60 -25 L -85 -10 L -110 -55 Z" o={SOLID(col, {strokeWidth: 6})} k={k} />
+      <RCurve pts={[[-30, -86], [0, -60], [30, -86]]} o={{strokeWidth: 5}} k={k + 1} />
+    </g>
+  );
+};
+
+// rã-de-vidro; (0,0) no chão ao centro. clear: 0..1 transparência da barriga (mais = mais transparente)
+const Frog: PropFC = ({it, t, k}) => {
+  const col = str(it.color, '#9ccc65');
+  const clear = clamp(num(it.clear, 0.4));
+  const sleep = it.sleep === true;
+  const br = sleep ? 1 + Math.sin(t * 2) * 0.02 : 1;
+  return (
+    <g transform={`scale(${br} ${br})`}>
+      {/* patas */}
+      <RPath d="M -110 0 Q -150 -10 -130 -50 Q -100 -60 -80 -30" o={SOLID(col, {strokeWidth: 5})} k={k} />
+      <RPath d="M 110 0 Q 150 -10 130 -50 Q 100 -60 80 -30" o={SOLID(col, {strokeWidth: 5})} k={k + 1} />
+      {/* corpo */}
+      <RPath d="M -100 -20 Q -110 -120 0 -130 Q 110 -120 100 -20 Q 60 0 0 0 Q -60 0 -100 -20 Z" o={SOLID(col, {strokeWidth: 6})} k={k + 2} />
+      {/* barriga transparente com órgãos */}
+      <ellipse cx={0} cy={-45} rx={62} ry={34} fill="#e8f5e9" opacity={0.25 + 0.6 * clear} stroke={INK} strokeWidth={3} />
+      <circle cx={-18} cy={-48} r={11} fill="#e53935" opacity={1 - 0.6 * clear} />
+      <ellipse cx={18} cy={-40} rx={20} ry={12} fill="#8d3b3b" opacity={0.9} />
+      {/* olhos */}
+      <RCircle cx={-55} cy={-125} d={58} o={SOLID('#fff59d', {strokeWidth: 5})} k={k + 3} />
+      <RCircle cx={55} cy={-125} d={58} o={SOLID('#fff59d', {strokeWidth: 5})} k={k + 4} />
+      {sleep ? (
+        <g>
+          <RLine x1={-72} y1={-125} x2={-38} y2={-125} o={{strokeWidth: 5}} k={k + 5} />
+          <RLine x1={38} y1={-125} x2={72} y2={-125} o={{strokeWidth: 5}} k={k + 6} />
+        </g>
+      ) : (
+        <g>
+          <circle cx={-55} cy={-125} r={11} fill={INK} />
+          <circle cx={55} cy={-125} r={11} fill={INK} />
+        </g>
+      )}
+      <RCurve pts={[[-30, -85], [0, -75], [30, -85]]} o={{strokeWidth: 4}} k={k + 7} />
+    </g>
+  );
+};
+
 export const PROPS: Record<string, PropFC> = {
   fish: Fish,
   whale: Whale,
@@ -1961,7 +2026,7 @@ export const PROPS: Record<string, PropFC> = {
   bee: Bee,
   flower: Flower,
   fruit: Fruit,
-  dino: Dino, ball: Ball, scale: Scale,
+  dino: Dino, ball: Ball, scale: Scale, eye: Eye, shirt: Shirt, frog: Frog,
   cable: Cable,
   frame: Frame,
 };

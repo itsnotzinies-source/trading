@@ -1,0 +1,1189 @@
+{
+  "id": "ep16-invisible",
+  "title": "What If You Became Invisible?",
+  "voice": "am_michael",
+  "speed": 1.05,
+  "accent": "#f2a541",
+  "captions": "long",
+  "music": {
+    "mood": "curious",
+    "seed": 137,
+    "vol": 0.08
+  },
+  "scenes": [
+    {
+      "id": "v01",
+      "say": "Imagine you wake up one day, look in the mirror, and see nothing. You're completely invisible. Sounds like a superpower, right? Well, there's a catch.",
+      "bg": "bedroom",
+      "ground": 900,
+      "cam": {
+        "z0": 1.0,
+        "z1": 1.05,
+        "punch": [
+          {
+            "at": "@nothing",
+            "amt": 0.08
+          }
+        ]
+      },
+      "sfx": [
+        {
+          "at": "@nothing",
+          "name": "magic",
+          "vol": 0.5
+        },
+        {
+          "at": "@catch",
+          "name": "wrong",
+          "vol": 0.4
+        }
+      ],
+      "items": [
+        {
+          "type": "frame",
+          "x": 1300,
+          "y": 530,
+          "w": 300,
+          "h": 420,
+          "in": "@mirror"
+        },
+        {
+          "type": "text",
+          "text": "NOTHING?!",
+          "font": "title",
+          "size": 90,
+          "color": "#ffffff",
+          "outline": "#1f1d1a",
+          "x": 1300,
+          "y": 200,
+          "in": "@nothing",
+          "out": "@invisible"
+        },
+        {
+          "type": "text",
+          "text": "INVISIBLE!",
+          "font": "title",
+          "size": 100,
+          "color": "#f2a541",
+          "outline": "#1f1d1a",
+          "x": 1300,
+          "y": 200,
+          "in": "@invisible",
+          "out": "@catch"
+        },
+        {
+          "type": "text",
+          "text": "THERE'S A CATCH",
+          "font": "title",
+          "size": 80,
+          "color": "#ffffff",
+          "box": "#e53935",
+          "x": 1300,
+          "y": 200,
+          "in": "@catch",
+          "rot": -3
+        },
+        {
+          "type": "guy",
+          "x": 700,
+          "y": 900,
+          "pose": "stretch",
+          "face": "sleepy",
+          "keys": [
+            {
+              "at": "@mirror",
+              "pose": "stand",
+              "face": "neutral"
+            },
+            {
+              "at": "@nothing",
+              "pose": "shock",
+              "face": "shock"
+            },
+            {
+              "at": "@superpower",
+              "pose": "celebrate",
+              "face": "grin"
+            },
+            {
+              "at": "@catch",
+              "pose": "think",
+              "face": "worried"
+            }
+          ],
+          "fade": {
+            "at": "@invisible",
+            "dur": 0.8,
+            "min": 0.18
+          }
+        }
+      ]
+    },
+    {
+      "id": "v02",
+      "say": "To be invisible, light has to pass straight through your body, without bouncing off or getting absorbed. That's what makes glass and clean water hard to see.",
+      "bg": "sky",
+      "ground": 900,
+      "cam": {
+        "z0": 1.0,
+        "z1": 1.05
+      },
+      "sfx": [
+        {
+          "at": "@straight",
+          "name": "whoosh",
+          "vol": 0.45
+        },
+        {
+          "at": "@glass",
+          "name": "ding",
+          "vol": 0.4
+        }
+      ],
+      "items": [
+        {
+          "type": "sun",
+          "x": 230,
+          "y": 230,
+          "r": 80
+        },
+        {
+          "type": "arrow",
+          "x": 340,
+          "y": 330,
+          "x2": 900,
+          "y2": 160,
+          "bend": 0.02,
+          "color": "#f2a541",
+          "in": "@light"
+        },
+        {
+          "type": "arrow",
+          "x": 340,
+          "y": 420,
+          "x2": 900,
+          "y2": 260,
+          "bend": 0.02,
+          "color": "#f2a541",
+          "in": "@straight"
+        },
+        {
+          "type": "text",
+          "text": "STRAIGHT\nTHROUGH",
+          "font": "title",
+          "size": 90,
+          "color": "#ffffff",
+          "outline": "#1f1d1a",
+          "x": 1480,
+          "y": 300,
+          "in": "@straight",
+          "out": "@glass"
+        },
+        {
+          "type": "glass",
+          "x": 1400,
+          "y": 900,
+          "s": 1.6,
+          "in": "@glass"
+        },
+        {
+          "type": "drop",
+          "x": 1650,
+          "y": 780,
+          "s": 1.2,
+          "in": "@water"
+        },
+        {
+          "type": "text",
+          "text": "HARD TO SEE",
+          "font": "title",
+          "size": 80,
+          "color": "#4f9fe0",
+          "outline": "#1f1d1a",
+          "x": 1520,
+          "y": 330,
+          "in": "@glass"
+        },
+        {
+          "type": "guy",
+          "x": 760,
+          "y": 900,
+          "pose": "stand",
+          "face": "happy",
+          "keys": [
+            {
+              "at": "@bouncing",
+              "pose": "shrug",
+              "face": "think"
+            },
+            {
+              "at": "@glass",
+              "pose": "present",
+              "face": "happy"
+            }
+          ],
+          "fade": {
+            "at": -1,
+            "dur": 0.1,
+            "min": 0.18
+          }
+        }
+      ]
+    },
+    {
+      "id": "v03",
+      "say": "But your eyes need to absorb light to see. The back of your eye catches light and turns it into signals for your brain. If light passed right through, you'd be completely blind.",
+      "bg": "lavender",
+      "ground": 900,
+      "cam": {
+        "z0": 1.0,
+        "z1": 1.05,
+        "punch": [
+          {
+            "at": "@blind",
+            "amt": 0.08
+          }
+        ]
+      },
+      "sfx": [
+        {
+          "at": "@catches",
+          "name": "sparkle",
+          "vol": 0.4
+        },
+        {
+          "at": "@blind",
+          "name": "wrong",
+          "vol": 0.45
+        }
+      ],
+      "items": [
+        {
+          "type": "eye",
+          "x": 1200,
+          "y": 400,
+          "s": 1.2,
+          "in": "@eyes",
+          "out": "@passed"
+        },
+        {
+          "type": "arrow",
+          "x": 760,
+          "y": 400,
+          "x2": 250,
+          "y2": 0,
+          "bend": 0.03,
+          "color": "#f2a541",
+          "in": "@catches",
+          "out": "@passed"
+        },
+        {
+          "type": "brain",
+          "x": 1660,
+          "y": 400,
+          "s": 0.7,
+          "in": "@brain",
+          "out": "@passed"
+        },
+        {
+          "type": "arrow",
+          "x": 1380,
+          "y": 400,
+          "x2": 160,
+          "y2": 0,
+          "bend": 0.03,
+          "in": "@signals",
+          "out": "@passed"
+        },
+        {
+          "type": "text",
+          "text": "BLIND!",
+          "font": "title",
+          "size": 140,
+          "color": "#ffffff",
+          "box": "#e53935",
+          "x": 1300,
+          "y": 400,
+          "in": "@blind",
+          "rot": -4
+        },
+        {
+          "type": "guy",
+          "x": 450,
+          "y": 900,
+          "pose": "present",
+          "face": "neutral",
+          "keys": [
+            {
+              "at": "@eyes",
+              "pose": "point",
+              "face": "think"
+            },
+            {
+              "at": "@passed",
+              "pose": "shock",
+              "face": "worried"
+            },
+            {
+              "at": "@blind",
+              "pose": "sneak",
+              "face": "scared"
+            }
+          ],
+          "fade": {
+            "at": "@passed",
+            "dur": 0.8,
+            "min": 0.18
+          }
+        }
+      ]
+    },
+    {
+      "id": "v04",
+      "say": "And that's not the only problem. Your clothes would still be visible, so people would see a floating shirt walking down the street.",
+      "bg": "street",
+      "ground": 900,
+      "cam": {
+        "z0": 1.0,
+        "z1": 1.04
+      },
+      "sfx": [
+        {
+          "at": "@floating",
+          "name": "swish",
+          "vol": 0.4
+        }
+      ],
+      "items": [
+        {
+          "type": "text",
+          "text": "FLOATING SHIRT?!",
+          "font": "title",
+          "size": 90,
+          "color": "#ffffff",
+          "outline": "#1f1d1a",
+          "x": 1150,
+          "y": 230,
+          "in": "@floating"
+        },
+        {
+          "type": "guy",
+          "x": 1650,
+          "y": 900,
+          "dir": -1,
+          "pose": "stand",
+          "face": "neutral",
+          "in": "@people",
+          "keys": [
+            {
+              "at": "@floating",
+              "pose": "shock",
+              "face": "shock"
+            }
+          ]
+        },
+        {
+          "type": "guy",
+          "x": 500,
+          "y": 900,
+          "pose": "stand",
+          "face": "neutral",
+          "keys": [
+            {
+              "at": "@clothes",
+              "pose": "walk",
+              "face": "happy"
+            }
+          ],
+          "to": [
+            {
+              "at": "@clothes",
+              "x": 500
+            },
+            {
+              "at": "end",
+              "x": 1150
+            }
+          ],
+          "fade": {
+            "at": -1,
+            "dur": 0.1,
+            "min": 0.15
+          }
+        },
+        {
+          "type": "shirt",
+          "x": 500,
+          "y": 690,
+          "s": 0.85,
+          "in": "@clothes",
+          "still": true,
+          "to": [
+            {
+              "at": "@clothes",
+              "x": 500
+            },
+            {
+              "at": "end",
+              "x": 1150
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v05",
+      "say": "Even the food you just ate might be visible inside you, at least until your body digested it.",
+      "bg": "peach",
+      "ground": 900,
+      "cam": {
+        "z0": 1.0,
+        "z1": 1.06
+      },
+      "sfx": [
+        {
+          "at": "@food",
+          "name": "pop",
+          "vol": 0.45
+        },
+        {
+          "at": "@digested",
+          "name": "boing",
+          "vol": 0.4
+        }
+      ],
+      "items": [
+        {
+          "type": "fruit",
+          "x": 720,
+          "y": 690,
+          "kind": "apple",
+          "s": 0.45,
+          "in": "@food",
+          "out": "@digested+0.4"
+        },
+        {
+          "type": "text",
+          "text": "LUNCH,\nON DISPLAY",
+          "font": "title",
+          "size": 90,
+          "color": "#ffffff",
+          "outline": "#1f1d1a",
+          "x": 1350,
+          "y": 350,
+          "in": "@visible",
+          "out": "@digested"
+        },
+        {
+          "type": "text",
+          "text": "EW!",
+          "font": "title",
+          "size": 160,
+          "color": "#9ccc65",
+          "outline": "#1f1d1a",
+          "x": 1350,
+          "y": 380,
+          "in": "@digested",
+          "rot": -6
+        },
+        {
+          "type": "guy",
+          "x": 700,
+          "y": 900,
+          "pose": "hips",
+          "face": "happy",
+          "keys": [
+            {
+              "at": "@visible",
+              "pose": "shrug",
+              "face": "smirk"
+            }
+          ],
+          "fade": {
+            "at": -1,
+            "dur": 0.1,
+            "min": 0.18
+          }
+        }
+      ]
+    },
+    {
+      "id": "v06",
+      "say": "Getting around would be dangerous too. Drivers couldn't see you, people would walk right into you, and nobody would ever hold the door for you.",
+      "bg": "street",
+      "ground": 900,
+      "cam": {
+        "z0": 1.0,
+        "z1": 1.04
+      },
+      "sfx": [
+        {
+          "at": "@see",
+          "name": "honk",
+          "vol": 0.5
+        },
+        {
+          "at": "@into",
+          "name": "thud",
+          "vol": 0.5
+        },
+        {
+          "at": "@door",
+          "name": "knock",
+          "vol": 0.4
+        }
+      ],
+      "items": [
+        {
+          "type": "car",
+          "x": 2100,
+          "y": 900,
+          "in": "@drivers",
+          "out": "@people",
+          "enter": "none",
+          "to": [
+            {
+              "at": "@drivers",
+              "x": 2100
+            },
+            {
+              "at": "@people",
+              "x": 1000
+            }
+          ]
+        },
+        {
+          "type": "guy",
+          "x": 1700,
+          "y": 900,
+          "dir": -1,
+          "pose": "walk",
+          "face": "happy",
+          "in": "@people",
+          "out": "@door",
+          "keys": [
+            {
+              "at": "@into",
+              "pose": "shock",
+              "face": "shock"
+            }
+          ],
+          "to": [
+            {
+              "at": "@people",
+              "x": 1700
+            },
+            {
+              "at": "@into",
+              "x": 820
+            }
+          ]
+        },
+        {
+          "type": "door",
+          "x": 1350,
+          "y": 900,
+          "in": "@door"
+        },
+        {
+          "type": "mark",
+          "kind": "x",
+          "x": 1350,
+          "y": 480,
+          "in": "@hold"
+        },
+        {
+          "type": "guy",
+          "x": 600,
+          "y": 900,
+          "pose": "stand",
+          "face": "neutral",
+          "keys": [
+            {
+              "at": "@drivers",
+              "pose": "scared",
+              "face": "scared"
+            },
+            {
+              "at": "@into",
+              "pose": "fall",
+              "face": "dizzy"
+            },
+            {
+              "at": "@door",
+              "pose": "facepalm",
+              "face": "sad"
+            }
+          ],
+          "fade": {
+            "at": -1,
+            "dur": 0.1,
+            "min": 0.18
+          }
+        }
+      ]
+    },
+    {
+      "id": "v07",
+      "say": "And you couldn't fool everyone. Dogs would still smell you, and special cameras that see heat would spot you right away, because your body would still be warm.",
+      "bg": "night",
+      "ground": 900,
+      "cam": {
+        "z0": 1.0,
+        "z1": 1.05
+      },
+      "sfx": [
+        {
+          "at": "@dogs",
+          "name": "bark",
+          "vol": 0.5
+        },
+        {
+          "at": "@spot",
+          "name": "alarm",
+          "vol": 0.35
+        }
+      ],
+      "items": [
+        {
+          "type": "dog",
+          "x": 950,
+          "y": 900,
+          "dir": -1,
+          "flip": true,
+          "in": "@dogs",
+          "out": "@cameras"
+        },
+        {
+          "type": "text",
+          "text": "SNIFF SNIFF",
+          "font": "title",
+          "size": 70,
+          "color": "#ffffff",
+          "outline": "#1f1d1a",
+          "x": 900,
+          "y": 600,
+          "in": "@smell",
+          "out": "@cameras"
+        },
+        {
+          "type": "text",
+          "text": "HEAT CAMERA",
+          "font": "title",
+          "size": 70,
+          "color": "#ffffff",
+          "outline": "#1f1d1a",
+          "x": 1400,
+          "y": 170,
+          "in": "@cameras"
+        },
+        {
+          "type": "frame",
+          "x": 1400,
+          "y": 470,
+          "w": 380,
+          "h": 400,
+          "in": "@cameras"
+        },
+        {
+          "type": "guy",
+          "x": 1400,
+          "y": 640,
+          "s": 0.75,
+          "pose": "shock",
+          "face": "shock",
+          "shirt": "#ff7043",
+          "in": "@spot",
+          "halo": false
+        },
+        {
+          "type": "text",
+          "text": "STILL WARM",
+          "font": "title",
+          "size": 80,
+          "color": "#ffffff",
+          "box": "#e53935",
+          "x": 1400,
+          "y": 760,
+          "in": "@warm",
+          "rot": -3
+        },
+        {
+          "type": "guy",
+          "x": 550,
+          "y": 900,
+          "pose": "sneak",
+          "face": "smirk",
+          "keys": [
+            {
+              "at": "@dogs",
+              "pose": "scared",
+              "face": "worried"
+            },
+            {
+              "at": "@spot",
+              "pose": "shock",
+              "face": "shock"
+            }
+          ],
+          "fade": {
+            "at": -1,
+            "dur": 0.1,
+            "min": 0.22
+          }
+        }
+      ]
+    },
+    {
+      "id": "v08",
+      "say": "In real life, scientists have built simple cloaks that can hide small objects from some kinds of light, like microwaves. But a full invisibility cloak for people is still science fiction.",
+      "bg": "office",
+      "ground": 900,
+      "cam": {
+        "z0": 1.0,
+        "z1": 1.05
+      },
+      "sfx": [
+        {
+          "at": "@microwaves",
+          "name": "magic",
+          "vol": 0.45
+        },
+        {
+          "at": "@science",
+          "name": "chime",
+          "vol": 0.4
+        }
+      ],
+      "items": [
+        {
+          "type": "box",
+          "x": 1300,
+          "y": 900,
+          "w": 220,
+          "h": 150,
+          "text": "OBJECT",
+          "in": "@small",
+          "out": "@microwaves+0.8",
+          "exit": "fade"
+        },
+        {
+          "type": "text",
+          "text": "HIDDEN FROM\nMICROWAVES",
+          "font": "title",
+          "size": 80,
+          "color": "#ffffff",
+          "outline": "#1f1d1a",
+          "x": 1300,
+          "y": 400,
+          "in": "@microwaves",
+          "out": "@full"
+        },
+        {
+          "type": "text",
+          "text": "FULL CLOAK?\nNOT YET.",
+          "font": "title",
+          "size": 100,
+          "color": "#ffffff",
+          "box": "#5b6abf",
+          "x": 1300,
+          "y": 420,
+          "in": "@science",
+          "rot": -3
+        },
+        {
+          "type": "guy",
+          "x": 600,
+          "y": 900,
+          "pose": "present",
+          "face": "happy",
+          "keys": [
+            {
+              "at": "@small",
+              "pose": "point",
+              "face": "excited"
+            },
+            {
+              "at": "@full",
+              "pose": "shrug",
+              "face": "smirk"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v09",
+      "say": "Nature has its own tricks, though. Glass frogs have see-through skin on their bellies, and when they sleep, they hide most of their red blood cells in their liver to become even harder to spot.",
+      "bg": "wild",
+      "ground": 900,
+      "cam": {
+        "z0": 1.0,
+        "z1": 1.06
+      },
+      "sfx": [
+        {
+          "at": "@frogs",
+          "name": "pop",
+          "vol": 0.45
+        },
+        {
+          "at": "@sleep",
+          "name": "snore",
+          "vol": 0.35
+        },
+        {
+          "at": "@liver",
+          "name": "sparkle",
+          "vol": 0.4
+        }
+      ],
+      "items": [
+        {
+          "type": "frog",
+          "x": 1300,
+          "y": 900,
+          "s": 1.5,
+          "clear": 0.35,
+          "in": "@frogs",
+          "out": "@sleep",
+          "exit": "none"
+        },
+        {
+          "type": "frog",
+          "x": 1300,
+          "y": 900,
+          "s": 1.5,
+          "clear": 0.95,
+          "sleep": true,
+          "in": "@sleep",
+          "enter": "none"
+        },
+        {
+          "type": "text",
+          "text": "SEE-THROUGH\nBELLY",
+          "font": "title",
+          "size": 80,
+          "color": "#ffffff",
+          "outline": "#1f1d1a",
+          "x": 1300,
+          "y": 330,
+          "in": "@see",
+          "out": "@sleep"
+        },
+        {
+          "type": "zzz",
+          "x": 1450,
+          "y": 560,
+          "in": "@sleep"
+        },
+        {
+          "type": "text",
+          "text": "BLOOD CELLS\nHIDDEN IN LIVER",
+          "font": "title",
+          "size": 70,
+          "color": "#ffffff",
+          "box": "#43a047",
+          "x": 1300,
+          "y": 330,
+          "in": "@liver"
+        },
+        {
+          "type": "guy",
+          "x": 550,
+          "y": 900,
+          "pose": "present",
+          "face": "happy",
+          "keys": [
+            {
+              "at": "@frogs",
+              "pose": "point",
+              "face": "wow"
+            },
+            {
+              "at": "@sleep",
+              "pose": "think",
+              "face": "think"
+            },
+            {
+              "at": "@spot",
+              "pose": "cheer",
+              "face": "grin"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v10",
+      "say": "So, if you could be invisible for just one day, what would you do? Tell me in the comments, and subscribe for more what-ifs.",
+      "bg": "yellow",
+      "ground": 900,
+      "hold": 0.8,
+      "cam": {
+        "z0": 1.0,
+        "z1": 1.05
+      },
+      "items": [
+        {
+          "type": "text",
+          "text": "ONE DAY\nINVISIBLE?",
+          "font": "title",
+          "size": 100,
+          "color": "#f2a541",
+          "outline": "#1f1d1a",
+          "x": 1350,
+          "y": 330,
+          "in": "@invisible"
+        },
+        {
+          "type": "text",
+          "text": "SUBSCRIBE",
+          "font": "title",
+          "size": 80,
+          "color": "#ffffff",
+          "box": "#e53935",
+          "x": 1350,
+          "y": 650,
+          "in": "@subscribe"
+        },
+        {
+          "type": "guy",
+          "x": 600,
+          "y": 900,
+          "pose": "think",
+          "face": "think",
+          "keys": [
+            {
+              "at": "@comments",
+              "pose": "point",
+              "face": "happy"
+            },
+            {
+              "at": "@subscribe",
+              "pose": "wave",
+              "face": "grin"
+            }
+          ],
+          "fade": {
+            "at": -1,
+            "dur": 0.1,
+            "min": 0.18,
+            "back": "@comments"
+          }
+        }
+      ]
+    }
+  ],
+  "short": {
+    "header": "What if you became invisible?",
+    "scenes": [
+      "v01",
+      "v02",
+      "v03",
+      {
+        "id": "vo1",
+        "say": "And that's only the first problem. Full video on the channel.",
+        "bg": "blue",
+        "ground": 900,
+        "hold": 0.6,
+        "items": [
+          {
+            "type": "guy",
+            "x": 600,
+            "y": 900,
+            "pose": "shrug",
+            "face": "smirk",
+            "keys": [
+              {
+                "at": "@full",
+                "pose": "pointUp",
+                "face": "excited"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "FULL VIDEO\nON THE CHANNEL",
+            "font": "title",
+            "size": 96,
+            "color": "#f2a541",
+            "outline": "#1f1d1a",
+            "x": 1250,
+            "y": 450,
+            "in": "@full"
+          }
+        ]
+      }
+    ]
+  },
+  "extra_shorts": [
+    {
+      "header": "The weird side of invisibility",
+      "title": "Being invisible would be weirder than you think 👀 #whatif",
+      "description": "Floating shirts, visible lunch and dogs that still find you. Full video on the channel! #whatif #invisible #animation",
+      "scenes": [
+        {
+          "id": "vx1",
+          "say": "Being invisible sounds amazing, until you think about the weird side effects.",
+          "bg": "bedroom",
+          "ground": 900,
+          "cam": {
+            "z0": 1.06,
+            "z1": 1.0
+          },
+          "sfx": [
+            {
+              "at": "@weird",
+              "name": "magic",
+              "vol": 0.45
+            }
+          ],
+          "items": [
+            {
+              "type": "text",
+              "text": "WEIRD SIDE\nEFFECTS",
+              "font": "title",
+              "size": 100,
+              "color": "#ffffff",
+              "box": "#e53935",
+              "x": 1250,
+              "y": 330,
+              "in": "@weird",
+              "rot": -3
+            },
+            {
+              "type": "guy",
+              "x": 650,
+              "y": 900,
+              "pose": "celebrate",
+              "face": "grin",
+              "keys": [
+                {
+                  "at": "@until",
+                  "pose": "think",
+                  "face": "worried"
+                }
+              ],
+              "fade": {
+                "at": "@amazing",
+                "dur": 0.8,
+                "min": 0.18
+              }
+            }
+          ]
+        },
+        "v04",
+        "v05",
+        "v06",
+        "v07",
+        {
+          "id": "vx2",
+          "say": "Would you still want to be invisible? Full video on the channel.",
+          "bg": "blue",
+          "ground": 900,
+          "hold": 0.6,
+          "items": [
+            {
+              "type": "guy",
+              "x": 600,
+              "y": 900,
+              "pose": "shrug",
+              "face": "smirk",
+              "keys": [
+                {
+                  "at": "@full",
+                  "pose": "pointUp",
+                  "face": "excited"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "FULL VIDEO\nON THE CHANNEL",
+              "font": "title",
+              "size": 96,
+              "color": "#f2a541",
+              "outline": "#1f1d1a",
+              "x": 1250,
+              "y": 450,
+              "in": "@full"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "thumb": {
+    "bg": "tteal",
+    "ground": 1000,
+    "items": [
+      {
+        "type": "guy",
+        "x": 470,
+        "y": 1000,
+        "s": 1.3,
+        "pose": "shock",
+        "face": "shock",
+        "fade": {
+          "at": -1,
+          "dur": 0.1,
+          "min": 0.25
+        }
+      },
+      {
+        "type": "shirt",
+        "x": 470,
+        "y": 730,
+        "s": 1.1,
+        "still": true
+      },
+      {
+        "type": "text",
+        "text": "INVISIBLE\nFOR A DAY?",
+        "font": "title",
+        "size": 140,
+        "color": "#ffd54a",
+        "outline": "#1f1d1a",
+        "x": 1270,
+        "y": 320
+      },
+      {
+        "type": "text",
+        "text": "BUT BLIND?!",
+        "font": "title",
+        "size": 100,
+        "color": "#ffffff",
+        "box": "#e53935",
+        "x": 1270,
+        "y": 720,
+        "rot": -5
+      }
+    ]
+  },
+  "meta": {
+    "titles": [
+      "What If You Became Invisible?",
+      "What If You Were Invisible for a Day?",
+      "Why Being Invisible Would Be a Nightmare"
+    ],
+    "description": "What if you woke up one morning and you were completely invisible?\n\nIn this animated what-if, we look at what real invisibility would need, why it would probably leave you blind, why your clothes and even your lunch could give you away, why dogs and heat cameras would still find you, what scientists have actually built so far, and how glass frogs pull off their own see-through trick.\n\nSome parts are simplified for a fun thought experiment.\n\nIf you could be invisible for one day, what would you do? Tell me in the comments!\n\n#whatif #animation #invisible #science #physics #hypothetical",
+    "tags": [
+      "what if",
+      "what if you were invisible",
+      "invisible",
+      "invisibility",
+      "invisibility cloak",
+      "glass frog",
+      "science",
+      "physics",
+      "animation",
+      "stick figure animation",
+      "what if scenario",
+      "hypothetical"
+    ],
+    "short_title": "What if you became invisible? 👀 #whatif #animation",
+    "short_description": "Plot twist: you'd probably be blind. Full video on the channel! #whatif #invisible #animation",
+    "pinned_comment": "One day invisible: what's the first thing you'd do? 👀"
+  }
+}

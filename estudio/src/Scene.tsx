@@ -166,8 +166,13 @@ export const ItemView: React.FC<{it: Item; t: number; idx: number; sceneId: stri
         ssy = 1 / Math.sqrt(a);
       }
     }
-    const fd = it.fade as {at?: number; dur?: number} | undefined;
-    const fop = fd ? 1 - easeInOut(clamp((t - (fd.at ?? 0)) / (fd.dur ?? 2))) : 1;
+    const fd = it.fade as {at?: number; dur?: number; min?: number; back?: number} | undefined;
+    let fop = 1;
+    if (fd) {
+      const lo = fd.min ?? 0;
+      fop = 1 - (1 - lo) * easeInOut(clamp((t - (fd.at ?? 0)) / (fd.dur ?? 2)));
+      if (fd.back !== undefined) fop = Math.max(fop, lo + (1 - lo) * easeInOut(clamp((t - fd.back) / 0.6)));
+    }
     const py = sp?.feet ? st.y : st.y - 200 * st.s;
     const piv = `translate(${st.x} ${py}) scale(${fx.sc * ssx} ${fx.sc * fx.sy * ssy}) translate(${-st.x} ${-py})`;
     return (
