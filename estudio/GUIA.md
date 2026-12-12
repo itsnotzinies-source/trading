@@ -9,12 +9,23 @@ Tudo o que está nesta pasta foi feito por código: guiões, voz, animação, m�
 | 1 | What If You Never Had to Sleep Again? | 2:29 | 2 | sim |
 | 2 | What If You Could Stop Time? | 2:14 | 2 | sim |
 | 3 | What If the Internet Disappeared for a Week? | 2:17 | 2 | sim |
-| 4 | What If You Won the Lottery Tomorrow? | 2:00 | 2 | sim |
-| 5 | What If You Were the Last Person on Earth? | 2:18 | 2 | sim |
-| 6 | What If the Moon Disappeared? | 2:13 | 2 | sim |
-| 7 | What If You Lived on Mars? | 2:06 | 2 | sim |
-| 8 | What If You Could Breathe Underwater? | 2:12 | 2 | sim |
+| 4 | What If You Won the Lottery Tomorrow? | 1:59 | 2 | sim |
+| 5 | What If You Were the Last Person on Earth? | 2:17 | 2 | sim |
+| 6 | What If the Moon Disappeared? | 2:12 | 2 | sim |
+| 7 | What If You Lived on Mars? | 2:05 | 2 | sim |
+| 8 | What If You Could Breathe Underwater? | 2:11 | 2 | sim |
 | 9 | What If You Were the Size of an Ant? | 2:04 | 2 | sim |
+| 10 | What If the Sun Disappeared? | 2:23 | 2 | sim |
+| 11 | What If Earth Stopped Spinning? | 2:00 | 2 | sim |
+| 12 | What If You Fell Into a Black Hole? | 2:02 | 2 | sim |
+| 13 | What If All the Bees Disappeared? | 2:02 | 2 | sim |
+| 14 | What If Dinosaurs Never Went Extinct? | 1:44 | 2 | sim |
+| 15 | What If Gravity Suddenly Doubled? | 1:48 | 2 | sim |
+| 16 | What If You Became Invisible? | 1:41 | 2 | sim |
+| 17 | What If All of Antarctica's Ice Melted? | 1:53 | 2 | sim |
+| 18 | What If You Could Live Forever? | 1:41 | 2 | sim |
+| 19 | What If Earth Had Rings? | 3:18 | 2 | sim |
+| 20 | What If You Lived on the Moon? | 2:52 | 2 | sim |
 
 Cada episódio fica em `out/<episódio>/`:
 
@@ -72,9 +83,9 @@ Para mudar o nome no banner, edita o texto em `channel/banner.json` e corre o co
 - O mesmo ficheiro vertical, com a descrição do Short e 3 a 5 hashtags.
 - O TikTok pede que se marque conteúdo gerado por IA que seja realista. Estes vídeos são desenhos animados, mas a voz é sintética, por isso recomendo ligar a etiqueta "Conteúdo gerado por IA" para não haver problemas.
 
-## 4. Calendário sugerido (primeiras duas semanas e meia)
+## 4. Calendário sugerido (primeiros 40 dias)
 
-O objetivo é ter o canal com ritmo desde o primeiro dia sem gastar tudo de uma vez. A regra simples: um vídeo longo a cada dois dias e um Short por dia. Com 9 episódios e 18 Shorts, isto dá 18 dias de publicações.
+O objetivo é ter o canal com ritmo desde o primeiro dia sem gastar tudo de uma vez. A regra simples: um vídeo longo a cada dois dias e um Short por dia. Com 20 episódios e 40 Shorts, isto dá 40 dias de publicações, mais de um mês.
 
 | Dia | YouTube longo | Short (YouTube + TikTok) |
 |---|---|---|
@@ -96,6 +107,28 @@ O objetivo é ter o canal com ritmo desde o primeiro dia sem gastar tudo de uma 
 | 16 | — | Ep 8 Short 2 |
 | 17 | Ep 9 — Ant Size | Ep 9 Short 1 |
 | 18 | — | Ep 9 Short 2 |
+| 19 | Ep 10 — No Sun | Ep 10 Short 1 |
+| 20 | — | Ep 10 Short 2 |
+| 21 | Ep 11 — Earth Stops | Ep 11 Short 1 |
+| 22 | — | Ep 11 Short 2 |
+| 23 | Ep 12 — Black Hole | Ep 12 Short 1 |
+| 24 | — | Ep 12 Short 2 |
+| 25 | Ep 13 — No Bees | Ep 13 Short 1 |
+| 26 | — | Ep 13 Short 2 |
+| 27 | Ep 14 — Dinosaurs | Ep 14 Short 1 |
+| 28 | — | Ep 14 Short 2 |
+| 29 | Ep 15 — Double Gravity | Ep 15 Short 1 |
+| 30 | — | Ep 15 Short 2 |
+| 31 | Ep 16 — Invisible | Ep 16 Short 1 |
+| 32 | — | Ep 16 Short 2 |
+| 33 | Ep 17 — Antarctica | Ep 17 Short 1 |
+| 34 | — | Ep 17 Short 2 |
+| 35 | Ep 18 — Live Forever | Ep 18 Short 1 |
+| 36 | — | Ep 18 Short 2 |
+| 37 | Ep 19 — Earth Rings | Ep 19 Short 1 |
+| 38 | — | Ep 19 Short 2 |
+| 39 | Ep 20 — Moon Life | Ep 20 Short 1 |
+| 40 | — | Ep 20 Short 2 |
 
 Publicar sempre à mesma hora ajuda. Ao fim de duas semanas, o YouTube Studio (separador "Público") mostra a que horas os teus espectadores estão online, e passas a usar essa hora.
 
@@ -145,7 +178,7 @@ uv venv --python 3.12 .venv-tts && uv pip install --python .venv-tts/bin/python 
 python3 pipeline/assets.py          # textura de papel
 
 # um episódio completo (voz + verificação + longo + Shorts + miniatura)
-.venv-tts/bin/python pipeline/build.py episodes/ep10-xxx.json --qa
+.venv-tts/bin/python pipeline/build.py episodes/ep21-xxx.json --qa
 
 # só uma parte
 .venv-tts/bin/python pipeline/build.py episodes/ep01-no-sleep.json --only thumb
