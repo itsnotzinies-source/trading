@@ -316,6 +316,16 @@ const Accessory: React.FC<{kind: string; color: string; k: number}> = ({kind, co
           <path d="M 56 -42 L 330 -120 L 330 70 L 56 -28 Z" fill="#fff59d" opacity={0.35} />
         </g>
       );
+    case 'headset':
+      return (
+        <g>
+          <path d="M -54 -4 Q -58 -74 0 -72 Q 58 -74 54 -4" stroke={INK} strokeWidth={9} fill="none" strokeLinecap="round" />
+          <path d="M 58 12 Q 56 42 22 40" stroke={INK} strokeWidth={5} fill="none" strokeLinecap="round" />
+          <circle cx={20} cy={40} r={7} fill={INK} />
+          <RRect x={-68} y={-22} w={22} h={42} o={{fill: '#37474f', fillStyle: 'solid', strokeWidth: 3.5, roughness: 0.5}} k={k + 1} />
+          <RRect x={46} y={-22} w={22} h={42} o={{fill: '#37474f', fillStyle: 'solid', strokeWidth: 3.5, roughness: 0.5}} k={k + 2} />
+        </g>
+      );
     case 'crown':
       return <RPath d="M -34 -40 L -40 -84 L -18 -62 L 0 -92 L 18 -62 L 40 -84 L 34 -40 Z" o={{fill: '#f6c945', fillStyle: 'solid', strokeWidth: 4, roughness: 0.7}} k={k + 1} />;
     case 'tophat':

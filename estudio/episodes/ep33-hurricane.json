@@ -1,0 +1,3678 @@
+{
+ "id": "ep33-hurricane",
+ "title": "What If You Flew Into a Hurricane?",
+ "voice": "am_michael",
+ "speed": 1.05,
+ "accent": "#4fc3f7",
+ "captions": "long",
+ "music": {
+  "mood": "tense",
+  "seed": 333,
+  "vol": 0.07
+ },
+ "scenes": [
+  {
+   "id": "h01",
+   "say": "You're strapped into a seat on a four-engine propeller plane, flying straight toward the most powerful storm on Earth. Out the window, a wall of clouds rises higher than Mount Everest. Every other plane in the sky is flying away from it. You're flying in, on purpose. What would really happen if you flew into a hurricane?",
+   "bg": "storm",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.07,
+    "shake": [
+     {
+      "at": "@purpose",
+      "dur": 0.7,
+      "amt": 10
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@strapped",
+     "name": "zip",
+     "vol": 0.4
+    },
+    {
+     "at": "@propeller",
+     "name": "whoosh",
+     "vol": 0.35
+    },
+    {
+     "at": "@wall",
+     "name": "rumble",
+     "vol": 0.45
+    },
+    {
+     "at": "@away",
+     "name": "whoosh",
+     "vol": 0.35
+    },
+    {
+     "at": "@purpose",
+     "name": "thud",
+     "vol": 0.45
+    },
+    {
+     "at": "@hurricane",
+     "name": "drumroll",
+     "vol": 0.35
+    }
+   ],
+   "items": [
+    {
+     "type": "storm",
+     "x": 1450,
+     "y": 260,
+     "s": 1.6,
+     "rain": true,
+     "in": 0
+    },
+    {
+     "type": "hunter",
+     "x": 520,
+     "y": 520,
+     "s": 0.9,
+     "bump": 6,
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "TALLER THAN\nEVEREST",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 640,
+     "in": "@higher",
+     "out": "@away"
+    },
+    {
+     "type": "plane",
+     "x": 1500,
+     "y": 760,
+     "s": 0.45,
+     "flip": true,
+     "in": "@away",
+     "to": [
+      {
+       "at": "@away",
+       "x": 1500
+      },
+      {
+       "at": "@purpose",
+       "x": 2300
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "ON PURPOSE",
+     "font": "title",
+     "size": 100,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 640,
+     "in": "@purpose",
+     "out": "@hurricane"
+    },
+    {
+     "type": "text",
+     "text": "FLYING INTO\nA HURRICANE?",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 640,
+     "in": "@hurricane"
+    }
+   ]
+  },
+  {
+   "id": "h02",
+   "say": "It sounds crazy, but people do this all the time. They're called hurricane hunters. Every year, special flight crews fly straight into storms to measure them from the inside. The first flight into a hurricane on purpose happened back in 1943, reportedly on a dare.",
+   "bg": "sky",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@crazy",
+     "name": "boing",
+     "vol": 0.4
+    },
+    {
+     "at": "@hunters",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@inside",
+     "name": "whoosh",
+     "vol": 0.35
+    },
+    {
+     "at": "@1943",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@dare",
+     "name": "cheer",
+     "vol": 0.3
+    }
+   ],
+   "items": [
+    {
+     "type": "hunter",
+     "x": 1300,
+     "y": 420,
+     "s": 1.1,
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 520,
+     "y": 900,
+     "pose": "stand",
+     "face": "wow",
+     "keys": [
+      {
+       "at": "@hunters",
+       "pose": "point",
+       "face": "grin"
+      },
+      {
+       "at": "@dare",
+       "pose": "shrug",
+       "face": "smirk"
+      }
+     ],
+     "acc": [
+      "headset"
+     ]
+    },
+    {
+     "type": "text",
+     "text": "HURRICANE\nHUNTERS",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 180,
+     "in": "@hunters",
+     "out": "@1943"
+    },
+    {
+     "type": "text",
+     "text": "FIRST FLIGHT: 1943",
+     "font": "title",
+     "size": 80,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 680,
+     "in": "@1943"
+    },
+    {
+     "type": "text",
+     "text": "...ON A DARE",
+     "font": "title",
+     "size": 64,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 800,
+     "in": "@dare"
+    }
+   ]
+  },
+  {
+   "id": "h03",
+   "say": "To understand what you're flying into, you need to know what a hurricane actually is. It's a giant engine that runs on warm ocean water. When the sea is warmer than about twenty six degrees Celsius, huge amounts of water evaporate and rise into the sky.",
+   "bg": "ocean",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@engine",
+     "name": "rumble",
+     "vol": 0.4
+    },
+    {
+     "at": "@warm",
+     "name": "fire",
+     "vol": 0.35
+    },
+    {
+     "at": "@twenty",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@evaporate",
+     "name": "whooshup",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "sea",
+     "x": 960,
+     "y": 820,
+     "w": 2400,
+     "color": "#3f7fb8",
+     "in": 0
+    },
+    {
+     "type": "sun",
+     "x": 1650,
+     "y": 200,
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "A GIANT ENGINE",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 760,
+     "y": 200,
+     "in": "@engine",
+     "out": "@twenty"
+    },
+    {
+     "type": "text",
+     "text": "SEA > 26 °C",
+     "font": "title",
+     "size": 100,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 760,
+     "y": 200,
+     "in": "@twenty"
+    },
+    {
+     "type": "thermo",
+     "x": 1650,
+     "y": 560,
+     "from": 0.3,
+     "to": 0.8,
+     "dur": 2,
+     "in": "@twenty"
+    },
+    {
+     "type": "arrow",
+     "x": 600,
+     "y": 760,
+     "x2": 600,
+     "y2": 400,
+     "color": "#ffffff",
+     "in": "@evaporate"
+    },
+    {
+     "type": "arrow",
+     "x": 900,
+     "y": 760,
+     "x2": 900,
+     "y2": 380,
+     "color": "#ffffff",
+     "in": "@rise"
+    },
+    {
+     "type": "arrow",
+     "x": 1200,
+     "y": 760,
+     "x2": 1200,
+     "y2": 420,
+     "color": "#ffffff",
+     "in": "@sky"
+    }
+   ]
+  },
+  {
+   "id": "h04",
+   "say": "As that warm, wet air rises, it cools and turns into towering clouds. That releases heat, which makes the air rise even faster. More air rushes in along the sea to replace it, and because Earth is spinning, that incoming air doesn't flow straight in. It curves into a giant spiral.",
+   "bg": "sky",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "sfx": [
+    {
+     "at": "@towering",
+     "name": "whooshup",
+     "vol": 0.4
+    },
+    {
+     "at": "@heat",
+     "name": "fire",
+     "vol": 0.35
+    },
+    {
+     "at": "@faster",
+     "name": "whooshup",
+     "vol": 0.4
+    },
+    {
+     "at": "@rushes",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@spinning",
+     "name": "swish",
+     "vol": 0.4
+    },
+    {
+     "at": "@spiral",
+     "name": "magic",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "storm",
+     "x": 960,
+     "y": 300,
+     "s": 1.4,
+     "rain": false,
+     "in": "@towering",
+     "out": "@spinning"
+    },
+    {
+     "type": "sea",
+     "x": 960,
+     "y": 900,
+     "w": 2400,
+     "color": "#3f7fb8",
+     "in": 0,
+     "out": "@spinning"
+    },
+    {
+     "type": "text",
+     "text": "HEAT → FASTER",
+     "font": "title",
+     "size": 80,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 600,
+     "in": "@heat",
+     "out": "@rushes"
+    },
+    {
+     "type": "arrow",
+     "x": 200,
+     "y": 840,
+     "x2": 700,
+     "y2": 840,
+     "color": "#ffffff",
+     "in": "@rushes",
+     "out": "@spinning"
+    },
+    {
+     "type": "arrow",
+     "x": 1720,
+     "y": 840,
+     "x2": 1220,
+     "y2": 840,
+     "color": "#ffffff",
+     "in": "@rushes",
+     "out": "@spinning"
+    },
+    {
+     "type": "globe",
+     "x": 520,
+     "y": 560,
+     "r": 230,
+     "speed": 40,
+     "in": "@spinning"
+    },
+    {
+     "type": "hurricane",
+     "x": 1350,
+     "y": 560,
+     "r": 300,
+     "in": "@spiral"
+    }
+   ]
+  },
+  {
+   "id": "h05",
+   "say": "In the northern half of the world, hurricanes spin counterclockwise. In the southern half, they spin clockwise. And depending on where they form, they get different names. In the Atlantic, they're hurricanes. Near Asia, typhoons. Around India and Australia, cyclones. But they're all the same kind of storm.",
+   "bg": "space",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@northern",
+     "name": "swish",
+     "vol": 0.4
+    },
+    {
+     "at": "@southern",
+     "name": "swish",
+     "vol": 0.4
+    },
+    {
+     "at": "@names",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@Atlantic",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@typhoons",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@cyclones",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@same",
+     "name": "ding",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "hurricane",
+     "x": 520,
+     "y": 470,
+     "r": 210,
+     "dir": 1,
+     "in": "@northern",
+     "out": "@names"
+    },
+    {
+     "type": "text",
+     "text": "NORTH: ↺",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 520,
+     "y": 800,
+     "in": "@northern",
+     "out": "@names"
+    },
+    {
+     "type": "hurricane",
+     "x": 1400,
+     "y": 470,
+     "r": 210,
+     "dir": -1,
+     "in": "@southern",
+     "out": "@names"
+    },
+    {
+     "type": "text",
+     "text": "SOUTH: ↻",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 800,
+     "in": "@southern",
+     "out": "@names"
+    },
+    {
+     "type": "globe",
+     "x": 620,
+     "y": 560,
+     "r": 300,
+     "speed": 12,
+     "in": "@names"
+    },
+    {
+     "type": "checklist",
+     "x": 1400,
+     "y": 420,
+     "w": 560,
+     "items": [
+      "Atlantic: HURRICANE",
+      "Asia: TYPHOON",
+      "India & Australia: CYCLONE"
+     ],
+     "step": 1.4,
+     "in": "@Atlantic"
+    },
+    {
+     "type": "text",
+     "text": "SAME STORM!",
+     "font": "title",
+     "size": 90,
+     "color": "#66bb6a",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 820,
+     "in": "@same"
+    }
+   ]
+  },
+  {
+   "id": "h06",
+   "say": "And they are enormous. A typical hurricane is several hundred kilometers wide. The biggest ever measured, Typhoon Tip in 1979, was about two thousand two hundred kilometers across. Dropped on the United States, it would have covered almost half the country.",
+   "bg": "space",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "sfx": [
+    {
+     "at": "@enormous",
+     "name": "boing",
+     "vol": 0.4
+    },
+    {
+     "at": "@hundred",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@Tip",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@thousand",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@half",
+     "name": "wrong",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "globe",
+     "x": 960,
+     "y": 560,
+     "r": 340,
+     "speed": 8,
+     "in": 0
+    },
+    {
+     "type": "hurricane",
+     "x": 900,
+     "y": 480,
+     "r": 230,
+     "s": 0.4,
+     "in": "@hundred",
+     "to": [
+      {
+       "at": "@Tip",
+       "s": 0.4
+      },
+      {
+       "at": "@thousand",
+       "s": 1.0
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "100s OF KM WIDE",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 140,
+     "in": "@hundred",
+     "out": "@Tip"
+    },
+    {
+     "type": "text",
+     "text": "TYPHOON TIP (1979)",
+     "font": "title",
+     "size": 80,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 140,
+     "in": "@Tip"
+    },
+    {
+     "type": "text",
+     "text": "~2,200 KM",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1600,
+     "y": 900,
+     "in": "@thousand"
+    },
+    {
+     "type": "text",
+     "text": "HALF THE USA",
+     "font": "title",
+     "size": 70,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 360,
+     "y": 900,
+     "in": "@half"
+    }
+   ]
+  },
+  {
+   "id": "h07",
+   "say": "Hurricanes are ranked from category one to five by their wind speed. Category one starts at about a hundred and nineteen kilometers per hour. Category five starts at two hundred and fifty two. The strongest winds ever measured in one were in Hurricane Patricia in 2015, at about three hundred and forty five kilometers per hour.",
+   "bg": "paper",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@ranked",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@one",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@five",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@strongest",
+     "name": "drumroll",
+     "vol": 0.35
+    },
+    {
+     "at": "@Patricia",
+     "name": "whoosh",
+     "vol": 0.45
+    },
+    {
+     "at": "@forty",
+     "name": "thud",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "catscale",
+     "x": 760,
+     "y": 820,
+     "w": 1100,
+     "h": 480,
+     "in": "@ranked"
+    },
+    {
+     "type": "text",
+     "text": "CATEGORIES",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 760,
+     "y": 140,
+     "in": "@ranked",
+     "out": "@strongest"
+    },
+    {
+     "type": "text",
+     "text": "PATRICIA (2015)",
+     "font": "title",
+     "size": 70,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1550,
+     "y": 300,
+     "in": "@Patricia"
+    },
+    {
+     "type": "bignum",
+     "x": 1550,
+     "y": 520,
+     "value": 345,
+     "suffix": " km/h",
+     "size": 130,
+     "color": "#e53935",
+     "count": true,
+     "in": "@forty"
+    }
+   ]
+  },
+  {
+   "id": "h08",
+   "say": "Back to your flight. Hurricane hunter planes aren't sleek fighter jets. They're big, sturdy propeller planes, built to take a beating. Most fly into the storm about three kilometers above the sea, low enough to measure the winds that matter, high enough to stay out of the waves.",
+   "bg": "storm",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@Back",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@sleek",
+     "name": "wrong",
+     "vol": 0.35
+    },
+    {
+     "at": "@sturdy",
+     "name": "thud",
+     "vol": 0.4
+    },
+    {
+     "at": "@three",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@waves",
+     "name": "splash",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "sea",
+     "x": 960,
+     "y": 1000,
+     "w": 2400,
+     "color": "#3f7fb8",
+     "in": 0
+    },
+    {
+     "type": "hunter",
+     "x": 960,
+     "y": 420,
+     "s": 1.3,
+     "bump": 3,
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "NOT A FIGHTER JET",
+     "font": "title",
+     "size": 80,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 160,
+     "in": "@sleek",
+     "out": "@sturdy"
+    },
+    {
+     "type": "text",
+     "text": "BUILT TO TAKE A BEATING",
+     "font": "title",
+     "size": 70,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 160,
+     "in": "@sturdy",
+     "out": "@three"
+    },
+    {
+     "type": "arrow",
+     "x": 1500,
+     "y": 900,
+     "x2": 1500,
+     "y2": 520,
+     "color": "#ffffff",
+     "in": "@three"
+    },
+    {
+     "type": "text",
+     "text": "~3 KM UP",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1500,
+     "y": 640,
+     "in": "@three"
+    }
+   ]
+  },
+  {
+   "id": "h09",
+   "say": "Inside, it's not exactly first class. There are pilots, a navigator, a weather officer, and someone whose whole job is launching instruments out of the plane. Everything is bolted or strapped down. You wear a headset because it's too loud to talk, and you keep a sick bag close.",
+   "bg": "module",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@first",
+     "name": "ding",
+     "vol": 0.35
+    },
+    {
+     "at": "@pilots",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@navigator",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@weather",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@launching",
+     "name": "whoosh",
+     "vol": 0.35
+    },
+    {
+     "at": "@bolted",
+     "name": "knock",
+     "vol": 0.4
+    },
+    {
+     "at": "@loud",
+     "name": "rumble",
+     "vol": 0.4
+    },
+    {
+     "at": "@sick",
+     "name": "wrong",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "window",
+     "x": 1500,
+     "y": 420,
+     "sky": "storm",
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "NOT FIRST CLASS",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 760,
+     "y": 170,
+     "in": "@first",
+     "out": "@pilots"
+    },
+    {
+     "type": "checklist",
+     "x": 760,
+     "y": 300,
+     "w": 600,
+     "items": [
+      "Pilots",
+      "Navigator",
+      "Weather officer",
+      "Instrument launcher"
+     ],
+     "step": 1.0,
+     "in": "@pilots",
+     "out": "@bolted"
+    },
+    {
+     "type": "guy",
+     "x": 760,
+     "y": 900,
+     "pose": "sit",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@bolted",
+       "pose": "sit",
+       "face": "worried"
+      },
+      {
+       "at": "@loud",
+       "pose": "sit",
+       "face": "shock"
+      },
+      {
+       "at": "@sick",
+       "pose": "sit",
+       "face": "dizzy"
+      }
+     ],
+     "acc": [
+      "headset"
+     ],
+     "in": "@bolted"
+    },
+    {
+     "type": "chair",
+     "x": 760,
+     "y": 900,
+     "in": "@bolted"
+    },
+    {
+     "type": "text",
+     "text": "TOO LOUD TO TALK",
+     "font": "title",
+     "size": 70,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 760,
+     "y": 250,
+     "in": "@loud",
+     "out": "@sick"
+    },
+    {
+     "type": "text",
+     "text": "SICK BAG READY",
+     "font": "title",
+     "size": 70,
+     "color": "#c5e1a5",
+     "outline": "#1f1d1a",
+     "x": 760,
+     "y": 250,
+     "in": "@sick"
+    }
+   ]
+  },
+  {
+   "id": "h10",
+   "say": "The first thing you hit is the outer rain bands. These are the spiral arms of the storm, long curving lines of thunderstorms. Suddenly rain hammers the plane so hard it sounds like gravel, the windows go grey, and the plane starts to bounce.",
+   "bg": "storm",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06,
+    "shake": [
+     {
+      "at": "@bounce",
+      "dur": 1.6,
+      "amt": 8
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@outer",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@spiral",
+     "name": "swish",
+     "vol": 0.4
+    },
+    {
+     "at": "@hammers",
+     "name": "splash",
+     "vol": 0.45
+    },
+    {
+     "at": "@gravel",
+     "name": "scratch",
+     "vol": 0.4
+    },
+    {
+     "at": "@grey",
+     "name": "whoosh",
+     "vol": 0.35
+    },
+    {
+     "at": "@bounce",
+     "name": "boing",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "hurricane",
+     "x": 1300,
+     "y": 540,
+     "r": 380,
+     "in": 0,
+     "out": "@hammers"
+    },
+    {
+     "type": "hunter",
+     "x": 380,
+     "y": 640,
+     "s": 0.35,
+     "in": "@outer",
+     "out": "@hammers",
+     "to": [
+      {
+       "at": "@outer",
+       "x": 380,
+       "y": 640
+      },
+      {
+       "at": "@hammers",
+       "x": 760,
+       "y": 600
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "RAIN BANDS",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 640,
+     "y": 180,
+     "in": "@outer",
+     "out": "@hammers"
+    },
+    {
+     "type": "shade",
+     "color": "#37474f",
+     "opacity": 0.5,
+     "in": "@hammers"
+    },
+    {
+     "type": "rain",
+     "x": 960,
+     "y": 420,
+     "w": 2000,
+     "n": 60,
+     "color": "#b3e5fc",
+     "in": "@hammers"
+    },
+    {
+     "type": "hunter",
+     "x": 960,
+     "y": 520,
+     "s": 1.3,
+     "bump": 10,
+     "in": "@hammers"
+    },
+    {
+     "type": "text",
+     "text": "LIKE GRAVEL",
+     "font": "title",
+     "size": 90,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 180,
+     "in": "@gravel"
+    }
+   ]
+  },
+  {
+   "id": "h11",
+   "say": "Then, just as quickly, you pop out into a gap between the bands. The rain stops, and you might even see sunshine. But each band is stronger than the last, and the winds keep getting faster the closer you get to the center.",
+   "bg": "sky",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@pop",
+     "name": "pop",
+     "vol": 0.45
+    },
+    {
+     "at": "@sunshine",
+     "name": "sparkle",
+     "vol": 0.4
+    },
+    {
+     "at": "@stronger",
+     "name": "rumble",
+     "vol": 0.4
+    },
+    {
+     "at": "@faster",
+     "name": "whoosh",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "sun",
+     "x": 1600,
+     "y": 200,
+     "in": "@sunshine"
+    },
+    {
+     "type": "hunter",
+     "x": 760,
+     "y": 480,
+     "s": 1.1,
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "A GAP!",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 760,
+     "y": 200,
+     "in": "@pop",
+     "out": "@stronger"
+    },
+    {
+     "type": "chart",
+     "x": 1350,
+     "y": 820,
+     "w": 700,
+     "h": 420,
+     "bars": [
+      0.25,
+      0.4,
+      0.6,
+      0.85
+     ],
+     "labels": [
+      "BAND 1",
+      "BAND 2",
+      "BAND 3",
+      "EYEWALL"
+     ],
+     "in": "@stronger"
+    },
+    {
+     "type": "text",
+     "text": "WINDS KEEP RISING",
+     "font": "title",
+     "size": 70,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 300,
+     "in": "@faster"
+    }
+   ]
+  },
+  {
+   "id": "h12",
+   "say": "Then comes the eyewall, a ring of towering thunderstorms around the center, with the strongest winds and the heaviest rain in the whole storm. Rising and sinking air throws the plane up and down. Coffee cups fly, pens hit the ceiling, and your stomach ends up somewhere near your ears.",
+   "bg": "storm",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.08,
+    "shake": [
+     {
+      "at": "@throws",
+      "dur": 2.5,
+      "amt": 14
+     },
+     {
+      "at": "@Coffee",
+      "dur": 1.5,
+      "amt": 10
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@eyewall",
+     "name": "rumble",
+     "vol": 0.5
+    },
+    {
+     "at": "@strongest",
+     "name": "whoosh",
+     "vol": 0.45
+    },
+    {
+     "at": "@throws",
+     "name": "thud",
+     "vol": 0.45
+    },
+    {
+     "at": "@Coffee",
+     "name": "splash",
+     "vol": 0.4
+    },
+    {
+     "at": "@pens",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@stomach",
+     "name": "boing",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "eyewall",
+     "x": 960,
+     "y": 960,
+     "w": 1900,
+     "h": 760,
+     "eye": 520,
+     "in": 0,
+     "out": "@throws"
+    },
+    {
+     "type": "text",
+     "text": "THE EYEWALL",
+     "font": "title",
+     "size": 100,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 150,
+     "in": "@eyewall",
+     "out": "@throws"
+    },
+    {
+     "type": "shade",
+     "color": "#263238",
+     "opacity": 0.55,
+     "in": "@throws"
+    },
+    {
+     "type": "rain",
+     "x": 960,
+     "y": 420,
+     "w": 2000,
+     "n": 70,
+     "color": "#b3e5fc",
+     "in": "@throws"
+    },
+    {
+     "type": "hunter",
+     "x": 960,
+     "y": 520,
+     "s": 1.4,
+     "bump": 26,
+     "in": "@throws"
+    },
+    {
+     "type": "mug",
+     "x": 600,
+     "y": 300,
+     "in": "@Coffee",
+     "to": [
+      {
+       "at": "@Coffee",
+       "y": 300,
+       "rot": 0
+      },
+      {
+       "at": "@stomach",
+       "y": 180,
+       "rot": 160
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "UP! DOWN! UP!",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 860,
+     "in": "@throws",
+     "out": "@stomach"
+    },
+    {
+     "type": "text",
+     "text": "STOMACH → EARS",
+     "font": "title",
+     "size": 80,
+     "color": "#c5e1a5",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 860,
+     "in": "@stomach"
+    }
+   ]
+  },
+  {
+   "id": "h13",
+   "say": "Sometimes it gets truly scary. In 1989, a research plane flying into Hurricane Hugo hit turbulence so violent that it lost an engine and dropped to just a few hundred meters above the waves. The crew circled inside the eye, dumping fuel and equipment to lose weight, until they finally found a safer way out.",
+   "bg": "storm",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06,
+    "shake": [
+     {
+      "at": "@violent",
+      "dur": 1.8,
+      "amt": 14
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@scary",
+     "name": "drumroll",
+     "vol": 0.35
+    },
+    {
+     "at": "@Hugo",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@violent",
+     "name": "rumble",
+     "vol": 0.5
+    },
+    {
+     "at": "@engine",
+     "name": "alarm",
+     "vol": 0.4
+    },
+    {
+     "at": "@dropped",
+     "name": "whoosh",
+     "vol": 0.45
+    },
+    {
+     "at": "@circled",
+     "name": "swish",
+     "vol": 0.4
+    },
+    {
+     "at": "@dumping",
+     "name": "splash",
+     "vol": 0.35
+    },
+    {
+     "at": "@safer",
+     "name": "cheer",
+     "vol": 0.3
+    }
+   ],
+   "items": [
+    {
+     "type": "sea",
+     "x": 960,
+     "y": 1000,
+     "w": 2400,
+     "color": "#3f7fb8",
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "HURRICANE HUGO, 1989",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 150,
+     "in": "@Hugo",
+     "out": "@circled"
+    },
+    {
+     "type": "hunter",
+     "x": 960,
+     "y": 360,
+     "s": 1.2,
+     "bump": 18,
+     "in": 0,
+     "to": [
+      {
+       "at": "@dropped",
+       "y": 360
+      },
+      {
+       "at": "@hundred",
+       "y": 700
+      },
+      {
+       "at": "@safer",
+       "y": 700
+      },
+      {
+       "at": "end",
+       "y": 360
+      }
+     ]
+    },
+    {
+     "type": "fire",
+     "x": 1060,
+     "y": 330,
+     "s": 0.35,
+     "in": "@engine",
+     "out": "@circled"
+    },
+    {
+     "type": "text",
+     "text": "ENGINE OUT",
+     "font": "title",
+     "size": 80,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1500,
+     "y": 300,
+     "in": "@engine",
+     "out": "@dropped"
+    },
+    {
+     "type": "text",
+     "text": "A FEW 100 M ABOVE THE SEA",
+     "font": "title",
+     "size": 64,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 900,
+     "in": "@hundred",
+     "out": "@circled"
+    },
+    {
+     "type": "text",
+     "text": "DUMP WEIGHT",
+     "font": "title",
+     "size": 80,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 150,
+     "in": "@dumping",
+     "out": "@safer"
+    },
+    {
+     "type": "text",
+     "text": "THEY MADE IT OUT",
+     "font": "title",
+     "size": 80,
+     "color": "#66bb6a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 150,
+     "in": "@safer"
+    }
+   ]
+  },
+  {
+   "id": "h14",
+   "say": "Hurricane hunting used to be much more dangerous. In the early decades, a few planes were lost. But the last hurricane hunter plane to go down was back in 1974. With stronger planes, onboard radar, and decades of experience, crews now fly through dozens of storms a year and come home.",
+   "bg": "sky",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@dangerous",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@lost",
+     "name": "thud",
+     "vol": 0.35
+    },
+    {
+     "at": "@1974",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@radar",
+     "name": "tick",
+     "vol": 0.4
+    },
+    {
+     "at": "@dozens",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@home",
+     "name": "cheer",
+     "vol": 0.35
+    }
+   ],
+   "items": [
+    {
+     "type": "text",
+     "text": "MORE DANGEROUS\nBACK THEN",
+     "font": "title",
+     "size": 90,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 250,
+     "in": "@dangerous",
+     "out": "@1974"
+    },
+    {
+     "type": "calendar",
+     "x": 1400,
+     "y": 520,
+     "top": "LAST LOSS",
+     "text": "1974",
+     "in": "@1974",
+     "out": "@dozens"
+    },
+    {
+     "type": "hunter",
+     "x": 700,
+     "y": 520,
+     "s": 1.1,
+     "in": "@radar"
+    },
+    {
+     "type": "text",
+     "text": "DOZENS OF STORMS A YEAR",
+     "font": "title",
+     "size": 70,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@dozens"
+    },
+    {
+     "type": "guy",
+     "x": 1500,
+     "y": 900,
+     "pose": "cheer",
+     "face": "happy",
+     "acc": [
+      "headset"
+     ],
+     "in": "@home"
+    }
+   ]
+  },
+  {
+   "id": "h15",
+   "say": "And then, all at once, you burst out of the clouds into the eye. The shaking stops. The rain stops. Above you, there's blue sky and sunshine. After all that chaos, the winds inside the eye can drop to almost nothing.",
+   "bg": "sky",
+   "cam": {
+    "z0": 1.08,
+    "z1": 1.0
+   },
+   "sfx": [
+    {
+     "at": "@burst",
+     "name": "whoosh",
+     "vol": 0.5
+    },
+    {
+     "at": "@shaking",
+     "name": "freeze",
+     "vol": 0.35
+    },
+    {
+     "at": "@rain",
+     "name": "chime",
+     "vol": 0.35
+    },
+    {
+     "at": "@blue",
+     "name": "sparkle",
+     "vol": 0.45
+    },
+    {
+     "at": "@nothing",
+     "name": "chime",
+     "vol": 0.35
+    }
+   ],
+   "items": [
+    {
+     "type": "eyewall",
+     "x": 960,
+     "y": 960,
+     "w": 1900,
+     "h": 760,
+     "eye": 520,
+     "arrows": false,
+     "color": "#fafafa",
+     "in": 0
+    },
+    {
+     "type": "sun",
+     "x": 960,
+     "y": 170,
+     "in": "@blue"
+    },
+    {
+     "type": "hunter",
+     "x": 960,
+     "y": 540,
+     "s": 0.9,
+     "in": "@burst",
+     "to": [
+      {
+       "at": "@burst",
+       "x": 300
+      },
+      {
+       "at": "@shaking",
+       "x": 960
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "THE EYE",
+     "font": "title",
+     "size": 110,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 360,
+     "in": "@shaking",
+     "out": "@nothing"
+    },
+    {
+     "type": "text",
+     "text": "ALMOST NO WIND",
+     "font": "title",
+     "size": 80,
+     "color": "#66bb6a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 360,
+     "in": "@nothing"
+    }
+   ]
+  },
+  {
+   "id": "h16",
+   "say": "Look around, and you see one of the most amazing sights on the planet. The eyewall curves up all around you like the walls of a giant stadium, sometimes more than fifteen kilometers tall. Pilots call it the stadium effect.",
+   "bg": "sky",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.1
+   },
+   "sfx": [
+    {
+     "at": "@amazing",
+     "name": "sparkle",
+     "vol": 0.45
+    },
+    {
+     "at": "@curves",
+     "name": "whooshup",
+     "vol": 0.4
+    },
+    {
+     "at": "@stadium",
+     "name": "cheer",
+     "vol": 0.35
+    },
+    {
+     "at": "@fifteen",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@effect",
+     "name": "magic",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "eyewall",
+     "x": 960,
+     "y": 960,
+     "w": 1900,
+     "h": 760,
+     "eye": 520,
+     "arrows": false,
+     "color": "#fafafa",
+     "in": 0
+    },
+    {
+     "type": "hunter",
+     "x": 960,
+     "y": 620,
+     "s": 0.6,
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "LIKE A STADIUM",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 380,
+     "in": "@stadium",
+     "out": "@fifteen"
+    },
+    {
+     "type": "text",
+     "text": "15+ KM TALL",
+     "font": "title",
+     "size": 100,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 380,
+     "in": "@fifteen",
+     "out": "@effect"
+    },
+    {
+     "type": "text",
+     "text": "\"THE STADIUM EFFECT\"",
+     "font": "title",
+     "size": 80,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 380,
+     "in": "@effect"
+    }
+   ]
+  },
+  {
+   "id": "h17",
+   "say": "So why is the eye so calm? In the middle of the storm, air slowly sinks instead of rising. Sinking air warms up and dries out, so clouds can't form. The eye is usually a few dozen kilometers wide, big enough to fit a whole city inside.",
+   "bg": "sky",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@calm",
+     "name": "think",
+     "vol": 0.4
+    },
+    {
+     "at": "@sinks",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@warms",
+     "name": "fire",
+     "vol": 0.35
+    },
+    {
+     "at": "@clouds",
+     "name": "wrong",
+     "vol": 0.35
+    },
+    {
+     "at": "@dozen",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@city",
+     "name": "pop",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "eyewall",
+     "x": 960,
+     "y": 960,
+     "w": 1900,
+     "h": 760,
+     "eye": 520,
+     "arrows": false,
+     "color": "#fafafa",
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "WHY SO CALM?",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 160,
+     "in": "@calm",
+     "out": "@sinks"
+    },
+    {
+     "type": "arrow",
+     "x": 880,
+     "y": 300,
+     "x2": 880,
+     "y2": 640,
+     "color": "#4fc3f7",
+     "in": "@sinks",
+     "out": "@dozen"
+    },
+    {
+     "type": "arrow",
+     "x": 1040,
+     "y": 300,
+     "x2": 1040,
+     "y2": 640,
+     "color": "#4fc3f7",
+     "in": "@sinks",
+     "out": "@dozen"
+    },
+    {
+     "type": "text",
+     "text": "SINKING AIR",
+     "font": "title",
+     "size": 80,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 160,
+     "in": "@sinks",
+     "out": "@warms"
+    },
+    {
+     "type": "text",
+     "text": "WARM + DRY = NO CLOUDS",
+     "font": "title",
+     "size": 70,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 160,
+     "in": "@warms",
+     "out": "@dozen"
+    },
+    {
+     "type": "text",
+     "text": "~30–60 KM WIDE",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 300,
+     "in": "@dozen"
+    },
+    {
+     "type": "skyline",
+     "x": 960,
+     "y": 960,
+     "w": 420,
+     "n": 6,
+     "seed": 3,
+     "s": 0.6,
+     "in": "@city"
+    }
+   ]
+  },
+  {
+   "id": "h18",
+   "say": "And you might not be alone in there. Sometimes the eye is full of birds. They get swept up by the storm, and since flying out through the eyewall could kill them, they just keep flying inside the eye, getting carried along for hundreds of kilometers.",
+   "bg": "sky",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@alone",
+     "name": "think",
+     "vol": 0.35
+    },
+    {
+     "at": "@birds",
+     "name": "chirp",
+     "vol": 0.5
+    },
+    {
+     "at": "@swept",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@kill",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@flying#2",
+     "name": "chirp",
+     "vol": 0.4
+    },
+    {
+     "at": "@hundreds",
+     "name": "ding",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "eyewall",
+     "x": 960,
+     "y": 960,
+     "w": 1900,
+     "h": 760,
+     "eye": 520,
+     "arrows": false,
+     "color": "#fafafa",
+     "in": 0
+    },
+    {
+     "type": "bird",
+     "x": 820,
+     "y": 420,
+     "s": 0.6,
+     "in": "@birds"
+    },
+    {
+     "type": "bird",
+     "x": 1000,
+     "y": 340,
+     "s": 0.5,
+     "flip": true,
+     "in": "@birds+0.3"
+    },
+    {
+     "type": "bird",
+     "x": 1100,
+     "y": 500,
+     "s": 0.55,
+     "in": "@birds+0.6"
+    },
+    {
+     "type": "bird",
+     "x": 900,
+     "y": 580,
+     "s": 0.45,
+     "flip": true,
+     "in": "@birds+0.9"
+    },
+    {
+     "type": "text",
+     "text": "BIRDS IN THE EYE",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 160,
+     "in": "@birds",
+     "out": "@kill"
+    },
+    {
+     "type": "text",
+     "text": "LEAVING = DEADLY",
+     "font": "title",
+     "size": 80,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 160,
+     "in": "@kill",
+     "out": "@hundreds"
+    },
+    {
+     "type": "text",
+     "text": "CARRIED 100s OF KM",
+     "font": "title",
+     "size": 80,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 160,
+     "in": "@hundreds"
+    }
+   ]
+  },
+  {
+   "id": "h19",
+   "say": "Look down, though, and it's a different story. The ocean under the eye is a total mess. Giant waves crash in from every direction, piling into each other, because the wind has been shoving them around from all sides.",
+   "bg": "sky",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "sfx": [
+    {
+     "at": "@down",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@mess",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@Giant",
+     "name": "splash",
+     "vol": 0.5
+    },
+    {
+     "at": "@piling",
+     "name": "splash",
+     "vol": 0.4
+    },
+    {
+     "at": "@shoving",
+     "name": "whoosh",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "wave",
+     "x": 960,
+     "y": 700,
+     "amp": 90,
+     "period": 2.2,
+     "color": "#3f7fb8",
+     "in": 0
+    },
+    {
+     "type": "wave",
+     "x": 960,
+     "y": 800,
+     "amp": 70,
+     "period": 1.7,
+     "color": "#2f6aa3",
+     "in": "@Giant"
+    },
+    {
+     "type": "text",
+     "text": "A TOTAL MESS",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@mess",
+     "out": "@Giant"
+    },
+    {
+     "type": "text",
+     "text": "WAVES FROM EVERY SIDE",
+     "font": "title",
+     "size": 80,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@Giant"
+    },
+    {
+     "type": "arrow",
+     "x": 300,
+     "y": 420,
+     "x2": 700,
+     "y2": 560,
+     "color": "#e53935",
+     "in": "@shoving"
+    },
+    {
+     "type": "arrow",
+     "x": 1620,
+     "y": 420,
+     "x2": 1220,
+     "y2": 560,
+     "color": "#e53935",
+     "in": "@shoving"
+    }
+   ]
+  },
+  {
+   "id": "h20",
+   "say": "So why would anyone fly in there? For data. As the plane flies, the crew drops small tubes on parachutes called dropsondes. As each one falls toward the sea, it measures the temperature, humidity, pressure and wind, and radios the numbers back to the plane.",
+   "bg": "sky",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@why",
+     "name": "think",
+     "vol": 0.4
+    },
+    {
+     "at": "@data",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@drops",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@dropsondes",
+     "name": "pop",
+     "vol": 0.45
+    },
+    {
+     "at": "@temperature",
+     "name": "tick",
+     "vol": 0.35
+    },
+    {
+     "at": "@humidity",
+     "name": "tick",
+     "vol": 0.35
+    },
+    {
+     "at": "@pressure",
+     "name": "tick",
+     "vol": 0.35
+    },
+    {
+     "at": "@wind",
+     "name": "tick",
+     "vol": 0.35
+    },
+    {
+     "at": "@radios",
+     "name": "typing",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "sea",
+     "x": 960,
+     "y": 1000,
+     "w": 2400,
+     "color": "#3f7fb8",
+     "in": 0
+    },
+    {
+     "type": "hunter",
+     "x": 700,
+     "y": 250,
+     "s": 0.9,
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "FOR DATA",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 200,
+     "in": "@data",
+     "out": "@dropsondes"
+    },
+    {
+     "type": "dropsonde",
+     "x": 700,
+     "y": 330,
+     "s": 1.0,
+     "in": "@drops",
+     "to": [
+      {
+       "at": "@drops",
+       "y": 330
+      },
+      {
+       "at": "end",
+       "y": 820
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "DROPSONDE",
+     "font": "title",
+     "size": 100,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 200,
+     "in": "@dropsondes"
+    },
+    {
+     "type": "checklist",
+     "x": 1400,
+     "y": 360,
+     "w": 500,
+     "items": [
+      "Temperature",
+      "Humidity",
+      "Pressure",
+      "Wind"
+     ],
+     "step": 1.0,
+     "in": "@temperature"
+    },
+    {
+     "type": "wifi",
+     "x": 820,
+     "y": 560,
+     "in": "@radios"
+    }
+   ]
+  },
+  {
+   "id": "h21",
+   "say": "One of the most important numbers is the air pressure in the eye. Normal air pressure at sea level is about one thousand thirteen hectopascals. The lower the pressure in the eye, the stronger the storm. Typhoon Tip holds the record, at around eight hundred and seventy.",
+   "bg": "paper",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@pressure",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@Normal",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@lower",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@stronger",
+     "name": "rumble",
+     "vol": 0.4
+    },
+    {
+     "at": "@record",
+     "name": "drumroll",
+     "vol": 0.35
+    },
+    {
+     "at": "@seventy",
+     "name": "thud",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "gauge",
+     "x": 600,
+     "y": 600,
+     "r": 260,
+     "from": 0.85,
+     "to": 0.2,
+     "dur": 4,
+     "label": "hPa",
+     "in": "@pressure"
+    },
+    {
+     "type": "text",
+     "text": "EYE PRESSURE",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 600,
+     "y": 180,
+     "in": "@pressure"
+    },
+    {
+     "type": "bignum",
+     "x": 1400,
+     "y": 330,
+     "value": 1013,
+     "size": 110,
+     "label": "NORMAL",
+     "color": "#66bb6a",
+     "in": "@Normal"
+    },
+    {
+     "type": "text",
+     "text": "LOWER = STRONGER",
+     "font": "title",
+     "size": 70,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 560,
+     "in": "@lower"
+    },
+    {
+     "type": "bignum",
+     "x": 1400,
+     "y": 760,
+     "value": 870,
+     "size": 120,
+     "label": "TYPHOON TIP",
+     "color": "#e53935",
+     "count": true,
+     "in": "@seventy"
+    }
+   ]
+  },
+  {
+   "id": "h22",
+   "say": "Satellites can see a hurricane from space, but they can't feel what's going on inside it. The data from these flights goes straight into the computer models that forecast where a storm will go and how strong it will get. And those forecasts give millions of people time to get out of the way.",
+   "bg": "space",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@Satellites",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@feel",
+     "name": "wrong",
+     "vol": 0.35
+    },
+    {
+     "at": "@computer",
+     "name": "typing",
+     "vol": 0.4
+    },
+    {
+     "at": "@forecast",
+     "name": "tick",
+     "vol": 0.4
+    },
+    {
+     "at": "@millions",
+     "name": "cheer",
+     "vol": 0.35
+    }
+   ],
+   "items": [
+    {
+     "type": "satellite",
+     "x": 400,
+     "y": 220,
+     "s": 0.8,
+     "in": 0,
+     "float": true
+    },
+    {
+     "type": "hurricane",
+     "x": 1250,
+     "y": 560,
+     "r": 300,
+     "in": 0,
+     "out": "@computer"
+    },
+    {
+     "type": "text",
+     "text": "CAN'T FEEL INSIDE",
+     "font": "title",
+     "size": 80,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1250,
+     "y": 160,
+     "in": "@feel",
+     "out": "@computer"
+    },
+    {
+     "type": "laptop",
+     "x": 960,
+     "y": 620,
+     "in": "@computer"
+    },
+    {
+     "type": "text",
+     "text": "BETTER FORECASTS",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 220,
+     "in": "@forecast"
+    },
+    {
+     "type": "text",
+     "text": "TIME TO GET OUT",
+     "font": "title",
+     "size": 70,
+     "color": "#66bb6a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 900,
+     "in": "@millions"
+    }
+   ]
+  },
+  {
+   "id": "h23",
+   "say": "And it's worth it, because hurricanes are mind-bogglingly powerful. By some estimates, a hurricane releases heat at around two hundred times the rate of all the electricity humans can generate. That's the energy of the water vapor turning back into clouds and rain.",
+   "bg": "storm",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "sfx": [
+    {
+     "at": "@powerful",
+     "name": "rumble",
+     "vol": 0.45
+    },
+    {
+     "at": "@heat",
+     "name": "fire",
+     "vol": 0.4
+    },
+    {
+     "at": "@hundred",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@electricity",
+     "name": "zip",
+     "vol": 0.4
+    },
+    {
+     "at": "@rain",
+     "name": "splash",
+     "vol": 0.35
+    }
+   ],
+   "items": [
+    {
+     "type": "hurricane",
+     "x": 560,
+     "y": 540,
+     "r": 330,
+     "in": 0
+    },
+    {
+     "type": "powerplant",
+     "x": 1450,
+     "y": 880,
+     "s": 0.7,
+     "in": "@electricity"
+    },
+    {
+     "type": "bignum",
+     "x": 1450,
+     "y": 330,
+     "value": 200,
+     "suffix": "×",
+     "size": 160,
+     "color": "#ffd54a",
+     "count": true,
+     "in": "@hundred"
+    },
+    {
+     "type": "text",
+     "text": "ALL HUMANITY'S POWER",
+     "font": "title",
+     "size": 60,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 520,
+     "in": "@electricity"
+    }
+   ]
+  },
+  {
+   "id": "h24",
+   "say": "That water has to come down somewhere. When Hurricane Harvey stalled over Texas in 2017, some places got about one and a half meters of rain in just a few days. That's taller than a lot of people, falling out of the sky.",
+   "bg": "storm",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "sfx": [
+    {
+     "at": "@down",
+     "name": "splash",
+     "vol": 0.4
+    },
+    {
+     "at": "@Harvey",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@stalled",
+     "name": "freeze",
+     "vol": 0.35
+    },
+    {
+     "at": "@meters",
+     "name": "splash",
+     "vol": 0.45
+    },
+    {
+     "at": "@taller",
+     "name": "boing",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "storm",
+     "x": 960,
+     "y": 200,
+     "s": 1.5,
+     "rain": true,
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "HARVEY, 2017",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 600,
+     "y": 380,
+     "in": "@Harvey"
+    },
+    {
+     "type": "sea",
+     "x": 1300,
+     "y": 1000,
+     "w": 900,
+     "color": "#5c8fd6",
+     "in": "@meters",
+     "to": [
+      {
+       "at": "@meters",
+       "y": 1000
+      },
+      {
+       "at": "@taller",
+       "y": 640
+      }
+     ]
+    },
+    {
+     "type": "guy",
+     "x": 1300,
+     "y": 900,
+     "pose": "stand",
+     "face": "worried",
+     "keys": [
+      {
+       "at": "@taller",
+       "pose": "scared",
+       "face": "scared"
+      }
+     ],
+     "in": "@meters"
+    },
+    {
+     "type": "text",
+     "text": "~1.5 M OF RAIN",
+     "font": "title",
+     "size": 90,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 600,
+     "y": 520,
+     "in": "@meters"
+    }
+   ]
+  },
+  {
+   "id": "h25",
+   "say": "But the deadliest part of a hurricane is usually the sea itself. The wind pushes a huge mound of ocean water toward the coast, called a storm surge. When Hurricane Katrina hit in 2005, the surge was more than eight meters high in some places, flooding whole towns.",
+   "bg": "storm",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06,
+    "shake": [
+     {
+      "at": "@flooding",
+      "dur": 1.0,
+      "amt": 8
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@deadliest",
+     "name": "drumroll",
+     "vol": 0.35
+    },
+    {
+     "at": "@pushes",
+     "name": "whoosh",
+     "vol": 0.45
+    },
+    {
+     "at": "@surge",
+     "name": "splash",
+     "vol": 0.5
+    },
+    {
+     "at": "@Katrina",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@eight",
+     "name": "thud",
+     "vol": 0.45
+    },
+    {
+     "at": "@flooding",
+     "name": "splash",
+     "vol": 0.5
+    }
+   ],
+   "items": [
+    {
+     "type": "house",
+     "x": 1300,
+     "y": 900,
+     "in": 0
+    },
+    {
+     "type": "house",
+     "x": 1650,
+     "y": 900,
+     "s": 0.8,
+     "in": 0
+    },
+    {
+     "type": "tree",
+     "x": 1000,
+     "y": 900,
+     "in": 0
+    },
+    {
+     "type": "tsunami",
+     "x": 400,
+     "y": 900,
+     "w": 900,
+     "h": 300,
+     "grow": 3,
+     "in": "@surge"
+    },
+    {
+     "type": "text",
+     "text": "STORM SURGE",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 700,
+     "y": 200,
+     "in": "@surge",
+     "out": "@Katrina"
+    },
+    {
+     "type": "text",
+     "text": "KATRINA, 2005",
+     "font": "title",
+     "size": 90,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 700,
+     "y": 200,
+     "in": "@Katrina"
+    },
+    {
+     "type": "text",
+     "text": "8+ METERS",
+     "font": "title",
+     "size": 100,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 700,
+     "y": 340,
+     "in": "@eight"
+    },
+    {
+     "type": "sea",
+     "x": 960,
+     "y": 1100,
+     "w": 2400,
+     "color": "#4f7fb0",
+     "in": "@flooding",
+     "to": [
+      {
+       "at": "@flooding",
+       "y": 1100
+      },
+      {
+       "at": "end",
+       "y": 780
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "h26",
+   "say": "On land, the strongest hurricanes can rip off roofs, snap trees, flip cars and flatten whole neighborhoods. They can even spin up tornadoes. That's why, if you live where hurricanes hit, the rule is simple: run from the water, hide from the wind.",
+   "bg": "storm",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05,
+    "shake": [
+     {
+      "at": "@rip",
+      "dur": 2.0,
+      "amt": 10
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@roofs",
+     "name": "thud",
+     "vol": 0.45
+    },
+    {
+     "at": "@snap",
+     "name": "snap",
+     "vol": 0.45
+    },
+    {
+     "at": "@flip",
+     "name": "thud",
+     "vol": 0.4
+    },
+    {
+     "at": "@flatten",
+     "name": "rumble",
+     "vol": 0.45
+    },
+    {
+     "at": "@tornadoes",
+     "name": "whoosh",
+     "vol": 0.45
+    },
+    {
+     "at": "@run",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@hide",
+     "name": "ding",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "wind",
+     "x": 960,
+     "y": 520,
+     "w": 1900,
+     "h": 800,
+     "n": 24,
+     "speed": 4,
+     "color": "#e1f5fe",
+     "in": 0,
+     "out": "@run"
+    },
+    {
+     "type": "house",
+     "x": 1500,
+     "y": 900,
+     "in": 0,
+     "out": "@run"
+    },
+    {
+     "type": "tree",
+     "x": 1000,
+     "y": 900,
+     "in": 0,
+     "rot": 0,
+     "out": "@run",
+     "to": [
+      {
+       "at": "@snap",
+       "rot": 0
+      },
+      {
+       "at": "@flip",
+       "rot": 70
+      }
+     ]
+    },
+    {
+     "type": "car",
+     "x": 600,
+     "y": 870,
+     "color": "#e57373",
+     "in": 0,
+     "out": "@run",
+     "to": [
+      {
+       "at": "@flip",
+       "rot": 0,
+       "y": 870
+      },
+      {
+       "at": "@flatten",
+       "rot": 180,
+       "y": 760
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "ROOFS · TREES · CARS",
+     "font": "title",
+     "size": 80,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@roofs",
+     "out": "@run"
+    },
+    {
+     "type": "guy",
+     "x": 960,
+     "y": 900,
+     "pose": "stand",
+     "face": "determined",
+     "keys": [
+      {
+       "at": "@hide",
+       "pose": "point",
+       "face": "grin"
+      }
+     ],
+     "in": "@run"
+    },
+    {
+     "type": "text",
+     "text": "RUN FROM THE WATER",
+     "font": "title",
+     "size": 80,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 220,
+     "in": "@run"
+    },
+    {
+     "type": "text",
+     "text": "HIDE FROM THE WIND",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 340,
+     "in": "@hide"
+    }
+   ]
+  },
+  {
+   "id": "h27",
+   "say": "Every hurricane gets a name, picked from lists that repeat every few years. But when a storm is so destructive that its name would hurt to hear again, that name is retired forever. Katrina, Harvey and Maria will never be used again.",
+   "bg": "paper",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@name",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@lists",
+     "name": "typing",
+     "vol": 0.4
+    },
+    {
+     "at": "@destructive",
+     "name": "rumble",
+     "vol": 0.4
+    },
+    {
+     "at": "@retired",
+     "name": "thud",
+     "vol": 0.45
+    },
+    {
+     "at": "@Katrina",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@Harvey",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@Maria",
+     "name": "pop",
+     "vol": 0.35
+    }
+   ],
+   "items": [
+    {
+     "type": "checklist",
+     "x": 700,
+     "y": 300,
+     "w": 560,
+     "items": [
+      "Alex",
+      "Bonnie",
+      "Colin",
+      "Danielle"
+     ],
+     "step": 0.6,
+     "in": "@lists"
+    },
+    {
+     "type": "text",
+     "text": "NAMES REPEAT",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 700,
+     "y": 160,
+     "in": "@lists"
+    },
+    {
+     "type": "text",
+     "text": "RETIRED FOREVER",
+     "font": "title",
+     "size": 80,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 200,
+     "in": "@retired"
+    },
+    {
+     "type": "text",
+     "text": "KATRINA",
+     "font": "title",
+     "size": 80,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 380,
+     "in": "@Katrina"
+    },
+    {
+     "type": "text",
+     "text": "HARVEY",
+     "font": "title",
+     "size": 80,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 500,
+     "in": "@Harvey"
+    },
+    {
+     "type": "text",
+     "text": "MARIA",
+     "font": "title",
+     "size": 80,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 620,
+     "in": "@Maria"
+    }
+   ]
+  },
+  {
+   "id": "h28",
+   "say": "Luckily, every hurricane dies eventually. Once it moves over land or cold water, it loses its fuel, the warm ocean. The winds slow down, the eye fills in, and the monster falls apart into an ordinary rainstorm.",
+   "bg": "space",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@dies",
+     "name": "wrong",
+     "vol": 0.35
+    },
+    {
+     "at": "@land",
+     "name": "thud",
+     "vol": 0.4
+    },
+    {
+     "at": "@cold",
+     "name": "freeze",
+     "vol": 0.4
+    },
+    {
+     "at": "@fuel",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@slow",
+     "name": "unfreeze",
+     "vol": 0.35
+    },
+    {
+     "at": "@ordinary",
+     "name": "pop",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "hurricane",
+     "x": 960,
+     "y": 540,
+     "r": 320,
+     "in": 0,
+     "to": [
+      {
+       "at": "@slow",
+       "s": 1.0
+      },
+      {
+       "at": "@ordinary",
+       "s": 0.55
+      }
+     ],
+     "out": "@ordinary"
+    },
+    {
+     "type": "text",
+     "text": "NO WARM WATER = NO FUEL",
+     "font": "title",
+     "size": 70,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 140,
+     "in": "@fuel"
+    },
+    {
+     "type": "storm",
+     "x": 960,
+     "y": 520,
+     "s": 0.9,
+     "rain": true,
+     "in": "@ordinary"
+    },
+    {
+     "type": "text",
+     "text": "JUST RAIN",
+     "font": "title",
+     "size": 90,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 860,
+     "in": "@ordinary"
+    }
+   ]
+  },
+  {
+   "id": "h29",
+   "say": "Scientists expect that as the oceans keep warming, the strongest hurricanes will tend to get even stronger and rainier, even if the total number of storms doesn't go up. Which means the work of hurricane hunters is only getting more important.",
+   "bg": "ocean",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@warming",
+     "name": "fire",
+     "vol": 0.35
+    },
+    {
+     "at": "@stronger",
+     "name": "rumble",
+     "vol": 0.4
+    },
+    {
+     "at": "@rainier",
+     "name": "splash",
+     "vol": 0.4
+    },
+    {
+     "at": "@number",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@important",
+     "name": "ding",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "sea",
+     "x": 960,
+     "y": 820,
+     "w": 2400,
+     "color": "#3f7fb8",
+     "in": 0
+    },
+    {
+     "type": "thermo",
+     "x": 400,
+     "y": 520,
+     "from": 0.5,
+     "to": 0.8,
+     "dur": 2,
+     "in": "@warming"
+    },
+    {
+     "type": "hurricane",
+     "x": 1150,
+     "y": 420,
+     "r": 220,
+     "in": "@stronger"
+    },
+    {
+     "type": "text",
+     "text": "STRONGER + RAINIER",
+     "font": "title",
+     "size": 80,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1150,
+     "y": 760,
+     "in": "@stronger"
+    },
+    {
+     "type": "hunter",
+     "x": 1500,
+     "y": 200,
+     "s": 0.6,
+     "in": "@important"
+    },
+    {
+     "type": "text",
+     "text": "MORE IMPORTANT",
+     "font": "title",
+     "size": 70,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 120,
+     "in": "@important"
+    }
+   ]
+  },
+  {
+   "id": "h30",
+   "say": "So, if you flew into a hurricane, you'd get a few hours of shaking, pounding rain and terrible coffee, one eerie, beautiful moment of calm in the eye, and then a ride right back out through the eyewall, carrying numbers that could help save lives.",
+   "bg": "storm",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@shaking",
+     "name": "rumble",
+     "vol": 0.4
+    },
+    {
+     "at": "@pounding",
+     "name": "splash",
+     "vol": 0.4
+    },
+    {
+     "at": "@coffee",
+     "name": "boing",
+     "vol": 0.35
+    },
+    {
+     "at": "@calm",
+     "name": "chime",
+     "vol": 0.4
+    },
+    {
+     "at": "@back",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@save",
+     "name": "sparkle",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "hurricane",
+     "x": 1400,
+     "y": 540,
+     "r": 300,
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 500,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@calm",
+       "pose": "stand",
+       "face": "love"
+      },
+      {
+       "at": "@save",
+       "pose": "cheer",
+       "face": "happy"
+      }
+     ],
+     "acc": [
+      "headset"
+     ]
+    },
+    {
+     "type": "text",
+     "text": "SHAKING",
+     "font": "title",
+     "size": 64,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 900,
+     "y": 160,
+     "in": "@shaking"
+    },
+    {
+     "type": "text",
+     "text": "POUNDING RAIN",
+     "font": "title",
+     "size": 64,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 900,
+     "y": 250,
+     "in": "@pounding"
+    },
+    {
+     "type": "text",
+     "text": "BAD COFFEE",
+     "font": "title",
+     "size": 64,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 900,
+     "y": 340,
+     "in": "@coffee"
+    },
+    {
+     "type": "text",
+     "text": "A MOMENT OF CALM",
+     "font": "title",
+     "size": 64,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 900,
+     "y": 430,
+     "in": "@calm"
+    },
+    {
+     "type": "text",
+     "text": "DATA THAT SAVES LIVES",
+     "font": "title",
+     "size": 64,
+     "color": "#66bb6a",
+     "outline": "#1f1d1a",
+     "x": 900,
+     "y": 520,
+     "in": "@save"
+    }
+   ]
+  },
+  {
+   "id": "h31",
+   "say": "Would you ride along with the hurricane hunters if you had the chance? Tell me in the comments. And if you like what-ifs like this, subscribe, so you don't miss the next one.",
+   "bg": "sky",
+   "ground": 900,
+   "hold": 0.6,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.04
+   },
+   "sfx": [
+    {
+     "at": "@ride",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@comments",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@subscribe",
+     "name": "sparkle",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "hunter",
+     "x": 1400,
+     "y": 380,
+     "s": 1.0,
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 560,
+     "y": 900,
+     "pose": "wave",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@comments",
+       "pose": "point",
+       "face": "grin"
+      }
+     ],
+     "acc": [
+      "headset"
+     ]
+    },
+    {
+     "type": "text",
+     "text": "WOULD YOU GO?",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1000,
+     "y": 640,
+     "in": "@ride"
+    },
+    {
+     "type": "text",
+     "text": "TELL ME IN THE COMMENTS",
+     "font": "title",
+     "size": 60,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1000,
+     "y": 770,
+     "in": "@comments"
+    }
+   ]
+  }
+ ],
+ "chapters": [
+  [
+   "h01",
+   "Flying into the storm"
+  ],
+  [
+   "h03",
+   "What is a hurricane?"
+  ],
+  [
+   "h08",
+   "The hurricane hunters"
+  ],
+  [
+   "h10",
+   "The rain bands"
+  ],
+  [
+   "h12",
+   "The eyewall"
+  ],
+  [
+   "h15",
+   "Inside the eye"
+  ],
+  [
+   "h20",
+   "Why fly in there?"
+  ],
+  [
+   "h23",
+   "The power of a hurricane"
+  ],
+  [
+   "h27",
+   "Names and the end of a storm"
+  ],
+  [
+   "h30",
+   "So what would happen?"
+  ]
+ ],
+ "short": {
+  "header": "What if you flew into a hurricane?",
+  "scenes": [
+   {
+    "id": "hx1",
+    "say": "Right in the middle of a hurricane, there's a place where the storm suddenly goes quiet.",
+    "bg": "storm",
+    "cam": {
+     "z0": 1.06,
+     "z1": 1.0
+    },
+    "sfx": [
+     {
+      "at": "@middle",
+      "name": "rumble",
+      "vol": 0.45
+     },
+     {
+      "at": "@quiet",
+      "name": "chime",
+      "vol": 0.45
+     }
+    ],
+    "items": [
+     {
+      "type": "hurricane",
+      "x": 960,
+      "y": 560,
+      "r": 360,
+      "in": 0
+     },
+     {
+      "type": "text",
+      "text": "THE EYE",
+      "font": "title",
+      "size": 120,
+      "color": "#ffd54a",
+      "outline": "#1f1d1a",
+      "x": 960,
+      "y": 200,
+      "in": "@quiet"
+     }
+    ]
+   },
+   "h15",
+   "h16",
+   "h18",
+   {
+    "id": "ho1",
+    "say": "Full video on the channel.",
+    "bg": "blue",
+    "ground": 900,
+    "hold": 0.6,
+    "items": [
+     {
+      "type": "guy",
+      "x": 960,
+      "y": 900,
+      "pose": "wave",
+      "face": "happy"
+     },
+     {
+      "type": "text",
+      "text": "FOLLOW FOR MORE\nWHAT-IFS",
+      "font": "title",
+      "size": 90,
+      "color": "#ffd54a",
+      "outline": "#1f1d1a",
+      "x": 960,
+      "y": 300,
+      "in": 0
+     }
+    ]
+   }
+  ]
+ },
+ "extra_shorts": [
+  {
+   "header": "The flight that almost didn't make it 😱",
+   "title": "The hurricane flight that almost didn't make it 😱 #whatif #hurricane",
+   "description": "Hurricane hunters fly straight into the eyewall on purpose. In 1989, one crew nearly didn't come back. Full video on the channel! #whatif #hurricane #science #animation",
+   "scenes": [
+    "h12",
+    "h13",
+    {
+     "id": "ho2",
+     "say": "Full video on the channel.",
+     "bg": "blue",
+     "ground": 900,
+     "hold": 0.6,
+     "items": [
+      {
+       "type": "guy",
+       "x": 960,
+       "y": 900,
+       "pose": "wave",
+       "face": "happy"
+      },
+      {
+       "type": "text",
+       "text": "FOLLOW FOR MORE\nWHAT-IFS",
+       "font": "title",
+       "size": 90,
+       "color": "#ffd54a",
+       "outline": "#1f1d1a",
+       "x": 960,
+       "y": 300,
+       "in": 0
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "thumb": {
+  "bg": "storm",
+  "items": [
+   {
+    "type": "hurricane",
+    "x": 1350,
+    "y": 520,
+    "r": 420
+   },
+   {
+    "type": "hunter",
+    "x": 1120,
+    "y": 470,
+    "s": 0.55
+   },
+   {
+    "type": "guy",
+    "x": 430,
+    "y": 900,
+    "s": 1.05,
+    "pose": "scared",
+    "face": "scared",
+    "acc": [
+     "headset"
+    ]
+   },
+   {
+    "type": "text",
+    "text": "INTO THE EYE",
+    "font": "title",
+    "size": 130,
+    "color": "#ffd54a",
+    "outline": "#1f1d1a",
+    "x": 560,
+    "y": 220
+   },
+   {
+    "type": "text",
+    "text": "345 KM/H",
+    "font": "title",
+    "size": 90,
+    "color": "#ffffff",
+    "outline": "#1f1d1a",
+    "x": 560,
+    "y": 380
+   }
+  ]
+ },
+ "meta": {
+  "titles": [
+   "What If You Flew Into a Hurricane?",
+   "Flying Into the Eye of a Hurricane (Animated)",
+   "What Hurricane Hunters See Inside the Eye of a Storm"
+  ],
+  "description": "What would really happen if you flew into a hurricane?\n\nIn this animated what-if, we ride along with the hurricane hunters: the flight crews who fly straight into the world's most powerful storms on purpose. We punch through the rain bands and the violent eyewall, find the eerie calm of the eye and its stadium of clouds, drop instruments into the storm, and see why hurricanes are so powerful, from record winds and rain to storm surge.\n\nChapters\n0:00 Flying into the storm\nNumbers are rounded estimates. Always follow official warnings in hurricane season.\n\nWould you ride along with the hurricane hunters? Tell me in the comments!\n\n#whatif #hurricane #storm #science #animation",
+  "tags": [
+   "what if",
+   "hurricane",
+   "what if you flew into a hurricane",
+   "hurricane hunters",
+   "eye of the hurricane",
+   "eyewall",
+   "typhoon",
+   "cyclone",
+   "storm surge",
+   "weather",
+   "stadium effect",
+   "dropsonde",
+   "science",
+   "stick figure animation",
+   "hypothetical"
+  ],
+  "short_title": "The calm place inside a hurricane 🌀 #whatif #hurricane",
+  "short_description": "In the middle of a hurricane, the storm suddenly goes quiet: blue sky, almost no wind, and sometimes a sky full of trapped birds. Full video on the channel! #whatif #hurricane #science #animation",
+  "pinned_comment": "Fun fact: hurricane hunters have flown into storms since 1943, and the very first flight was reportedly on a dare. Would you ride along? 🌀👇"
+ }
+}

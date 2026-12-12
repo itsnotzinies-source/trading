@@ -16,6 +16,7 @@ import {Fulgurite, Lichtenberg, Lightning, Streamer, Tower} from './stormprops';
 import {Crevasse, Everest, Fossil, O2Tank, Pot, PrayerFlags, Ridge, Serac, Snowfall, Tent} from './mountainprops';
 import {Greenhouse, IceCore, IceSheet, PolarBase, Sauna, SouthPole} from './polarprops';
 import {AshPlume, LavaBomb, LavaLake, PyroFlow, Volcano} from './volcanoprops';
+import {CatScale, Dropsonde, EyeWall, HunterPlane, Hurricane} from './hurricaneprops';
 
 export type PropFC = React.FC<{it: Item; t: number; lt: number; k: number; accent: string; dark?: boolean}>;
 
@@ -84,7 +85,7 @@ const Window: PropFC = ({it, t, k}) => {
   const w = num(it.w, 280);
   const h = num(it.h, 240);
   const sky = str(it.sky, 'night');
-  const skyCol = sky === 'night' ? '#2c3e6b' : sky === 'dusk' ? '#f4a582' : '#a8d8f0';
+  const skyCol = sky === 'night' ? '#2c3e6b' : sky === 'dusk' ? '#f4a582' : sky === 'storm' ? '#6b7c8c' : '#a8d8f0';
   return (
     <g>
       <RRect x={-w / 2} y={-h / 2} w={w} h={h} o={SOLID(skyCol, {strokeWidth: 6})} k={k} />
@@ -2257,6 +2258,7 @@ export const PROPS: Record<string, PropFC> = {
   everest: Everest, tent: Tent, crevasse: Crevasse, serac: Serac, o2tank: O2Tank, prayerflags: PrayerFlags, pot: Pot, fossil: Fossil, snowfall: Snowfall, ridge: Ridge,
   polarbase: PolarBase, southpole: SouthPole, icecore: IceCore, icesheet: IceSheet, greenhouse: Greenhouse, sauna: Sauna,
   volcano: Volcano, lavalake: LavaLake, ashplume: AshPlume, pyroflow: PyroFlow, lavabomb: LavaBomb,
+  hurricane: Hurricane, eyewall: EyeWall, dropsonde: Dropsonde, catscale: CatScale, hunter: HunterPlane,
   gasgiant: GasGiant,
   pluto: Pluto,
   tub: Tub,
