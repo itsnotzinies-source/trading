@@ -6,6 +6,8 @@ import json
 import os
 import subprocess
 
+from calendario import social_caption
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, 'out')
 G = os.path.join(OUT, 'gallery')
@@ -67,7 +69,8 @@ for p in sorted(glob.glob(os.path.join(ROOT, 'episodes', '*.json'))):
             ff(['-ss', '1.2', '-i', sp, '-frames:v', '1', '-vf', 'scale=432:768', '-q:v', '4', poster])
         title = meta.get('short_title', '') if n == 0 else sh.get('title', '')
         desc = meta.get('short_description', '') if n == 0 else sh.get('description', '')
-        e['shorts'].append({'file': f'media/{eid}_short{suf}.mp4', 'poster': f'media/{eid}_short{suf}.jpg', 'title': title, 'description': desc, 'dur': round(duration(sp))})
+        e['shorts'].append({'file': f'media/{eid}_short{suf}.mp4', 'poster': f'media/{eid}_short{suf}.jpg', 'title': title, 'description': desc,
+                            'social': social_caption(title, desc), 'dur': round(duration(sp))})
     eps.append(e)
 
 for name, w in (('avatar', 400), ('banner', 1600)):
@@ -75,7 +78,9 @@ for name, w in (('avatar', 400), ('banner', 1600)):
     if os.path.exists(src):
         image(src, os.path.join(M, f'{name}.jpg'), w, 85)
 
-json.dump(eps, open(os.path.join(G, 'data.json'), 'w'), ensure_ascii=False, indent=1)
+cal_path = os.path.join(OUT, 'calendario', 'calendario.json')
+cal = json.load(open(cal_path)) if os.path.exists(cal_path) else None
+json.dump({'eps': eps, 'calendar': cal}, open(os.path.join(G, 'data.json'), 'w'), ensure_ascii=False, indent=1)
 tot = sum(os.path.getsize(os.path.join(M, f)) for f in os.listdir(M))
 print(f'{len(eps)} episódios, {sum(len(e["shorts"]) for e in eps)} Shorts, media {tot / 1e6:.1f} MB')
 

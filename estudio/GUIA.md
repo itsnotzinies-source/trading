@@ -1,4 +1,4 @@
-# Estúdio de vídeos "What If" — guia
+# Beanie Ponders — guia do estúdio
 
 Tudo o que está nesta pasta foi feito por código: guiões, voz, animação, música, efeitos sonoros, legendas, miniaturas, avatar e banner. Não há imagens, músicas nem clips de terceiros.
 
@@ -26,6 +26,7 @@ Tudo o que está nesta pasta foi feito por código: guiões, voz, animação, m�
 | 18 | What If You Could Live Forever? | 1:41 | 2 | sim |
 | 19 | What If Earth Had Rings? | 3:18 | 2 | sim |
 | 20 | What If You Lived on the Moon? | 2:52 | 2 | sim |
+| 21 | What If You Were 10 Times Bigger? | 2:34 | 2 | sim |
 
 Cada episódio fica em `out/<episódio>/`:
 
@@ -41,19 +42,28 @@ Os vídeos não vão para o git, porque são grandes. Estão na galeria (ver o r
 
 ## 2. Criar o canal
 
-**Nome.** No banner pus "What If Doodles" como provisório. Antes de decidir, procura no YouTube e no TikTok se o nome e o @handle estão livres. Evita usar só "What If": já existe um canal enorme com esse nome. Outras ideias:
+**Nome:** Beanie Ponders, com o @beanieponders em todas as redes (no Instagram, se estiver ocupado, `beanie.ponders`). O nome vem da mascote, o boneco do gorro laranja. O banner e o avatar já estão com este nome; para o mudar, edita o texto em `channel/banner.json` e corre o comando da secção 7.
 
-- What If Doodles
-- Doodle Hypothesis
-- Beanie Asks What If (a mascote é o boneco do gorro laranja)
-- Sketchy Scenarios
-- Tiny What-Ifs
+**Descrição do YouTube** (em inglês, para colar):
 
-Para mudar o nome no banner, edita o texto em `channel/banner.json` e corre o comando da secção 7.
+> What if you never slept again? What if Earth had rings? What if you were ten times bigger?
+>
+> Beanie Ponders is a hand-drawn animated channel that takes one wild "what if" question at a time and follows the science to see what would really happen. Curious, quick and a little bit silly, starring a stick figure in an orange beanie.
+>
+> New videos every few days, plus Shorts almost every day.
+>
+> Got a what-if you want answered? Drop it in the comments!
 
-**Descrição do canal** (em inglês, para colar):
+**Bio do TikTok** (máximo 80 caracteres):
 
-> Hand-drawn animated "what if" stories. What if you never slept again? What if the Moon disappeared? What if you lived on Mars? We follow the science (and a little imagination) to see what would really happen. New videos every week.
+> Hand-drawn what-ifs, explained with real science ✏️🧠 New one every day
+
+**Bio do Instagram** (máximo 150 caracteres):
+
+> ✏️ Hand-drawn "what if" stories
+> 🧪 Real science, a little bit silly
+> 🎬 A new what-if every day
+> 👇 Full videos on YouTube
 
 **YouTube:**
 
@@ -83,52 +93,64 @@ Para mudar o nome no banner, edita o texto em `channel/banner.json` e corre o co
 - O mesmo ficheiro vertical, com a descrição do Short e 3 a 5 hashtags.
 - O TikTok pede que se marque conteúdo gerado por IA que seja realista. Estes vídeos são desenhos animados, mas a voz é sintética, por isso recomendo ligar a etiqueta "Conteúdo gerado por IA" para não haver problemas.
 
-## 4. Calendário sugerido (primeiros 40 dias)
+## 4. Calendário de publicação (13/12/2026 a 23/01/2027)
 
-O objetivo é ter o canal com ritmo desde o primeiro dia sem gastar tudo de uma vez. A regra simples: um vídeo longo a cada dois dias e um Short por dia. Com 20 episódios e 40 Shorts, isto dá 40 dias de publicações, mais de um mês.
+Um vídeo longo a cada dois dias e um Short por dia, durante 42 dias. Cada Short vai para o YouTube Shorts, o TikTok e o Instagram (Reels). Horas de Portugal: os longos às 18:00 (13:00 em Nova Iorque) e os Shorts às 20:00 (15:00 em Nova Iorque), depois do longo, porque dizem "full video on the channel".
 
-| Dia | YouTube longo | Short (YouTube + TikTok) |
-|---|---|---|
-| 1 | Ep 1 — Never Sleep | Ep 1 Short 1 |
-| 2 | — | Ep 1 Short 2 |
-| 3 | Ep 2 — Stop Time | Ep 2 Short 1 |
-| 4 | — | Ep 2 Short 2 |
-| 5 | Ep 3 — No Internet | Ep 3 Short 1 |
-| 6 | — | Ep 3 Short 2 |
-| 7 | Ep 4 — Lottery | Ep 4 Short 1 |
-| 8 | — | Ep 4 Short 2 |
-| 9 | Ep 5 — Last Person | Ep 5 Short 1 |
-| 10 | — | Ep 5 Short 2 |
-| 11 | Ep 6 — No Moon | Ep 6 Short 1 |
-| 12 | — | Ep 6 Short 2 |
-| 13 | Ep 7 — Mars | Ep 7 Short 1 |
-| 14 | — | Ep 7 Short 2 |
-| 15 | Ep 8 — Underwater | Ep 8 Short 1 |
-| 16 | — | Ep 8 Short 2 |
-| 17 | Ep 9 — Ant Size | Ep 9 Short 1 |
-| 18 | — | Ep 9 Short 2 |
-| 19 | Ep 10 — No Sun | Ep 10 Short 1 |
-| 20 | — | Ep 10 Short 2 |
-| 21 | Ep 11 — Earth Stops | Ep 11 Short 1 |
-| 22 | — | Ep 11 Short 2 |
-| 23 | Ep 12 — Black Hole | Ep 12 Short 1 |
-| 24 | — | Ep 12 Short 2 |
-| 25 | Ep 13 — No Bees | Ep 13 Short 1 |
-| 26 | — | Ep 13 Short 2 |
-| 27 | Ep 14 — Dinosaurs | Ep 14 Short 1 |
-| 28 | — | Ep 14 Short 2 |
-| 29 | Ep 15 — Double Gravity | Ep 15 Short 1 |
-| 30 | — | Ep 15 Short 2 |
-| 31 | Ep 16 — Invisible | Ep 16 Short 1 |
-| 32 | — | Ep 16 Short 2 |
-| 33 | Ep 17 — Antarctica | Ep 17 Short 1 |
-| 34 | — | Ep 17 Short 2 |
-| 35 | Ep 18 — Live Forever | Ep 18 Short 1 |
-| 36 | — | Ep 18 Short 2 |
-| 37 | Ep 19 — Earth Rings | Ep 19 Short 1 |
-| 38 | — | Ep 19 Short 2 |
-| 39 | Ep 20 — Moon Life | Ep 20 Short 1 |
-| 40 | — | Ep 20 Short 2 |
+O episódio 5 (último humano na Terra) ficou para o fim, por o tema ser parecido com um texto conhecido do xkcd.
+
+A folha `out/calendario/Beanie_Ponders_calendario.xlsx` tem cada publicação numa linha, com o ficheiro, o título, a descrição ou legenda, as tags e o comentário fixado. A data de início está na célula B1: se a mudares, as outras datas acompanham. A galeria tem o mesmo calendário, com caixas para marcar o que já agendaste. Para gerar tudo com outra data de início: `python3 tools/calendario.py AAAA-MM-DD` e depois `python3 tools/gallery.py`.
+
+**Como agendar:**
+
+- **YouTube** (no computador): YouTube Studio → Criar → Carregar vídeos, até 15 de cada vez. Cola o título e a descrição, escolhe "Não é para crianças", carrega a miniatura e o .srt nos longos e, em "Visibilidade", escolhe "Agendar". Não há limite de antecedência, por isso dá para agendar tudo de uma vez.
+- **Instagram** (na app): + → Reel → Short → cola a legenda "TikTok e Instagram" → Mais opções → Agendar. A app deixa agendar até 75 dias à frente.
+- **TikTok** (no computador): TikTok Studio → Carregar → cola a mesma legenda, liga "Conteúdo gerado por IA" e escolhe "Agendar". Só deixa agendar cerca de 10 dias à frente, por isso faz isto em lotes de 10 dias.
+
+| Dia | Data | 18:00 YouTube (longo) | 20:00 Short (YouTube, TikTok, Instagram) |
+|---|---|---|---|
+| 1 | 13/12/2026 (dom) | You Never Had to Sleep Again | Short 1 de "You Never Had to Sleep Again" |
+| 2 | 14/12/2026 (seg) | — | Short 2 de "You Never Had to Sleep Again" |
+| 3 | 15/12/2026 (ter) | You Could Stop Time | Short 1 de "You Could Stop Time" |
+| 4 | 16/12/2026 (qua) | — | Short 2 de "You Could Stop Time" |
+| 5 | 17/12/2026 (qui) | The Internet Disappeared for a Week | Short 1 de "The Internet Disappeared for a Week" |
+| 6 | 18/12/2026 (sex) | — | Short 2 de "The Internet Disappeared for a Week" |
+| 7 | 19/12/2026 (sáb) | You Won the Lottery Tomorrow | Short 1 de "You Won the Lottery Tomorrow" |
+| 8 | 20/12/2026 (dom) | — | Short 2 de "You Won the Lottery Tomorrow" |
+| 9 | 21/12/2026 (seg) | The Moon Disappeared | Short 1 de "The Moon Disappeared" |
+| 10 | 22/12/2026 (ter) | — | Short 2 de "The Moon Disappeared" |
+| 11 | 23/12/2026 (qua) | You Lived on Mars | Short 1 de "You Lived on Mars" |
+| 12 | 24/12/2026 (qui) | — | Short 2 de "You Lived on Mars" |
+| 13 | 25/12/2026 (sex) | You Could Breathe Underwater | Short 1 de "You Could Breathe Underwater" |
+| 14 | 26/12/2026 (sáb) | — | Short 2 de "You Could Breathe Underwater" |
+| 15 | 27/12/2026 (dom) | You Were the Size of an Ant | Short 1 de "You Were the Size of an Ant" |
+| 16 | 28/12/2026 (seg) | — | Short 2 de "You Were the Size of an Ant" |
+| 17 | 29/12/2026 (ter) | The Sun Disappeared | Short 1 de "The Sun Disappeared" |
+| 18 | 30/12/2026 (qua) | — | Short 2 de "The Sun Disappeared" |
+| 19 | 31/12/2026 (qui) | Earth Stopped Spinning | Short 1 de "Earth Stopped Spinning" |
+| 20 | 01/01/2027 (sex) | — | Short 2 de "Earth Stopped Spinning" |
+| 21 | 02/01/2027 (sáb) | You Fell Into a Black Hole | Short 1 de "You Fell Into a Black Hole" |
+| 22 | 03/01/2027 (dom) | — | Short 2 de "You Fell Into a Black Hole" |
+| 23 | 04/01/2027 (seg) | All the Bees Disappeared | Short 1 de "All the Bees Disappeared" |
+| 24 | 05/01/2027 (ter) | — | Short 2 de "All the Bees Disappeared" |
+| 25 | 06/01/2027 (qua) | Dinosaurs Never Went Extinct | Short 1 de "Dinosaurs Never Went Extinct" |
+| 26 | 07/01/2027 (qui) | — | Short 2 de "Dinosaurs Never Went Extinct" |
+| 27 | 08/01/2027 (sex) | Gravity Suddenly Doubled | Short 1 de "Gravity Suddenly Doubled" |
+| 28 | 09/01/2027 (sáb) | — | Short 2 de "Gravity Suddenly Doubled" |
+| 29 | 10/01/2027 (dom) | You Became Invisible | Short 1 de "You Became Invisible" |
+| 30 | 11/01/2027 (seg) | — | Short 2 de "You Became Invisible" |
+| 31 | 12/01/2027 (ter) | All of Antarctica's Ice Melted | Short 1 de "All of Antarctica's Ice Melted" |
+| 32 | 13/01/2027 (qua) | — | Short 2 de "All of Antarctica's Ice Melted" |
+| 33 | 14/01/2027 (qui) | You Could Live Forever | Short 1 de "You Could Live Forever" |
+| 34 | 15/01/2027 (sex) | — | Short 2 de "You Could Live Forever" |
+| 35 | 16/01/2027 (sáb) | Earth Had Rings | Short 1 de "Earth Had Rings" |
+| 36 | 17/01/2027 (dom) | — | Short 2 de "Earth Had Rings" |
+| 37 | 18/01/2027 (seg) | You Lived on the Moon | Short 1 de "You Lived on the Moon" |
+| 38 | 19/01/2027 (ter) | — | Short 2 de "You Lived on the Moon" |
+| 39 | 20/01/2027 (qua) | You Were 10 Times Bigger | Short 1 de "You Were 10 Times Bigger" |
+| 40 | 21/01/2027 (qui) | — | Short 2 de "You Were 10 Times Bigger" |
+| 41 | 22/01/2027 (sex) | You Were the Last Person on Earth | Short 1 de "You Were the Last Person on Earth" |
+| 42 | 23/01/2027 (sáb) | — | Short 2 de "You Were the Last Person on Earth" |
 
 Publicar sempre à mesma hora ajuda. Ao fim de duas semanas, o YouTube Studio (separador "Público") mostra a que horas os teus espectadores estão online, e passas a usar essa hora.
 
@@ -178,7 +200,7 @@ uv venv --python 3.12 .venv-tts && uv pip install --python .venv-tts/bin/python 
 python3 pipeline/assets.py          # textura de papel
 
 # um episódio completo (voz + verificação + longo + Shorts + miniatura)
-.venv-tts/bin/python pipeline/build.py episodes/ep21-xxx.json --qa
+.venv-tts/bin/python pipeline/build.py episodes/ep22-xxx.json --qa
 
 # só uma parte
 .venv-tts/bin/python pipeline/build.py episodes/ep01-no-sleep.json --only thumb

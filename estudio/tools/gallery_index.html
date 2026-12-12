@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Estúdio What If Doodles</title>
-<meta name="claude:search" content="Galeria de um canal de animações 'what if' com bonecos desenhados à mão: vídeos longos, Shorts verticais, miniaturas e textos prontos a copiar para o YouTube e TikTok. Inclui calendário de publicação e kit do canal (avatar e banner). Parece um painel de estúdio de vídeos.">
+<title>Estúdio Beanie Ponders</title>
+<meta name="claude:search" content="Galeria de um canal de animações 'what if' com bonecos desenhados à mão: vídeos longos, Shorts verticais, miniaturas e textos prontos a copiar para o YouTube e TikTok. Inclui calendário de publicação com datas, legendas para TikTok e Instagram e kit do canal (avatar e banner). Parece um painel de estúdio de vídeos.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Luckiest+Guy&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
 <style>
@@ -31,10 +31,18 @@ a{color:inherit}
 nav.scroll{display:flex;gap:8px;overflow-x:auto;padding:12px max(5vw,16px);background:var(--card);border-bottom:3px solid var(--line);position:sticky;top:0;z-index:5}
 nav.scroll a{flex:none;text-decoration:none;font-weight:800;padding:8px 14px;border:2.5px solid var(--line);border-radius:999px;min-height:44px;display:flex;align-items:center}
 nav.scroll a:focus-visible,button:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
-.cal{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin-top:18px}
+.cal{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px;margin-top:18px}
 .day{background:var(--card);border:2.5px solid var(--line);border-radius:14px;padding:10px 12px}
 .day b{font-family:"Luckiest Guy",sans-serif;font-weight:400;font-size:20px;color:var(--or);-webkit-text-stroke:1px #1f1d1a;paint-order:stroke fill}
 .day p{margin:4px 0 0;font-size:14px}
+.day .dt{display:block;font-weight:800;font-size:14px;color:var(--soft)}
+.day label{display:flex;gap:8px;align-items:flex-start;margin-top:6px;font-size:14px;cursor:pointer}
+.day input{width:20px;height:20px;flex:none;margin:1px 0 0;accent-color:#66bb6a}
+.day label.done span{text-decoration:line-through;color:var(--soft)}
+.day a{font-size:13px;font-weight:700}
+.how{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin-top:14px}
+.how .box{margin-top:0}
+.how ol{margin:6px 0 0;padding-left:20px;font-size:15px}
 .day .l{font-weight:800}
 .ep{border-top:3px solid var(--line)}
 .ep:nth-of-type(even){background:light-dark(#fbf0c9,#221f1a)}
@@ -71,10 +79,10 @@ ul.names{margin:6px 0 0;padding-left:20px}
 </head>
 <body>
 <header class="hero">
-  <img src="media/banner.jpg" alt="Banner do canal: boneco de gorro laranja e um cão num prado, com o nome What If Doodles">
+  <img src="media/banner.jpg" alt="Banner do canal: boneco de gorro laranja e um cão num prado, com o nome Beanie Ponders">
   <div class="wrap">
     <div>
-      <h1>Estúdio What If Doodles</h1>
+      <h1>Estúdio Beanie Ponders</h1>
       <p style="margin:6px 0 0;font-weight:700">Tudo pronto a publicar. Vídeos aqui em versão leve, só para veres; os ficheiros originais seguiram na conversa.</p>
     </div>
     <div class="stats" id="stats"></div>
@@ -83,8 +91,26 @@ ul.names{margin:6px 0 0;padding-left:20px}
 <nav class="scroll" id="nav"><a href="#calendario">Calendário</a><a href="#kit">Kit do canal</a></nav>
 
 <section class="band" id="calendario"><div class="wrap">
-  <h2>Calendário das primeiras semanas</h2>
-  <p class="note">Um vídeo longo a cada dois dias e um Short por dia, sempre à mesma hora. Os Shorts vão para o YouTube e para o TikTok.</p>
+  <h2>Calendário de publicação</h2>
+  <p class="note" id="calnote">Um vídeo longo a cada dois dias e um Short por dia. Cada Short vai para o YouTube, o TikTok e o Instagram. Horas de Portugal. Marca cada publicação quando a agendares; fica guardado neste aparelho.</p>
+  <div class="how">
+    <div class="box"><h3>YouTube</h3><ol>
+      <li>No computador, abre o YouTube Studio → Criar → Carregar vídeos (até 15 de cada vez).</li>
+      <li>Cola o título e a descrição; em "Público" escolhe "Não, não é para crianças".</li>
+      <li>Nos longos, carrega a miniatura e o ficheiro .srt (legendas em inglês).</li>
+      <li>Em "Visibilidade", escolhe "Agendar" com a data e a hora do calendário.</li>
+    </ol></div>
+    <div class="box"><h3>Instagram</h3><ol>
+      <li>Na app: + → Reel → escolhe o Short.</li>
+      <li>Cola a legenda "TikTok e Instagram".</li>
+      <li>Mais opções → Agendar esta publicação, com a data e a hora. A app deixa agendar até 75 dias à frente.</li>
+    </ol></div>
+    <div class="box"><h3>TikTok</h3><ol>
+      <li>No computador, abre o TikTok Studio → Carregar.</li>
+      <li>Cola a mesma legenda e liga "Conteúdo gerado por IA" (a voz é sintética).</li>
+      <li>Escolhe "Agendar". O TikTok só deixa agendar cerca de 10 dias à frente, por isso faz isto em lotes de 10 dias.</li>
+    </ol></div>
+  </div>
   <div class="cal" id="cal"></div>
 </div></section>
 
@@ -97,19 +123,31 @@ ul.names{margin:6px 0 0;padding-left:20px}
     <div>
       <div class="box" style="margin-top:0">
         <div class="row"><h3>Descrição do canal</h3><button data-copy="chan">Copiar</button></div>
-        <p class="txt" id="chan">Hand-drawn animated "what if" stories. What if you never slept again? What if the Moon disappeared? What if you lived on Mars? We follow the science (and a little imagination) to see what would really happen. New videos every week.</p>
+        <p class="txt" id="chan">What if you never slept again? What if Earth had rings? What if you were ten times bigger?
+
+Beanie Ponders is a hand-drawn animated channel that takes one wild "what if" question at a time and follows the science to see what would really happen. Curious, quick and a little bit silly, starring a stick figure in an orange beanie.
+
+New videos every few days, plus Shorts almost every day.
+
+Got a what-if you want answered? Drop it in the comments!</p>
       </div>
       <div class="box">
-        <h3>Nome</h3>
-        <p style="margin:6px 0 0">"What If Doodles" está no banner como provisório. Confirma se o nome e o @handle estão livres antes de criares as contas. Outras ideias:</p>
-        <ul class="names"><li>Doodle Hypothesis</li><li>Beanie Asks What If</li><li>Sketchy Scenarios</li><li>Tiny What-Ifs</li></ul>
+        <div class="row"><h3>Bio do TikTok</h3><button data-copy="biott">Copiar</button></div>
+        <p class="txt" id="biott">Hand-drawn what-ifs, explained with real science ✏️🧠 New one every day</p>
+      </div>
+      <div class="box">
+        <div class="row"><h3>Bio do Instagram</h3><button data-copy="bioig">Copiar</button></div>
+        <p class="txt" id="bioig">✏️ Hand-drawn "what if" stories
+🧪 Real science, a little bit silly
+🎬 A new what-if every day
+👇 Full videos on YouTube</p>
       </div>
       <div class="box">
         <h3>Antes de publicar</h3>
         <ul style="margin:6px 0 0;padding-left:20px">
           <li>Em "Público", escolhe "Não é para crianças" se o público-alvo forem adolescentes e adultos.</li>
           <li>Carrega o ficheiro .srt como legenda em inglês e a miniatura .png.</li>
-          <li>No TikTok, liga a etiqueta "Conteúdo gerado por IA" (a voz é sintética).</li>
+          <li>No TikTok e no Instagram, liga a etiqueta de conteúdo gerado por IA (a voz é sintética).</li>
           <li>Revê cada vídeo e muda o que quiseres: o YouTube não monetiza canais que parecem produzidos em série sem intervenção humana.</li>
         </ul>
         <p class="note" style="margin-bottom:0">O guia completo está em estudio/GUIA.md, no repositório.</p>
@@ -121,23 +159,26 @@ ul.names{margin:6px 0 0;padding-left:20px}
 <script>
 {
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
+const shortT = (t) => { const s = String(t).replace(/^What If /, '').replace(/\?$/, ''); return s.charAt(0).toUpperCase() + s.slice(1); };
 const mmss = (s) => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
 const store = new Map();
 let n = 0;
 const copyBtn = (text) => { const id = 'c' + (n++); store.set(id, text); return `<button data-copy-text="${id}">Copiar</button>`; };
 
-const render = (eps) => {
+const render = ({eps, calendar}) => {
   const shorts = eps.reduce((a, e) => a + e.shorts.length, 0);
   const mins = Math.round(eps.reduce((a, e) => a + e.dur, 0) / 60);
   document.getElementById('stats').innerHTML = [[eps.length, 'episódios'], [shorts, 'Shorts'], [mins + ' min', 'de animação']]
     .map(([b, s]) => `<div class="stat"><b>${esc(b)}</b><span>${esc(s)}</span></div>`).join('');
-  document.getElementById('nav').innerHTML = `<a href="#calendario">Calendário</a>` + eps.map((e, i) => `<a href="#${esc(e.id)}">${i + 1}. ${esc(e.title.replace(/^What If /, '').replace(/\?$/, ''))}</a>`).join('') + `<a href="#kit">Kit do canal</a>`;
-  const days = [];
-  eps.forEach((e, i) => {
-    days.push({long: e.title, short: e.shorts[0] ? `Short 1 do ep. ${i + 1}` : ''});
-    days.push({long: '', short: e.shorts[1] ? `Short 2 do ep. ${i + 1}` : ''});
-  });
-  document.getElementById('cal').innerHTML = days.map((d, i) => `<div class="day"><b>Dia ${i + 1}</b>${d.long ? `<p class="l">${esc(d.long)}</p>` : ''}${d.short ? `<p>${esc(d.short)}</p>` : ''}</div>`).join('');
+  document.getElementById('nav').innerHTML = `<a href="#calendario">Calendário</a>` + eps.map((e, i) => `<a href="#${esc(e.id)}">${i + 1}. ${esc(shortT(e.title))}</a>`).join('') + `<a href="#kit">Kit do canal</a>`;
+  const numOf = Object.fromEntries(eps.map((e, i) => [e.id, i + 1]));
+  const fmt = new Intl.DateTimeFormat('pt-PT', {weekday: 'short', day: 'numeric', month: 'short'});
+  let done = {};
+  try { done = JSON.parse(localStorage.getItem('bp-done') || '{}'); } catch (err) { done = {}; }
+  const days = calendar ? calendar.days : [];
+  document.getElementById('cal').innerHTML = days.map((d) => `<div class="day"><b>Dia ${d.day}</b><span class="dt">${esc(fmt.format(new Date(d.date + 'T12:00:00')))}</span>
+    <p class="l">${esc(shortT(d.episode))} <a href="#${esc(d.posts[0].ep)}">textos do ep. ${numOf[d.posts[0].ep]}</a></p>
+    ${d.posts.map((p) => { const k = `${d.day}|${p.where}`; return `<label class="${done[k] ? 'done' : ''}"><input type="checkbox" data-done="${esc(k)}" ${done[k] ? 'checked' : ''}><span>${esc(p.time)} · ${esc(p.where)} · ${esc(p.kind)}</span></label>`; }).join('')}</div>`).join('');
   document.getElementById('eps').innerHTML = eps.map((e, i) => `
   <section class="band ep" id="${esc(e.id)}"><div class="wrap">
     <div class="eph"><span class="num">${i + 1}</span><h2>${esc(e.title)}</h2><span class="note">${mmss(e.dur)} · ${e.shorts.length} Shorts</span></div>
@@ -153,7 +194,8 @@ const render = (eps) => {
       <div>
         <div class="shorts">${e.shorts.map((s, k) => `<div class="sh"><div class="player"><video controls preload="none" playsinline poster="${esc(s.poster)}" src="${esc(s.file)}"></video></div><p>Short ${k + 1} · ${s.dur}s</p></div>`).join('')}</div>
         ${e.shorts.map((s, k) => `<div class="box"><div class="row"><h3>Short ${k + 1}: título</h3>${copyBtn(s.title)}</div><p class="txt">${esc(s.title)}</p>
-          <div class="row" style="margin-top:10px"><h3>Descrição</h3>${copyBtn(s.description)}</div><p class="txt">${esc(s.description)}</p></div>`).join('')}
+          <div class="row" style="margin-top:10px"><h3>Descrição</h3>${copyBtn(s.description)}</div><p class="txt">${esc(s.description)}</p>
+          <div class="row" style="margin-top:10px"><h3>TikTok e Instagram</h3>${copyBtn(s.social)}</div><p class="txt">${esc(s.social)}</p></div>`).join('')}
         <div class="thumbs"><img src="media/${esc(e.id)}_thumb.jpg" alt="Miniatura do episódio ${i + 1}" loading="lazy"></div>
       </div>
     </div>
@@ -165,6 +207,15 @@ const copy = async (btn, text) => {
   catch (err) { btn.textContent = 'Seleciona e copia'; }
   setTimeout(() => { btn.textContent = 'Copiar'; btn.classList.remove('ok'); }, 1600);
 };
+document.addEventListener('change', (ev) => {
+  const c = ev.target.closest('input[data-done]');
+  if (!c) return;
+  let done = {};
+  try { done = JSON.parse(localStorage.getItem('bp-done') || '{}'); } catch (err) { done = {}; }
+  if (c.checked) done[c.dataset.done] = 1; else delete done[c.dataset.done];
+  c.parentElement.classList.toggle('done', c.checked);
+  try { localStorage.setItem('bp-done', JSON.stringify(done)); } catch (err) { /* sem armazenamento: só nesta visita */ }
+});
 document.addEventListener('click', (ev) => {
   const b = ev.target.closest('button');
   if (!b) return;
