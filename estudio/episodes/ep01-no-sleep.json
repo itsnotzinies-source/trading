@@ -1414,5 +1414,94 @@
   "short_title": "What if you never slept again? 😳 #whatif #animation",
   "short_description": "26 extra years... but there's a catch. Full video on the channel! #whatif #sleep #animation #science",
   "pinned_comment": "Would YOU take the deal? 26 extra years awake… but no dreams ever again. 👇"
- }
+ },
+ "extra_shorts": [
+  {
+   "header": "What happens if you stop sleeping?",
+   "title": "What happens if you stop sleeping? 😵 #whatif #sleep",
+   "description": "One teenager stayed awake for 11 days. Here's what happened. Full video on the channel! #whatif #science #animation",
+   "scenes": [
+    {
+     "id": "sx1",
+     "say": "What actually happens if you just... stop sleeping?",
+     "bg": "night",
+     "ground": 900,
+     "cam": {
+      "z0": 1.08,
+      "z1": 1.0,
+      "punch": [
+       {
+        "at": "@stop",
+        "amt": 0.1
+       }
+      ]
+     },
+     "items": [
+      {
+       "type": "guy",
+       "x": 560,
+       "y": 900,
+       "pose": "stand",
+       "face": "neutral",
+       "keys": [
+        {
+         "at": "@stop",
+         "pose": "shock",
+         "face": "wow"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "text": "NO SLEEP?",
+       "font": "title",
+       "size": 110,
+       "color": "#f2a541",
+       "outline": "#1f1d1a",
+       "x": 1250,
+       "y": 420,
+       "in": "@stop",
+       "enter": "zoom"
+      }
+     ]
+    },
+    "s10",
+    "s08",
+    {
+     "id": "sx2",
+     "say": "So maybe go to bed tonight. Full video on the channel.",
+     "bg": "night",
+     "ground": 900,
+     "hold": 0.6,
+     "items": [
+      {
+       "type": "guy",
+       "x": 600,
+       "y": 900,
+       "pose": "shrug",
+       "face": "smirk",
+       "keys": [
+        {
+         "at": "@full",
+         "pose": "pointUp",
+         "face": "excited"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "text": "FULL VIDEO\nON THE CHANNEL",
+       "font": "title",
+       "size": 96,
+       "color": "#f2a541",
+       "outline": "#1f1d1a",
+       "x": 1250,
+       "y": 450,
+       "in": "@full"
+      }
+     ]
+    }
+   ]
+  }
+ ]
 }

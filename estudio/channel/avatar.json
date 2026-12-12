@@ -1,0 +1,44 @@
+{
+ "vb": [
+  560,
+  140,
+  800,
+  800
+ ],
+ "scene": {
+  "id": "avatar",
+  "start": 0,
+  "dur": 5,
+  "voiceStart": 0,
+  "words": [],
+  "bg": "tblue",
+  "items": [
+   {
+    "type": "burst",
+    "x": 960,
+    "y": 540,
+    "r": 470,
+    "color": "#ffd54a"
+   },
+   {
+    "type": "guy",
+    "x": 940,
+    "y": 1330,
+    "s": 2.5,
+    "pose": "hips",
+    "face": "happy"
+   },
+   {
+    "type": "text",
+    "text": "?",
+    "font": "title",
+    "size": 170,
+    "color": "#ffffff",
+    "outline": "#1f1d1a",
+    "x": 1150,
+    "y": 330,
+    "rot": 12
+   }
+  ]
+ }
+}

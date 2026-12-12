@@ -1,0 +1,106 @@
+{
+ "vb": [
+  0,
+  0,
+  2560,
+  1440
+ ],
+ "scene": {
+  "id": "banner",
+  "start": 0,
+  "dur": 5,
+  "voiceStart": 0,
+  "words": [],
+  "bg": "sky",
+  "ground": 935,
+  "items": [
+   {
+    "type": "cloud",
+    "x": 380,
+    "y": 300,
+    "w": 320
+   },
+   {
+    "type": "cloud",
+    "x": 2250,
+    "y": 380,
+    "w": 280
+   },
+   {
+    "type": "sun",
+    "x": 2380,
+    "y": 160,
+    "r": 80
+   },
+   {
+    "type": "hill",
+    "x": 250,
+    "y": 935,
+    "w": 900,
+    "h": 140
+   },
+   {
+    "type": "tree",
+    "x": 2350,
+    "y": 935,
+    "size": 1.2
+   },
+   {
+    "type": "guy",
+    "x": 600,
+    "y": 935,
+    "s": 0.85,
+    "pose": "wave",
+    "face": "happy"
+   },
+   {
+    "type": "dog",
+    "x": 760,
+    "y": 935,
+    "s": 0.5,
+    "flip": true,
+    "tongue": true
+   },
+   {
+    "type": "text",
+    "text": "WHAT IF DOODLES",
+    "font": "title",
+    "size": 150,
+    "color": "#f2a541",
+    "outline": "#1f1d1a",
+    "x": 1340,
+    "y": 650
+   },
+   {
+    "type": "text",
+    "text": "new animated what-ifs every week",
+    "size": 62,
+    "x": 1340,
+    "y": 790
+   },
+   {
+    "type": "fullmoon",
+    "x": 1995,
+    "y": 560,
+    "r": 48,
+    "glow": false,
+    "face": true
+   },
+   {
+    "type": "rocket",
+    "x": 2000,
+    "y": 770,
+    "s": 0.55,
+    "rot": 25
+   },
+   {
+    "type": "planet",
+    "x": 1900,
+    "y": 870,
+    "r": 45,
+    "color": "#e07040",
+    "ring": true
+   }
+  ]
+ }
+}

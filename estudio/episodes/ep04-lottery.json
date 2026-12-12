@@ -1,249 +1,1212 @@
 {
-  "id": "ep04-lottery",
-  "title": "What If You Won the Lottery Tomorrow?",
-  "voice": "am_michael",
-  "speed": 1.05,
-  "accent": "#f2a541",
-  "captions": "long",
-  "music": {"mood": "upbeat", "seed": 12, "vol": 0.08},
-  "scenes": [
-    {
-      "id": "l01",
-      "say": "You check your ticket. Then you check it again. Every single number matches. You just won the lottery.",
-      "bg": "yellow",
-      "ground": 900,
-      "cam": {"z0": 1.1, "z1": 1.0, "punch": [{"at": "@won", "amt": 0.12}], "shake": [{"at": "@lottery", "dur": 0.5, "amt": 12}]},
-      "sfx": [{"at": "@won", "name": "drumroll", "vol": 0.45}, {"at": "@lottery+0.2", "name": "cash", "vol": 0.6}],
-      "items": [
-        {"type": "guy", "x": 480, "y": 900, "pose": "hold", "hold": "ticket", "face": "neutral",
-          "keys": [{"at": "@again", "face": "think"}, {"at": "@matches", "face": "wow"}, {"at": "@won", "pose": "cheer", "face": "excited", "hold": null}]},
-        {"type": "ticket", "x": 1250, "y": 380, "s": 1.4, "text": "7  14  21  33  42", "in": "@ticket"},
-        {"type": "mark", "kind": "check", "x": 1050, "y": 560, "s": 0.6, "in": "@every"},
-        {"type": "mark", "kind": "check", "x": 1150, "y": 560, "s": 0.6, "in": "@single"},
-        {"type": "mark", "kind": "check", "x": 1250, "y": 560, "s": 0.6, "in": "@number"},
-        {"type": "mark", "kind": "check", "x": 1350, "y": 560, "s": 0.6, "in": "@number+0.2"},
-        {"type": "mark", "kind": "check", "x": 1450, "y": 560, "s": 0.6, "in": "@matches"},
-        {"type": "confetti", "in": "@won", "sfx": false},
-        {"type": "text", "text": "WINNER!", "font": "title", "size": 140, "color": "#f2a541", "outline": "#1f1d1a", "x": 1250, "y": 760, "in": "@won", "enter": "zoom"}
-      ]
-    },
-    {
-      "id": "l02",
-      "say": "Okay, quick reality check. The odds of winning the Powerball jackpot are about 1 in 292 million. You're way more likely to be struck by lightning in your lifetime.",
-      "bg": "blue",
-      "ground": 900,
-      "cam": {"z0": 1.0, "z1": 1.05},
-      "items": [
-        {"type": "guy", "x": 400, "y": 900, "pose": "stand", "face": "neutral",
-          "keys": [{"at": "@odds", "pose": "present", "face": "smirk"}, {"at": "@292", "pose": "shock", "face": "wow"}, {"at": "@lightning", "pose": "scared", "face": "scared"}]},
-        {"type": "text", "text": "1 IN", "font": "title", "size": 100, "x": 1200, "y": 220, "in": "@odds", "out": "@lightning"},
-        {"type": "bignum", "value": 292201338, "label": "POWERBALL JACKPOT ODDS", "size": 150, "x": 1200, "y": 400, "in": "@292", "out": "@lightning", "countDur": 1.3},
-        {"type": "bolt", "x": 1150, "y": 560, "s": 0.8, "in": "@lightning", "enter": "none", "sfx": "rumble"},
-        {"type": "text", "text": "LIGHTNING:\nabout 1 in 15,300\nin a lifetime", "size": 60, "x": 1550, "y": 420, "in": "@lifetime", "box": "#ffffff"}
-      ]
-    },
-    {
-      "id": "l03",
-      "say": "But today, you got lucky. Step one: sign the back of your ticket. And don't tell anyone. Not yet.",
-      "bg": "peach",
-      "ground": 900,
-      "cam": {"z0": 1.0, "z1": 1.08, "x1": 800, "y1": 560},
-      "items": [
-        {"type": "text", "text": "STEP 1", "font": "title", "size": 100, "color": "#ffd54a", "outline": "#1f1d1a", "x": 260, "y": 140, "in": "@step"},
-        {"type": "guy", "x": 600, "y": 900, "pose": "hold", "hold": "pen", "face": "happy",
-          "keys": [{"at": "@sign", "pose": "hold", "hold": "pen", "face": "determined"}, {"at": "@tell", "pose": "facepalm", "face": "smirk", "hold": null}, {"at": "@yet", "pose": "point", "face": "smirk"}]},
-        {"type": "ticket", "x": 1150, "y": 450, "s": 1.1, "title": "SIGN HERE", "text": "~ my name ~", "in": "@back"},
-        {"type": "bubble", "text": "shhh...", "x": 900, "y": 300, "tail": "bl", "in": "@tell"}
-      ]
-    },
-    {
-      "id": "l04",
-      "say": "Step two: the jackpot. Let's say it's 500 million dollars. But that big headline number usually means getting paid slowly, in 30 payments over 29 years.",
-      "bg": "green",
-      "ground": 900,
-      "cam": {"z0": 1.0, "z1": 1.05},
-      "items": [
-        {"type": "text", "text": "STEP 2", "font": "title", "size": 100, "color": "#ffd54a", "outline": "#1f1d1a", "x": 260, "y": 140},
-        {"type": "guy", "x": 420, "y": 900, "pose": "stand", "face": "happy",
-          "keys": [{"at": "@500", "pose": "celebrate", "face": "excited"}, {"at": "@slowly", "pose": "shrug", "face": "think"}]},
-        {"type": "bignum", "value": 500000000, "prefix": "$", "label": "THE HEADLINE JACKPOT", "size": 150, "x": 1200, "y": 330, "in": "@500"},
-        {"type": "money", "x": 1200, "y": 860, "n": 8, "in": "@dollars", "sfx": "cash"},
-        {"type": "calendar", "x": 1650, "y": 580, "s": 0.8, "top": "YEARS", "text": "29", "in": "@29"},
-        {"type": "text", "text": "30 payments", "size": 60, "x": 1650, "y": 790, "in": "@30"}
-      ]
-    },
-    {
-      "id": "l05",
-      "say": "Want it all at once? The cash option is often less than half. Then taxes take another big bite. You might walk away with something like 150 million.",
-      "bg": "green",
-      "ground": 900,
-      "cam": {"z0": 1.0, "z1": 1.06},
-      "items": [
-        {"type": "guy", "x": 420, "y": 900, "pose": "hips", "face": "smirk",
-          "keys": [{"at": "@half", "pose": "shock", "face": "shock"}, {"at": "@taxes", "pose": "sad", "face": "sad"}, {"at": "@walk", "pose": "shrug", "face": "happy"}]},
-        {"type": "text", "text": "$500M", "font": "title", "size": 120, "x": 1000, "y": 300, "in": 0.2},
-        {"type": "mark", "kind": "x", "x": 1000, "y": 300, "s": 1.2, "in": "@half"},
-        {"type": "text", "text": "~$240M", "font": "title", "size": 120, "x": 1450, "y": 300, "in": "@half+0.2"},
-        {"type": "mark", "kind": "x", "x": 1450, "y": 300, "s": 1.2, "in": "@bite"},
-        {"type": "text", "text": "TAXES", "font": "title", "size": 90, "color": "#ffffff", "box": "#e53935", "x": 1450, "y": 470, "in": "@taxes", "rot": -5},
-        {"type": "text", "text": "~$150M", "font": "title", "size": 150, "color": "#43a047", "outline": "#1f1d1a", "x": 1200, "y": 700, "in": "@150", "enter": "zoom"}
-      ]
-    },
-    {
-      "id": "l06",
-      "say": "Still, that's a lot of money. And suddenly, everyone remembers your name. Old classmates. Distant cousins. A guy you met once, in 2014.",
-      "bg": "lavender",
-      "ground": 900,
-      "cam": {"z0": 1.0, "z1": 1.05},
-      "sfx": [{"at": "@classmates", "name": "pop", "vol": 0.3}, {"at": "@cousins", "name": "pop", "vol": 0.3}, {"at": "@guy", "name": "pop", "vol": 0.3}],
-      "items": [
-        {"type": "guy", "x": 400, "y": 900, "pose": "phone", "hold": "phone", "face": "happy",
-          "keys": [{"at": "@everyone", "face": "wow"}, {"at": "@guy", "pose": "facepalm", "face": "worried", "hold": null}]},
-        {"type": "phone", "x": 850, "y": 470, "s": 0.95, "head": "New messages", "badge": "99+",
-          "msgs": [{"text": "hey buddy!!", "side": "l", "at": "@classmates"}, {"text": "cousin! <3", "side": "l", "at": "@cousins"}, {"text": "remember me?", "side": "l", "at": "@guy"}]},
-        {"type": "guy", "x": 1300, "y": 900, "s": 0.8, "pose": "wave", "face": "grin", "dir": -1, "acc": ["cap"], "color": "#5b8def", "shirt": "#64b5f6", "in": "@classmates"},
-        {"type": "guy", "x": 1500, "y": 900, "s": 0.8, "pose": "cheer", "face": "excited", "dir": -1, "acc": ["bow"], "color": "#f06292", "shirt": "#ba68c8", "in": "@cousins"},
-        {"type": "guy", "x": 1700, "y": 900, "s": 0.8, "pose": "wave", "face": "smirk", "dir": -1, "acc": ["glasses"], "shirt": "#ffb74d", "in": "@guy", "label": "2014?", "labelSize": 70}
-      ]
-    },
-    {
-      "id": "l07",
-      "say": "That's why many winners build a team first. A lawyer. A tax expert. A financial planner. And some states even let winners stay anonymous.",
-      "bg": "office",
-      "ground": 900,
-      "cam": {"z0": 1.0, "z1": 1.05},
-      "items": [
-        {"type": "guy", "x": 360, "y": 900, "pose": "present", "face": "determined"},
-        {"type": "guy", "x": 800, "y": 900, "s": 0.9, "pose": "hold", "hold": "briefcase", "face": "smirk", "dir": -1, "acc": ["glasses"], "shirt": "#455a64", "tie": "#e53935", "in": "@lawyer", "label": "LAWYER", "labelSize": 60},
-        {"type": "guy", "x": 1150, "y": 900, "s": 0.9, "pose": "hold", "hold": "briefcase", "face": "neutral", "dir": -1, "acc": ["oldhair", "glasses"], "shirt": "#5d4037", "tie": "#1e88e5", "in": "@tax", "label": "TAXES", "labelSize": 60},
-        {"type": "guy", "x": 1500, "y": 900, "s": 0.9, "pose": "hold", "hold": "briefcase", "face": "happy", "dir": -1, "acc": ["bow"], "color": "#8e24aa", "shirt": "#7e57c2", "tie": "#ffd54a", "in": "@financial", "label": "PLANNER", "labelSize": 60},
-        {"type": "text", "text": "ANONYMOUS?", "font": "title", "size": 90, "color": "#ffffff", "box": "#1f1d1a", "x": 960, "y": 170, "in": "@anonymous"}
-      ]
-    },
-    {
-      "id": "l08",
-      "say": "Then comes the fun part. Pay off your debts. Buy a house. Help your family. And maybe, finally, travel the world.",
-      "bg": "sky",
-      "ground": 900,
-      "cam": {"z0": 1.0, "z1": 1.05},
-      "items": [
-        {"type": "cloud", "x": 1500, "y": 150, "w": 260},
-        {"type": "checklist", "items": ["Pay off debts", "Buy a house", "Help family", "Travel!"], "step": 1.0, "x": 520, "y": 430, "in": "@pay", "w": 520},
-        {"type": "house", "x": 1150, "y": 900, "in": "@house", "lit": true},
-        {"type": "guy", "x": 1500, "y": 900, "pose": "celebrate", "face": "excited", "dir": -1, "in": "@fun"},
-        {"type": "plane", "x": 1450, "y": 330, "in": "@travel", "s": 0.9, "to": [{"at": "end", "x": 1700, "y": 260}]}
-      ]
-    },
-    {
-      "id": "l09",
-      "say": "You've probably heard that 70% of lottery winners go broke. But that number is a myth. Nobody has ever found a real study behind it.",
-      "bg": "pink",
-      "ground": 900,
-      "cam": {"z0": 1.0, "z1": 1.05, "punch": [{"at": "@myth", "amt": 0.1}]},
-      "sfx": [{"at": "@myth", "name": "scratch", "vol": 0.45}],
-      "items": [
-        {"type": "guy", "x": 420, "y": 900, "pose": "stand", "face": "worried",
-          "keys": [{"at": "@myth", "pose": "point", "face": "smirk"}, {"at": "@nobody", "pose": "shrug", "face": "think"}]},
-        {"type": "bignum", "value": 70, "suffix": "%", "label": "GO BROKE?", "size": 260, "x": 1200, "y": 400, "in": "@70"},
-        {"type": "text", "text": "MYTH", "font": "title", "size": 170, "color": "#ffffff", "box": "#e53935", "x": 1250, "y": 420, "in": "@myth", "rot": -12, "enter": "zoom"},
-        {"type": "text", "text": "no real study behind it", "size": 60, "x": 1200, "y": 760, "in": "@study"}
-      ]
-    },
-    {
-      "id": "l10",
-      "say": "In fact, a big study of lottery players in Sweden found that people who won large prizes were more satisfied with their lives, even years later.",
-      "bg": "mint",
-      "ground": 900,
-      "cam": {"z0": 1.0, "z1": 1.05},
-      "items": [
-        {"type": "flag", "x": 520, "y": 560, "in": "@Sweden"},
-        {"type": "chart", "x": 1200, "y": 760, "bars": [3, 5, 8], "labels": ["small", "medium", "big win"], "colors": ["#90caf9", "#64b5f6", "#43a047"], "in": "@large", "w": 560, "h": 360},
-        {"type": "text", "text": "LIFE SATISFACTION", "font": "title", "size": 64, "x": 1200, "y": 300, "in": "@satisfied"},
-        {"type": "guy", "x": 1650, "y": 900, "s": 0.8, "pose": "hips", "face": "proud", "dir": -1, "in": "@years"}
-      ]
-    },
-    {
-      "id": "l11",
-      "say": "But money doesn't fix everything. Your problems don't disappear. They just get more expensive.",
-      "bg": "paper",
-      "ground": 900,
-      "cam": {"z0": 1.0, "z1": 1.08, "x1": 760},
-      "items": [
-        {"type": "castle", "x": 1350, "y": 900, "s": 0.9, "in": 0.2},
-        {"type": "guy", "x": 650, "y": 900, "pose": "stand", "face": "neutral", "acc": ["crown"],
-          "keys": [{"at": "@problems", "pose": "sad", "face": "sad"}, {"at": "@expensive", "pose": "facepalm", "face": "worried"}]},
-        {"type": "storm", "x": 650, "y": 260, "in": "@problems", "sfx": "rumble"},
-        {"type": "storm", "x": 650, "y": 260, "in": "@expensive", "fill": "#f6c945", "text": "$$$", "enter": "pop"}
-      ]
-    },
-    {
-      "id": "l12",
-      "say": "So what would you do first? Quit your job? Buy a castle? Or keep it secret and live exactly the same? Tell me in the comments.",
-      "bg": "yellow",
-      "ground": 900,
-      "cam": {"z0": 1.0, "z1": 1.05},
-      "items": [
-        {"type": "guy", "x": 960, "y": 900, "pose": "think", "face": "think",
-          "keys": [{"at": "@quit", "pose": "pointBack", "face": "smirk"}, {"at": "@castle", "pose": "point", "face": "excited"}, {"at": "@secret", "pose": "facepalm", "face": "smirk"}, {"at": "@tell", "pose": "present", "face": "happy"}]},
-        {"type": "door", "x": 400, "y": 900, "in": "@quit", "open": true},
-        {"type": "text", "text": "QUIT", "font": "title", "size": 70, "x": 400, "y": 520, "in": "@quit"},
-        {"type": "castle", "x": 1550, "y": 900, "s": 0.55, "in": "@castle"},
-        {"type": "bubble", "text": "shhh...", "x": 1180, "y": 380, "tail": "bl", "in": "@secret"},
-        {"type": "arrow", "x": 1250, "y": 220, "x2": 300, "y2": -100, "in": "@comments"}
-      ]
-    },
-    {
-      "id": "l13",
-      "say": "And subscribe. It's free, and the odds are way better.",
-      "bg": "blue",
-      "ground": 900,
-      "hold": 0.8,
-      "cam": {"z0": 1.0, "z1": 1.05},
-      "items": [
-        {"type": "guy", "x": 600, "y": 900, "pose": "wave", "face": "happy", "keys": [{"at": "@odds", "pose": "hips", "face": "smirk"}]},
-        {"type": "text", "text": "SUBSCRIBE", "font": "title", "size": 80, "color": "#ffffff", "box": "#e53935", "x": 1250, "y": 380, "in": "@subscribe"},
-        {"type": "text", "text": "odds: 1 in 1", "size": 70, "x": 1250, "y": 580, "in": "@odds"},
-        {"type": "mark", "kind": "check", "x": 1550, "y": 580, "s": 0.8, "in": "@better"}
-      ]
-    }
-  ],
-  "short": {
-    "header": "What if you won the lottery tomorrow?",
-    "scenes": ["l01", "l02", "l05", "l09",
-      {
-        "id": "lo1",
-        "say": "And what happens next might surprise you. Full video on the channel.",
-        "bg": "paper",
-        "ground": 900,
-        "hold": 0.6,
-        "items": [
-          {"type": "guy", "x": 600, "y": 900, "pose": "shrug", "face": "smirk", "keys": [{"at": "@full", "pose": "pointUp", "face": "excited"}]},
-          {"type": "text", "text": "FULL VIDEO\nON THE CHANNEL", "font": "title", "size": 96, "color": "#f2a541", "outline": "#1f1d1a", "x": 1200, "y": 450, "in": "@full"}
-        ]
-      }
-    ]
-  },
-  "thumb": {
-    "bg": "tgreen",
-    "ground": 1000,
-    "items": [
-      {"type": "burst", "x": 520, "y": 520, "r": 420, "color": "#ffffff"},
-      {"type": "money", "x": 1000, "y": 1000, "n": 9},
-      {"type": "guy", "x": 520, "y": 1040, "s": 1.7, "pose": "cheer", "face": "excited", "hold": null},
-      {"type": "text", "text": "I WON\n$500,000,000", "font": "title", "size": 140, "color": "#ffd54a", "outline": "#1f1d1a", "x": 1330, "y": 420},
-      {"type": "text", "text": "...now what?", "size": 90, "color": "#ffffff", "outline": "#1f1d1a", "x": 1330, "y": 700}
-    ]
-  },
-  "meta": {
-    "titles": [
-      "What If You Won the Lottery Tomorrow?",
-      "What If You Won $500 Million? (What Really Happens)",
-      "I Won the Lottery. Here's What Happens Next"
+ "id": "ep04-lottery",
+ "title": "What If You Won the Lottery Tomorrow?",
+ "voice": "am_michael",
+ "speed": 1.05,
+ "accent": "#f2a541",
+ "captions": "long",
+ "music": {
+  "mood": "upbeat",
+  "seed": 12,
+  "vol": 0.08
+ },
+ "scenes": [
+  {
+   "id": "l01",
+   "say": "You check your ticket. Then you check it again. Every single number matches. You just won the lottery.",
+   "bg": "yellow",
+   "ground": 900,
+   "cam": {
+    "z0": 1.1,
+    "z1": 1.0,
+    "punch": [
+     {
+      "at": "@won",
+      "amt": 0.12
+     }
     ],
-    "description": "What if you checked your ticket tomorrow and every number matched?\n\nIn this animated what-if, we go step by step: the real odds (about 1 in 292 million for the Powerball jackpot), why a $500 million jackpot shrinks so much with the cash option and taxes, why sudden 'long-lost cousins' show up, who winners call first, and the famous '70% of lottery winners go broke' claim — which turns out to have no real study behind it. Plus: what a large study of lottery winners in Sweden actually found.\n\nWhat would YOU do first? Tell me in the comments.\n\nThis video is for entertainment only and is not financial advice.\n\n#whatif #animation #lottery #money #storytime",
-    "tags": ["what if", "what if you won the lottery", "lottery", "powerball", "jackpot", "money", "animation", "stick figure animation", "lottery winners", "what if scenario", "hypothetical", "animated story", "personal finance"],
-    "short_title": "What if you won $500 million tomorrow? 💸 #whatif #animation",
-    "short_description": "Spoiler: it shrinks. A lot. Full video on the channel! #whatif #lottery #animation",
-    "pinned_comment": "First thing you'd buy with $150 million? Be honest 👇"
+    "shake": [
+     {
+      "at": "@lottery",
+      "dur": 0.5,
+      "amt": 12
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@won",
+     "name": "drumroll",
+     "vol": 0.45
+    },
+    {
+     "at": "@lottery+0.2",
+     "name": "cash",
+     "vol": 0.6
+    }
+   ],
+   "items": [
+    {
+     "type": "guy",
+     "x": 480,
+     "y": 900,
+     "pose": "hold",
+     "hold": "ticket",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@again",
+       "face": "think"
+      },
+      {
+       "at": "@matches",
+       "face": "wow"
+      },
+      {
+       "at": "@won",
+       "pose": "cheer",
+       "face": "excited",
+       "hold": null
+      }
+     ]
+    },
+    {
+     "type": "ticket",
+     "x": 1250,
+     "y": 380,
+     "s": 1.4,
+     "text": "7  14  21  33  42",
+     "in": "@ticket"
+    },
+    {
+     "type": "mark",
+     "kind": "check",
+     "x": 1050,
+     "y": 560,
+     "s": 0.6,
+     "in": "@every"
+    },
+    {
+     "type": "mark",
+     "kind": "check",
+     "x": 1150,
+     "y": 560,
+     "s": 0.6,
+     "in": "@single"
+    },
+    {
+     "type": "mark",
+     "kind": "check",
+     "x": 1250,
+     "y": 560,
+     "s": 0.6,
+     "in": "@number"
+    },
+    {
+     "type": "mark",
+     "kind": "check",
+     "x": 1350,
+     "y": 560,
+     "s": 0.6,
+     "in": "@number+0.2"
+    },
+    {
+     "type": "mark",
+     "kind": "check",
+     "x": 1450,
+     "y": 560,
+     "s": 0.6,
+     "in": "@matches"
+    },
+    {
+     "type": "confetti",
+     "in": "@won",
+     "sfx": false
+    },
+    {
+     "type": "text",
+     "text": "WINNER!",
+     "font": "title",
+     "size": 140,
+     "color": "#f2a541",
+     "outline": "#1f1d1a",
+     "x": 1250,
+     "y": 760,
+     "in": "@won",
+     "enter": "zoom"
+    }
+   ]
+  },
+  {
+   "id": "l02",
+   "say": "Okay, quick reality check. The odds of winning the Powerball jackpot are about 1 in 292 million. You're way more likely to be struck by lightning in your lifetime.",
+   "bg": "blue",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "items": [
+    {
+     "type": "guy",
+     "x": 400,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@odds",
+       "pose": "present",
+       "face": "smirk"
+      },
+      {
+       "at": "@292",
+       "pose": "shock",
+       "face": "wow"
+      },
+      {
+       "at": "@lightning",
+       "pose": "scared",
+       "face": "scared"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "1 IN",
+     "font": "title",
+     "size": 100,
+     "x": 1200,
+     "y": 220,
+     "in": "@odds",
+     "out": "@lightning"
+    },
+    {
+     "type": "bignum",
+     "value": 292201338,
+     "label": "POWERBALL JACKPOT ODDS",
+     "size": 150,
+     "x": 1200,
+     "y": 400,
+     "in": "@292",
+     "out": "@lightning",
+     "countDur": 1.3
+    },
+    {
+     "type": "bolt",
+     "x": 1150,
+     "y": 560,
+     "s": 0.8,
+     "in": "@lightning",
+     "enter": "none",
+     "sfx": "rumble"
+    },
+    {
+     "type": "text",
+     "text": "LIGHTNING:\nabout 1 in 15,300\nin a lifetime",
+     "size": 60,
+     "x": 1550,
+     "y": 420,
+     "in": "@lifetime",
+     "box": "#ffffff"
+    }
+   ]
+  },
+  {
+   "id": "l03",
+   "say": "But today, you got lucky. Step one: sign the back of your ticket. And don't tell anyone. Not yet.",
+   "bg": "peach",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.08,
+    "x1": 800,
+    "y1": 560
+   },
+   "items": [
+    {
+     "type": "text",
+     "text": "STEP 1",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 260,
+     "y": 140,
+     "in": "@step"
+    },
+    {
+     "type": "guy",
+     "x": 600,
+     "y": 900,
+     "pose": "hold",
+     "hold": "pen",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@sign",
+       "pose": "hold",
+       "hold": "pen",
+       "face": "determined"
+      },
+      {
+       "at": "@tell",
+       "pose": "facepalm",
+       "face": "smirk",
+       "hold": null
+      },
+      {
+       "at": "@yet",
+       "pose": "point",
+       "face": "smirk"
+      }
+     ]
+    },
+    {
+     "type": "ticket",
+     "x": 1150,
+     "y": 450,
+     "s": 1.1,
+     "title": "SIGN HERE",
+     "text": "~ my name ~",
+     "in": "@back"
+    },
+    {
+     "type": "bubble",
+     "text": "shhh...",
+     "x": 900,
+     "y": 300,
+     "tail": "bl",
+     "in": "@tell"
+    }
+   ]
+  },
+  {
+   "id": "l04",
+   "say": "Step two: the jackpot. Let's say it's 500 million dollars. But that big headline number usually means getting paid slowly, in 30 payments over 29 years.",
+   "bg": "green",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "items": [
+    {
+     "type": "text",
+     "text": "STEP 2",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 260,
+     "y": 140
+    },
+    {
+     "type": "guy",
+     "x": 420,
+     "y": 900,
+     "pose": "stand",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@500",
+       "pose": "celebrate",
+       "face": "excited"
+      },
+      {
+       "at": "@slowly",
+       "pose": "shrug",
+       "face": "think"
+      }
+     ]
+    },
+    {
+     "type": "bignum",
+     "value": 500000000,
+     "prefix": "$",
+     "label": "THE HEADLINE JACKPOT",
+     "size": 150,
+     "x": 1200,
+     "y": 330,
+     "in": "@500"
+    },
+    {
+     "type": "money",
+     "x": 1200,
+     "y": 860,
+     "n": 8,
+     "in": "@dollars",
+     "sfx": "cash"
+    },
+    {
+     "type": "calendar",
+     "x": 1650,
+     "y": 580,
+     "s": 0.8,
+     "top": "YEARS",
+     "text": "29",
+     "in": "@29"
+    },
+    {
+     "type": "text",
+     "text": "30 payments",
+     "size": 60,
+     "x": 1650,
+     "y": 790,
+     "in": "@30"
+    }
+   ]
+  },
+  {
+   "id": "l05",
+   "say": "Want it all at once? The cash option is often less than half. Then taxes take another big bite. You might walk away with something like 150 million.",
+   "bg": "green",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "items": [
+    {
+     "type": "guy",
+     "x": 420,
+     "y": 900,
+     "pose": "hips",
+     "face": "smirk",
+     "keys": [
+      {
+       "at": "@half",
+       "pose": "shock",
+       "face": "shock"
+      },
+      {
+       "at": "@taxes",
+       "pose": "sad",
+       "face": "sad"
+      },
+      {
+       "at": "@walk",
+       "pose": "shrug",
+       "face": "happy"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "$500M",
+     "font": "title",
+     "size": 120,
+     "x": 1000,
+     "y": 300,
+     "in": 0.2
+    },
+    {
+     "type": "mark",
+     "kind": "x",
+     "x": 1000,
+     "y": 300,
+     "s": 1.2,
+     "in": "@half"
+    },
+    {
+     "type": "text",
+     "text": "~$240M",
+     "font": "title",
+     "size": 120,
+     "x": 1450,
+     "y": 300,
+     "in": "@half+0.2"
+    },
+    {
+     "type": "mark",
+     "kind": "x",
+     "x": 1450,
+     "y": 300,
+     "s": 1.2,
+     "in": "@bite"
+    },
+    {
+     "type": "text",
+     "text": "TAXES",
+     "font": "title",
+     "size": 90,
+     "color": "#ffffff",
+     "box": "#e53935",
+     "x": 1450,
+     "y": 470,
+     "in": "@taxes",
+     "rot": -5
+    },
+    {
+     "type": "text",
+     "text": "~$150M",
+     "font": "title",
+     "size": 150,
+     "color": "#43a047",
+     "outline": "#1f1d1a",
+     "x": 1200,
+     "y": 700,
+     "in": "@150",
+     "enter": "zoom"
+    }
+   ]
+  },
+  {
+   "id": "l06",
+   "say": "Still, that's a lot of money. And suddenly, everyone remembers your name. Old classmates. Distant cousins. A guy you met once, in 2014.",
+   "bg": "lavender",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@classmates",
+     "name": "pop",
+     "vol": 0.3
+    },
+    {
+     "at": "@cousins",
+     "name": "pop",
+     "vol": 0.3
+    },
+    {
+     "at": "@guy",
+     "name": "pop",
+     "vol": 0.3
+    }
+   ],
+   "items": [
+    {
+     "type": "guy",
+     "x": 400,
+     "y": 900,
+     "pose": "phone",
+     "hold": "phone",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@everyone",
+       "face": "wow"
+      },
+      {
+       "at": "@guy",
+       "pose": "facepalm",
+       "face": "worried",
+       "hold": null
+      }
+     ]
+    },
+    {
+     "type": "phone",
+     "x": 850,
+     "y": 470,
+     "s": 0.95,
+     "head": "New messages",
+     "badge": "99+",
+     "msgs": [
+      {
+       "text": "hey buddy!!",
+       "side": "l",
+       "at": "@classmates"
+      },
+      {
+       "text": "cousin! <3",
+       "side": "l",
+       "at": "@cousins"
+      },
+      {
+       "text": "remember me?",
+       "side": "l",
+       "at": "@guy"
+      }
+     ]
+    },
+    {
+     "type": "guy",
+     "x": 1300,
+     "y": 900,
+     "s": 0.8,
+     "pose": "wave",
+     "face": "grin",
+     "dir": -1,
+     "acc": [
+      "cap"
+     ],
+     "color": "#5b8def",
+     "shirt": "#64b5f6",
+     "in": "@classmates"
+    },
+    {
+     "type": "guy",
+     "x": 1500,
+     "y": 900,
+     "s": 0.8,
+     "pose": "cheer",
+     "face": "excited",
+     "dir": -1,
+     "acc": [
+      "bow"
+     ],
+     "color": "#f06292",
+     "shirt": "#ba68c8",
+     "in": "@cousins"
+    },
+    {
+     "type": "guy",
+     "x": 1700,
+     "y": 900,
+     "s": 0.8,
+     "pose": "wave",
+     "face": "smirk",
+     "dir": -1,
+     "acc": [
+      "glasses"
+     ],
+     "shirt": "#ffb74d",
+     "in": "@guy",
+     "label": "2014?",
+     "labelSize": 70
+    }
+   ]
+  },
+  {
+   "id": "l07",
+   "say": "That's why many winners build a team first. A lawyer. A tax expert. A financial planner. And some states even let winners stay anonymous.",
+   "bg": "office",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "items": [
+    {
+     "type": "guy",
+     "x": 360,
+     "y": 900,
+     "pose": "present",
+     "face": "determined"
+    },
+    {
+     "type": "guy",
+     "x": 800,
+     "y": 900,
+     "s": 0.9,
+     "pose": "hold",
+     "hold": "briefcase",
+     "face": "smirk",
+     "dir": -1,
+     "acc": [
+      "glasses"
+     ],
+     "shirt": "#455a64",
+     "tie": "#e53935",
+     "in": "@lawyer",
+     "label": "LAWYER",
+     "labelSize": 60
+    },
+    {
+     "type": "guy",
+     "x": 1150,
+     "y": 900,
+     "s": 0.9,
+     "pose": "hold",
+     "hold": "briefcase",
+     "face": "neutral",
+     "dir": -1,
+     "acc": [
+      "oldhair",
+      "glasses"
+     ],
+     "shirt": "#5d4037",
+     "tie": "#1e88e5",
+     "in": "@tax",
+     "label": "TAXES",
+     "labelSize": 60
+    },
+    {
+     "type": "guy",
+     "x": 1500,
+     "y": 900,
+     "s": 0.9,
+     "pose": "hold",
+     "hold": "briefcase",
+     "face": "happy",
+     "dir": -1,
+     "acc": [
+      "bow"
+     ],
+     "color": "#8e24aa",
+     "shirt": "#7e57c2",
+     "tie": "#ffd54a",
+     "in": "@financial",
+     "label": "PLANNER",
+     "labelSize": 60
+    },
+    {
+     "type": "text",
+     "text": "ANONYMOUS?",
+     "font": "title",
+     "size": 90,
+     "color": "#ffffff",
+     "box": "#1f1d1a",
+     "x": 960,
+     "y": 170,
+     "in": "@anonymous"
+    }
+   ]
+  },
+  {
+   "id": "l08",
+   "say": "Then comes the fun part. Pay off your debts. Buy a house. Help your family. And maybe, finally, travel the world.",
+   "bg": "sky",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "items": [
+    {
+     "type": "cloud",
+     "x": 1500,
+     "y": 150,
+     "w": 260
+    },
+    {
+     "type": "checklist",
+     "items": [
+      "Pay off debts",
+      "Buy a house",
+      "Help family",
+      "Travel!"
+     ],
+     "step": 1.0,
+     "x": 520,
+     "y": 430,
+     "in": "@pay",
+     "w": 520
+    },
+    {
+     "type": "house",
+     "x": 1150,
+     "y": 900,
+     "in": "@house",
+     "lit": true
+    },
+    {
+     "type": "guy",
+     "x": 1500,
+     "y": 900,
+     "pose": "celebrate",
+     "face": "excited",
+     "dir": -1,
+     "in": "@fun"
+    },
+    {
+     "type": "plane",
+     "x": 1450,
+     "y": 330,
+     "in": "@travel",
+     "s": 0.9,
+     "to": [
+      {
+       "at": "end",
+       "x": 1700,
+       "y": 260
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l09",
+   "say": "You've probably heard that 70% of lottery winners go broke. But that number is a myth. Nobody has ever found a real study behind it.",
+   "bg": "pink",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05,
+    "punch": [
+     {
+      "at": "@myth",
+      "amt": 0.1
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@myth",
+     "name": "scratch",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "guy",
+     "x": 420,
+     "y": 900,
+     "pose": "stand",
+     "face": "worried",
+     "keys": [
+      {
+       "at": "@myth",
+       "pose": "point",
+       "face": "smirk"
+      },
+      {
+       "at": "@nobody",
+       "pose": "shrug",
+       "face": "think"
+      }
+     ]
+    },
+    {
+     "type": "bignum",
+     "value": 70,
+     "suffix": "%",
+     "label": "GO BROKE?",
+     "size": 260,
+     "x": 1200,
+     "y": 400,
+     "in": "@70"
+    },
+    {
+     "type": "text",
+     "text": "MYTH",
+     "font": "title",
+     "size": 170,
+     "color": "#ffffff",
+     "box": "#e53935",
+     "x": 1250,
+     "y": 420,
+     "in": "@myth",
+     "rot": -12,
+     "enter": "zoom"
+    },
+    {
+     "type": "text",
+     "text": "no real study behind it",
+     "size": 60,
+     "x": 1200,
+     "y": 760,
+     "in": "@study"
+    }
+   ]
+  },
+  {
+   "id": "l10",
+   "say": "In fact, a big study of lottery players in Sweden found that people who won large prizes were more satisfied with their lives, even years later.",
+   "bg": "mint",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "items": [
+    {
+     "type": "flag",
+     "x": 520,
+     "y": 560,
+     "in": "@Sweden"
+    },
+    {
+     "type": "chart",
+     "x": 1200,
+     "y": 760,
+     "bars": [
+      3,
+      5,
+      8
+     ],
+     "labels": [
+      "small",
+      "medium",
+      "big win"
+     ],
+     "colors": [
+      "#90caf9",
+      "#64b5f6",
+      "#43a047"
+     ],
+     "in": "@large",
+     "w": 560,
+     "h": 360
+    },
+    {
+     "type": "text",
+     "text": "LIFE SATISFACTION",
+     "font": "title",
+     "size": 64,
+     "x": 1200,
+     "y": 300,
+     "in": "@satisfied"
+    },
+    {
+     "type": "guy",
+     "x": 1650,
+     "y": 900,
+     "s": 0.8,
+     "pose": "hips",
+     "face": "proud",
+     "dir": -1,
+     "in": "@years"
+    }
+   ]
+  },
+  {
+   "id": "l11",
+   "say": "But money doesn't fix everything. Your problems don't disappear. They just get more expensive.",
+   "bg": "paper",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.08,
+    "x1": 760
+   },
+   "items": [
+    {
+     "type": "castle",
+     "x": 1350,
+     "y": 900,
+     "s": 0.9,
+     "in": 0.2
+    },
+    {
+     "type": "guy",
+     "x": 650,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "acc": [
+      "crown"
+     ],
+     "keys": [
+      {
+       "at": "@problems",
+       "pose": "sad",
+       "face": "sad"
+      },
+      {
+       "at": "@expensive",
+       "pose": "facepalm",
+       "face": "worried"
+      }
+     ]
+    },
+    {
+     "type": "storm",
+     "x": 650,
+     "y": 260,
+     "in": "@problems",
+     "sfx": "rumble"
+    },
+    {
+     "type": "storm",
+     "x": 650,
+     "y": 260,
+     "in": "@expensive",
+     "fill": "#f6c945",
+     "text": "$$$",
+     "enter": "pop"
+    }
+   ]
+  },
+  {
+   "id": "l12",
+   "say": "So what would you do first? Quit your job? Buy a castle? Or keep it secret and live exactly the same? Tell me in the comments.",
+   "bg": "yellow",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "items": [
+    {
+     "type": "guy",
+     "x": 960,
+     "y": 900,
+     "pose": "think",
+     "face": "think",
+     "keys": [
+      {
+       "at": "@quit",
+       "pose": "pointBack",
+       "face": "smirk"
+      },
+      {
+       "at": "@castle",
+       "pose": "point",
+       "face": "excited"
+      },
+      {
+       "at": "@secret",
+       "pose": "facepalm",
+       "face": "smirk"
+      },
+      {
+       "at": "@tell",
+       "pose": "present",
+       "face": "happy"
+      }
+     ]
+    },
+    {
+     "type": "door",
+     "x": 400,
+     "y": 900,
+     "in": "@quit",
+     "open": true
+    },
+    {
+     "type": "text",
+     "text": "QUIT",
+     "font": "title",
+     "size": 70,
+     "x": 400,
+     "y": 520,
+     "in": "@quit"
+    },
+    {
+     "type": "castle",
+     "x": 1550,
+     "y": 900,
+     "s": 0.55,
+     "in": "@castle"
+    },
+    {
+     "type": "bubble",
+     "text": "shhh...",
+     "x": 1180,
+     "y": 380,
+     "tail": "bl",
+     "in": "@secret"
+    },
+    {
+     "type": "arrow",
+     "x": 1250,
+     "y": 220,
+     "x2": 300,
+     "y2": -100,
+     "in": "@comments"
+    }
+   ]
+  },
+  {
+   "id": "l13",
+   "say": "And subscribe. It's free, and the odds are way better.",
+   "bg": "blue",
+   "ground": 900,
+   "hold": 0.8,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "items": [
+    {
+     "type": "guy",
+     "x": 600,
+     "y": 900,
+     "pose": "wave",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@odds",
+       "pose": "hips",
+       "face": "smirk"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "SUBSCRIBE",
+     "font": "title",
+     "size": 80,
+     "color": "#ffffff",
+     "box": "#e53935",
+     "x": 1250,
+     "y": 380,
+     "in": "@subscribe"
+    },
+    {
+     "type": "text",
+     "text": "odds: 1 in 1",
+     "size": 70,
+     "x": 1250,
+     "y": 580,
+     "in": "@odds"
+    },
+    {
+     "type": "mark",
+     "kind": "check",
+     "x": 1550,
+     "y": 580,
+     "s": 0.8,
+     "in": "@better"
+    }
+   ]
   }
+ ],
+ "short": {
+  "header": "What if you won the lottery tomorrow?",
+  "scenes": [
+   "l01",
+   "l02",
+   "l05",
+   "l09",
+   {
+    "id": "lo1",
+    "say": "And what happens next might surprise you. Full video on the channel.",
+    "bg": "paper",
+    "ground": 900,
+    "hold": 0.6,
+    "items": [
+     {
+      "type": "guy",
+      "x": 600,
+      "y": 900,
+      "pose": "shrug",
+      "face": "smirk",
+      "keys": [
+       {
+        "at": "@full",
+        "pose": "pointUp",
+        "face": "excited"
+       }
+      ]
+     },
+     {
+      "type": "text",
+      "text": "FULL VIDEO\nON THE CHANNEL",
+      "font": "title",
+      "size": 96,
+      "color": "#f2a541",
+      "outline": "#1f1d1a",
+      "x": 1200,
+      "y": 450,
+      "in": "@full"
+     }
+    ]
+   }
+  ]
+ },
+ "thumb": {
+  "bg": "tgreen",
+  "ground": 1000,
+  "items": [
+   {
+    "type": "burst",
+    "x": 520,
+    "y": 520,
+    "r": 420,
+    "color": "#ffffff"
+   },
+   {
+    "type": "money",
+    "x": 1000,
+    "y": 1000,
+    "n": 9
+   },
+   {
+    "type": "guy",
+    "x": 520,
+    "y": 1040,
+    "s": 1.7,
+    "pose": "cheer",
+    "face": "excited",
+    "hold": null
+   },
+   {
+    "type": "text",
+    "text": "I WON\n$500,000,000",
+    "font": "title",
+    "size": 140,
+    "color": "#ffd54a",
+    "outline": "#1f1d1a",
+    "x": 1330,
+    "y": 420
+   },
+   {
+    "type": "text",
+    "text": "...now what?",
+    "size": 90,
+    "color": "#ffffff",
+    "outline": "#1f1d1a",
+    "x": 1330,
+    "y": 700
+   }
+  ]
+ },
+ "meta": {
+  "titles": [
+   "What If You Won the Lottery Tomorrow?",
+   "What If You Won $500 Million? (What Really Happens)",
+   "I Won the Lottery. Here's What Happens Next"
+  ],
+  "description": "What if you checked your ticket tomorrow and every number matched?\n\nIn this animated what-if, we go step by step: the real odds (about 1 in 292 million for the Powerball jackpot), why a $500 million jackpot shrinks so much with the cash option and taxes, why sudden 'long-lost cousins' show up, who winners call first, and the famous '70% of lottery winners go broke' claim — which turns out to have no real study behind it. Plus: what a large study of lottery winners in Sweden actually found.\n\nWhat would YOU do first? Tell me in the comments.\n\nThis video is for entertainment only and is not financial advice.\n\n#whatif #animation #lottery #money #storytime",
+  "tags": [
+   "what if",
+   "what if you won the lottery",
+   "lottery",
+   "powerball",
+   "jackpot",
+   "money",
+   "animation",
+   "stick figure animation",
+   "lottery winners",
+   "what if scenario",
+   "hypothetical",
+   "animated story",
+   "personal finance"
+  ],
+  "short_title": "What if you won $500 million tomorrow? 💸 #whatif #animation",
+  "short_description": "Spoiler: it shrinks. A lot. Full video on the channel! #whatif #lottery #animation",
+  "pinned_comment": "First thing you'd buy with $150 million? Be honest 👇"
+ },
+ "extra_shorts": [
+  {
+   "header": "Do 70% of lottery winners go broke?",
+   "title": "Do 70% of lottery winners really go broke? 🤔 #whatif #lottery",
+   "description": "That famous number has no real study behind it. Full video on the channel! #whatif #money #animation",
+   "scenes": [
+    "l09",
+    "l10",
+    "l11",
+    {
+     "id": "lx2",
+     "say": "So what would you buy first? Full video on the channel.",
+     "bg": "paper",
+     "ground": 900,
+     "hold": 0.6,
+     "items": [
+      {
+       "type": "guy",
+       "x": 600,
+       "y": 900,
+       "pose": "shrug",
+       "face": "smirk",
+       "keys": [
+        {
+         "at": "@full",
+         "pose": "pointUp",
+         "face": "excited"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "text": "FULL VIDEO\nON THE CHANNEL",
+       "font": "title",
+       "size": 96,
+       "color": "#f2a541",
+       "outline": "#1f1d1a",
+       "x": 1250,
+       "y": 450,
+       "in": "@full"
+      }
+     ]
+    }
+   ]
+  }
+ ]
 }

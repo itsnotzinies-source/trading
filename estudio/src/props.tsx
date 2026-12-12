@@ -5,7 +5,7 @@ import React from 'react';
 import {INK, PAPER, InkText, RArc, RCircle, RCurve, REllipse, RLine, RLinear, RPath, RPoly, RRect} from './rough';
 import type {Item} from './types';
 
-export type PropFC = React.FC<{it: Item; t: number; lt: number; k: number; accent: string}>;
+export type PropFC = React.FC<{it: Item; t: number; lt: number; k: number; accent: string; dark?: boolean}>;
 
 const num = (v: unknown, d: number) => (typeof v === 'number' ? v : d);
 const str = (v: unknown, d: string) => (typeof v === 'string' ? v : d);
@@ -341,7 +341,7 @@ const Thought: PropFC = ({it, k}) => {
   );
 };
 
-const TextItem: PropFC = ({it, k, lt}) => {
+const TextItem: PropFC = ({it, k, lt, dark}) => {
   const text = str(it.text, '');
   const size = num(it.size, 80);
   const font = str(it.font, 'hand') === 'title' ? 'Luckiest Guy' : 'Kalam';
@@ -356,12 +356,17 @@ const TextItem: PropFC = ({it, k, lt}) => {
     <g>
       {marker ? <RRect x={-w / 2} y={-h / 2 + size * 0.15} w={w} h={h * 0.9} o={HACH(marker, {stroke: 'none', hachureGap: 6, fillWeight: 5, roughness: 1.5})} k={k} /> : null}
       {it.box ? <RRect x={-w / 2 - 10} y={-h / 2 - 6} w={w + 20} h={h + 12} o={SOLID(str(it.box, '#fff'), {strokeWidth: 5})} k={k + 1} /> : null}
-      <Lines text={shownText} size={size} font={font} fill={str(it.color, INK)} stroke={it.outline ? str(it.outline, '#fff') : undefined} sw={it.outline ? size * 0.12 : undefined} />
+      {(() => {
+        const onDark = dark && !it.color && !it.box && !it.marker;
+        const fill = onDark ? '#ffffff' : str(it.color, INK);
+        const ol = it.outline ? str(it.outline, '#fff') : onDark ? INK : undefined;
+        return <Lines text={shownText} size={size} font={font} fill={fill} stroke={ol} sw={ol ? size * 0.12 : undefined} />;
+      })()}
     </g>
   );
 };
 
-const BigNum: PropFC = ({it, lt, k, accent}) => {
+const BigNum: PropFC = ({it, lt, k, accent, dark}) => {
   const value = num(it.value, 0);
   const dec = num(it.decimals, 0);
   const countDur = num(it.countDur, 1.1);
@@ -378,7 +383,11 @@ const BigNum: PropFC = ({it, lt, k, accent}) => {
     <g>
       {it.circle ? <REllipse cx={0} cy={0} w={size * 3.2} h={size * 1.6} o={{stroke: str(it.color, accent), strokeWidth: 8, roughness: 2.2}} k={k} /> : null}
       <InkText x={0} y={0} text={`${str(it.prefix, '')}${fmt(v)}${str(it.suffix, '')}`} size={size} font="Luckiest Guy" fill={str(it.color, accent)} stroke={INK} sw={size * 0.08} weight={400} />
-      {label ? <InkText x={0} y={size * 0.78} text={label} size={num(it.labelSize, Math.min(size * 0.3, 1500 / Math.max(8, label.length)))} font="Kalam" fill={INK} /> : null}
+      {label ? (() => {
+        const ls = num(it.labelSize, Math.min(size * 0.3, 1500 / Math.max(8, label.length)));
+        const lc = str(it.labelColor, dark ? '#ffffff' : INK);
+        return <InkText x={0} y={size * 0.78} text={label} size={ls} font="Kalam" fill={lc} stroke={dark ? INK : undefined} sw={dark ? ls * 0.14 : undefined} />;
+      })() : null}
     </g>
   );
 };
@@ -1500,7 +1509,173 @@ const Thermo: PropFC = ({it, lt, k}) => {
   );
 };
 
+// ---------------- oceano / mundo minúsculo ----------------
+const Fish: PropFC = ({it, t, k}) => {
+  const col = str(it.color, '#ffb74d');
+  const sw = Math.sin(t * 6 + k) * 8;
+  return (
+    <g transform={`translate(0 ${Math.sin(t * 2 + k) * 8})`}>
+      <RPath d={`M -60 0 L -100 ${-34 + sw} L -100 ${34 + sw} Z`} o={SOLID(col, {strokeWidth: 4})} k={k} />
+      <REllipse cx={0} cy={0} w={130} h={70} o={SOLID(col, {strokeWidth: 4.5})} k={k + 1} />
+      <circle cx={36} cy={-8} r={6} fill={INK} />
+      <path d="M 10 -30 Q 0 0 10 30" stroke={INK} strokeWidth={3} fill="none" opacity={0.6} />
+    </g>
+  );
+};
+
+const Whale: PropFC = ({it, t, k}) => {
+  const col = str(it.color, '#5c7fa8');
+  const tail = Math.sin(t * 1.6) * 12;
+  return (
+    <g transform={`translate(0 ${Math.sin(t * 0.9) * 10})`}>
+      <RPath d={`M -300 -10 L -400 ${-80 + tail} L -380 ${-10 + tail * 0.5} L -410 ${60 + tail} Z`} o={SOLID(col, {strokeWidth: 5})} k={k} />
+      <RPath d="M -320 0 Q -260 -150 60 -130 Q 300 -110 330 10 Q 300 110 40 110 Q -220 100 -320 0 Z" o={SOLID(col, {strokeWidth: 5.5})} k={k + 1} />
+      <RPath d="M -100 80 Q 60 130 300 40 Q 220 100 40 110 Q -60 108 -100 80 Z" o={SOLID('#dbe5ee', {strokeWidth: 4})} k={k + 2} />
+      <circle cx={210} cy={-20} r={9} fill={INK} />
+      <RPath d="M 0 70 Q 40 140 -30 170 Q -10 120 -40 80 Z" o={SOLID(col, {strokeWidth: 4})} k={k + 3} />
+    </g>
+  );
+};
+
+const Jelly: PropFC = ({it, t, k}) => {
+  const col = str(it.color, '#ce93d8');
+  const pulse = 1 + Math.sin(t * 3 + k) * 0.06;
+  const glow = it.glow ? 0.35 + Math.sin(t * 3 + k) * 0.15 : 0;
+  return (
+    <g transform={`translate(0 ${Math.sin(t * 1.5 + k) * 20})`}>
+      {glow > 0 && <circle cx={0} cy={0} r={110} fill={col} opacity={glow} />}
+      <g transform={`scale(${pulse} ${2 - pulse})`}>
+        <RPath d="M -70 10 Q -70 -80 0 -80 Q 70 -80 70 10 Q 35 0 0 10 Q -35 0 -70 10 Z" o={SOLID(col, {strokeWidth: 4.5})} k={k} />
+      </g>
+      {[-45, -15, 15, 45].map((x, i) => (
+        <path key={i} d={`M ${x} 10 q ${10 + Math.sin(t * 3 + i) * 8} 40 0 80 q -10 40 0 80`} stroke={INK} strokeWidth={3.5} fill="none" />
+      ))}
+    </g>
+  );
+};
+
+const Angler: PropFC = ({it, t, k}) => {
+  const lure = 0.5 + Math.abs(Math.sin(t * 2.5)) * 0.5;
+  return (
+    <g transform={`translate(0 ${Math.sin(t * 1.2) * 10})`}>
+      <circle cx={170} cy={-150} r={50} fill="#fff59d" opacity={0.35 * lure} />
+      <RPath d="M 40 -70 Q 120 -190 170 -150" o={{strokeWidth: 4}} k={k} />
+      <RCircle cx={170} cy={-150} d={30} o={SOLID('#fff59d', {strokeWidth: 3})} k={k + 1} />
+      <RPath d="M -150 0 L -200 -50 L -200 50 Z" o={SOLID(str(it.color, '#5d4e75'), {strokeWidth: 4})} k={k + 2} />
+      <RPath d="M -150 0 Q -120 -110 30 -90 Q 130 -70 140 10 Q 120 80 0 90 Q -120 90 -150 0 Z" o={SOLID(str(it.color, '#5d4e75'), {strokeWidth: 5})} k={k + 3} />
+      <circle cx={60} cy={-40} r={14} fill="#fff" stroke={INK} strokeWidth={3} />
+      <circle cx={64} cy={-38} r={6} fill={INK} />
+      <path d="M 40 30 L 140 10 L 130 50 Z" fill="#2b2236" stroke={INK} strokeWidth={3} />
+      {[50, 70, 90, 110].map((x, i) => (
+        <path key={i} d={`M ${x} ${28 - i * 4} l 6 14 l 6 -16`} fill="#fff" stroke={INK} strokeWidth={2} />
+      ))}
+    </g>
+  );
+};
+
+const Bubbles: PropFC = ({it, lt, k}) => {
+  const n = num(it.n, 12);
+  const w = num(it.w, 200);
+  const h = num(it.h, 500);
+  const r = rng(13 + k);
+  return (
+    <g>
+      {Array.from({length: n}).map((_, i) => {
+        const x0 = (r() - 0.5) * w;
+        const sp = 60 + r() * 80;
+        const y = -((lt * sp + r() * h) % h);
+        const rr = 6 + r() * 12;
+        return <circle key={i} cx={x0 + Math.sin(lt * 2 + i) * 10} cy={y} r={rr} fill="rgba(255,255,255,0.35)" stroke="#ffffff" strokeWidth={3} />;
+      })}
+    </g>
+  );
+};
+
+const Sub: PropFC = ({it, t, k, accent}) => (
+  <g transform={`translate(0 ${Math.sin(t * 1.3) * 8})`}>
+    {it.light ? <polygon points="170,-10 700,-160 700,160" fill="#fff59d" opacity={0.22} /> : null}
+    <RPath d="M -180 0 Q -180 -80 -40 -80 L 100 -80 Q 180 -80 180 0 Q 180 80 100 80 L -40 80 Q -180 80 -180 0 Z" o={SOLID(str(it.color, accent), {strokeWidth: 5})} k={k} />
+    <RRect x={-40} y={-130} w={90} h={52} o={SOLID(str(it.color, accent), {strokeWidth: 4.5})} k={k + 1} />
+    {[-80, 0, 80].map((x, i) => (
+      <RCircle key={i} cx={x} cy={0} d={44} o={SOLID('#bbdefb', {strokeWidth: 4})} k={k + 2 + i} />
+    ))}
+    <RPath d={`M -180 0 L -230 ${-40 + Math.sin(t * 20) * 6} L -230 ${40 - Math.sin(t * 20) * 6} Z`} o={SOLID('#90a4ae', {strokeWidth: 4})} k={k + 6} />
+  </g>
+);
+
+const Ant: PropFC = ({it, t, k}) => {
+  const col = str(it.color, '#5d4037');
+  const walk = it.walk ? t * 14 : 0;
+  return (
+    <g>
+      {[-30, 0, 30].map((x, i) => (
+        <g key={i}>
+          <path d={`M ${x} -50 L ${x - 24 + Math.sin(walk + i) * 10} -6`} stroke={INK} strokeWidth={5} fill="none" strokeLinecap="round" />
+          <path d={`M ${x} -50 L ${x + 24 + Math.sin(walk + i + 2) * 10} -6`} stroke={INK} strokeWidth={5} fill="none" strokeLinecap="round" />
+        </g>
+      ))}
+      <REllipse cx={-70} cy={-60} w={90} h={66} o={SOLID(col, {strokeWidth: 4})} k={k} />
+      <REllipse cx={0} cy={-58} w={60} h={40} o={SOLID(col, {strokeWidth: 4})} k={k + 1} />
+      <RCircle cx={56} cy={-70} d={50} o={SOLID(col, {strokeWidth: 4})} k={k + 2} />
+      <circle cx={66} cy={-76} r={5} fill="#fff" />
+      <path d="M 60 -92 Q 70 -130 96 -128 M 70 -90 Q 92 -118 110 -108" stroke={INK} strokeWidth={4} fill="none" />
+      {it.carry ? <RRect x={-40} y={-150} w={110} h={70} o={SOLID(str(it.carry, '#fff8e1'), {strokeWidth: 4})} k={k + 3} /> : null}
+    </g>
+  );
+};
+
+const Drop: PropFC = ({it, t, k}) => {
+  const r = num(it.r, 120);
+  const wob = 1 + Math.sin(t * 4) * 0.03;
+  return (
+    <g transform={`scale(${wob} ${2 - wob})`}>
+      <RPath d={`M 0 ${-r * 1.5} Q ${r * 1.05} ${-r * 0.2} ${r * 0.8} ${r * 0.4} Q ${r * 0.5} ${r} 0 ${r} Q ${-r * 0.5} ${r} ${-r * 0.8} ${r * 0.4} Q ${-r * 1.05} ${-r * 0.2} 0 ${-r * 1.5} Z`} o={SOLID('rgba(129,212,250,0.75)', {strokeWidth: 5})} k={k} />
+      <path d={`M ${-r * 0.45} ${-r * 0.1} Q ${-r * 0.4} ${-r * 0.6} ${-r * 0.1} ${-r * 0.9}`} stroke="#fff" strokeWidth={8} fill="none" strokeLinecap="round" />
+    </g>
+  );
+};
+
+const Leaf: PropFC = ({it, k}) => {
+  const w = num(it.w, 500);
+  return (
+    <g>
+      <RPath d={`M ${-w / 2} 0 Q 0 ${-w * 0.45} ${w / 2} 0 Q 0 ${w * 0.25} ${-w / 2} 0 Z`} o={HACH(str(it.color, '#66bb6a'), {strokeWidth: 5})} k={k} />
+      <RLine x1={-w / 2} y1={0} x2={w / 2} y2={0} o={{strokeWidth: 4}} k={k + 1} />
+    </g>
+  );
+};
+
+const Cube: PropFC = ({it, k}) => {
+  const s = num(it.w, 160);
+  return (
+    <g>
+      <RRect x={-s / 2} y={-s} w={s} h={s} o={SOLID(str(it.color, '#ffffff'), {strokeWidth: 5})} k={k} />
+      <RPoly pts={[[-s / 2, -s], [-s / 2 + s * 0.3, -s * 1.25], [s / 2 + s * 0.3, -s * 1.25], [s / 2, -s]]} o={SOLID('#f5f5f5', {strokeWidth: 4})} k={k + 1} />
+      <RPoly pts={[[s / 2, -s], [s / 2 + s * 0.3, -s * 1.25], [s / 2 + s * 0.3, -s * 0.25], [s / 2, 0]]} o={SOLID('#e0e0e0', {strokeWidth: 4})} k={k + 2} />
+      {it.text ? <InkText x={0} y={-s / 2} text={str(it.text, '')} size={num(it.size, 34)} font="Luckiest Guy" weight={400} /> : null}
+    </g>
+  );
+};
+
+const Shoe: PropFC = ({it, k}) => (
+  <g>
+    <RPath d="M -300 0 L -300 -180 Q -300 -230 -240 -230 L -120 -230 Q -80 -160 60 -130 Q 300 -100 320 -30 L 320 0 Z" o={SOLID(str(it.color, '#e53935'), {strokeWidth: 6})} k={k} />
+    <RRect x={-310} y={-30} w={640} h={34} o={SOLID('#ffffff', {strokeWidth: 5})} k={k + 1} />
+  </g>
+);
+
 export const PROPS: Record<string, PropFC> = {
+  fish: Fish,
+  whale: Whale,
+  jelly: Jelly,
+  angler: Angler,
+  bubbles: Bubbles,
+  sub: Sub,
+  ant: Ant,
+  drop: Drop,
+  leaf: Leaf,
+  cube: Cube,
+  shoe: Shoe,
   mountain: Mountain,
   thermo: Thermo,
   rock: Rock,

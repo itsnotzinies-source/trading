@@ -1,274 +1,1390 @@
 {
-  "id": "ep03-no-internet",
-  "title": "What If the Internet Disappeared for a Week?",
-  "voice": "am_michael",
-  "speed": 1.05,
-  "accent": "#f2a541",
-  "captions": "long",
-  "music": {"mood": "quirky", "seed": 8, "vol": 0.085},
-  "scenes": [
+ "id": "ep03-no-internet",
+ "title": "What If the Internet Disappeared for a Week?",
+ "voice": "am_michael",
+ "speed": 1.05,
+ "accent": "#f2a541",
+ "captions": "long",
+ "music": {
+  "mood": "quirky",
+  "seed": 8,
+  "vol": 0.085
+ },
+ "scenes": [
+  {
+   "id": "i01",
+   "say": "Imagine you wake up, grab your phone, and... nothing. No internet. Not just for you. For everyone, everywhere, for one whole week.",
+   "bg": "bedroom",
+   "ground": 900,
+   "cam": {
+    "z0": 1.12,
+    "z1": 1.0,
+    "x0": 760,
+    "punch": [
+     {
+      "at": "@nothing",
+      "amt": 0.1
+     }
+    ]
+   },
+   "sfx": [
     {
-      "id": "i01",
-      "say": "Imagine you wake up, grab your phone, and... nothing. No internet. Not just for you. For everyone, everywhere, for one whole week.",
-      "bg": "bedroom",
-      "ground": 900,
-      "cam": {"z0": 1.12, "z1": 1.0, "x0": 760, "punch": [{"at": "@nothing", "amt": 0.1}]},
-      "sfx": [{"at": "@nothing", "name": "glitch", "vol": 0.45}],
-      "items": [
-        {"type": "window", "x": 1650, "y": 330, "sky": "day", "w": 240, "h": 200},
-        {"type": "guy", "x": 520, "y": 900, "pose": "phone", "hold": "phone", "face": "sleepy",
-          "keys": [{"at": "@nothing", "pose": "shock", "face": "shock", "hold": null}, {"at": "@just", "pose": "stand", "face": "worried"}, {"at": "@everyone", "pose": "present", "face": "wow"}]},
-        {"type": "wifi", "x": 1200, "y": 400, "off": true, "in": "@internet", "out": "@everyone"},
-        {"type": "globe", "x": 1200, "y": 420, "r": 170, "in": "@everyone"},
-        {"type": "mark", "kind": "x", "x": 1200, "y": 420, "s": 1.6, "in": "@everywhere"},
-        {"type": "calendar", "x": 1580, "y": 680, "s": 0.8, "top": "DAYS", "text": "7", "in": "@week"}
-      ]
-    },
-    {
-      "id": "i02",
-      "say": "That's a big deal. Around 5.5 billion people use the internet. That's about two out of every three humans on Earth.",
-      "bg": "blue",
-      "ground": 900,
-      "cam": {"z0": 1.0, "z1": 1.05},
-      "items": [
-        {"type": "guy", "x": 380, "y": 900, "pose": "stand", "face": "neutral",
-          "keys": [{"at": "@billion", "pose": "present", "face": "wow"}, {"at": "@two", "pose": "point", "face": "happy"}]},
-        {"type": "bignum", "value": 5.5, "decimals": 1, "suffix": " BILLION", "label": "PEOPLE ONLINE", "size": 170, "x": 1200, "y": 330, "in": "@5", "out": "@two"},
-        {"type": "guy", "x": 950, "y": 900, "s": 0.8, "pose": "phone", "hold": "phone", "face": "happy", "shirt": "#f2a541", "acc": ["cap"], "in": "@two"},
-        {"type": "guy", "x": 1250, "y": 900, "s": 0.8, "pose": "phone", "hold": "phone", "face": "happy", "shirt": "#f2a541", "acc": ["bow"], "color": "#f06292", "in": "@out"},
-        {"type": "guy", "x": 1550, "y": 900, "s": 0.8, "pose": "wave", "face": "neutral", "shirt": "#bdbdbd", "acc": ["hair"], "in": "@three"},
-        {"type": "text", "text": "2 OUT OF 3", "font": "title", "size": 110, "color": "#f2a541", "outline": "#1f1d1a", "x": 1250, "y": 250, "in": "@two"}
-      ]
-    },
-    {
-      "id": "i03",
-      "say": "And a lot of it travels through cables at the bottom of the ocean. More than 95% of the data sent between continents goes through them.",
-      "bg": "ocean",
-      "cam": {"z0": 1.0, "z1": 1.06, "y1": 600},
-      "items": [
-        {"type": "sea", "x": 960, "y": 330, "color": "#4f9fe0"},
-        {"type": "sea", "x": 960, "y": 700, "color": "#2f78bd"},
-        {"type": "cable", "x": 960, "y": 900, "w": 2200},
-        {"type": "dolphin", "x": 400, "y": 560, "s": 0.55, "to": [{"at": "end", "x": 900}]},
-        {"type": "text", "text": "UNDERSEA CABLES", "font": "title", "size": 76, "marker": "#ffffff", "x": 1350, "y": 760, "in": "@cables"},
-        {"type": "bignum", "value": 95, "prefix": ">", "suffix": "%", "label": "OF DATA BETWEEN CONTINENTS", "size": 190, "x": 1150, "y": 470, "in": "@95", "color": "#ffd54a"}
-      ]
-    },
-    {
-      "id": "i04",
-      "say": "Day one is chaos. Your messages won't send. Your favorite apps just spin. Online shopping, streaming, video calls. Gone.",
-      "bg": "paper",
-      "ground": 900,
-      "cam": {"z0": 1.0, "z1": 1.05, "punch": [{"at": "@gone", "amt": 0.1}]},
-      "items": [
-        {"type": "text", "text": "DAY 1", "font": "title", "size": 110, "color": "#ffd54a", "outline": "#1f1d1a", "x": 260, "y": 140},
-        {"type": "guy", "x": 400, "y": 900, "pose": "phone", "hold": "phone", "face": "worried",
-          "keys": [{"at": "@apps", "pose": "facepalm", "face": "sad", "hold": null}, {"at": "@gone", "pose": "shock", "face": "shock"}]},
-        {"type": "phone", "x": 860, "y": 470, "s": 0.9, "head": "Messages", "msgs": [{"text": "hey!", "side": "r", "at": "@messages"}, {"text": "not sent (!)", "side": "r", "at": "@send"}]},
-        {"type": "text", "text": "SHOPPING", "font": "title", "size": 76, "x": 1450, "y": 260, "in": "@shopping"},
-        {"type": "mark", "kind": "x", "x": 1450, "y": 260, "s": 0.8, "in": "@shopping+0.3"},
-        {"type": "text", "text": "STREAMING", "font": "title", "size": 76, "x": 1450, "y": 450, "in": "@streaming"},
-        {"type": "mark", "kind": "x", "x": 1450, "y": 450, "s": 0.8, "in": "@streaming+0.3"},
-        {"type": "text", "text": "VIDEO CALLS", "font": "title", "size": 76, "x": 1450, "y": 640, "in": "@video"},
-        {"type": "mark", "kind": "x", "x": 1450, "y": 640, "s": 0.8, "in": "@calls+0.2"}
-      ]
-    },
-    {
-      "id": "i05",
-      "say": "Paying gets weird too. Many card payments need a connection, so a lot of shops would only take cash. Suddenly, everyone is digging through old drawers for coins.",
-      "bg": "peach",
-      "ground": 900,
-      "cam": {"z0": 1.0, "z1": 1.05},
-      "items": [
-        {"type": "guy", "x": 450, "y": 900, "pose": "hold", "hold": "card", "face": "neutral",
-          "keys": [{"at": "@connection", "face": "worried"}, {"at": "@cash", "pose": "shrug", "face": "sad", "hold": null}, {"at": "@digging", "pose": "hold", "hold": "money", "face": "happy"}]},
-        {"type": "card", "x": 1250, "y": 330, "in": "@card"},
-        {"type": "mark", "kind": "x", "x": 1250, "y": 330, "s": 1.4, "in": "@connection"},
-        {"type": "text", "text": "CASH ONLY", "font": "title", "size": 90, "color": "#ffffff", "box": "#43a047", "x": 1250, "y": 620, "in": "@cash"},
-        {"type": "money", "x": 1600, "y": 880, "n": 6, "in": "@coins", "sfx": "cash"}
-      ]
-    },
-    {
-      "id": "i06",
-      "say": "Need directions? Here's a fun fact. GPS would still work, because it comes from satellites, not the internet. But your map app might not load the actual map. Time to unfold a paper one.",
-      "bg": "sky",
-      "ground": 900,
-      "cam": {"z0": 1.0, "z1": 1.05},
-      "items": [
-        {"type": "cloud", "x": 400, "y": 180, "w": 240},
-        {"type": "satellite", "x": 1500, "y": 220, "in": "@satellites", "float": 10},
-        {"type": "arrow", "x": 1420, "y": 300, "x2": -560, "y2": 230, "bend": -0.2, "in": "@satellites+0.3"},
-        {"type": "guy", "x": 600, "y": 900, "pose": "think", "face": "think",
-          "keys": [{"at": "@GPS", "pose": "pointUp", "face": "happy"}, {"at": "@map", "pose": "phone", "hold": "phone", "face": "worried"}, {"at": "@unfold", "pose": "hold", "hold": "map", "face": "determined"}]},
-        {"type": "phone", "x": 1200, "y": 560, "s": 0.75, "head": "Maps", "screen": "#d6d6d6", "in": "@map", "out": "@unfold"},
-        {"type": "text", "text": "loading...", "size": 50, "x": 1200, "y": 600, "in": "@load", "out": "@unfold"},
-        {"type": "papermap", "x": 1250, "y": 560, "in": "@unfold", "enter": "grow"}
-      ]
-    },
-    {
-      "id": "i07",
-      "say": "Day two, the boredom kicks in. No scrolling. No videos. You just stare at the wall. And the wall stares back.",
-      "bg": "lavender",
-      "ground": 900,
-      "cam": {"z0": 1.0, "z1": 1.12, "x1": 1000, "y1": 520},
-      "sfx": [{"at": "@back", "name": "boing", "vol": 0.35}],
-      "items": [
-        {"type": "text", "text": "DAY 2", "font": "title", "size": 110, "color": "#ffd54a", "outline": "#1f1d1a", "x": 260, "y": 140},
-        {"type": "chair", "x": 640, "y": 900},
-        {"type": "guy", "x": 665, "y": 900, "pose": "sitSad", "face": "blank",
-          "keys": [{"at": "@scrolling", "face": "sad"}, {"at": "@stare", "pose": "sit", "face": "blank"}, {"at": "@back", "face": "wow"}]},
-        {"type": "frame", "x": 1250, "y": 420, "w": 300, "h": 240, "text": "", "in": 0},
-        {"type": "text", "text": "• _ •", "size": 90, "x": 1250, "y": 420, "in": "@back", "enter": "fade"}
-      ]
-    },
-    {
-      "id": "i08",
-      "say": "But by day three, something strange happens. People start talking to each other. Neighbors play board games. Somebody finally reads that book they bought in 2019.",
-      "bg": "room",
-      "ground": 900,
-      "cam": {"z0": 1.0, "z1": 1.05},
-      "items": [
-        {"type": "text", "text": "DAY 3", "font": "title", "size": 110, "color": "#ffd54a", "outline": "#1f1d1a", "x": 260, "y": 140},
-        {"type": "guy", "x": 500, "y": 900, "pose": "present", "face": "happy", "talk": true, "in": "@people"},
-        {"type": "guy", "x": 800, "y": 900, "pose": "wave", "face": "happy", "dir": -1, "acc": ["cap"], "color": "#5b8def", "shirt": "#64b5f6", "in": "@people", "keys": [{"at": "@neighbors", "pose": "hips", "face": "grin"}]},
-        {"type": "bubble", "text": "hi!", "x": 560, "y": 400, "tail": "br", "in": "@talking"},
-        {"type": "bubble", "text": "hey!!", "x": 820, "y": 390, "tail": "bl", "in": "@talking+0.4"},
-        {"type": "box", "x": 650, "y": 900, "w": 200, "h": 120, "text": "GAME", "in": "@board"},
-        {"type": "guy", "x": 1450, "y": 900, "pose": "read", "hold": "book", "face": "neutral", "acc": ["glasses", "bow"], "color": "#f06292", "shirt": "#ba68c8", "in": "@somebody"},
-        {"type": "text", "text": "bought in 2019", "size": 54, "x": 1450, "y": 380, "in": "@2019"}
-      ]
-    },
-    {
-      "id": "i09",
-      "say": "Old tech becomes cool again. Radio and TV broadcasts still work, because they travel through the air. And newspapers? Suddenly, they're the hottest thing in town.",
-      "bg": "yellow",
-      "ground": 900,
-      "cam": {"z0": 1.0, "z1": 1.05},
-      "items": [
-        {"type": "tv", "x": 1250, "y": 430, "text": "LIVE NEWS", "in": "@TV"},
-        {"type": "guy", "x": 500, "y": 900, "pose": "stand", "face": "smirk",
-          "keys": [{"at": "@radio", "pose": "point", "face": "happy"}, {"at": "@newspapers", "pose": "read", "hold": "newspaper", "face": "excited"}]},
-        {"type": "text", "text": "SOLD OUT", "font": "title", "size": 90, "color": "#ffffff", "box": "#e53935", "x": 1250, "y": 790, "in": "@hottest", "rot": -6}
-      ]
-    },
-    {
-      "id": "i10",
-      "say": "By day five, people get creative. Bands play live in the street. Kids invent brand new games. Someone even writes a letter. An actual letter, with a stamp.",
-      "bg": "street",
-      "ground": 900,
-      "cam": {"z0": 1.0, "z1": 1.05},
-      "items": [
-        {"type": "text", "text": "DAY 5", "font": "title", "size": 110, "color": "#ffd54a", "outline": "#1f1d1a", "x": 260, "y": 140},
-        {"type": "skyline", "x": 960, "y": 900, "w": 2200, "n": 10, "seed": 5, "s": 0.8},
-        {"type": "guy", "x": 450, "y": 900, "pose": "mic", "hold": "mic", "face": "excited", "talk": true, "in": "@bands"},
-        {"type": "guy", "x": 650, "y": 900, "pose": "dance", "face": "grin", "acc": ["cap"], "color": "#5b8def", "shirt": "#81c784", "in": "@live"},
-        {"type": "guy", "x": 1000, "y": 900, "s": 0.65, "pose": "cheer", "face": "excited", "acc": ["hair"], "shirt": "#ffb74d", "in": "@kids"},
-        {"type": "guy", "x": 1180, "y": 900, "s": 0.65, "pose": "jump", "face": "grin", "acc": ["bow"], "color": "#e53935", "shirt": "#f06292", "in": "@kids+0.2", "float": 0},
-        {"type": "letter", "x": 1550, "y": 450, "in": "@letter", "float": 12},
-        {"type": "text", "text": "with a STAMP!", "size": 60, "x": 1550, "y": 640, "in": "@stamp"}
-      ]
-    },
-    {
-      "id": "i11",
-      "say": "Of course, it's not all fun. Hospitals, airlines, and banks would scramble to switch to backup systems. And a lot of work would just... stop.",
-      "bg": "office",
-      "ground": 900,
-      "cam": {"z0": 1.0, "z1": 1.05, "punch": [{"at": "@stop", "amt": 0.08}]},
-      "items": [
-        {"type": "guy", "x": 420, "y": 900, "pose": "stand", "face": "worried",
-          "keys": [{"at": "@scramble", "pose": "run", "face": "scared"}, {"at": "@stop", "pose": "shrug", "face": "blank"}]},
-        {"type": "plane", "x": 1100, "y": 280, "in": "@airlines", "float": 10},
-        {"type": "server", "x": 1500, "y": 900, "n": 5, "in": "@backup", "off": true},
-        {"type": "mark", "kind": "!", "x": 1500, "y": 480, "size": 140, "in": "@backup+0.3"},
-        {"type": "text", "text": "BACKUP MODE", "font": "title", "size": 76, "color": "#ffffff", "box": "#fb8c00", "x": 1050, "y": 520, "in": "@systems"}
-      ]
-    },
-    {
-      "id": "i12",
-      "say": "Then, on day seven, the internet comes back. And your phone explodes. Four thousand unread messages. Two hundred updates.",
-      "bg": "paper",
-      "ground": 900,
-      "cam": {"z0": 1.0, "z1": 1.06, "shake": [{"at": "@explodes", "dur": 0.6, "amt": 16}]},
-      "sfx": [{"at": "@explodes", "name": "alarm", "vol": 0.35}, {"at": "@explodes+0.2", "name": "chime", "vol": 0.35}],
-      "items": [
-        {"type": "text", "text": "DAY 7", "font": "title", "size": 110, "color": "#ffd54a", "outline": "#1f1d1a", "x": 260, "y": 140},
-        {"type": "wifi", "x": 1500, "y": 330, "in": "@internet"},
-        {"type": "guy", "x": 450, "y": 900, "pose": "stand", "face": "happy",
-          "keys": [{"at": "@back", "pose": "cheer", "face": "excited"}, {"at": "@explodes", "pose": "shock", "face": "shock"}]},
-        {"type": "phone", "x": 1000, "y": 480, "s": 0.95, "head": "Inbox", "badge": "4K", "in": "@phone", "msgs": [{"text": "you there?", "side": "l", "at": "@explodes"}, {"text": "hello??", "side": "l", "at": "@explodes+0.2"}, {"text": "SOS", "side": "l", "at": "@explodes+0.4"}]},
-        {"type": "text", "text": "4,000 UNREAD", "font": "title", "size": 76, "marker": "#ef9a9a", "x": 1500, "y": 580, "in": "@four"},
-        {"type": "text", "text": "200 UPDATES", "font": "title", "size": 76, "marker": "#90caf9", "x": 1500, "y": 720, "in": "@two"}
-      ]
-    },
-    {
-      "id": "i13",
-      "say": "So here's the question. After a week offline, would you go straight back to scrolling? Or would you keep a little bit of that quiet? Tell me in the comments.",
-      "bg": "mint",
-      "ground": 900,
-      "cam": {"z0": 1.0, "z1": 1.05},
-      "items": [
-        {"type": "guy", "x": 960, "y": 900, "pose": "shrug", "face": "think",
-          "keys": [{"at": "@scrolling", "pose": "pointBack", "face": "smirk"}, {"at": "@quiet", "pose": "point", "face": "happy"}, {"at": "@tell", "pose": "present", "face": "happy"}]},
-        {"type": "phone", "x": 420, "y": 470, "s": 0.7, "in": "@scrolling"},
-        {"type": "text", "text": "SCROLL", "font": "title", "size": 80, "x": 420, "y": 780, "in": "@scrolling"},
-        {"type": "books", "x": 1500, "y": 600, "n": 4, "in": "@quiet"},
-        {"type": "text", "text": "QUIET", "font": "title", "size": 80, "x": 1500, "y": 780, "in": "@quiet"},
-        {"type": "arrow", "x": 1200, "y": 300, "x2": 260, "y2": -120, "in": "@comments"}
-      ]
-    },
-    {
-      "id": "i14",
-      "say": "And subscribe, while the internet still works.",
-      "bg": "paper",
-      "ground": 900,
-      "hold": 1.4,
-      "cam": {"z0": 1.0, "z1": 1.05},
-      "sfx": [{"at": "end-1.0", "name": "glitch", "vol": 0.5}],
-      "items": [
-        {"type": "guy", "x": 600, "y": 900, "pose": "wave", "face": "happy", "keys": [{"at": "end-1.0", "pose": "shock", "face": "shock"}]},
-        {"type": "text", "text": "SUBSCRIBE", "font": "title", "size": 80, "color": "#ffffff", "box": "#e53935", "x": 1250, "y": 380, "in": "@subscribe"},
-        {"type": "wifi", "x": 1250, "y": 660, "in": "@internet", "out": "end-1.0", "exit": "none"},
-        {"type": "wifi", "x": 1250, "y": 660, "off": true, "in": "end-1.0", "enter": "none"},
-        {"type": "shade", "in": "end-0.6", "opacity": 1, "fadeDur": 0.15}
-      ]
+     "at": "@nothing",
+     "name": "glitch",
+     "vol": 0.45
     }
-  ],
-  "short": {
-    "header": "What if the internet vanished for a week?",
-    "scenes": ["i01", "i04", "i06", "i07", "i12",
+   ],
+   "items": [
+    {
+     "type": "window",
+     "x": 1650,
+     "y": 330,
+     "sky": "day",
+     "w": 240,
+     "h": 200
+    },
+    {
+     "type": "guy",
+     "x": 520,
+     "y": 900,
+     "pose": "phone",
+     "hold": "phone",
+     "face": "sleepy",
+     "keys": [
       {
-        "id": "io1",
-        "say": "Would you survive a week offline? Full video on the channel.",
-        "bg": "paper",
-        "ground": 900,
-        "hold": 0.6,
-        "items": [
-          {"type": "guy", "x": 600, "y": 900, "pose": "shrug", "face": "smirk", "keys": [{"at": "@full", "pose": "pointUp", "face": "excited"}]},
-          {"type": "text", "text": "FULL VIDEO\nON THE CHANNEL", "font": "title", "size": 96, "color": "#f2a541", "outline": "#1f1d1a", "x": 1200, "y": 450, "in": "@full"}
-        ]
+       "at": "@nothing",
+       "pose": "shock",
+       "face": "shock",
+       "hold": null
+      },
+      {
+       "at": "@just",
+       "pose": "stand",
+       "face": "worried"
+      },
+      {
+       "at": "@everyone",
+       "pose": "present",
+       "face": "wow"
       }
-    ]
+     ]
+    },
+    {
+     "type": "wifi",
+     "x": 1200,
+     "y": 400,
+     "off": true,
+     "in": "@internet",
+     "out": "@everyone"
+    },
+    {
+     "type": "globe",
+     "x": 1200,
+     "y": 420,
+     "r": 170,
+     "in": "@everyone"
+    },
+    {
+     "type": "mark",
+     "kind": "x",
+     "x": 1200,
+     "y": 420,
+     "s": 1.6,
+     "in": "@everywhere"
+    },
+    {
+     "type": "calendar",
+     "x": 1580,
+     "y": 680,
+     "s": 0.8,
+     "top": "DAYS",
+     "text": "7",
+     "in": "@week"
+    }
+   ]
   },
-  "thumb": {
-    "bg": "tred",
-    "ground": 1000,
-    "items": [
-      {"type": "burst", "x": 520, "y": 520, "r": 420, "color": "#ffffff"},
-      {"type": "guy", "x": 520, "y": 1040, "s": 1.7, "pose": "shock", "face": "shock"},
-      {"type": "wifi", "x": 1000, "y": 250, "s": 1.0, "off": true},
-      {"type": "text", "text": "NO INTERNET\nFOR 7 DAYS", "font": "title", "size": 150, "color": "#ffd54a", "outline": "#1f1d1a", "x": 1360, "y": 560}
-    ]
+  {
+   "id": "i02",
+   "say": "That's a big deal. Around 5.5 billion people use the internet. That's about two out of every three humans on Earth.",
+   "bg": "blue",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "items": [
+    {
+     "type": "guy",
+     "x": 380,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@billion",
+       "pose": "present",
+       "face": "wow"
+      },
+      {
+       "at": "@two",
+       "pose": "point",
+       "face": "happy"
+      }
+     ]
+    },
+    {
+     "type": "bignum",
+     "value": 5.5,
+     "decimals": 1,
+     "suffix": " BILLION",
+     "label": "PEOPLE ONLINE",
+     "size": 170,
+     "x": 1200,
+     "y": 330,
+     "in": "@5",
+     "out": "@two"
+    },
+    {
+     "type": "guy",
+     "x": 950,
+     "y": 900,
+     "s": 0.8,
+     "pose": "phone",
+     "hold": "phone",
+     "face": "happy",
+     "shirt": "#f2a541",
+     "acc": [
+      "cap"
+     ],
+     "in": "@two"
+    },
+    {
+     "type": "guy",
+     "x": 1250,
+     "y": 900,
+     "s": 0.8,
+     "pose": "phone",
+     "hold": "phone",
+     "face": "happy",
+     "shirt": "#f2a541",
+     "acc": [
+      "bow"
+     ],
+     "color": "#f06292",
+     "in": "@out"
+    },
+    {
+     "type": "guy",
+     "x": 1550,
+     "y": 900,
+     "s": 0.8,
+     "pose": "wave",
+     "face": "neutral",
+     "shirt": "#bdbdbd",
+     "acc": [
+      "hair"
+     ],
+     "in": "@three"
+    },
+    {
+     "type": "text",
+     "text": "2 OUT OF 3",
+     "font": "title",
+     "size": 110,
+     "color": "#f2a541",
+     "outline": "#1f1d1a",
+     "x": 1250,
+     "y": 250,
+     "in": "@two"
+    }
+   ]
   },
-  "meta": {
-    "titles": [
-      "What If the Internet Disappeared for a Week?",
-      "What If the Whole World Lost Internet for 7 Days?",
-      "The Internet Is Gone for a Week. Here's What Happens"
-    ],
-    "description": "What if you woke up tomorrow and the internet was gone — for everyone, everywhere, for a whole week?\n\nIn this animated what-if, we go day by day: the chaos of day one, why cash would suddenly matter again, why GPS would still work (it comes from satellites!), the boredom of day two, and the surprising way people reconnect by day five. Plus: what really carries the internet between continents — cables at the bottom of the ocean.\n\nWould you go straight back to scrolling? Tell me in the comments.\n\n#whatif #animation #internet #technology #storytime",
-    "tags": ["what if", "what if the internet disappeared", "no internet", "internet shutdown", "animation", "stick figure animation", "technology", "undersea cables", "gps", "what if scenario", "hypothetical", "animated story", "digital detox"],
-    "short_title": "What if the internet vanished for a week? 📵 #whatif #animation",
-    "short_description": "Day 1: chaos. Day 7: 4,000 notifications. Full video on the channel! #whatif #internet #animation",
-    "pinned_comment": "Be honest: how long could YOU last without internet? 1 hour? 1 day? 1 week? 👇"
+  {
+   "id": "i03",
+   "say": "And a lot of it travels through cables at the bottom of the ocean. More than 95% of the data sent between continents goes through them.",
+   "bg": "ocean",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06,
+    "y1": 600
+   },
+   "items": [
+    {
+     "type": "sea",
+     "x": 960,
+     "y": 330,
+     "color": "#4f9fe0"
+    },
+    {
+     "type": "sea",
+     "x": 960,
+     "y": 700,
+     "color": "#2f78bd"
+    },
+    {
+     "type": "cable",
+     "x": 960,
+     "y": 900,
+     "w": 2200
+    },
+    {
+     "type": "dolphin",
+     "x": 400,
+     "y": 560,
+     "s": 0.55,
+     "to": [
+      {
+       "at": "end",
+       "x": 900
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "UNDERSEA CABLES",
+     "font": "title",
+     "size": 76,
+     "marker": "#ffffff",
+     "x": 1350,
+     "y": 760,
+     "in": "@cables"
+    },
+    {
+     "type": "bignum",
+     "value": 95,
+     "prefix": ">",
+     "suffix": "%",
+     "label": "OF DATA BETWEEN CONTINENTS",
+     "size": 190,
+     "x": 1150,
+     "y": 470,
+     "in": "@95",
+     "color": "#ffd54a"
+    }
+   ]
+  },
+  {
+   "id": "i04",
+   "say": "Day one is chaos. Your messages won't send. Your favorite apps just spin. Online shopping, streaming, video calls. Gone.",
+   "bg": "paper",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05,
+    "punch": [
+     {
+      "at": "@gone",
+      "amt": 0.1
+     }
+    ]
+   },
+   "items": [
+    {
+     "type": "text",
+     "text": "DAY 1",
+     "font": "title",
+     "size": 110,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 260,
+     "y": 140
+    },
+    {
+     "type": "guy",
+     "x": 400,
+     "y": 900,
+     "pose": "phone",
+     "hold": "phone",
+     "face": "worried",
+     "keys": [
+      {
+       "at": "@apps",
+       "pose": "facepalm",
+       "face": "sad",
+       "hold": null
+      },
+      {
+       "at": "@gone",
+       "pose": "shock",
+       "face": "shock"
+      }
+     ]
+    },
+    {
+     "type": "phone",
+     "x": 860,
+     "y": 470,
+     "s": 0.9,
+     "head": "Messages",
+     "msgs": [
+      {
+       "text": "hey!",
+       "side": "r",
+       "at": "@messages"
+      },
+      {
+       "text": "not sent (!)",
+       "side": "r",
+       "at": "@send"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "SHOPPING",
+     "font": "title",
+     "size": 76,
+     "x": 1450,
+     "y": 260,
+     "in": "@shopping"
+    },
+    {
+     "type": "mark",
+     "kind": "x",
+     "x": 1450,
+     "y": 260,
+     "s": 0.8,
+     "in": "@shopping+0.3"
+    },
+    {
+     "type": "text",
+     "text": "STREAMING",
+     "font": "title",
+     "size": 76,
+     "x": 1450,
+     "y": 450,
+     "in": "@streaming"
+    },
+    {
+     "type": "mark",
+     "kind": "x",
+     "x": 1450,
+     "y": 450,
+     "s": 0.8,
+     "in": "@streaming+0.3"
+    },
+    {
+     "type": "text",
+     "text": "VIDEO CALLS",
+     "font": "title",
+     "size": 76,
+     "x": 1450,
+     "y": 640,
+     "in": "@video"
+    },
+    {
+     "type": "mark",
+     "kind": "x",
+     "x": 1450,
+     "y": 640,
+     "s": 0.8,
+     "in": "@calls+0.2"
+    }
+   ]
+  },
+  {
+   "id": "i05",
+   "say": "Paying gets weird too. Many card payments need a connection, so a lot of shops would only take cash. Suddenly, everyone is digging through old drawers for coins.",
+   "bg": "peach",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "items": [
+    {
+     "type": "guy",
+     "x": 450,
+     "y": 900,
+     "pose": "hold",
+     "hold": "card",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@connection",
+       "face": "worried"
+      },
+      {
+       "at": "@cash",
+       "pose": "shrug",
+       "face": "sad",
+       "hold": null
+      },
+      {
+       "at": "@digging",
+       "pose": "hold",
+       "hold": "money",
+       "face": "happy"
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "x": 1250,
+     "y": 330,
+     "in": "@card"
+    },
+    {
+     "type": "mark",
+     "kind": "x",
+     "x": 1250,
+     "y": 330,
+     "s": 1.4,
+     "in": "@connection"
+    },
+    {
+     "type": "text",
+     "text": "CASH ONLY",
+     "font": "title",
+     "size": 90,
+     "color": "#ffffff",
+     "box": "#43a047",
+     "x": 1250,
+     "y": 620,
+     "in": "@cash"
+    },
+    {
+     "type": "money",
+     "x": 1600,
+     "y": 880,
+     "n": 6,
+     "in": "@coins",
+     "sfx": "cash"
+    }
+   ]
+  },
+  {
+   "id": "i06",
+   "say": "Need directions? Here's a fun fact. GPS would still work, because it comes from satellites, not the internet. But your map app might not load the actual map. Time to unfold a paper one.",
+   "bg": "sky",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "items": [
+    {
+     "type": "cloud",
+     "x": 400,
+     "y": 180,
+     "w": 240
+    },
+    {
+     "type": "satellite",
+     "x": 1500,
+     "y": 220,
+     "in": "@satellites",
+     "float": 10
+    },
+    {
+     "type": "arrow",
+     "x": 1420,
+     "y": 300,
+     "x2": -560,
+     "y2": 230,
+     "bend": -0.2,
+     "in": "@satellites+0.3"
+    },
+    {
+     "type": "guy",
+     "x": 600,
+     "y": 900,
+     "pose": "think",
+     "face": "think",
+     "keys": [
+      {
+       "at": "@GPS",
+       "pose": "pointUp",
+       "face": "happy"
+      },
+      {
+       "at": "@map",
+       "pose": "phone",
+       "hold": "phone",
+       "face": "worried"
+      },
+      {
+       "at": "@unfold",
+       "pose": "hold",
+       "hold": "map",
+       "face": "determined"
+      }
+     ]
+    },
+    {
+     "type": "phone",
+     "x": 1200,
+     "y": 560,
+     "s": 0.75,
+     "head": "Maps",
+     "screen": "#d6d6d6",
+     "in": "@map",
+     "out": "@unfold"
+    },
+    {
+     "type": "text",
+     "text": "loading...",
+     "size": 50,
+     "x": 1200,
+     "y": 600,
+     "in": "@load",
+     "out": "@unfold"
+    },
+    {
+     "type": "papermap",
+     "x": 1250,
+     "y": 560,
+     "in": "@unfold",
+     "enter": "grow"
+    }
+   ]
+  },
+  {
+   "id": "i07",
+   "say": "Day two, the boredom kicks in. No scrolling. No videos. You just stare at the wall. And the wall stares back.",
+   "bg": "lavender",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.12,
+    "x1": 1000,
+    "y1": 520
+   },
+   "sfx": [
+    {
+     "at": "@back",
+     "name": "boing",
+     "vol": 0.35
+    }
+   ],
+   "items": [
+    {
+     "type": "text",
+     "text": "DAY 2",
+     "font": "title",
+     "size": 110,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 260,
+     "y": 140
+    },
+    {
+     "type": "chair",
+     "x": 640,
+     "y": 900
+    },
+    {
+     "type": "guy",
+     "x": 665,
+     "y": 900,
+     "pose": "sitSad",
+     "face": "blank",
+     "keys": [
+      {
+       "at": "@scrolling",
+       "face": "sad"
+      },
+      {
+       "at": "@stare",
+       "pose": "sit",
+       "face": "blank"
+      },
+      {
+       "at": "@back",
+       "face": "wow"
+      }
+     ]
+    },
+    {
+     "type": "frame",
+     "x": 1250,
+     "y": 420,
+     "w": 300,
+     "h": 240,
+     "text": "",
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "• _ •",
+     "size": 90,
+     "x": 1250,
+     "y": 420,
+     "in": "@back",
+     "enter": "fade"
+    }
+   ]
+  },
+  {
+   "id": "i08",
+   "say": "But by day three, something strange happens. People start talking to each other. Neighbors play board games. Somebody finally reads that book they bought in 2019.",
+   "bg": "room",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "items": [
+    {
+     "type": "text",
+     "text": "DAY 3",
+     "font": "title",
+     "size": 110,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 260,
+     "y": 140
+    },
+    {
+     "type": "guy",
+     "x": 500,
+     "y": 900,
+     "pose": "present",
+     "face": "happy",
+     "talk": true,
+     "in": "@people"
+    },
+    {
+     "type": "guy",
+     "x": 800,
+     "y": 900,
+     "pose": "wave",
+     "face": "happy",
+     "dir": -1,
+     "acc": [
+      "cap"
+     ],
+     "color": "#5b8def",
+     "shirt": "#64b5f6",
+     "in": "@people",
+     "keys": [
+      {
+       "at": "@neighbors",
+       "pose": "hips",
+       "face": "grin"
+      }
+     ]
+    },
+    {
+     "type": "bubble",
+     "text": "hi!",
+     "x": 560,
+     "y": 400,
+     "tail": "br",
+     "in": "@talking"
+    },
+    {
+     "type": "bubble",
+     "text": "hey!!",
+     "x": 820,
+     "y": 390,
+     "tail": "bl",
+     "in": "@talking+0.4"
+    },
+    {
+     "type": "box",
+     "x": 650,
+     "y": 900,
+     "w": 200,
+     "h": 120,
+     "text": "GAME",
+     "in": "@board"
+    },
+    {
+     "type": "guy",
+     "x": 1450,
+     "y": 900,
+     "pose": "read",
+     "hold": "book",
+     "face": "neutral",
+     "acc": [
+      "glasses",
+      "bow"
+     ],
+     "color": "#f06292",
+     "shirt": "#ba68c8",
+     "in": "@somebody"
+    },
+    {
+     "type": "text",
+     "text": "bought in 2019",
+     "size": 54,
+     "x": 1450,
+     "y": 380,
+     "in": "@2019"
+    }
+   ]
+  },
+  {
+   "id": "i09",
+   "say": "Old tech becomes cool again. Radio and TV broadcasts still work, because they travel through the air. And newspapers? Suddenly, they're the hottest thing in town.",
+   "bg": "yellow",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "items": [
+    {
+     "type": "tv",
+     "x": 1250,
+     "y": 430,
+     "text": "LIVE NEWS",
+     "in": "@TV"
+    },
+    {
+     "type": "guy",
+     "x": 500,
+     "y": 900,
+     "pose": "stand",
+     "face": "smirk",
+     "keys": [
+      {
+       "at": "@radio",
+       "pose": "point",
+       "face": "happy"
+      },
+      {
+       "at": "@newspapers",
+       "pose": "read",
+       "hold": "newspaper",
+       "face": "excited"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "SOLD OUT",
+     "font": "title",
+     "size": 90,
+     "color": "#ffffff",
+     "box": "#e53935",
+     "x": 1250,
+     "y": 790,
+     "in": "@hottest",
+     "rot": -6
+    }
+   ]
+  },
+  {
+   "id": "i10",
+   "say": "By day five, people get creative. Bands play live in the street. Kids invent brand new games. Someone even writes a letter. An actual letter, with a stamp.",
+   "bg": "street",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "items": [
+    {
+     "type": "text",
+     "text": "DAY 5",
+     "font": "title",
+     "size": 110,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 260,
+     "y": 140
+    },
+    {
+     "type": "skyline",
+     "x": 960,
+     "y": 900,
+     "w": 2200,
+     "n": 10,
+     "seed": 5,
+     "s": 0.8
+    },
+    {
+     "type": "guy",
+     "x": 450,
+     "y": 900,
+     "pose": "mic",
+     "hold": "mic",
+     "face": "excited",
+     "talk": true,
+     "in": "@bands"
+    },
+    {
+     "type": "guy",
+     "x": 650,
+     "y": 900,
+     "pose": "dance",
+     "face": "grin",
+     "acc": [
+      "cap"
+     ],
+     "color": "#5b8def",
+     "shirt": "#81c784",
+     "in": "@live"
+    },
+    {
+     "type": "guy",
+     "x": 1000,
+     "y": 900,
+     "s": 0.65,
+     "pose": "cheer",
+     "face": "excited",
+     "acc": [
+      "hair"
+     ],
+     "shirt": "#ffb74d",
+     "in": "@kids"
+    },
+    {
+     "type": "guy",
+     "x": 1180,
+     "y": 900,
+     "s": 0.65,
+     "pose": "jump",
+     "face": "grin",
+     "acc": [
+      "bow"
+     ],
+     "color": "#e53935",
+     "shirt": "#f06292",
+     "in": "@kids+0.2",
+     "float": 0
+    },
+    {
+     "type": "letter",
+     "x": 1550,
+     "y": 450,
+     "in": "@letter",
+     "float": 12
+    },
+    {
+     "type": "text",
+     "text": "with a STAMP!",
+     "size": 60,
+     "x": 1550,
+     "y": 640,
+     "in": "@stamp"
+    }
+   ]
+  },
+  {
+   "id": "i11",
+   "say": "Of course, it's not all fun. Hospitals, airlines, and banks would scramble to switch to backup systems. And a lot of work would just... stop.",
+   "bg": "office",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05,
+    "punch": [
+     {
+      "at": "@stop",
+      "amt": 0.08
+     }
+    ]
+   },
+   "items": [
+    {
+     "type": "guy",
+     "x": 420,
+     "y": 900,
+     "pose": "stand",
+     "face": "worried",
+     "keys": [
+      {
+       "at": "@scramble",
+       "pose": "run",
+       "face": "scared"
+      },
+      {
+       "at": "@stop",
+       "pose": "shrug",
+       "face": "blank"
+      }
+     ]
+    },
+    {
+     "type": "plane",
+     "x": 1100,
+     "y": 280,
+     "in": "@airlines",
+     "float": 10
+    },
+    {
+     "type": "server",
+     "x": 1500,
+     "y": 900,
+     "n": 5,
+     "in": "@backup",
+     "off": true
+    },
+    {
+     "type": "mark",
+     "kind": "!",
+     "x": 1500,
+     "y": 480,
+     "size": 140,
+     "in": "@backup+0.3"
+    },
+    {
+     "type": "text",
+     "text": "BACKUP MODE",
+     "font": "title",
+     "size": 76,
+     "color": "#ffffff",
+     "box": "#fb8c00",
+     "x": 1050,
+     "y": 520,
+     "in": "@systems"
+    }
+   ]
+  },
+  {
+   "id": "i12",
+   "say": "Then, on day seven, the internet comes back. And your phone explodes. Four thousand unread messages. Two hundred updates.",
+   "bg": "paper",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06,
+    "shake": [
+     {
+      "at": "@explodes",
+      "dur": 0.6,
+      "amt": 16
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@explodes",
+     "name": "alarm",
+     "vol": 0.35
+    },
+    {
+     "at": "@explodes+0.2",
+     "name": "chime",
+     "vol": 0.35
+    }
+   ],
+   "items": [
+    {
+     "type": "text",
+     "text": "DAY 7",
+     "font": "title",
+     "size": 110,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 260,
+     "y": 140
+    },
+    {
+     "type": "wifi",
+     "x": 1500,
+     "y": 330,
+     "in": "@internet"
+    },
+    {
+     "type": "guy",
+     "x": 450,
+     "y": 900,
+     "pose": "stand",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@back",
+       "pose": "cheer",
+       "face": "excited"
+      },
+      {
+       "at": "@explodes",
+       "pose": "shock",
+       "face": "shock"
+      }
+     ]
+    },
+    {
+     "type": "phone",
+     "x": 1000,
+     "y": 480,
+     "s": 0.95,
+     "head": "Inbox",
+     "badge": "4K",
+     "in": "@phone",
+     "msgs": [
+      {
+       "text": "you there?",
+       "side": "l",
+       "at": "@explodes"
+      },
+      {
+       "text": "hello??",
+       "side": "l",
+       "at": "@explodes+0.2"
+      },
+      {
+       "text": "SOS",
+       "side": "l",
+       "at": "@explodes+0.4"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "4,000 UNREAD",
+     "font": "title",
+     "size": 76,
+     "marker": "#ef9a9a",
+     "x": 1500,
+     "y": 580,
+     "in": "@four"
+    },
+    {
+     "type": "text",
+     "text": "200 UPDATES",
+     "font": "title",
+     "size": 76,
+     "marker": "#90caf9",
+     "x": 1500,
+     "y": 720,
+     "in": "@two"
+    }
+   ]
+  },
+  {
+   "id": "i13",
+   "say": "So here's the question. After a week offline, would you go straight back to scrolling? Or would you keep a little bit of that quiet? Tell me in the comments.",
+   "bg": "mint",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "items": [
+    {
+     "type": "guy",
+     "x": 960,
+     "y": 900,
+     "pose": "shrug",
+     "face": "think",
+     "keys": [
+      {
+       "at": "@scrolling",
+       "pose": "pointBack",
+       "face": "smirk"
+      },
+      {
+       "at": "@quiet",
+       "pose": "point",
+       "face": "happy"
+      },
+      {
+       "at": "@tell",
+       "pose": "present",
+       "face": "happy"
+      }
+     ]
+    },
+    {
+     "type": "phone",
+     "x": 420,
+     "y": 470,
+     "s": 0.7,
+     "in": "@scrolling"
+    },
+    {
+     "type": "text",
+     "text": "SCROLL",
+     "font": "title",
+     "size": 80,
+     "x": 420,
+     "y": 780,
+     "in": "@scrolling"
+    },
+    {
+     "type": "books",
+     "x": 1500,
+     "y": 600,
+     "n": 4,
+     "in": "@quiet"
+    },
+    {
+     "type": "text",
+     "text": "QUIET",
+     "font": "title",
+     "size": 80,
+     "x": 1500,
+     "y": 780,
+     "in": "@quiet"
+    },
+    {
+     "type": "arrow",
+     "x": 1200,
+     "y": 300,
+     "x2": 260,
+     "y2": -120,
+     "in": "@comments"
+    }
+   ]
+  },
+  {
+   "id": "i14",
+   "say": "And subscribe, while the internet still works.",
+   "bg": "paper",
+   "ground": 900,
+   "hold": 1.4,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "end-1.0",
+     "name": "glitch",
+     "vol": 0.5
+    }
+   ],
+   "items": [
+    {
+     "type": "guy",
+     "x": 600,
+     "y": 900,
+     "pose": "wave",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "end-1.0",
+       "pose": "shock",
+       "face": "shock"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "SUBSCRIBE",
+     "font": "title",
+     "size": 80,
+     "color": "#ffffff",
+     "box": "#e53935",
+     "x": 1250,
+     "y": 380,
+     "in": "@subscribe"
+    },
+    {
+     "type": "wifi",
+     "x": 1250,
+     "y": 660,
+     "in": "@internet",
+     "out": "end-1.0",
+     "exit": "none"
+    },
+    {
+     "type": "wifi",
+     "x": 1250,
+     "y": 660,
+     "off": true,
+     "in": "end-1.0",
+     "enter": "none"
+    },
+    {
+     "type": "shade",
+     "in": "end-0.6",
+     "opacity": 1,
+     "fadeDur": 0.15
+    }
+   ]
   }
+ ],
+ "short": {
+  "header": "What if the internet vanished for a week?",
+  "scenes": [
+   "i01",
+   "i04",
+   "i06",
+   "i07",
+   "i12",
+   {
+    "id": "io1",
+    "say": "Would you survive a week offline? Full video on the channel.",
+    "bg": "paper",
+    "ground": 900,
+    "hold": 0.6,
+    "items": [
+     {
+      "type": "guy",
+      "x": 600,
+      "y": 900,
+      "pose": "shrug",
+      "face": "smirk",
+      "keys": [
+       {
+        "at": "@full",
+        "pose": "pointUp",
+        "face": "excited"
+       }
+      ]
+     },
+     {
+      "type": "text",
+      "text": "FULL VIDEO\nON THE CHANNEL",
+      "font": "title",
+      "size": 96,
+      "color": "#f2a541",
+      "outline": "#1f1d1a",
+      "x": 1200,
+      "y": 450,
+      "in": "@full"
+     }
+    ]
+   }
+  ]
+ },
+ "thumb": {
+  "bg": "tred",
+  "ground": 1000,
+  "items": [
+   {
+    "type": "burst",
+    "x": 520,
+    "y": 520,
+    "r": 420,
+    "color": "#ffffff"
+   },
+   {
+    "type": "guy",
+    "x": 520,
+    "y": 1040,
+    "s": 1.7,
+    "pose": "shock",
+    "face": "shock"
+   },
+   {
+    "type": "wifi",
+    "x": 1000,
+    "y": 250,
+    "s": 1.0,
+    "off": true
+   },
+   {
+    "type": "text",
+    "text": "NO INTERNET\nFOR 7 DAYS",
+    "font": "title",
+    "size": 150,
+    "color": "#ffd54a",
+    "outline": "#1f1d1a",
+    "x": 1360,
+    "y": 560
+   }
+  ]
+ },
+ "meta": {
+  "titles": [
+   "What If the Internet Disappeared for a Week?",
+   "What If the Whole World Lost Internet for 7 Days?",
+   "The Internet Is Gone for a Week. Here's What Happens"
+  ],
+  "description": "What if you woke up tomorrow and the internet was gone — for everyone, everywhere, for a whole week?\n\nIn this animated what-if, we go day by day: the chaos of day one, why cash would suddenly matter again, why GPS would still work (it comes from satellites!), the boredom of day two, and the surprising way people reconnect by day five. Plus: what really carries the internet between continents — cables at the bottom of the ocean.\n\nWould you go straight back to scrolling? Tell me in the comments.\n\n#whatif #animation #internet #technology #storytime",
+  "tags": [
+   "what if",
+   "what if the internet disappeared",
+   "no internet",
+   "internet shutdown",
+   "animation",
+   "stick figure animation",
+   "technology",
+   "undersea cables",
+   "gps",
+   "what if scenario",
+   "hypothetical",
+   "animated story",
+   "digital detox"
+  ],
+  "short_title": "What if the internet vanished for a week? 📵 #whatif #animation",
+  "short_description": "Day 1: chaos. Day 7: 4,000 notifications. Full video on the channel! #whatif #internet #animation",
+  "pinned_comment": "Be honest: how long could YOU last without internet? 1 hour? 1 day? 1 week? 👇"
+ },
+ "extra_shorts": [
+  {
+   "header": "What still works with no internet?",
+   "title": "If the internet vanished, these would still work 📡 #whatif",
+   "description": "GPS, radio and TV don't need the internet. Full video on the channel! #whatif #internet #animation",
+   "scenes": [
+    {
+     "id": "ix1",
+     "say": "If the internet vanished tomorrow, some things would still work. Surprisingly.",
+     "bg": "blue",
+     "ground": 900,
+     "cam": {
+      "z0": 1.08,
+      "z1": 1.0,
+      "punch": [
+       {
+        "at": "@still",
+        "amt": 0.1
+       }
+      ]
+     },
+     "items": [
+      {
+       "type": "guy",
+       "x": 560,
+       "y": 900,
+       "pose": "stand",
+       "face": "neutral",
+       "keys": [
+        {
+         "at": "@still",
+         "pose": "shock",
+         "face": "wow"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "text": "STILL\nWORKS?!",
+       "font": "title",
+       "size": 110,
+       "color": "#f2a541",
+       "outline": "#1f1d1a",
+       "x": 1250,
+       "y": 420,
+       "in": "@still",
+       "enter": "zoom"
+      }
+     ]
+    },
+    "i06",
+    "i09",
+    {
+     "id": "ix2",
+     "say": "And day seven is the best part. Full video on the channel.",
+     "bg": "paper",
+     "ground": 900,
+     "hold": 0.6,
+     "items": [
+      {
+       "type": "guy",
+       "x": 600,
+       "y": 900,
+       "pose": "shrug",
+       "face": "smirk",
+       "keys": [
+        {
+         "at": "@full",
+         "pose": "pointUp",
+         "face": "excited"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "text": "FULL VIDEO\nON THE CHANNEL",
+       "font": "title",
+       "size": 96,
+       "color": "#f2a541",
+       "outline": "#1f1d1a",
+       "x": 1250,
+       "y": 450,
+       "in": "@full"
+      }
+     ]
+    }
+   ]
+  }
+ ]
 }

@@ -1131,5 +1131,94 @@
   "short_title": "What if the Moon disappeared tomorrow? 🌙 #whatif #space",
   "short_description": "Nights, tides and seasons would all change... Full video on the channel! #whatif #moon #animation",
   "pinned_comment": "What would you miss most: moonlit nights, big tides, or werewolf movies? 🌕"
- }
+ },
+ "extra_shorts": [
+  {
+   "header": "The Moon is slowing Earth down",
+   "title": "The Moon is slowly making your days longer 🌙 #whatif #space",
+   "description": "70 million years ago a day was about 23.5 hours. Full video on the channel! #whatif #moon #space",
+   "scenes": [
+    {
+     "id": "mx1",
+     "say": "Here's a weird fact about the Moon you probably never heard.",
+     "bg": "night",
+     "ground": 900,
+     "cam": {
+      "z0": 1.08,
+      "z1": 1.0,
+      "punch": [
+       {
+        "at": "@weird",
+        "amt": 0.1
+       }
+      ]
+     },
+     "items": [
+      {
+       "type": "guy",
+       "x": 560,
+       "y": 900,
+       "pose": "stand",
+       "face": "neutral",
+       "keys": [
+        {
+         "at": "@weird",
+         "pose": "pointUp",
+         "face": "think"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "text": "WEIRD\nMOON FACT",
+       "font": "title",
+       "size": 110,
+       "color": "#f2a541",
+       "outline": "#1f1d1a",
+       "x": 1250,
+       "y": 420,
+       "in": "@weird",
+       "enter": "zoom"
+      }
+     ]
+    },
+    "m10",
+    "m11",
+    {
+     "id": "mx2",
+     "say": "Now imagine it disappeared. Full video on the channel.",
+     "bg": "night",
+     "ground": 900,
+     "hold": 0.6,
+     "items": [
+      {
+       "type": "guy",
+       "x": 600,
+       "y": 900,
+       "pose": "shrug",
+       "face": "smirk",
+       "keys": [
+        {
+         "at": "@full",
+         "pose": "pointUp",
+         "face": "excited"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "text": "FULL VIDEO\nON THE CHANNEL",
+       "font": "title",
+       "size": 96,
+       "color": "#f2a541",
+       "outline": "#1f1d1a",
+       "x": 1250,
+       "y": 450,
+       "in": "@full"
+      }
+     ]
+    }
+   ]
+  }
+ ]
 }

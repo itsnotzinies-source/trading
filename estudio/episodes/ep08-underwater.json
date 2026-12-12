@@ -1,0 +1,1155 @@
+{
+ "id": "ep08-underwater",
+ "title": "What If You Could Breathe Underwater?",
+ "voice": "am_michael",
+ "speed": 1.05,
+ "accent": "#f2a541",
+ "captions": "long",
+ "music": {
+  "mood": "wonder",
+  "seed": 51,
+  "vol": 0.085
+ },
+ "scenes": [
+  {
+   "id": "o01",
+   "say": "You take a deep breath... of water. And it works. Somehow, you can breathe underwater. The whole ocean is now your backyard.",
+   "bg": "reef",
+   "ground": 960,
+   "cam": {
+    "z0": 1.15,
+    "z1": 1.0,
+    "x0": 800,
+    "y0": 520,
+    "punch": [
+     {
+      "at": "@works",
+      "amt": 0.1
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "splash",
+     "vol": 0.45
+    },
+    {
+     "at": "@water",
+     "name": "bubble",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "coral",
+     "x": 300,
+     "y": 960,
+     "s": 1.0
+    },
+    {
+     "type": "coral",
+     "x": 1500,
+     "y": 960,
+     "s": 1.2,
+     "color": "#ba68c8"
+    },
+    {
+     "type": "coral",
+     "x": 1750,
+     "y": 960,
+     "s": 0.9,
+     "color": "#ffb74d"
+    },
+    {
+     "type": "fish",
+     "x": 1300,
+     "y": 300,
+     "s": 0.8,
+     "color": "#ffd54a",
+     "to": [
+      {
+       "at": "end",
+       "x": 1100
+      }
+     ],
+     "flip": true
+    },
+    {
+     "type": "fish",
+     "x": 1550,
+     "y": 420,
+     "s": 0.6,
+     "color": "#f06292",
+     "to": [
+      {
+       "at": "end",
+       "x": 1400
+      }
+     ],
+     "flip": true
+    },
+    {
+     "type": "bubbles",
+     "x": 830,
+     "y": 360,
+     "w": 60,
+     "h": 360,
+     "n": 8
+    },
+    {
+     "type": "guy",
+     "x": 800,
+     "y": 820,
+     "pose": "float",
+     "face": "worried",
+     "keys": [
+      {
+       "at": "@water",
+       "face": "scared"
+      },
+      {
+       "at": "@works",
+       "pose": "cheer",
+       "face": "wow"
+      },
+      {
+       "at": "@breathe",
+       "pose": "float",
+       "face": "excited"
+      },
+      {
+       "at": "@backyard",
+       "pose": "present",
+       "face": "grin"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "IT WORKS?!",
+     "font": "title",
+     "size": 120,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1250,
+     "y": 640,
+     "in": "@works",
+     "out": "@whole",
+     "enter": "zoom"
+    },
+    {
+     "type": "text",
+     "text": "YOUR NEW\nBACKYARD",
+     "font": "title",
+     "size": 110,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1250,
+     "y": 640,
+     "in": "@backyard",
+     "enter": "zoom"
+    }
+   ]
+  },
+  {
+   "id": "o02",
+   "say": "And that's a big backyard. The ocean covers about 71 percent of Earth's surface, and most of it has never been explored up close.",
+   "bg": "space",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "items": [
+    {
+     "type": "globe",
+     "x": 600,
+     "y": 540,
+     "r": 260,
+     "speed": 20
+    },
+    {
+     "type": "bignum",
+     "value": 71,
+     "suffix": "%",
+     "label": "OF EARTH IS OCEAN",
+     "size": 220,
+     "x": 1350,
+     "y": 360,
+     "in": "@71",
+     "color": "#4fc3f7"
+    },
+    {
+     "type": "text",
+     "text": "MOSTLY\nUNEXPLORED",
+     "font": "title",
+     "size": 90,
+     "color": "#ffffff",
+     "box": "#1e88e5",
+     "x": 1350,
+     "y": 720,
+     "in": "@explored",
+     "rot": -3
+    }
+   ]
+  },
+  {
+   "id": "o03",
+   "say": "Near the surface, it's paradise. Coral reefs cover less than one percent of the ocean floor, but they're home to about a quarter of all ocean species.",
+   "bg": "reef",
+   "ground": 960,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "items": [
+    {
+     "type": "coral",
+     "x": 250,
+     "y": 960,
+     "s": 1.2
+    },
+    {
+     "type": "coral",
+     "x": 480,
+     "y": 960,
+     "s": 0.9,
+     "color": "#ffb74d"
+    },
+    {
+     "type": "coral",
+     "x": 700,
+     "y": 960,
+     "s": 1.1,
+     "color": "#ba68c8"
+    },
+    {
+     "type": "fish",
+     "x": 400,
+     "y": 520,
+     "s": 0.6,
+     "color": "#ffd54a",
+     "in": "@paradise"
+    },
+    {
+     "type": "fish",
+     "x": 620,
+     "y": 420,
+     "s": 0.5,
+     "color": "#4fc3f7",
+     "in": "@paradise+0.2"
+    },
+    {
+     "type": "fish",
+     "x": 300,
+     "y": 360,
+     "s": 0.55,
+     "color": "#f06292",
+     "in": "@paradise+0.4"
+    },
+    {
+     "type": "bignum",
+     "value": 1,
+     "prefix": "<",
+     "suffix": "%",
+     "label": "OF THE OCEAN FLOOR",
+     "size": 170,
+     "x": 1350,
+     "y": 260,
+     "in": "@one",
+     "count": false
+    },
+    {
+     "type": "bignum",
+     "value": 25,
+     "prefix": "~",
+     "suffix": "%",
+     "label": "OF OCEAN SPECIES",
+     "size": 170,
+     "x": 1350,
+     "y": 620,
+     "in": "@quarter",
+     "color": "#ffd54a"
+    },
+    {
+     "type": "guy",
+     "x": 1750,
+     "y": 820,
+     "s": 0.8,
+     "pose": "float",
+     "face": "love",
+     "dir": -1,
+     "in": 0.1
+    }
+   ]
+  },
+  {
+   "id": "o04",
+   "say": "But breathing isn't your only problem. Every 10 meters you swim down, the water squeezes you with one more atmosphere of pressure.",
+   "bg": "deep",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.08
+   },
+   "sfx": [
+    {
+     "at": "@squeezes",
+     "name": "rumble",
+     "vol": 0.35
+    }
+   ],
+   "items": [
+    {
+     "type": "guy",
+     "x": 600,
+     "y": 800,
+     "pose": "float",
+     "face": "happy",
+     "to": [
+      {
+       "at": "@swim",
+       "y": 800
+      },
+      {
+       "at": "end",
+       "y": 880
+      }
+     ],
+     "keys": [
+      {
+       "at": "@problem",
+       "face": "worried"
+      },
+      {
+       "at": "@squeezes",
+       "pose": "scared",
+       "face": "scared"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "0 m",
+     "font": "title",
+     "size": 70,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 200,
+     "in": "@every"
+    },
+    {
+     "type": "text",
+     "text": "10 m  =  +1 atm",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 420,
+     "in": "@10"
+    },
+    {
+     "type": "text",
+     "text": "20 m  =  +2 atm",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 600,
+     "in": "@atmosphere"
+    },
+    {
+     "type": "arrow",
+     "x": 1700,
+     "y": 200,
+     "x2": 0,
+     "y2": 500,
+     "in": "@down"
+    }
+   ]
+  },
+  {
+   "id": "o05",
+   "say": "Your lungs might be fine, but your ears would not be happy. Divers have to keep equalizing the pressure in their ears as they go down, or it really hurts.",
+   "bg": "deep",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.12,
+    "x1": 800,
+    "y1": 480
+   },
+   "items": [
+    {
+     "type": "guy",
+     "x": 750,
+     "y": 820,
+     "pose": "float",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@ears",
+       "pose": "facepalm",
+       "face": "worried"
+      },
+      {
+       "at": "@divers",
+       "pose": "think",
+       "face": "think"
+      },
+      {
+       "at": "@hurts",
+       "pose": "facepalm",
+       "face": "cry"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "OUCH!",
+     "font": "title",
+     "size": 120,
+     "color": "#ffffff",
+     "box": "#e53935",
+     "x": 1250,
+     "y": 300,
+     "in": "@hurts",
+     "rot": 6
+    },
+    {
+     "type": "text",
+     "text": "pop your ears!",
+     "size": 70,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 560,
+     "in": "@equalizing"
+    }
+   ]
+  },
+  {
+   "id": "o06",
+   "say": "It also gets cold and dark, fast. By about 200 meters down, most of the sunlight is gone. Below 1,000 meters, it's pitch black. Scientists call it the midnight zone.",
+   "bg": "deep",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "items": [
+    {
+     "type": "shade",
+     "in": "@200",
+     "opacity": 0.35,
+     "fadeDur": 1.0,
+     "enter": "none",
+     "out": "@1",
+     "exit": "none"
+    },
+    {
+     "type": "shade",
+     "in": "@1",
+     "opacity": 0.7,
+     "fadeDur": 1.0,
+     "enter": "none"
+    },
+    {
+     "type": "guy",
+     "x": 550,
+     "y": 800,
+     "pose": "float",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@cold",
+       "pose": "shiver",
+       "face": "worried"
+      },
+      {
+       "at": "@pitch",
+       "pose": "scared",
+       "face": "scared"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "200 m",
+     "font": "title",
+     "size": 110,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 300,
+     "in": "@200",
+     "out": "@1"
+    },
+    {
+     "type": "text",
+     "text": "1,000 m",
+     "font": "title",
+     "size": 110,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 300,
+     "in": "@1"
+    },
+    {
+     "type": "text",
+     "text": "THE MIDNIGHT\nZONE",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 620,
+     "in": "@midnight",
+     "enter": "zoom"
+    }
+   ]
+  },
+  {
+   "id": "o07",
+   "say": "But it's not empty down here. Lots of deep sea animals make their own light. One study found that about three out of every four animals they recorded could glow.",
+   "bg": "abyss",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "sfx": [
+    {
+     "at": "@light",
+     "name": "sparkle",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "jelly",
+     "x": 1100,
+     "y": 350,
+     "s": 0.9,
+     "glow": true,
+     "color": "#80deea",
+     "in": "@light"
+    },
+    {
+     "type": "jelly",
+     "x": 1450,
+     "y": 500,
+     "s": 0.7,
+     "glow": true,
+     "color": "#ce93d8",
+     "in": "@light+0.3"
+    },
+    {
+     "type": "jelly",
+     "x": 1700,
+     "y": 300,
+     "s": 0.6,
+     "glow": true,
+     "color": "#a5d6a7",
+     "in": "@light+0.6"
+    },
+    {
+     "type": "guy",
+     "x": 500,
+     "y": 820,
+     "pose": "float",
+     "face": "wow",
+     "keys": [
+      {
+       "at": "@light",
+       "pose": "pointUp",
+       "face": "wow"
+      },
+      {
+       "at": "@three",
+       "pose": "present",
+       "face": "excited"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "3 OUT OF 4\nCOULD GLOW",
+     "font": "title",
+     "size": 90,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 820,
+     "in": "@three"
+    }
+   ]
+  },
+  {
+   "id": "o08",
+   "say": "And some of them look like nightmares. The anglerfish dangles a glowing lure in front of its mouth, just to see who comes over for dinner.",
+   "bg": "abyss",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.1,
+    "x1": 1150
+   },
+   "sfx": [
+    {
+     "at": "@dinner",
+     "name": "boing",
+     "vol": 0.3
+    }
+   ],
+   "items": [
+    {
+     "type": "angler",
+     "x": 1250,
+     "y": 600,
+     "s": 1.3,
+     "flip": true,
+     "in": "@nightmares",
+     "enter": "fade"
+    },
+    {
+     "type": "guy",
+     "x": 450,
+     "y": 820,
+     "pose": "float",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@nightmares",
+       "pose": "scared",
+       "face": "scared"
+      },
+      {
+       "at": "@lure",
+       "pose": "point",
+       "face": "wow"
+      },
+      {
+       "at": "@dinner",
+       "pose": "scared",
+       "face": "shock"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "NOPE.",
+     "font": "title",
+     "size": 110,
+     "color": "#ffffff",
+     "box": "#e53935",
+     "x": 600,
+     "y": 250,
+     "in": "@dinner",
+     "rot": -6
+    }
+   ]
+  },
+  {
+   "id": "o09",
+   "say": "Keep going, and you reach the deepest spot on Earth: the Challenger Deep, in the Mariana Trench. It's about 11 kilometers down. If you dropped Mount Everest in there, its peak would still be underwater.",
+   "bg": "abyss",
+   "ground": 1000,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "items": [
+    {
+     "type": "mountain",
+     "x": 1150,
+     "y": 1000,
+     "h": 700,
+     "w": 950,
+     "color": "#8d8d99",
+     "label": "EVEREST",
+     "labelSize": 60,
+     "in": "@everest",
+     "enter": "slideU"
+    },
+    {
+     "type": "text",
+     "text": "~ SEA LEVEL ~",
+     "font": "title",
+     "size": 60,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 1150,
+     "y": 120,
+     "in": "@peak"
+    },
+    {
+     "type": "guy",
+     "x": 400,
+     "y": 1000,
+     "s": 0.7,
+     "pose": "float",
+     "face": "wow",
+     "keys": [
+      {
+       "at": "@everest",
+       "pose": "pointUp",
+       "face": "excited"
+      }
+     ]
+    },
+    {
+     "type": "bignum",
+     "value": 11,
+     "suffix": " KM",
+     "label": "DOWN",
+     "size": 150,
+     "x": 1550,
+     "y": 200,
+     "in": "@11",
+     "out": "@everest",
+     "color": "#ffffff"
+    },
+    {
+     "type": "text",
+     "text": "CHALLENGER\nDEEP",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 600,
+     "y": 300,
+     "in": "@challenger",
+     "out": "@everest"
+    }
+   ]
+  },
+  {
+   "id": "o10",
+   "say": "The pressure down there is more than 1,000 times what you feel at the surface. That's like balancing a small car on every square centimeter of your body.",
+   "bg": "abyss",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06,
+    "shake": [
+     {
+      "at": "@car",
+      "dur": 0.6,
+      "amt": 10
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@car",
+     "name": "thud",
+     "vol": 0.6
+    }
+   ],
+   "items": [
+    {
+     "type": "bignum",
+     "value": 1000,
+     "prefix": ">",
+     "suffix": "x",
+     "label": "SURFACE PRESSURE",
+     "size": 160,
+     "x": 1300,
+     "y": 230,
+     "in": "@1",
+     "color": "#ffffff"
+    },
+    {
+     "type": "guy",
+     "x": 500,
+     "y": 900,
+     "pose": "stand",
+     "face": "worried",
+     "keys": [
+      {
+       "at": "@balancing",
+       "pose": "holdUp",
+       "face": "scared"
+      }
+     ]
+    },
+    {
+     "type": "car",
+     "x": 520,
+     "y": 400,
+     "s": 0.8,
+     "color": "#e53935",
+     "in": "@car",
+     "enter": "drop"
+    },
+    {
+     "type": "text",
+     "text": "PER SQUARE CM!",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 600,
+     "in": "@square"
+    }
+   ]
+  },
+  {
+   "id": "o11",
+   "say": "So even with your superpower, you'd probably stay near the top. Luckily, that's where you can meet the blue whale, the biggest animal known to have ever lived. Even bigger than any dinosaur.",
+   "bg": "reef",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@whale",
+     "name": "whooshup",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "whale",
+     "x": 1250,
+     "y": 480,
+     "s": 1.25,
+     "flip": true,
+     "in": "@whale",
+     "enter": "slideR"
+    },
+    {
+     "type": "guy",
+     "x": 450,
+     "y": 800,
+     "s": 0.6,
+     "pose": "float",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@whale",
+       "pose": "shock",
+       "face": "wow"
+      },
+      {
+       "at": "@dinosaur",
+       "pose": "cheer",
+       "face": "excited"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "BIGGEST\nANIMAL EVER",
+     "font": "title",
+     "size": 90,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1250,
+     "y": 790,
+     "in": "@biggest"
+    }
+   ]
+  },
+  {
+   "id": "o12",
+   "say": "So where would you go first? A coral reef? The midnight zone? Or straight to the bottom of the Mariana Trench? Tell me in the comments. And subscribe, before you dive in.",
+   "bg": "yellow",
+   "ground": 900,
+   "hold": 0.8,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "items": [
+    {
+     "type": "guy",
+     "x": 560,
+     "y": 900,
+     "pose": "think",
+     "face": "think",
+     "keys": [
+      {
+       "at": "@coral",
+       "pose": "point",
+       "face": "happy"
+      },
+      {
+       "at": "@midnight",
+       "pose": "pointUp",
+       "face": "wow"
+      },
+      {
+       "at": "@bottom",
+       "pose": "shock",
+       "face": "excited"
+      },
+      {
+       "at": "@comments",
+       "pose": "present",
+       "face": "happy"
+      },
+      {
+       "at": "@subscribe",
+       "pose": "wave",
+       "face": "grin"
+      }
+     ]
+    },
+    {
+     "type": "coral",
+     "x": 1050,
+     "y": 900,
+     "s": 0.8,
+     "in": "@coral"
+    },
+    {
+     "type": "jelly",
+     "x": 1350,
+     "y": 450,
+     "s": 0.6,
+     "glow": true,
+     "color": "#80deea",
+     "in": "@midnight"
+    },
+    {
+     "type": "text",
+     "text": "11 KM",
+     "font": "title",
+     "size": 90,
+     "color": "#1e88e5",
+     "outline": "#1f1d1a",
+     "x": 1650,
+     "y": 700,
+     "in": "@bottom"
+    },
+    {
+     "type": "text",
+     "text": "SUBSCRIBE",
+     "font": "title",
+     "size": 80,
+     "color": "#ffffff",
+     "box": "#e53935",
+     "x": 1300,
+     "y": 200,
+     "in": "@subscribe"
+    }
+   ]
+  }
+ ],
+ "short": {
+  "header": "What if you could breathe underwater?",
+  "scenes": [
+   "o01",
+   "o06",
+   "o09",
+   "o10",
+   {
+    "id": "oo1",
+    "say": "And that's not even the scariest part. Full video on the channel.",
+    "bg": "abyss",
+    "ground": 900,
+    "hold": 0.6,
+    "items": [
+     {
+      "type": "guy",
+      "x": 600,
+      "y": 900,
+      "pose": "shrug",
+      "face": "smirk",
+      "keys": [
+       {
+        "at": "@full",
+        "pose": "pointUp",
+        "face": "excited"
+       }
+      ]
+     },
+     {
+      "type": "text",
+      "text": "FULL VIDEO\nON THE CHANNEL",
+      "font": "title",
+      "size": 96,
+      "color": "#f2a541",
+      "outline": "#1f1d1a",
+      "x": 1250,
+      "y": 450,
+      "in": "@full"
+     }
+    ]
+   }
+  ]
+ },
+ "extra_shorts": [
+  {
+   "header": "What glows in the deep sea?",
+   "title": "3 out of 4 deep sea animals can glow 🌊 #whatif #ocean",
+   "description": "And one of them uses its glow as bait. Full video on the channel! #whatif #ocean #animation",
+   "scenes": [
+    {
+     "id": "ox1",
+     "say": "If you could breathe underwater, the deep sea would put on a light show.",
+     "bg": "abyss",
+     "ground": 900,
+     "cam": {
+      "z0": 1.08,
+      "z1": 1.0,
+      "punch": [
+       {
+        "at": "@light",
+        "amt": 0.1
+       }
+      ]
+     },
+     "items": [
+      {
+       "type": "guy",
+       "x": 560,
+       "y": 900,
+       "pose": "stand",
+       "face": "neutral",
+       "keys": [
+        {
+         "at": "@light",
+         "pose": "shock",
+         "face": "wow"
+        }
+       ]
+      },
+      {
+       "type": "jelly",
+       "x": 1250,
+       "y": 420,
+       "s": 0.8,
+       "glow": true,
+       "color": "#80deea",
+       "in": "@light"
+      },
+      {
+       "type": "text",
+       "text": "LIGHT SHOW",
+       "font": "title",
+       "size": 100,
+       "color": "#ffd54a",
+       "outline": "#1f1d1a",
+       "x": 1250,
+       "y": 800,
+       "in": "@light",
+       "enter": "zoom"
+      }
+     ]
+    },
+    "o07",
+    "o08",
+    "o11",
+    {
+     "id": "ox2",
+     "say": "Where would you go first? Full video on the channel.",
+     "bg": "reef",
+     "ground": 960,
+     "hold": 0.6,
+     "items": [
+      {
+       "type": "guy",
+       "x": 600,
+       "y": 900,
+       "pose": "shrug",
+       "face": "smirk",
+       "keys": [
+        {
+         "at": "@full",
+         "pose": "pointUp",
+         "face": "excited"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "text": "FULL VIDEO\nON THE CHANNEL",
+       "font": "title",
+       "size": 96,
+       "color": "#f2a541",
+       "outline": "#1f1d1a",
+       "x": 1250,
+       "y": 450,
+       "in": "@full"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "thumb": {
+  "bg": "deep",
+  "items": [
+   {
+    "type": "angler",
+    "x": 950,
+    "y": 420,
+    "s": 1.5,
+    "flip": true
+   },
+   {
+    "type": "bubbles",
+    "x": 380,
+    "y": 400,
+    "w": 120,
+    "h": 400,
+    "n": 10
+   },
+   {
+    "type": "burst",
+    "x": 380,
+    "y": 560,
+    "r": 360,
+    "color": "#4fc3f7"
+   },
+   {
+    "type": "guy",
+    "x": 380,
+    "y": 980,
+    "s": 1.6,
+    "pose": "shock",
+    "face": "shock"
+   },
+   {
+    "type": "text",
+    "text": "11 KM\nDOWN",
+    "font": "title",
+    "size": 140,
+    "color": "#ffd54a",
+    "outline": "#1f1d1a",
+    "x": 1000,
+    "y": 560
+   }
+  ]
+ },
+ "meta": {
+  "titles": [
+   "What If You Could Breathe Underwater?",
+   "What If You Could Breathe Underwater? (All the Way Down)",
+   "I Can Breathe Underwater. Here's How Deep I Went"
+  ],
+  "description": "What if you took a deep breath of water, and it just... worked?\n\nIn this animated what-if, we dive from the coral reefs to the bottom of the Mariana Trench: why the ocean is mostly unexplored, why coral reefs matter so much, what pressure does every 10 meters, where the sunlight runs out, why so many deep sea animals glow, the anglerfish's glowing trap, why Mount Everest would fit inside the Challenger Deep, and the biggest animal known to have ever lived.\n\nWhere would you go first? Tell me in the comments!\n\n#whatif #animation #ocean #deepsea #science",
+  "tags": [
+   "what if",
+   "what if you could breathe underwater",
+   "ocean",
+   "deep sea",
+   "mariana trench",
+   "anglerfish",
+   "blue whale",
+   "science",
+   "animation",
+   "stick figure animation",
+   "what if scenario",
+   "hypothetical",
+   "marine biology"
+  ],
+  "short_title": "What if you could breathe underwater? 🌊 #whatif #ocean",
+  "short_description": "Everest would fit in the deepest trench. Full video on the channel! #whatif #ocean #animation",
+  "pinned_comment": "Reef, midnight zone, or the bottom of the trench? 🌊"
+ }
+}

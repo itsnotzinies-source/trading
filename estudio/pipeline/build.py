@@ -327,7 +327,7 @@ def render(comp, props_path, out_path, still=False, frame=None):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('episode')
-    ap.add_argument('--only', default='long,short,thumb')
+    ap.add_argument('--only', default='long,shorts,thumb')
     ap.add_argument('--no-render', action='store_true')
     ap.add_argument('--qa', action='store_true')
     args = ap.parse_args()
@@ -366,20 +366,27 @@ def main():
         if not args.no_render:
             render('Episode', pp, os.path.join(outdir, f'{eid}.mp4'))
 
-    if 'short' in only and ep.get('short'):
-        sh = ep['short']
+    shorts = ([ep['short']] if ep.get('short') else []) + ep.get('extra_shorts', [])
+    for n, sh in enumerate(shorts):
+        suf = '' if n == 0 else str(n + 1)
+        if not ({'short' + suf, 'shorts'} & only):
+            continue
         by_id = {s['id']: s for s in ep['scenes']}
         src = []
         for s in sh['scenes']:
             src.append(by_id[s] if isinstance(s, str) else s)
         sscenes, stotal = build_timeline(ep, src, voice_dir)
-        L = mix(ep, sscenes, stotal, ep.get('music', {}), os.path.join(epdir, 'short_mix.wav'))
-        log(f'Short: {stotal:.1f}s, {L:.1f} LUFS -> -14')
-        props = {**base, 'audio': f'ep/{eid}/short_mix.wav', 'scenes': public_scenes(sscenes), 'header': sh.get('header', ep['title'])}
-        pp = os.path.join(epdir, 'short_props.json')
+        if CUE_ERRORS:
+            for e in dict.fromkeys(CUE_ERRORS):
+                log('ERRO', e)
+            raise SystemExit('corrige as pistas acima')
+        L = mix(ep, sscenes, stotal, ep.get('music', {}), os.path.join(epdir, f'short{suf}_mix.wav'))
+        log(f'Short{suf}: {stotal:.1f}s, {L:.1f} LUFS -> -14')
+        props = {**base, 'audio': f'ep/{eid}/short{suf}_mix.wav', 'scenes': public_scenes(sscenes), 'header': sh.get('header', ep['title'])}
+        pp = os.path.join(epdir, f'short{suf}_props.json')
         json.dump(props, open(pp, 'w'))
         if not args.no_render:
-            render('Short', pp, os.path.join(outdir, f'{eid}_short.mp4'))
+            render('Short', pp, os.path.join(outdir, f'{eid}_short{suf}.mp4'))
 
     if 'thumb' in only and ep.get('thumb'):
         props = {**base, 'audio': '', 'scenes': []}
@@ -397,6 +404,8 @@ def main():
                 if k in md:
                     v = md[k]
                     f.write(f"## {k}\n\n{chr(10).join('- ' + x for x in v) if isinstance(v, list) else v}\n\n")
+            for n, sh in enumerate(ep.get('extra_shorts', [])):
+                f.write(f"## short{n + 2}\n\n**Título:** {sh.get('title', '')}\n\n**Descrição:** {sh.get('description', '')}\n\n")
     log('feito.')
 
 

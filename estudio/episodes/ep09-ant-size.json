@@ -1,0 +1,1111 @@
+{
+ "id": "ep09-ant-size",
+ "title": "What If You Were the Size of an Ant?",
+ "voice": "am_michael",
+ "speed": 1.05,
+ "accent": "#f2a541",
+ "captions": "long",
+ "music": {
+  "mood": "quirky",
+  "seed": 61,
+  "vol": 0.085
+ },
+ "scenes": [
+  {
+   "id": "a01",
+   "say": "One second, you're normal size. The next, you're about as tall as an ant. And everything around you is huge.",
+   "bg": "grassland",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05,
+    "punch": [
+     {
+      "at": "@ant",
+      "amt": 0.12
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@next",
+     "name": "whooshup",
+     "vol": 0.45
+    },
+    {
+     "at": "@huge",
+     "name": "thud",
+     "vol": 0.55
+    }
+   ],
+   "items": [
+    {
+     "type": "guy",
+     "x": 700,
+     "y": 900,
+     "pose": "hips",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@next",
+       "pose": "shock",
+       "face": "shock",
+       "s": 1
+      },
+      {
+       "at": "@tall",
+       "s": 0.22,
+       "ease": "inout"
+      },
+      {
+       "at": "@huge",
+       "pose": "scared",
+       "face": "scared"
+      }
+     ]
+    },
+    {
+     "type": "ant",
+     "x": 480,
+     "y": 900,
+     "s": 0.5,
+     "in": "@ant"
+    },
+    {
+     "type": "shoe",
+     "x": 1350,
+     "y": 900,
+     "s": 1.6,
+     "in": "@huge",
+     "enter": "drop",
+     "sfx": false
+    },
+    {
+     "type": "text",
+     "text": "TINY YOU",
+     "font": "title",
+     "size": 80,
+     "color": "#f2a541",
+     "outline": "#1f1d1a",
+     "x": 700,
+     "y": 650,
+     "in": "@ant",
+     "out": "@huge"
+    },
+    {
+     "type": "text",
+     "text": "EVERYTHING\nIS HUGE",
+     "font": "title",
+     "size": 100,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 250,
+     "in": "@huge",
+     "enter": "zoom"
+    }
+   ]
+  },
+  {
+   "id": "a02",
+   "say": "A blade of grass is like a tree. A sugar cube is the size of a house. And one cookie crumb? That's lunch for a week.",
+   "bg": "grassland",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "items": [
+    {
+     "type": "grass",
+     "x": 330,
+     "y": 900,
+     "w": 500,
+     "n": 8,
+     "h": 520,
+     "in": "@grass",
+     "grow": true
+    },
+    {
+     "type": "cube",
+     "x": 1050,
+     "y": 900,
+     "w": 380,
+     "text": "SUGAR",
+     "size": 60,
+     "in": "@sugar"
+    },
+    {
+     "type": "rock",
+     "x": 1600,
+     "y": 900,
+     "w": 260,
+     "h": 120,
+     "color": "#c58b4f",
+     "in": "@crumb"
+    },
+    {
+     "type": "text",
+     "text": "LUNCH",
+     "font": "title",
+     "size": 70,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1600,
+     "y": 700,
+     "in": "@lunch"
+    },
+    {
+     "type": "guy",
+     "x": 700,
+     "y": 900,
+     "s": 0.55,
+     "pose": "stand",
+     "face": "wow",
+     "keys": [
+      {
+       "at": "@grass",
+       "pose": "pointUp",
+       "face": "wow"
+      },
+      {
+       "at": "@house",
+       "pose": "shock",
+       "face": "excited"
+      },
+      {
+       "at": "@crumb",
+       "pose": "celebrate",
+       "face": "grin"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a03",
+   "say": "Here's the good news. You'd be incredibly strong for your size. Strength depends on the area of your muscles, but weight depends on volume. Shrink down, and your weight drops way faster than your strength.",
+   "bg": "mint",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "items": [
+    {
+     "type": "guy",
+     "x": 450,
+     "y": 900,
+     "pose": "stand",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@strong",
+       "pose": "celebrate",
+       "face": "proud"
+      },
+      {
+       "at": "@area",
+       "pose": "present",
+       "face": "think"
+      },
+      {
+       "at": "@shrink",
+       "pose": "point",
+       "face": "excited"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "STRENGTH ~ AREA",
+     "font": "title",
+     "size": 80,
+     "color": "#43a047",
+     "outline": "#1f1d1a",
+     "x": 1250,
+     "y": 250,
+     "in": "@area"
+    },
+    {
+     "type": "text",
+     "text": "WEIGHT ~ VOLUME",
+     "font": "title",
+     "size": 80,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1250,
+     "y": 420,
+     "in": "@volume"
+    },
+    {
+     "type": "chart",
+     "x": 1250,
+     "y": 860,
+     "bars": [
+      8,
+      2
+     ],
+     "labels": [
+      "strength",
+      "weight"
+     ],
+     "colors": [
+      "#66bb6a",
+      "#ef5350"
+     ],
+     "in": "@drops",
+     "w": 420,
+     "h": 300
+    }
+   ]
+  },
+  {
+   "id": "a04",
+   "say": "That's why some ants can carry 10 to 50 times their own body weight. At ant size, you'd be lifting things like a superhero.",
+   "bg": "grassland",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "items": [
+    {
+     "type": "ant",
+     "x": 1350,
+     "y": 900,
+     "s": 1.6,
+     "carry": "#ffe0b2",
+     "walk": true,
+     "flip": true,
+     "to": [
+      {
+       "at": "end",
+       "x": 1150
+      }
+     ]
+    },
+    {
+     "type": "bignum",
+     "value": 50,
+     "prefix": "10-",
+     "suffix": "x",
+     "label": "THEIR OWN WEIGHT",
+     "size": 160,
+     "x": 1300,
+     "y": 250,
+     "in": "@10",
+     "count": false
+    },
+    {
+     "type": "guy",
+     "x": 500,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@lifting",
+       "pose": "holdUp",
+       "face": "proud"
+      }
+     ]
+    },
+    {
+     "type": "cube",
+     "x": 520,
+     "y": 360,
+     "w": 200,
+     "text": "SUGAR",
+     "size": 40,
+     "in": "@lifting",
+     "enter": "drop",
+     "sfx": "thud"
+    },
+    {
+     "type": "text",
+     "text": "SUPERHERO",
+     "font": "title",
+     "size": 90,
+     "color": "#f2a541",
+     "outline": "#1f1d1a",
+     "x": 900,
+     "y": 560,
+     "in": "@superhero",
+     "enter": "zoom"
+    }
+   ]
+  },
+  {
+   "id": "a05",
+   "say": "Falling is no big deal either. Air resistance matters much more for tiny things, so you'd drift down slowly and land on your feet, even from the top of a building.",
+   "bg": "sky",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "items": [
+    {
+     "type": "skyline",
+     "x": 1350,
+     "y": 900,
+     "w": 900,
+     "n": 4,
+     "seed": 9
+    },
+    {
+     "type": "guy",
+     "x": 800,
+     "y": 300,
+     "s": 0.6,
+     "pose": "float",
+     "face": "happy",
+     "to": [
+      {
+       "at": "@falling",
+       "y": 300
+      },
+      {
+       "at": "@feet",
+       "y": 900
+      }
+     ],
+     "keys": [
+      {
+       "at": "@slowly",
+       "pose": "fly",
+       "face": "grin"
+      },
+      {
+       "at": "@feet",
+       "pose": "celebrate",
+       "face": "proud"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "NO\nSCRATCH",
+     "font": "title",
+     "size": 90,
+     "color": "#43a047",
+     "outline": "#1f1d1a",
+     "x": 450,
+     "y": 400,
+     "in": "@feet"
+    },
+    {
+     "type": "mark",
+     "kind": "check",
+     "x": 450,
+     "y": 620,
+     "s": 0.9,
+     "in": "@building"
+    }
+   ]
+  },
+  {
+   "id": "a06",
+   "say": "But water? Water is dangerous. At your size, one raindrop is about as big as you are. And surface tension makes water act sticky, almost like jelly. Fall into a droplet, and you might not get out.",
+   "bg": "blue",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.08,
+    "x1": 900
+   },
+   "sfx": [
+    {
+     "at": "@raindrop",
+     "name": "splash",
+     "vol": 0.45
+    },
+    {
+     "at": "@jelly",
+     "name": "bubble",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "rain",
+     "in": "@raindrop"
+    },
+    {
+     "type": "drop",
+     "x": 1250,
+     "y": 740,
+     "r": 140,
+     "in": "@raindrop",
+     "enter": "drop"
+    },
+    {
+     "type": "guy",
+     "x": 650,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@dangerous",
+       "pose": "scared",
+       "face": "worried"
+      },
+      {
+       "at": "@jelly",
+       "pose": "push",
+       "face": "worried"
+      },
+      {
+       "at": "@fall",
+       "pose": "scared",
+       "face": "scared"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "STICKY\nWATER",
+     "font": "title",
+     "size": 90,
+     "color": "#ffffff",
+     "box": "#1e88e5",
+     "x": 1550,
+     "y": 300,
+     "in": "@sticky",
+     "rot": 4
+    }
+   ]
+  },
+  {
+   "id": "a07",
+   "say": "You'd also get cold, fast. Tiny bodies lose heat really quickly. That's why small animals like shrews have to eat almost all day long.",
+   "bg": "lavender",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "items": [
+    {
+     "type": "guy",
+     "x": 500,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@cold",
+       "pose": "shiver",
+       "face": "scared"
+      },
+      {
+       "at": "@shrews",
+       "pose": "hold",
+       "hold": "pizza",
+       "face": "happy"
+      }
+     ]
+    },
+    {
+     "type": "thermo",
+     "x": 950,
+     "y": 760,
+     "from": 0.6,
+     "to": 0.15,
+     "dur": 1.5,
+     "in": "@heat"
+    },
+    {
+     "type": "clock",
+     "x": 1450,
+     "y": 450,
+     "r": 150,
+     "spin": true,
+     "in": "@eat"
+    },
+    {
+     "type": "text",
+     "text": "EAT ALL DAY",
+     "font": "title",
+     "size": 80,
+     "color": "#f2a541",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 720,
+     "in": "@day"
+    }
+   ]
+  },
+  {
+   "id": "a08",
+   "say": "And talking would be weird. Your voice would be super high pitched, and so quiet that people probably couldn't hear you at all.",
+   "bg": "room",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "items": [
+    {
+     "type": "guy",
+     "x": 1300,
+     "y": 900,
+     "s": 1.8,
+     "pose": "phone",
+     "hold": "phone",
+     "face": "neutral",
+     "dir": -1,
+     "acc": [
+      "cap"
+     ],
+     "color": "#5b8def",
+     "shirt": "#64b5f6"
+    },
+    {
+     "type": "guy",
+     "x": 600,
+     "y": 900,
+     "s": 0.25,
+     "pose": "wave",
+     "face": "excited",
+     "keys": [
+      {
+       "at": "@quiet",
+       "pose": "cheer",
+       "face": "angry"
+      },
+      {
+       "at": "@all",
+       "pose": "sad",
+       "face": "sad"
+      }
+     ]
+    },
+    {
+     "type": "bubble",
+     "text": "hello??",
+     "x": 650,
+     "y": 700,
+     "tail": "bl",
+     "in": "@voice",
+     "size": 30
+    },
+    {
+     "type": "text",
+     "text": "*squeak*",
+     "size": 60,
+     "x": 700,
+     "y": 560,
+     "in": "@high"
+    }
+   ]
+  },
+  {
+   "id": "a09",
+   "say": "But you'd have plenty of company. Scientists estimate there are around 20 quadrillion ants on Earth. That's about two and a half million ants for every single human.",
+   "bg": "grassland",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "items": [
+    {
+     "type": "ant",
+     "x": 1100,
+     "y": 900,
+     "s": 0.7,
+     "walk": true,
+     "flip": true,
+     "in": "@company"
+    },
+    {
+     "type": "ant",
+     "x": 1350,
+     "y": 900,
+     "s": 0.7,
+     "walk": true,
+     "flip": true,
+     "in": "@company+0.2"
+    },
+    {
+     "type": "ant",
+     "x": 1600,
+     "y": 900,
+     "s": 0.7,
+     "walk": true,
+     "flip": true,
+     "in": "@company+0.4"
+    },
+    {
+     "type": "guy",
+     "x": 450,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@company",
+       "pose": "wave",
+       "face": "happy"
+      },
+      {
+       "at": "@quadrillion",
+       "pose": "shock",
+       "face": "wow"
+      }
+     ]
+    },
+    {
+     "type": "bignum",
+     "value": 20000000000000000,
+     "label": "ANTS ON EARTH (ESTIMATE)",
+     "size": 100,
+     "x": 1200,
+     "y": 250,
+     "in": "@20",
+     "countDur": 1.5
+    },
+    {
+     "type": "text",
+     "text": "2.5 MILLION\nPER HUMAN",
+     "font": "title",
+     "size": 90,
+     "color": "#f2a541",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 560,
+     "in": "@two"
+    }
+   ]
+  },
+  {
+   "id": "a10",
+   "say": "And ants are busy. Some farm their own fungus. Some build living bridges out of their own bodies. Some colonies have millions of members. You'd be living next to a tiny civilization.",
+   "bg": "grassland",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "items": [
+    {
+     "type": "ant",
+     "x": 450,
+     "y": 900,
+     "s": 1.0,
+     "carry": "#a5d6a7",
+     "in": "@fungus",
+     "walk": true
+    },
+    {
+     "type": "text",
+     "text": "FARMERS",
+     "font": "title",
+     "size": 70,
+     "x": 450,
+     "y": 650,
+     "in": "@farm"
+    },
+    {
+     "type": "ant",
+     "x": 960,
+     "y": 900,
+     "s": 1.0,
+     "in": "@bridges"
+    },
+    {
+     "type": "ant",
+     "x": 960,
+     "y": 780,
+     "s": 0.8,
+     "rot": 15,
+     "in": "@bridges+0.2"
+    },
+    {
+     "type": "text",
+     "text": "BRIDGE\nBUILDERS",
+     "font": "title",
+     "size": 70,
+     "x": 960,
+     "y": 560,
+     "in": "@bridges"
+    },
+    {
+     "type": "house",
+     "x": 1500,
+     "y": 900,
+     "in": "@colonies"
+    },
+    {
+     "type": "text",
+     "text": "MILLIONS",
+     "font": "title",
+     "size": 70,
+     "x": 1500,
+     "y": 500,
+     "in": "@millions"
+    },
+    {
+     "type": "text",
+     "text": "TINY CIVILIZATION",
+     "font": "title",
+     "size": 90,
+     "color": "#f2a541",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@civilization",
+     "enter": "zoom"
+    }
+   ]
+  },
+  {
+   "id": "a11",
+   "say": "Of course, there's one tiny problem. To a hungry bird, you look a lot like a snack.",
+   "bg": "sky",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.1,
+    "shake": [
+     {
+      "at": "@snack",
+      "dur": 0.5,
+      "amt": 10
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@bird",
+     "name": "chirp",
+     "vol": 0.6
+    },
+    {
+     "at": "@snack",
+     "name": "wrong",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "bird",
+     "x": 1400,
+     "y": 380,
+     "s": 5,
+     "flip": true,
+     "in": "@bird",
+     "enter": "slideR"
+    },
+    {
+     "type": "guy",
+     "x": 600,
+     "y": 900,
+     "s": 0.4,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@bird",
+       "pose": "scared",
+       "face": "scared"
+      },
+      {
+       "at": "@snack",
+       "pose": "run",
+       "face": "scared",
+       "x": 600,
+       "dir": -1
+      },
+      {
+       "at": "end",
+       "x": 300
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "SNACK?!",
+     "font": "title",
+     "size": 110,
+     "color": "#ffffff",
+     "box": "#e53935",
+     "x": 700,
+     "y": 300,
+     "in": "@snack",
+     "rot": -6
+    }
+   ]
+  },
+  {
+   "id": "a12",
+   "say": "So, would you shrink down for a day? Tell me in the comments. And subscribe. It's the biggest thing you can do for a tiny channel.",
+   "bg": "yellow",
+   "ground": 900,
+   "hold": 0.8,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "items": [
+    {
+     "type": "guy",
+     "x": 600,
+     "y": 900,
+     "pose": "think",
+     "face": "think",
+     "keys": [
+      {
+       "at": "@comments",
+       "pose": "point",
+       "face": "happy"
+      },
+      {
+       "at": "@subscribe",
+       "pose": "wave",
+       "face": "grin"
+      },
+      {
+       "at": "@tiny",
+       "pose": "hips",
+       "face": "smirk"
+      }
+     ]
+    },
+    {
+     "type": "ant",
+     "x": 1000,
+     "y": 900,
+     "s": 0.6,
+     "flip": true
+    },
+    {
+     "type": "arrow",
+     "x": 950,
+     "y": 300,
+     "x2": 300,
+     "y2": -100,
+     "in": "@comments"
+    },
+    {
+     "type": "text",
+     "text": "SUBSCRIBE",
+     "font": "title",
+     "size": 80,
+     "color": "#ffffff",
+     "box": "#e53935",
+     "x": 1350,
+     "y": 450,
+     "in": "@subscribe"
+    }
+   ]
+  }
+ ],
+ "short": {
+  "header": "What if you were the size of an ant?",
+  "scenes": [
+   "a01",
+   "a02",
+   "a05",
+   "a06",
+   {
+    "id": "ao1",
+    "say": "And there's one tiny problem. Full video on the channel.",
+    "bg": "sky",
+    "ground": 900,
+    "hold": 0.6,
+    "items": [
+     {
+      "type": "guy",
+      "x": 600,
+      "y": 900,
+      "pose": "shrug",
+      "face": "smirk",
+      "keys": [
+       {
+        "at": "@full",
+        "pose": "pointUp",
+        "face": "excited"
+       }
+      ]
+     },
+     {
+      "type": "text",
+      "text": "FULL VIDEO\nON THE CHANNEL",
+      "font": "title",
+      "size": 96,
+      "color": "#f2a541",
+      "outline": "#1f1d1a",
+      "x": 1250,
+      "y": 450,
+      "in": "@full"
+     }
+    ]
+   }
+  ]
+ },
+ "extra_shorts": [
+  {
+   "header": "How many ants are on Earth?",
+   "title": "There are 2.5 million ants for every human 🐜 #whatif",
+   "description": "About 20 quadrillion ants on Earth (estimate). Full video on the channel! #whatif #ants #animation",
+   "scenes": [
+    {
+     "id": "ax1",
+     "say": "If you shrank down to the size of an ant, you would not be alone. Not even close.",
+     "bg": "grassland",
+     "ground": 900,
+     "cam": {
+      "z0": 1.08,
+      "z1": 1.0,
+      "punch": [
+       {
+        "at": "@alone",
+        "amt": 0.1
+       }
+      ]
+     },
+     "items": [
+      {
+       "type": "guy",
+       "x": 560,
+       "y": 900,
+       "s": 0.6,
+       "pose": "stand",
+       "face": "neutral",
+       "keys": [
+        {
+         "at": "@alone",
+         "pose": "shock",
+         "face": "wow"
+        }
+       ]
+      },
+      {
+       "type": "ant",
+       "x": 1200,
+       "y": 900,
+       "s": 0.8,
+       "flip": true,
+       "in": "@alone"
+      },
+      {
+       "type": "text",
+       "text": "NOT ALONE",
+       "font": "title",
+       "size": 110,
+       "color": "#f2a541",
+       "outline": "#1f1d1a",
+       "x": 1250,
+       "y": 420,
+       "in": "@alone",
+       "enter": "zoom"
+      }
+     ]
+    },
+    "a09",
+    "a10",
+    "a04",
+    {
+     "id": "ax2",
+     "say": "Would you shrink down for a day? Full video on the channel.",
+     "bg": "yellow",
+     "ground": 900,
+     "hold": 0.6,
+     "items": [
+      {
+       "type": "guy",
+       "x": 600,
+       "y": 900,
+       "pose": "shrug",
+       "face": "smirk",
+       "keys": [
+        {
+         "at": "@full",
+         "pose": "pointUp",
+         "face": "excited"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "text": "FULL VIDEO\nON THE CHANNEL",
+       "font": "title",
+       "size": 96,
+       "color": "#f2a541",
+       "outline": "#1f1d1a",
+       "x": 1250,
+       "y": 450,
+       "in": "@full"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "thumb": {
+  "bg": "tgreen",
+  "ground": 1000,
+  "items": [
+   {
+    "type": "shoe",
+    "x": 900,
+    "y": 1000,
+    "s": 1.5
+   },
+   {
+    "type": "ant",
+    "x": 330,
+    "y": 1000,
+    "s": 2.2,
+    "flip": true
+   },
+   {
+    "type": "guy",
+    "x": 560,
+    "y": 1000,
+    "s": 0.55,
+    "pose": "shock",
+    "face": "shock"
+   },
+   {
+    "type": "text",
+    "text": "I'M ANT\nSIZED!",
+    "font": "title",
+    "size": 150,
+    "color": "#ffd54a",
+    "outline": "#1f1d1a",
+    "x": 900,
+    "y": 300
+   }
+  ]
+ },
+ "meta": {
+  "titles": [
+   "What If You Were the Size of an Ant?",
+   "What If You Shrank to the Size of an Ant?",
+   "I Shrank to Ant Size. Here's What Happened"
+  ],
+  "description": "What if you suddenly shrank to the size of an ant?\n\nIn this animated what-if, we look at what life would really be like at a few millimeters tall: why you'd be super strong for your size (the square-cube law), why falls stop being dangerous, why raindrops and surface tension become deadly, why tiny animals have to eat all day, why nobody could hear your voice, and the roughly 20 quadrillion ants you'd be sharing the planet with.\n\nWould you shrink for a day? Tell me in the comments!\n\n#whatif #animation #ants #science #hypothetical",
+  "tags": [
+   "what if",
+   "what if you were the size of an ant",
+   "shrink",
+   "ants",
+   "square cube law",
+   "science",
+   "animation",
+   "stick figure animation",
+   "what if scenario",
+   "hypothetical",
+   "insects",
+   "physics"
+  ],
+  "short_title": "What if you were the size of an ant? 🐜 #whatif #animation",
+  "short_description": "A raindrop could trap you. Full video on the channel! #whatif #ants #animation",
+  "pinned_comment": "First thing you'd do at ant size? 🐜"
+ }
+}

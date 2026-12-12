@@ -128,6 +128,11 @@ export const Short: React.FC<EpisodeProps> = (p) => {
 };
 
 // ---------- Miniatura (1280x720) ----------
+type ArtProps = {scene: SceneData; vb: number[]; accent?: string; frame?: number};
+const ART_DEMO: ArtProps = {scene: {id: 'art', start: 0, dur: 5, voiceStart: 0, bg: 'tblue', words: [], items: [{type: 'guy', x: 400, y: 900, s: 2, pose: 'wave', face: 'happy'}]}, vb: [0, 140, 800, 800]};
+
+export const Art: React.FC<ArtProps> = ({scene, vb, accent, frame}) => <SceneView sc={scene} accent={accent ?? '#f2a541'} frameOverride={frame ?? 45} vb={vb} />;
+
 export const Thumb: React.FC<EpisodeProps> = (p) => {
   const th = p.thumb ?? {items: [], bg: 'yellow'};
   const sc: SceneData = {id: 'thumb', start: 0, dur: 10, voiceStart: 0, bg: th.bg ?? 'yellow', ground: th.ground, items: th.items, words: [], cam: {z0: 1, z1: 1}};
@@ -171,6 +176,8 @@ export const RemotionRoot: React.FC = () => (
       calculateMetadata={({props}) => ({durationInFrames: Math.max(1, Math.round(totalSeconds(props) * props.fps)), fps: props.fps})}
     />
     <Still id="Sheet" component={SheetC} width={1920} height={1080} />
+    <Still id="Avatar" component={Art} width={800} height={800} defaultProps={ART_DEMO} />
+    <Still id="Banner" component={Art} width={2560} height={1440} defaultProps={{...ART_DEMO, vb: [0, 0, 2560, 1440]}} />
     <Still id="Thumb" component={Thumb} width={1280} height={720} defaultProps={DEMO} />
   </>
 );

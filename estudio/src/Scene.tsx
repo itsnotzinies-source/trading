@@ -47,6 +47,10 @@ export const BG: Record<string, {top: string; bottom?: string; floor?: string; s
   underground: {top: '#5b5b68', bottom: '#787886', floor: '#45454f'},
   mars: {top: '#e9a27a', bottom: '#f6cfae', floor: '#c4623a'},
   bluesunset: {top: '#2f3b5e', bottom: '#9cc3e6', floor: '#6e3f2c'},
+  deep: {top: '#1d4f7a', bottom: '#0c2340'},
+  abyss: {top: '#0b1a33', bottom: '#050b18'},
+  reef: {top: '#7cc8ee', bottom: '#2f7fb8', floor: '#e8d29a'},
+  grassland: {top: '#bfe8a8', bottom: '#e8f7d8', floor: '#7cb35a'},
   tdark: {top: '#3a4374', bottom: '#232a52', floor: '#171c3a'},
   tblue: {top: '#6a9cf0', bottom: '#3f6fd1', floor: '#2f58ad'},
   tred: {top: '#f07a6a', bottom: '#d64c3c', floor: '#a83a2e'},
@@ -56,7 +60,7 @@ export const BG: Record<string, {top: string; bottom?: string; floor?: string; s
   torange: {top: '#ffb562', bottom: '#f08a24', floor: '#c46a14'},
 };
 
-const DARK = new Set(['night', 'space', 'underground', 'tdark', 'bluesunset']);
+const DARK = new Set(['night', 'space', 'underground', 'tdark', 'bluesunset', 'deep', 'abyss']);
 
 function hash(s: string) {
   let h = 7;
@@ -156,7 +160,7 @@ export const ItemView: React.FC<{it: Item; t: number; idx: number; sceneId: stri
   const rot = tr.rot + (it.spin ? it.spin * t : 0);
   return (
     <g opacity={fx.op * ((it.opacity as number) ?? 1)} transform={`translate(${tr.x + fx.dx} ${tr.y + fx.dy + fl}) rotate(${rot}) scale(${tr.s * fx.sc * (it.flip ? -1 : 1)} ${tr.s * fx.sc * fx.sy})`}>
-      <P it={it} t={t} lt={lt} k={k} accent={accent} />
+      <P it={it} t={t} lt={lt} k={k} accent={accent} dark={dark} />
     </g>
   );
 };
@@ -184,7 +188,7 @@ function camera(sc: SceneData, t: number) {
   return `translate(${960 + sx} ${540 + sy}) scale(${z}) translate(${-fx} ${-fy})`;
 }
 
-export const SceneView: React.FC<{sc: SceneData; accent: string; frameOverride?: number; children?: React.ReactNode}> = ({sc, accent, frameOverride, children}) => {
+export const SceneView: React.FC<{sc: SceneData; accent: string; frameOverride?: number; vb?: number[]; children?: React.ReactNode}> = ({sc, accent, frameOverride, vb, children}) => {
   const frame = useCurrentFrame();
   const {fps} = useVideoConfig();
   const f = frameOverride ?? frame;
@@ -199,7 +203,7 @@ export const SceneView: React.FC<{sc: SceneData; accent: string; frameOverride?:
     <SceneCtx.Provider value={{t, words: sc.words, dur: sc.dur, fps, accent}}>
       <BoilCtx.Provider value={boil}>
         <AbsoluteFill style={{background: bg.bottom ? `linear-gradient(${bg.top}, ${bg.bottom})` : bg.top, overflow: 'hidden'}}>
-          <svg viewBox="0 0 1920 1080" width="100%" height="100%" style={{position: 'absolute', inset: 0}}>
+          <svg viewBox={(vb ?? [0, 0, 1920, 1080]).join(' ')} width="100%" height="100%" style={{position: 'absolute', inset: 0}}>
             <defs>
               <filter id="halo" x="-20%" y="-20%" width="140%" height="140%">
                 <feMorphology in="SourceAlpha" operator="dilate" radius="5" result="d" />

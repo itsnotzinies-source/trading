@@ -1095,5 +1095,100 @@
   "short_title": "What if you lived on Mars? 🚀 #whatif #space",
   "short_description": "You'd weigh way less, and sunsets are BLUE. Full video on the channel! #whatif #mars #animation",
   "pinned_comment": "One-way ticket to Mars: yes or no? 🚀"
- }
+ },
+ "extra_shorts": [
+  {
+   "header": "Calling home from Mars",
+   "title": "Calling your mom from Mars takes up to 22 minutes 📱 #whatif #mars",
+   "description": "Plus dust storms and the biggest volcano in the solar system. Full video on the channel! #whatif #mars #space",
+   "scenes": [
+    {
+     "id": "rx1",
+     "say": "Living on Mars sounds amazing. Until you try to call home.",
+     "bg": "mars",
+     "ground": 900,
+     "cam": {
+      "z0": 1.08,
+      "z1": 1.0,
+      "punch": [
+       {
+        "at": "@call",
+        "amt": 0.1
+       }
+      ]
+     },
+     "items": [
+      {
+       "type": "guy",
+       "x": 560,
+       "y": 900,
+       "pose": "stand",
+       "face": "neutral",
+       "keys": [
+        {
+         "at": "@call",
+         "pose": "phone",
+         "face": "worried",
+         "hold": "phone"
+        }
+       ],
+       "acc": [
+        "helmet"
+       ],
+       "shirt": "#eceff1"
+      },
+      {
+       "type": "text",
+       "text": "CALLING\nHOME?",
+       "font": "title",
+       "size": 110,
+       "color": "#f2a541",
+       "outline": "#1f1d1a",
+       "x": 1250,
+       "y": 420,
+       "in": "@call",
+       "enter": "zoom"
+      }
+     ]
+    },
+    "r07",
+    "r08",
+    "r09",
+    {
+     "id": "rx2",
+     "say": "And Mars sunsets are blue. Full video on the channel.",
+     "bg": "mars",
+     "ground": 900,
+     "hold": 0.6,
+     "items": [
+      {
+       "type": "guy",
+       "x": 600,
+       "y": 900,
+       "pose": "shrug",
+       "face": "smirk",
+       "keys": [
+        {
+         "at": "@full",
+         "pose": "pointUp",
+         "face": "excited"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "text": "FULL VIDEO\nON THE CHANNEL",
+       "font": "title",
+       "size": 96,
+       "color": "#f2a541",
+       "outline": "#1f1d1a",
+       "x": 1250,
+       "y": 450,
+       "in": "@full"
+      }
+     ]
+    }
+   ]
+  }
+ ]
 }

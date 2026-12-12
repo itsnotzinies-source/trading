@@ -1548,5 +1548,95 @@
   "short_title": "What if you could stop time? ⏸️ #whatif #animation",
   "short_description": "Snap. Everything stops… but physics has other plans. Full video on the channel! #whatif #physics #animation",
   "pinned_comment": "If you could freeze time for ONE minute a day, what would you use it for? 👇"
- }
+ },
+ "extra_shorts": [
+  {
+   "header": "What if you froze a lightning bolt?",
+   "title": "What if you could freeze a lightning bolt? ⚡ #whatif #animation",
+   "description": "Cool trick, terrible side effect. Full video on the channel! #whatif #stoptime #animation",
+   "scenes": [
+    {
+     "id": "tx1",
+     "say": "If you could stop time, here's the coolest thing you could do.",
+     "bg": "tpurple",
+     "ground": 900,
+     "cam": {
+      "z0": 1.08,
+      "z1": 1.0,
+      "punch": [
+       {
+        "at": "@coolest",
+        "amt": 0.1
+       }
+      ]
+     },
+     "items": [
+      {
+       "type": "guy",
+       "x": 560,
+       "y": 900,
+       "pose": "stand",
+       "face": "neutral",
+       "keys": [
+        {
+         "at": "@coolest",
+         "pose": "snap",
+         "face": "excited"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "text": "COOLEST\nTRICK?",
+       "font": "title",
+       "size": 110,
+       "color": "#f2a541",
+       "outline": "#1f1d1a",
+       "x": 1250,
+       "y": 420,
+       "in": "@coolest",
+       "enter": "zoom"
+      }
+     ]
+    },
+    "t09c",
+    "t10",
+    "t11",
+    {
+     "id": "tx2",
+     "say": "Still worth it? Full video on the channel.",
+     "bg": "paper",
+     "ground": 900,
+     "hold": 0.6,
+     "items": [
+      {
+       "type": "guy",
+       "x": 600,
+       "y": 900,
+       "pose": "shrug",
+       "face": "smirk",
+       "keys": [
+        {
+         "at": "@full",
+         "pose": "pointUp",
+         "face": "excited"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "text": "FULL VIDEO\nON THE CHANNEL",
+       "font": "title",
+       "size": 96,
+       "color": "#f2a541",
+       "outline": "#1f1d1a",
+       "x": 1250,
+       "y": 450,
+       "in": "@full"
+      }
+     ]
+    }
+   ]
+  }
+ ]
 }

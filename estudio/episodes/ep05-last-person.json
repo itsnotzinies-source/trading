@@ -1390,5 +1390,95 @@
   "short_title": "What if you were the last person on Earth? 🌍 #whatif #animation",
   "short_description": "The lights go out first... Full story on the channel! #whatif #animation",
   "pinned_comment": "Okay, who's knocking? Wrong answers only 👇"
- }
+ },
+ "extra_shorts": [
+  {
+   "header": "Last person on Earth: day one",
+   "title": "Last person on Earth: what happens to the food? 🥫 #whatif",
+   "description": "Spoiler: lots of cans. Full video on the channel! #whatif #lastmanonearth #animation",
+   "scenes": [
+    {
+     "id": "wx1",
+     "say": "If you were the last person on Earth, here's what happens to the food, the cars, and the cities.",
+     "bg": "street",
+     "ground": 900,
+     "cam": {
+      "z0": 1.08,
+      "z1": 1.0,
+      "punch": [
+       {
+        "at": "@last",
+        "amt": 0.1
+       }
+      ]
+     },
+     "items": [
+      {
+       "type": "guy",
+       "x": 560,
+       "y": 900,
+       "pose": "stand",
+       "face": "neutral",
+       "keys": [
+        {
+         "at": "@last",
+         "pose": "scared",
+         "face": "worried"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "text": "LAST HUMAN\nON EARTH",
+       "font": "title",
+       "size": 110,
+       "color": "#f2a541",
+       "outline": "#1f1d1a",
+       "x": 1250,
+       "y": 420,
+       "in": "@last",
+       "enter": "zoom"
+      }
+     ]
+    },
+    "w07",
+    "w10",
+    "w09",
+    {
+     "id": "wx2",
+     "say": "And then someone knocks. Full video on the channel.",
+     "bg": "room",
+     "ground": 900,
+     "hold": 0.6,
+     "items": [
+      {
+       "type": "guy",
+       "x": 600,
+       "y": 900,
+       "pose": "shrug",
+       "face": "smirk",
+       "keys": [
+        {
+         "at": "@full",
+         "pose": "pointUp",
+         "face": "excited"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "text": "FULL VIDEO\nON THE CHANNEL",
+       "font": "title",
+       "size": 96,
+       "color": "#f2a541",
+       "outline": "#1f1d1a",
+       "x": 1250,
+       "y": 450,
+       "in": "@full"
+      }
+     ]
+    }
+   ]
+  }
+ ]
 }
