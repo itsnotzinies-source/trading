@@ -51,6 +51,9 @@ def item_half(it):
     if t in ('sun',):
         r = float(it.get('r', 90))
         return None if r > 300 else r * 1.65
+    if t == 'blackhole':
+        r = float(it.get('r', 110))
+        return None if r > 300 else r * 2.4
     if t in ('fullmoon', 'planet', 'globe', 'moon'):
         r = float(it.get('r', 100))
         return None if r > 300 else r * (1.8 if it.get('ring') else 1.15)

@@ -1,0 +1,1179 @@
+{
+ "id": "ep12-black-hole",
+ "title": "What If You Fell Into a Black Hole?",
+ "voice": "am_michael",
+ "speed": 1.05,
+ "accent": "#f2a541",
+ "captions": "long",
+ "music": {
+  "mood": "tense",
+  "seed": 97,
+  "vol": 0.08
+ },
+ "scenes": [
+  {
+   "id": "b01",
+   "say": "Imagine you're floating through space, and up ahead is a black hole. It's not really a hole. It's a place where gravity is so strong that not even light can escape.",
+   "bg": "space",
+   "cam": {
+    "z0": 1.08,
+    "z1": 1.0,
+    "punch": [
+     {
+      "at": "@black",
+      "amt": 0.1
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@black",
+     "name": "rumble",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "blackhole",
+     "x": 1350,
+     "y": 480,
+     "r": 110,
+     "in": "@black",
+     "enter": "fade"
+    },
+    {
+     "type": "text",
+     "text": "BLACK HOLE",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 170,
+     "in": "@black"
+    },
+    {
+     "type": "text",
+     "text": "NOT EVEN LIGHT\nESCAPES",
+     "font": "title",
+     "size": 70,
+     "x": 1350,
+     "y": 840,
+     "in": "@light"
+    },
+    {
+     "type": "guy",
+     "x": 500,
+     "y": 640,
+     "pose": "float",
+     "face": "happy",
+     "acc": [
+      "helmet"
+     ],
+     "shirt": "#eceff1",
+     "keys": [
+      {
+       "at": "@black",
+       "pose": "shock",
+       "face": "wow"
+      },
+      {
+       "at": "@gravity",
+       "pose": "scared",
+       "face": "worried"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b02",
+   "say": "Let's say it's a small one, just a few times heavier than the Sun. Black holes like this form when a giant star runs out of fuel and collapses.",
+   "bg": "space",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05,
+    "shake": [
+     {
+      "at": "@collapses",
+      "dur": 0.8,
+      "amt": 12
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@collapses",
+     "name": "rumble",
+     "vol": 0.55
+    }
+   ],
+   "items": [
+    {
+     "type": "blackhole",
+     "x": 1450,
+     "y": 330,
+     "r": 55,
+     "in": "@small"
+    },
+    {
+     "type": "text",
+     "text": "A FEW SUNS HEAVY",
+     "font": "title",
+     "size": 64,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 560,
+     "in": "@heavier",
+     "out": "@giant"
+    },
+    {
+     "type": "sun",
+     "x": 650,
+     "y": 480,
+     "r": 170,
+     "in": "@giant",
+     "out": "@collapses",
+     "exit": "pop"
+    },
+    {
+     "type": "text",
+     "text": "GIANT STAR",
+     "font": "title",
+     "size": 70,
+     "x": 650,
+     "y": 820,
+     "in": "@giant",
+     "out": "@collapses"
+    },
+    {
+     "type": "burst",
+     "x": 650,
+     "y": 480,
+     "r": 260,
+     "color": "#fff59d",
+     "in": "@collapses",
+     "out": "@collapses+0.6",
+     "sfx": false
+    },
+    {
+     "type": "blackhole",
+     "x": 650,
+     "y": 480,
+     "r": 70,
+     "in": "@collapses+0.2",
+     "enter": "zoom"
+    },
+    {
+     "type": "text",
+     "text": "COLLAPSE!",
+     "font": "title",
+     "size": 90,
+     "color": "#ffffff",
+     "box": "#e53935",
+     "x": 650,
+     "y": 820,
+     "in": "@collapses",
+     "rot": -3
+    }
+   ]
+  },
+  {
+   "id": "b03",
+   "say": "As you get closer, gravity pulls harder on your feet than on your head, because your feet are closer to it. And that difference grows really fast.",
+   "bg": "space",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06,
+    "x1": 1050
+   },
+   "items": [
+    {
+     "type": "blackhole",
+     "x": 1550,
+     "y": 540,
+     "r": 90
+    },
+    {
+     "type": "guy",
+     "x": 800,
+     "y": 640,
+     "pose": "fly",
+     "face": "worried",
+     "acc": [
+      "helmet"
+     ],
+     "shirt": "#eceff1",
+     "keys": [
+      {
+       "at": "@harder",
+       "face": "scared"
+      }
+     ],
+     "dir": -1
+    },
+    {
+     "type": "arrow",
+     "x": 920,
+     "y": 470,
+     "x2": 260,
+     "y2": 0,
+     "bend": 0,
+     "color": "#ef5350",
+     "in": "@feet"
+    },
+    {
+     "type": "arrow",
+     "x": 650,
+     "y": 470,
+     "x2": 90,
+     "y2": 0,
+     "bend": 0,
+     "color": "#ffd54a",
+     "in": "@head"
+    },
+    {
+     "type": "text",
+     "text": "FEET: BIG PULL",
+     "font": "title",
+     "size": 60,
+     "color": "#ef5350",
+     "outline": "#1f1d1a",
+     "x": 1050,
+     "y": 320,
+     "in": "@feet"
+    },
+    {
+     "type": "text",
+     "text": "HEAD: SMALLER PULL",
+     "font": "title",
+     "size": 60,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 600,
+     "y": 640,
+     "in": "@head"
+    },
+    {
+     "type": "text",
+     "text": "GROWS FAST",
+     "font": "title",
+     "size": 80,
+     "color": "#ffffff",
+     "box": "#e53935",
+     "x": 960,
+     "y": 160,
+     "in": "@grows",
+     "rot": 3
+    }
+   ]
+  },
+  {
+   "id": "b04",
+   "say": "Near a small black hole, that stretch gets so extreme that you'd be pulled into a long, thin noodle. Scientists actually call this [spaghettification](/spəɡˌɛɾəfəkˈAʃən/).",
+   "bg": "space",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.08,
+    "x1": 1100
+   },
+   "sfx": [
+    {
+     "at": "@stretch",
+     "name": "zip",
+     "vol": 0.45
+    },
+    {
+     "at": "@spaghettification",
+     "name": "boing",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "blackhole",
+     "x": 1550,
+     "y": 540,
+     "r": 90
+    },
+    {
+     "type": "guy",
+     "x": 1000,
+     "y": 640,
+     "pose": "fly",
+     "face": "scared",
+     "acc": [
+      "helmet"
+     ],
+     "shirt": "#eceff1",
+     "stretch": {
+      "at": "@stretch",
+      "dur": 2.6,
+      "amt": 2.4,
+      "dir": "x"
+     },
+     "to": [
+      {
+       "at": "@stretch",
+       "x": 1000,
+       "y": 640
+      },
+      {
+       "at": "end",
+       "x": 1250,
+       "y": 640
+      }
+     ],
+     "dir": -1
+    },
+    {
+     "type": "text",
+     "text": "NOODLE MODE",
+     "font": "title",
+     "size": 70,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 900,
+     "y": 820,
+     "in": "@noodle"
+    },
+    {
+     "type": "text",
+     "text": "SPAGHETTIFICATION",
+     "font": "title",
+     "size": 90,
+     "color": "#ffffff",
+     "box": "#f2a541",
+     "x": 960,
+     "y": 180,
+     "in": "@spaghettification",
+     "enter": "zoom",
+     "rot": -2
+    }
+   ]
+  },
+  {
+   "id": "b05",
+   "say": "But a giant black hole is a different story. The one at the center of our galaxy is about four million times heavier than the Sun.",
+   "bg": "space",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@giant",
+     "name": "rumble",
+     "vol": 0.5
+    }
+   ],
+   "items": [
+    {
+     "type": "blackhole",
+     "x": 1250,
+     "y": 480,
+     "r": 190,
+     "in": "@giant",
+     "enter": "zoom"
+    },
+    {
+     "type": "text",
+     "text": "CENTER OF\nTHE MILKY WAY",
+     "font": "title",
+     "size": 64,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1250,
+     "y": 120,
+     "in": "@center"
+    },
+    {
+     "type": "text",
+     "text": "4 MILLION SUNS",
+     "font": "title",
+     "size": 80,
+     "color": "#ffffff",
+     "box": "#3f6fd1",
+     "x": 1250,
+     "y": 880,
+     "in": "@four",
+     "rot": -2
+    },
+    {
+     "type": "guy",
+     "x": 400,
+     "y": 720,
+     "s": 0.6,
+     "pose": "float",
+     "face": "neutral",
+     "acc": [
+      "helmet"
+     ],
+     "shirt": "#eceff1",
+     "keys": [
+      {
+       "at": "@giant",
+       "pose": "shock",
+       "face": "shock"
+      },
+      {
+       "at": "@four",
+       "pose": "scared",
+       "face": "wow"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b06",
+   "say": "Its gravity is spread over such a huge area that you could drift right across the edge, called the event horizon, without feeling anything strange at all.",
+   "bg": "space",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "items": [
+    {
+     "type": "blackhole",
+     "x": 1350,
+     "y": 560,
+     "r": 200
+    },
+    {
+     "type": "text",
+     "text": "EVENT HORIZON",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 140,
+     "in": "@horizon"
+    },
+    {
+     "type": "text",
+     "text": "FEELS... FINE?",
+     "font": "title",
+     "size": 70,
+     "color": "#ffffff",
+     "box": "#43a047",
+     "x": 520,
+     "y": 300,
+     "in": "@anything",
+     "rot": -3
+    },
+    {
+     "type": "guy",
+     "x": 450,
+     "y": 700,
+     "s": 0.6,
+     "pose": "float",
+     "face": "happy",
+     "acc": [
+      "helmet"
+     ],
+     "shirt": "#eceff1",
+     "to": [
+      {
+       "at": "@drift",
+       "x": 450,
+       "y": 700
+      },
+      {
+       "at": "end",
+       "x": 820,
+       "y": 660
+      }
+     ],
+     "keys": [
+      {
+       "at": "@anything",
+       "pose": "shrug",
+       "face": "smirk"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b07",
+   "say": "But to a friend watching from far away, something weird happens. You'd seem to slow down, fade, and turn red, as if you froze just above the edge.",
+   "bg": "space",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "items": [
+    {
+     "type": "blackhole",
+     "x": 1400,
+     "y": 560,
+     "r": 150
+    },
+    {
+     "type": "guy",
+     "x": 1000,
+     "y": 640,
+     "s": 0.55,
+     "pose": "float",
+     "face": "neutral",
+     "acc": [
+      "helmet"
+     ],
+     "shirt": "#ef9a9a",
+     "fade": {
+      "at": "@fade",
+      "dur": 3
+     }
+    },
+    {
+     "type": "guy",
+     "x": 330,
+     "y": 760,
+     "pose": "stand",
+     "face": "neutral",
+     "acc": [
+      "helmet"
+     ],
+     "shirt": "#80cbc4",
+     "keys": [
+      {
+       "at": "@weird",
+       "pose": "point",
+       "face": "wow"
+      },
+      {
+       "at": "@froze",
+       "pose": "shock",
+       "face": "shock"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "FRIEND",
+     "font": "title",
+     "size": 56,
+     "x": 330,
+     "y": 290,
+     "in": "@friend"
+    },
+    {
+     "type": "text",
+     "text": "SLOW",
+     "font": "title",
+     "size": 70,
+     "x": 820,
+     "y": 200,
+     "in": "@slow"
+    },
+    {
+     "type": "text",
+     "text": "FADE",
+     "font": "title",
+     "size": 70,
+     "color": "#b0bec5",
+     "outline": "#1f1d1a",
+     "x": 1080,
+     "y": 200,
+     "in": "@fade"
+    },
+    {
+     "type": "text",
+     "text": "RED",
+     "font": "title",
+     "size": 70,
+     "color": "#ef5350",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 200,
+     "in": "@red"
+    }
+   ]
+  },
+  {
+   "id": "b08",
+   "say": "That's because time near a black hole really does run slower than time far away. Your friend could wait for ages and never actually see you fall in.",
+   "bg": "lavender",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "items": [
+    {
+     "type": "clock",
+     "x": 600,
+     "y": 400,
+     "r": 130,
+     "h": 3,
+     "m": 0,
+     "spin": true,
+     "in": "@far"
+    },
+    {
+     "type": "text",
+     "text": "FAR AWAY",
+     "font": "title",
+     "size": 60,
+     "x": 600,
+     "y": 620,
+     "in": "@far"
+    },
+    {
+     "type": "clock",
+     "x": 1350,
+     "y": 400,
+     "r": 130,
+     "h": 3,
+     "m": 0,
+     "in": "@slower"
+    },
+    {
+     "type": "text",
+     "text": "NEAR THE HOLE",
+     "font": "title",
+     "size": 60,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 620,
+     "in": "@slower"
+    },
+    {
+     "type": "guy",
+     "x": 960,
+     "y": 900,
+     "s": 0.75,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@time",
+       "pose": "present",
+       "face": "think"
+      },
+      {
+       "at": "@wait",
+       "pose": "tired",
+       "face": "tired"
+      },
+      {
+       "at": "@never",
+       "pose": "shrug",
+       "face": "wow"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b09",
+   "say": "And inside? Honestly, nobody knows. At the very center, our best theories of physics stop working. It's one of the biggest mysteries in science.",
+   "bg": "space",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.1,
+    "x1": 1050,
+    "y1": 500
+   },
+   "sfx": [
+    {
+     "at": "@stop",
+     "name": "glitch",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "blackhole",
+     "x": 1100,
+     "y": 440,
+     "r": 170
+    },
+    {
+     "type": "text",
+     "text": "?",
+     "font": "title",
+     "size": 150,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1100,
+     "y": 440,
+     "in": "@nobody",
+     "enter": "zoom"
+    },
+    {
+     "type": "text",
+     "text": "PHYSICS.EXE\nSTOPPED WORKING",
+     "font": "title",
+     "size": 64,
+     "color": "#ffffff",
+     "box": "#e53935",
+     "x": 1100,
+     "y": 750,
+     "in": "@stop"
+    },
+    {
+     "type": "guy",
+     "x": 400,
+     "y": 760,
+     "s": 0.7,
+     "pose": "float",
+     "face": "think",
+     "acc": [
+      "helmet"
+     ],
+     "shirt": "#eceff1",
+     "keys": [
+      {
+       "at": "@nobody",
+       "pose": "shrug",
+       "face": "smirk"
+      },
+      {
+       "at": "@mysteries",
+       "pose": "think",
+       "face": "think"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b10",
+   "say": "The good news? There's no black hole anywhere near us. The closest one we know of is more than a thousand light-years away.",
+   "bg": "space",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@good",
+     "name": "chime",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "globe",
+     "x": 420,
+     "y": 560,
+     "r": 110,
+     "speed": 30
+    },
+    {
+     "type": "text",
+     "text": "SAFE",
+     "font": "title",
+     "size": 70,
+     "color": "#ffffff",
+     "box": "#43a047",
+     "x": 420,
+     "y": 330,
+     "in": "@good"
+    },
+    {
+     "type": "blackhole",
+     "x": 1580,
+     "y": 560,
+     "r": 55,
+     "in": "@closest"
+    },
+    {
+     "type": "arrow",
+     "x": 580,
+     "y": 560,
+     "x2": 820,
+     "y2": 0,
+     "bend": 0.03,
+     "color": "#ffd54a",
+     "in": "@thousand"
+    },
+    {
+     "type": "text",
+     "text": "1,000+\nLIGHT-YEARS",
+     "font": "title",
+     "size": 72,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1000,
+     "y": 380,
+     "in": "@thousand"
+    }
+   ]
+  },
+  {
+   "id": "b11",
+   "say": "Fun fact: the Sun is too small to ever become a black hole. But if it magically did, with the same mass, Earth would keep orbiting just like now. It would just get very cold and dark.",
+   "bg": "space",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.04
+   },
+   "sfx": [
+    {
+     "at": "@magically",
+     "name": "magic",
+     "vol": 0.5
+    }
+   ],
+   "items": [
+    {
+     "type": "sun",
+     "x": 960,
+     "y": 540,
+     "r": 90,
+     "out": "@magically",
+     "exit": "none"
+    },
+    {
+     "type": "burst",
+     "x": 960,
+     "y": 540,
+     "r": 180,
+     "color": "#fff59d",
+     "in": "@magically",
+     "out": "@magically+0.6",
+     "sfx": false
+    },
+    {
+     "type": "blackhole",
+     "x": 960,
+     "y": 540,
+     "r": 38,
+     "in": "@magically",
+     "enter": "zoom"
+    },
+    {
+     "type": "globe",
+     "x": 1480,
+     "y": 540,
+     "r": 55,
+     "speed": 40,
+     "orbit": {
+      "cx": 960,
+      "cy": 540,
+      "rx": 520,
+      "ry": 290,
+      "a0": 0,
+      "speed": 32
+     }
+    },
+    {
+     "type": "text",
+     "text": "TOO SMALL",
+     "font": "title",
+     "size": 64,
+     "x": 960,
+     "y": 120,
+     "in": "@small",
+     "out": "@magically"
+    },
+    {
+     "type": "text",
+     "text": "SAME ORBIT",
+     "font": "title",
+     "size": 70,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 120,
+     "in": "@orbiting",
+     "out": "@cold"
+    },
+    {
+     "type": "text",
+     "text": "COLD & DARK",
+     "font": "title",
+     "size": 64,
+     "color": "#81d4fa",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 120,
+     "in": "@cold"
+    }
+   ]
+  },
+  {
+   "id": "b12",
+   "say": "So, would you take a trip past a black hole, if you knew you'd make it back? Tell me in the comments. And subscribe for more what-ifs.",
+   "bg": "yellow",
+   "ground": 900,
+   "hold": 0.8,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "items": [
+    {
+     "type": "blackhole",
+     "x": 1350,
+     "y": 380,
+     "r": 90
+    },
+    {
+     "type": "text",
+     "text": "SUBSCRIBE",
+     "font": "title",
+     "size": 80,
+     "color": "#ffffff",
+     "box": "#e53935",
+     "x": 1350,
+     "y": 720,
+     "in": "@subscribe"
+    },
+    {
+     "type": "guy",
+     "x": 600,
+     "y": 900,
+     "pose": "think",
+     "face": "think",
+     "acc": [
+      "helmet"
+     ],
+     "shirt": "#eceff1",
+     "keys": [
+      {
+       "at": "@comments",
+       "pose": "point",
+       "face": "happy"
+      },
+      {
+       "at": "@subscribe",
+       "pose": "wave",
+       "face": "grin"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "short": {
+  "header": "What if you fell into a black hole?",
+  "scenes": [
+   "b01",
+   "b02",
+   "b03",
+   "b04",
+   {
+    "id": "bo1",
+    "say": "But a giant black hole is a whole different story. Full video on the channel.",
+    "bg": "space",
+    "hold": 0.6,
+    "items": [
+     {
+      "type": "guy",
+      "x": 600,
+      "y": 800,
+      "pose": "float",
+      "face": "smirk",
+      "acc": [
+       "helmet"
+      ],
+      "shirt": "#eceff1",
+      "keys": [
+       {
+        "at": "@full",
+        "pose": "pointUp",
+        "face": "excited"
+       }
+      ]
+     },
+     {
+      "type": "text",
+      "text": "FULL VIDEO\nON THE CHANNEL",
+      "font": "title",
+      "size": 96,
+      "color": "#f2a541",
+      "outline": "#1f1d1a",
+      "x": 1250,
+      "y": 450,
+      "in": "@full"
+     }
+    ]
+   }
+  ]
+ },
+ "extra_shorts": [
+  {
+   "header": "What would your friend see?",
+   "title": "Your friend watches you fall into a black hole 🕳️ #whatif",
+   "description": "From far away, you'd seem to freeze at the edge. Full video on the channel! #whatif #space #blackhole",
+   "scenes": [
+    {
+     "id": "bx1",
+     "say": "If you fell into a giant black hole, a friend watching from far away would see something really strange.",
+     "bg": "space",
+     "cam": {
+      "z0": 1.08,
+      "z1": 1.0,
+      "punch": [
+       {
+        "at": "@strange",
+        "amt": 0.1
+       }
+      ]
+     },
+     "items": [
+      {
+       "type": "blackhole",
+       "x": 1350,
+       "y": 500,
+       "r": 120
+      },
+      {
+       "type": "guy",
+       "x": 500,
+       "y": 760,
+       "pose": "stand",
+       "face": "neutral",
+       "acc": [
+        "helmet"
+       ],
+       "shirt": "#80cbc4",
+       "keys": [
+        {
+         "at": "@friend",
+         "pose": "point",
+         "face": "think"
+        },
+        {
+         "at": "@strange",
+         "pose": "shock",
+         "face": "wow"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "text": "SOMETHING\nSTRANGE",
+       "font": "title",
+       "size": 90,
+       "color": "#ffd54a",
+       "outline": "#1f1d1a",
+       "x": 1350,
+       "y": 860,
+       "in": "@strange",
+       "enter": "zoom"
+      }
+     ]
+    },
+    "b06",
+    "b07",
+    "b08",
+    {
+     "id": "bx2",
+     "say": "Would you take the trip? Full video on the channel.",
+     "bg": "blue",
+     "ground": 900,
+     "hold": 0.6,
+     "items": [
+      {
+       "type": "guy",
+       "x": 600,
+       "y": 900,
+       "pose": "shrug",
+       "face": "smirk",
+       "keys": [
+        {
+         "at": "@full",
+         "pose": "pointUp",
+         "face": "excited"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "text": "FULL VIDEO\nON THE CHANNEL",
+       "font": "title",
+       "size": 96,
+       "color": "#f2a541",
+       "outline": "#1f1d1a",
+       "x": 1250,
+       "y": 450,
+       "in": "@full"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "thumb": {
+  "bg": "tdark",
+  "ground": 1100,
+  "items": [
+   {
+    "type": "stars",
+    "x": 960,
+    "y": 540,
+    "w": 1920,
+    "h": 1080,
+    "n": 80
+   },
+   {
+    "type": "blackhole",
+    "x": 1350,
+    "y": 560,
+    "r": 170
+   },
+   {
+    "type": "guy",
+    "x": 620,
+    "y": 720,
+    "s": 1.1,
+    "pose": "fly",
+    "face": "scared",
+    "acc": [
+     "helmet"
+    ],
+    "shirt": "#eceff1",
+    "stretch": {
+     "at": 0,
+     "dur": 0.5,
+     "amt": 2.2,
+     "dir": "x"
+    },
+    "dir": -1
+   },
+   {
+    "type": "text",
+    "text": "SPAGHETTI\nME?!",
+    "font": "title",
+    "size": 150,
+    "color": "#ffd54a",
+    "outline": "#1f1d1a",
+    "x": 600,
+    "y": 260
+   }
+  ]
+ },
+ "meta": {
+  "titles": [
+   "What If You Fell Into a Black Hole?",
+   "What Happens If You Fall Into a Black Hole?",
+   "I Fell Into a Black Hole (Animated)"
+  ],
+  "description": "What would actually happen if you fell into a black hole?\n\nIn this animated what-if, we look at why a small black hole would stretch you into a noodle (yes, scientists call it spaghettification), why you could cross the edge of a giant one without feeling anything, what a friend watching from far away would see, why time runs slower near a black hole, and why nobody knows what's inside.\n\nDon't worry: the closest known black hole is more than a thousand light-years away.\n\nWould you take the trip? Tell me in the comments!\n\n#whatif #animation #space #blackhole #science #hypothetical",
+  "tags": [
+   "what if",
+   "black hole",
+   "what if you fell into a black hole",
+   "spaghettification",
+   "event horizon",
+   "space",
+   "science",
+   "animation",
+   "stick figure animation",
+   "astronomy",
+   "physics",
+   "hypothetical"
+  ],
+  "short_title": "What if you fell into a black hole? 🕳️ #whatif #animation",
+  "short_description": "Scientists call it spaghettification. Full video on the channel! #whatif #space #blackhole",
+  "pinned_comment": "Would you take a trip past a black hole if you knew you'd make it back? 🕳️"
+ }
+}

@@ -1046,6 +1046,38 @@ const Box: PropFC = ({it, k, accent}) => {
 
 const Earthquake: PropFC = () => null;
 
+const BlackHole: PropFC = ({it, t, k}) => {
+  const r = num(it.r, 110);
+  const R = r * 2.3;
+  const ry = r * 0.42;
+  const id = `bhg${k}`;
+  const flow = -t * 160;
+  const back = `M ${-R} 0 A ${R} ${ry} 0 0 1 ${R} 0`;
+  const front = `M ${R} 0 A ${R} ${ry} 0 0 1 ${-R} 0`;
+  const disk = (d: string, kk: number) => (
+    <g>
+      <path d={d} stroke="#e65100" strokeWidth={r * 0.36} fill="none" strokeLinecap="round" />
+      <path d={d} stroke="#ff9800" strokeWidth={r * 0.24} fill="none" strokeLinecap="round" />
+      <path d={d} stroke="#ffe082" strokeWidth={r * 0.07} fill="none" strokeDasharray={`${r * 0.6} ${r * 0.35}`} strokeDashoffset={flow} />
+      <RPath d={d} o={{strokeWidth: 4, roughness: 0.6}} k={kk} />
+    </g>
+  );
+  return (
+    <g>
+      <defs>
+        <radialGradient id={id}>
+          <stop offset="0%" stopColor="#ffb74d" stopOpacity={0.55} />
+          <stop offset="100%" stopColor="#ffb74d" stopOpacity={0} />
+        </radialGradient>
+      </defs>
+      {it.glow !== false && <ellipse cx={0} cy={0} rx={R * 1.35} ry={r * 1.9} fill={`url(#${id})`} />}
+      {disk(back, k)}
+      <circle cx={0} cy={0} r={r * 1.1} fill="none" stroke="#ffe0b2" strokeWidth={r * 0.08} opacity={0.9} />
+      <RCircle cx={0} cy={0} d={r * 2} o={SOLID('#05050a', {strokeWidth: 5})} k={k + 3} />
+      {disk(front, k + 5)}
+    </g>
+  );
+};
 const Planet: PropFC = ({it, k}) => {
   const r = num(it.r, 120);
   return (
@@ -1768,6 +1800,7 @@ export const PROPS: Record<string, PropFC> = {
   box: Box,
   quake: Earthquake,
   planet: Planet,
+  blackhole: BlackHole,
   cable: Cable,
   frame: Frame,
 };

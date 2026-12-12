@@ -152,9 +152,25 @@ export const ItemView: React.FC<{it: Item; t: number; idx: number; sceneId: stri
   const lt = t - tin;
   if (it.type === 'guy') {
     const st = guyState(it, t);
-    const piv = `translate(${st.x} ${st.y - 200 * st.s}) scale(${fx.sc} ${fx.sc * fx.sy}) translate(${-st.x} ${-(st.y - 200 * st.s)})`;
+    // esticar ("esparguete") e desvanecer: {at, dur, amt, dir} / {at, dur}
+    const sp = it.stretch as {at?: number; dur?: number; amt?: number; dir?: string} | undefined;
+    let ssx = 1;
+    let ssy = 1;
+    if (sp) {
+      const a = 1 + ((sp.amt ?? 2.5) - 1) * easeInOut(clamp((t - (sp.at ?? 0)) / (sp.dur ?? 1.5)));
+      if (sp.dir === 'y') {
+        ssy = a;
+        ssx = 1 / Math.sqrt(a);
+      } else {
+        ssx = a;
+        ssy = 1 / Math.sqrt(a);
+      }
+    }
+    const fd = it.fade as {at?: number; dur?: number} | undefined;
+    const fop = fd ? 1 - easeInOut(clamp((t - (fd.at ?? 0)) / (fd.dur ?? 2))) : 1;
+    const piv = `translate(${st.x} ${st.y - 200 * st.s}) scale(${fx.sc * ssx} ${fx.sc * fx.sy * ssy}) translate(${-st.x} ${-(st.y - 200 * st.s)})`;
     return (
-      <g opacity={fx.op} transform={`translate(${fx.dx} ${fx.dy}) ${piv}`} filter={it.halo !== false || dark ? 'url(#halo)' : undefined}>
+      <g opacity={fx.op * fop} transform={`translate(${fx.dx} ${fx.dy}) ${piv}`} filter={it.halo !== false || dark ? 'url(#halo)' : undefined}>
         <Guy it={it} t={t} seed={k % 97} />
       </g>
     );
