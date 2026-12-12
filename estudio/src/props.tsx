@@ -17,6 +17,7 @@ import {Crevasse, Everest, Fossil, O2Tank, Pot, PrayerFlags, Ridge, Serac, Snowf
 import {Greenhouse, IceCore, IceSheet, PolarBase, Sauna, SouthPole} from './polarprops';
 import {AshPlume, LavaBomb, LavaLake, PyroFlow, Volcano} from './volcanoprops';
 import {CatScale, Dropsonde, EyeWall, HunterPlane, Hurricane} from './hurricaneprops';
+import {Baleen, Boat, Humpback, Kayak, Krill, SpermWhale, Spout, Stomach} from './whaleprops';
 
 export type PropFC = React.FC<{it: Item; t: number; lt: number; k: number; accent: string; dark?: boolean}>;
 
@@ -99,6 +100,14 @@ const Window: PropFC = ({it, t, k}) => {
         </g>
       ) : sky === 'day' ? (
         <circle cx={w * 0.2} cy={-h * 0.18} r={30} fill="#ffd54a" stroke={INK} strokeWidth={3} />
+      ) : sky === 'storm' ? (
+        <g>
+          {[0, 1, 2, 3, 4, 5].map((i) => {
+            const y0 = -h / 2 + ((t * 420 + i * 61) % h);
+            const x0 = -w / 2 + 20 + i * ((w - 40) / 5);
+            return <line key={i} x1={x0} y1={y0} x2={x0 - 10} y2={Math.min(h / 2, y0 + 34)} stroke="#cfe3f2" strokeWidth={4} strokeLinecap="round" />;
+          })}
+        </g>
       ) : (
         <circle cx={0} cy={h * 0.3} r={44} fill="#ff8a50" />
       )}
@@ -2259,6 +2268,7 @@ export const PROPS: Record<string, PropFC> = {
   polarbase: PolarBase, southpole: SouthPole, icecore: IceCore, icesheet: IceSheet, greenhouse: Greenhouse, sauna: Sauna,
   volcano: Volcano, lavalake: LavaLake, ashplume: AshPlume, pyroflow: PyroFlow, lavabomb: LavaBomb,
   hurricane: Hurricane, eyewall: EyeWall, dropsonde: Dropsonde, catscale: CatScale, hunter: HunterPlane,
+  spermwhale: SpermWhale, humpback: Humpback, spout: Spout, krill: Krill, baleen: Baleen, stomach: Stomach, boat: Boat, kayak: Kayak,
   gasgiant: GasGiant,
   pluto: Pluto,
   tub: Tub,

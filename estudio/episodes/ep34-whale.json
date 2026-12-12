@@ -1,0 +1,3732 @@
+{
+ "id": "ep34-whale",
+ "title": "What If You Got Swallowed by a Whale?",
+ "voice": "am_michael",
+ "speed": 1.05,
+ "accent": "#4fc3f7",
+ "captions": "long",
+ "music": {
+  "mood": "calm",
+  "seed": 334,
+  "vol": 0.07
+ },
+ "scenes": [
+  {
+   "id": "w01",
+   "say": "You're snorkeling in calm, blue water when the sea around you suddenly fills with tiny fish. Then a giant shadow rises from below. A mouth opens, wide enough to swallow a car, and everything goes dark. What would really happen if you got swallowed by a whale?",
+   "bg": "reef",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.08,
+    "shake": [
+     {
+      "at": "@dark",
+      "dur": 0.6,
+      "amt": 10
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@snorkeling",
+     "name": "splash",
+     "vol": 0.35
+    },
+    {
+     "at": "@fish",
+     "name": "bubble",
+     "vol": 0.4
+    },
+    {
+     "at": "@shadow",
+     "name": "rumble",
+     "vol": 0.45
+    },
+    {
+     "at": "@mouth",
+     "name": "whoosh",
+     "vol": 0.45
+    },
+    {
+     "at": "@car",
+     "name": "boing",
+     "vol": 0.35
+    },
+    {
+     "at": "@dark",
+     "name": "thud",
+     "vol": 0.5
+    },
+    {
+     "at": "@whale",
+     "name": "drumroll",
+     "vol": 0.35
+    }
+   ],
+   "items": [
+    {
+     "type": "guy",
+     "x": 960,
+     "y": 520,
+     "pose": "float",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@shadow",
+       "pose": "float",
+       "face": "worried"
+      },
+      {
+       "at": "@mouth",
+       "pose": "scared",
+       "face": "scared"
+      }
+     ],
+     "acc": [
+      "goggles"
+     ]
+    },
+    {
+     "type": "krill",
+     "x": 960,
+     "y": 560,
+     "w": 1300,
+     "h": 500,
+     "n": 60,
+     "color": "#b3e5fc",
+     "in": "@fish"
+    },
+    {
+     "type": "humpback",
+     "x": 960,
+     "y": 1500,
+     "s": 1.5,
+     "open": 1,
+     "openAt": 4,
+     "in": "@shadow",
+     "rot": -60,
+     "to": [
+      {
+       "at": "@shadow",
+       "y": 1500
+      },
+      {
+       "at": "@dark",
+       "y": 820
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "WIDE ENOUGH\nFOR A CAR",
+     "font": "title",
+     "size": 70,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1500,
+     "y": 220,
+     "in": "@car",
+     "out": "@dark"
+    },
+    {
+     "type": "shade",
+     "color": "#0b1220",
+     "opacity": 0.92,
+     "in": "@dark",
+     "fadeDur": 0.3
+    },
+    {
+     "type": "text",
+     "text": "SWALLOWED\nBY A WHALE?",
+     "font": "title",
+     "size": 110,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 480,
+     "in": "@whale"
+    }
+   ]
+  },
+  {
+   "id": "w02",
+   "say": "It sounds like something from an old legend, but it's actually happened. In 2021, a lobster diver off the coast of Massachusetts was suddenly scooped up by a humpback whale. For around thirty seconds, he was inside its mouth, in total darkness.",
+   "bg": "deep",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "sfx": [
+    {
+     "at": "@legend",
+     "name": "magic",
+     "vol": 0.35
+    },
+    {
+     "at": "@actually",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@2021",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@scooped",
+     "name": "whoosh",
+     "vol": 0.5
+    },
+    {
+     "at": "@thirty",
+     "name": "tick",
+     "vol": 0.45
+    },
+    {
+     "at": "@darkness",
+     "name": "heartbeat",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "text",
+     "text": "IT ACTUALLY HAPPENED",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 170,
+     "in": "@actually",
+     "out": "@scooped"
+    },
+    {
+     "type": "guy",
+     "x": 1150,
+     "y": 560,
+     "pose": "float",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@scooped",
+       "pose": "scared",
+       "face": "scared"
+      }
+     ],
+     "acc": [
+      "goggles"
+     ],
+     "out": "@thirty"
+    },
+    {
+     "type": "humpback",
+     "x": 600,
+     "y": 600,
+     "s": 1.0,
+     "open": 1,
+     "openAt": 0.2,
+     "closeAt": 3.0,
+     "in": "@diver"
+    },
+    {
+     "type": "text",
+     "text": "MASSACHUSETTS, 2021",
+     "font": "title",
+     "size": 70,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 170,
+     "in": "@2021",
+     "out": "@scooped"
+    },
+    {
+     "type": "text",
+     "text": "~30 SECONDS",
+     "font": "title",
+     "size": 90,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 220,
+     "in": "@thirty"
+    },
+    {
+     "type": "clock",
+     "x": 1450,
+     "y": 460,
+     "r": 110,
+     "h": 12,
+     "m": 0,
+     "spin": true,
+     "in": "@thirty"
+    }
+   ]
+  },
+  {
+   "id": "w03",
+   "say": "Then the whale rose to the surface, shook its head, and spat him out. He got away with bruises. And in 2025, a young kayaker in southern Chile was gulped up, kayak and all, and released just a few seconds later. So what's going on?",
+   "bg": "ocean",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@rose",
+     "name": "whooshup",
+     "vol": 0.45
+    },
+    {
+     "at": "@spat",
+     "name": "splash",
+     "vol": 0.5
+    },
+    {
+     "at": "@bruises",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@2025",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@gulped",
+     "name": "whoosh",
+     "vol": 0.45
+    },
+    {
+     "at": "@released",
+     "name": "splash",
+     "vol": 0.45
+    },
+    {
+     "at": "@going",
+     "name": "think",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "sea",
+     "x": 960,
+     "y": 620,
+     "w": 2400,
+     "color": "#2f7fb8",
+     "in": 0
+    },
+    {
+     "type": "humpback",
+     "x": 700,
+     "y": 700,
+     "s": 0.9,
+     "rot": -25,
+     "in": 0,
+     "out": "@2025"
+    },
+    {
+     "type": "guy",
+     "x": 1200,
+     "y": 560,
+     "pose": "fly",
+     "face": "dizzy",
+     "keys": [
+      {
+       "at": "@bruises",
+       "pose": "stand",
+       "face": "blank"
+      }
+     ],
+     "acc": [
+      "goggles"
+     ],
+     "in": "@spat",
+     "out": "@2025",
+     "to": [
+      {
+       "at": "@spat",
+       "x": 900,
+       "y": 560
+      },
+      {
+       "at": "@bruises",
+       "x": 1250,
+       "y": 640
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "SPAT OUT!",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 200,
+     "in": "@spat",
+     "out": "@2025"
+    },
+    {
+     "type": "text",
+     "text": "JUST BRUISES",
+     "font": "title",
+     "size": 70,
+     "color": "#66bb6a",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 330,
+     "in": "@bruises",
+     "out": "@2025"
+    },
+    {
+     "type": "kayak",
+     "x": 1100,
+     "y": 620,
+     "in": "@2025"
+    },
+    {
+     "type": "guy",
+     "x": 1100,
+     "y": 600,
+     "pose": "sit",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@gulped",
+       "pose": "sit",
+       "face": "shock"
+      },
+      {
+       "at": "@released",
+       "pose": "sit",
+       "face": "dizzy"
+      }
+     ],
+     "s": 0.7,
+     "in": "@2025"
+    },
+    {
+     "type": "text",
+     "text": "CHILE, 2025",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 760,
+     "y": 220,
+     "in": "@2025"
+    },
+    {
+     "type": "text",
+     "text": "WHAT IS GOING ON?",
+     "font": "title",
+     "size": 80,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 900,
+     "in": "@going"
+    }
+   ]
+  },
+  {
+   "id": "w04",
+   "say": "To understand it, you need to know there are two very different kinds of whales. Toothed whales, like dolphins, orcas and sperm whales, hunt with teeth. Baleen whales, like humpbacks and blue whales, have no teeth at all.",
+   "bg": "ocean",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@two",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@Toothed",
+     "name": "snap",
+     "vol": 0.45
+    },
+    {
+     "at": "@dolphins",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@sperm",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@Baleen",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@no",
+     "name": "wrong",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "text",
+     "text": "TWO KINDS",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 140,
+     "in": "@two",
+     "out": "@Toothed"
+    },
+    {
+     "type": "text",
+     "text": "TOOTHED",
+     "font": "title",
+     "size": 90,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 520,
+     "y": 160,
+     "in": "@Toothed"
+    },
+    {
+     "type": "spermwhale",
+     "x": 520,
+     "y": 520,
+     "s": 0.5,
+     "open": 0.8,
+     "openAt": 0.5,
+     "in": "@Toothed"
+    },
+    {
+     "type": "dolphin",
+     "x": 520,
+     "y": 820,
+     "s": 0.6,
+     "in": "@dolphins"
+    },
+    {
+     "type": "text",
+     "text": "BALEEN",
+     "font": "title",
+     "size": 90,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1420,
+     "y": 160,
+     "in": "@Baleen"
+    },
+    {
+     "type": "humpback",
+     "x": 1420,
+     "y": 560,
+     "s": 0.55,
+     "in": "@Baleen"
+    },
+    {
+     "type": "text",
+     "text": "NO TEETH!",
+     "font": "title",
+     "size": 80,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1420,
+     "y": 860,
+     "in": "@no"
+    }
+   ]
+  },
+  {
+   "id": "w05",
+   "say": "Instead, baleen whales have hundreds of plates hanging from their upper jaw, made of keratin, the same stuff as your fingernails. Together, they work like a giant sieve.",
+   "bg": "deep",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "sfx": [
+    {
+     "at": "@hundreds",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@keratin",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@fingernails",
+     "name": "boing",
+     "vol": 0.35
+    },
+    {
+     "at": "@sieve",
+     "name": "splash",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "baleen",
+     "x": 960,
+     "y": 520,
+     "w": 1100,
+     "h": 380,
+     "water": false,
+     "in": "@hundreds",
+     "to": [
+      {
+       "at": "@sieve",
+       "s": 1.0
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "100s OF PLATES",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 150,
+     "in": "@hundreds",
+     "out": "@keratin"
+    },
+    {
+     "type": "text",
+     "text": "KERATIN = FINGERNAILS",
+     "font": "title",
+     "size": 80,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 150,
+     "in": "@keratin",
+     "out": "@sieve"
+    },
+    {
+     "type": "baleen",
+     "x": 960,
+     "y": 520,
+     "w": 1100,
+     "h": 380,
+     "in": "@sieve"
+    },
+    {
+     "type": "text",
+     "text": "A GIANT SIEVE",
+     "font": "title",
+     "size": 90,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 900,
+     "in": "@sieve"
+    }
+   ]
+  },
+  {
+   "id": "w06",
+   "say": "When a humpback finds a big school of fish or krill, it charges in with its mouth wide open. Folds in its throat stretch like an accordion, and its mouth balloons with tons of water. Then it pushes the water out through its baleen, and swallows the food that's left behind.",
+   "bg": "reef",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "sfx": [
+    {
+     "at": "@school",
+     "name": "bubble",
+     "vol": 0.4
+    },
+    {
+     "at": "@charges",
+     "name": "whoosh",
+     "vol": 0.5
+    },
+    {
+     "at": "@Folds",
+     "name": "zip",
+     "vol": 0.4
+    },
+    {
+     "at": "@accordion",
+     "name": "boing",
+     "vol": 0.4
+    },
+    {
+     "at": "@balloons",
+     "name": "splash",
+     "vol": 0.5
+    },
+    {
+     "at": "@pushes",
+     "name": "splash",
+     "vol": 0.4
+    },
+    {
+     "at": "@swallows",
+     "name": "pop",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "krill",
+     "x": 1350,
+     "y": 520,
+     "w": 600,
+     "h": 360,
+     "n": 70,
+     "in": "@school",
+     "out": "@balloons"
+    },
+    {
+     "type": "humpback",
+     "x": 500,
+     "y": 560,
+     "s": 1.0,
+     "open": 1,
+     "openAt": 2.2,
+     "openDur": 1.6,
+     "closeAt": 9.5,
+     "in": 0,
+     "to": [
+      {
+       "at": "@charges",
+       "x": 500
+      },
+      {
+       "at": "@balloons",
+       "x": 1000
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "LUNGE!",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 170,
+     "in": "@charges",
+     "out": "@Folds"
+    },
+    {
+     "type": "text",
+     "text": "THROAT STRETCHES",
+     "font": "title",
+     "size": 80,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 170,
+     "in": "@Folds",
+     "out": "@pushes"
+    },
+    {
+     "type": "text",
+     "text": "WATER OUT, FOOD IN",
+     "font": "title",
+     "size": 80,
+     "color": "#66bb6a",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 170,
+     "in": "@pushes"
+    }
+   ]
+  },
+  {
+   "id": "w07",
+   "say": "That's exactly what happened to those divers. They were in the wrong place at the wrong time, right in the middle of a whale's lunch. And here's the good news. A humpback can't swallow you, even if it wanted to.",
+   "bg": "ocean",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@exactly",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@wrong",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@lunch",
+     "name": "bubble",
+     "vol": 0.4
+    },
+    {
+     "at": "@good",
+     "name": "sparkle",
+     "vol": 0.45
+    },
+    {
+     "at": "@swallow",
+     "name": "wrong",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "guy",
+     "x": 700,
+     "y": 560,
+     "pose": "float",
+     "face": "worried",
+     "keys": [
+      {
+       "at": "@good",
+       "pose": "float",
+       "face": "happy"
+      },
+      {
+       "at": "@swallow",
+       "pose": "cheer",
+       "face": "happy"
+      }
+     ],
+     "acc": [
+      "goggles"
+     ]
+    },
+    {
+     "type": "krill",
+     "x": 700,
+     "y": 560,
+     "w": 700,
+     "h": 400,
+     "n": 60,
+     "in": 0,
+     "out": "@good"
+    },
+    {
+     "type": "text",
+     "text": "WRONG PLACE,\nWRONG TIME",
+     "font": "title",
+     "size": 80,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 260,
+     "in": "@wrong",
+     "out": "@good"
+    },
+    {
+     "type": "text",
+     "text": "GOOD NEWS",
+     "font": "title",
+     "size": 100,
+     "color": "#66bb6a",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 260,
+     "in": "@good"
+    },
+    {
+     "type": "text",
+     "text": "IT CAN'T SWALLOW YOU",
+     "font": "title",
+     "size": 64,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 420,
+     "in": "@swallow"
+    }
+   ]
+  },
+  {
+   "id": "w08",
+   "say": "For an animal this huge, its throat is surprisingly narrow, built for swallowing tiny fish and krill, not people. So when a humpback finds something big in its mouth, it simply opens up and lets it go.",
+   "bg": "ocean",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "sfx": [
+    {
+     "at": "@narrow",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@tiny",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@people",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@opens",
+     "name": "splash",
+     "vol": 0.45
+    },
+    {
+     "at": "@go",
+     "name": "whoosh",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "humpback",
+     "x": 760,
+     "y": 560,
+     "s": 1.1,
+     "open": 1,
+     "openAt": 6.5,
+     "in": 0
+    },
+    {
+     "type": "arrow",
+     "x": 1500,
+     "y": 760,
+     "x2": 900,
+     "y2": 640,
+     "color": "#ffd54a",
+     "in": "@narrow",
+     "out": "@opens"
+    },
+    {
+     "type": "text",
+     "text": "NARROW THROAT",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1500,
+     "y": 860,
+     "in": "@narrow",
+     "out": "@opens"
+    },
+    {
+     "type": "text",
+     "text": "KRILL ✓   YOU ✗",
+     "font": "title",
+     "size": 80,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 200,
+     "in": "@people",
+     "out": "@opens"
+    },
+    {
+     "type": "guy",
+     "x": 1300,
+     "y": 500,
+     "pose": "fly",
+     "face": "dizzy",
+     "acc": [
+      "goggles"
+     ],
+     "in": "@go",
+     "to": [
+      {
+       "at": "@go",
+       "x": 1100,
+       "y": 520
+      },
+      {
+       "at": "end",
+       "x": 1650,
+       "y": 300
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "LET GO!",
+     "font": "title",
+     "size": 100,
+     "color": "#66bb6a",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 200,
+     "in": "@go"
+    }
+   ]
+  },
+  {
+   "id": "w09",
+   "say": "The same goes for the biggest whale of all. The blue whale can grow to about thirty meters long, and it's probably the largest animal that has ever lived, bigger than any dinosaur. Its tongue alone can weigh as much as an elephant.",
+   "bg": "deep",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "sfx": [
+    {
+     "at": "@blue",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@thirty",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@largest",
+     "name": "drumroll",
+     "vol": 0.35
+    },
+    {
+     "at": "@dinosaur",
+     "name": "thud",
+     "vol": 0.4
+    },
+    {
+     "at": "@tongue",
+     "name": "boing",
+     "vol": 0.4
+    },
+    {
+     "at": "@elephant",
+     "name": "thud",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "whale",
+     "x": 960,
+     "y": 560,
+     "s": 2.0,
+     "color": "#6f8fb5",
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "BLUE WHALE",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 140,
+     "in": "@blue",
+     "out": "@thirty"
+    },
+    {
+     "type": "text",
+     "text": "~30 METERS",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 140,
+     "in": "@thirty",
+     "out": "@largest"
+    },
+    {
+     "type": "text",
+     "text": "BIGGEST ANIMAL EVER?",
+     "font": "title",
+     "size": 80,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 140,
+     "in": "@largest",
+     "out": "@tongue"
+    },
+    {
+     "type": "text",
+     "text": "TONGUE = AN ELEPHANT",
+     "font": "title",
+     "size": 80,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 900,
+     "in": "@tongue"
+    }
+   ]
+  },
+  {
+   "id": "w09b",
+   "say": "And like us, whales are mammals. They breathe air through blowholes on top of their heads. When a blue whale comes up and breathes out, its spout can shoot about nine meters into the air, as tall as a three story building.",
+   "bg": "ocean",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@mammals",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@blowholes",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@breathes",
+     "name": "whooshup",
+     "vol": 0.45
+    },
+    {
+     "at": "@nine",
+     "name": "splash",
+     "vol": 0.45
+    },
+    {
+     "at": "@three",
+     "name": "boing",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "sea",
+     "x": 960,
+     "y": 640,
+     "w": 2400,
+     "color": "#2f7fb8",
+     "in": 0
+    },
+    {
+     "type": "whale",
+     "x": 900,
+     "y": 680,
+     "s": 1.4,
+     "color": "#6f8fb5",
+     "in": 0
+    },
+    {
+     "type": "spout",
+     "x": 1080,
+     "y": 560,
+     "h": 380,
+     "in": "@breathes"
+    },
+    {
+     "type": "text",
+     "text": "MAMMALS, LIKE US",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 150,
+     "in": "@mammals",
+     "out": "@nine"
+    },
+    {
+     "type": "text",
+     "text": "~9 M SPOUT",
+     "font": "title",
+     "size": 100,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1500,
+     "y": 220,
+     "in": "@nine"
+    },
+    {
+     "type": "skyline",
+     "x": 1600,
+     "y": 640,
+     "w": 220,
+     "n": 1,
+     "seed": 4,
+     "s": 0.9,
+     "in": "@three"
+    }
+   ]
+  },
+  {
+   "id": "w10",
+   "say": "A single gulp from a blue whale can take in a volume of water about as big as the whale itself. It can eat several tonnes of krill in a single day, all through a throat that's far too small for you.",
+   "bg": "deep",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@gulp",
+     "name": "splash",
+     "vol": 0.5
+    },
+    {
+     "at": "@itself",
+     "name": "boing",
+     "vol": 0.4
+    },
+    {
+     "at": "@tonnes",
+     "name": "thud",
+     "vol": 0.4
+    },
+    {
+     "at": "@krill",
+     "name": "bubble",
+     "vol": 0.4
+    },
+    {
+     "at": "@small",
+     "name": "wrong",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "humpback",
+     "x": 760,
+     "y": 560,
+     "s": 1.0,
+     "color": "#6f8fb5",
+     "open": 1,
+     "openAt": 0.6,
+     "openDur": 1.2,
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "ONE GULP ≈ ITS OWN SIZE",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 140,
+     "in": "@itself",
+     "out": "@tonnes"
+    },
+    {
+     "type": "krill",
+     "x": 1450,
+     "y": 560,
+     "w": 520,
+     "h": 520,
+     "n": 90,
+     "in": "@tonnes"
+    },
+    {
+     "type": "text",
+     "text": "TONNES OF KRILL A DAY",
+     "font": "title",
+     "size": 80,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 140,
+     "in": "@tonnes",
+     "out": "@small"
+    },
+    {
+     "type": "text",
+     "text": "STILL TOO SMALL FOR YOU",
+     "font": "title",
+     "size": 80,
+     "color": "#66bb6a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 140,
+     "in": "@small"
+    }
+   ]
+  },
+  {
+   "id": "w10b",
+   "say": "Even blue whale babies are giants. A newborn calf is already about seven meters long, and while it drinks its mother's super fatty milk, it can gain around ninety kilograms a day. That's like gaining the weight of a grown adult, every single day.",
+   "bg": "deep",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@babies",
+     "name": "chime",
+     "vol": 0.4
+    },
+    {
+     "at": "@seven",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@milk",
+     "name": "bubble",
+     "vol": 0.4
+    },
+    {
+     "at": "@ninety",
+     "name": "pop",
+     "vol": 0.45
+    },
+    {
+     "at": "@adult",
+     "name": "boing",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "whale",
+     "x": 700,
+     "y": 480,
+     "s": 1.3,
+     "color": "#6f8fb5",
+     "in": 0
+    },
+    {
+     "type": "whale",
+     "x": 1200,
+     "y": 700,
+     "s": 0.55,
+     "color": "#6f8fb5",
+     "in": "@babies"
+    },
+    {
+     "type": "text",
+     "text": "BABY: ~7 M",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 180,
+     "in": "@seven",
+     "out": "@ninety"
+    },
+    {
+     "type": "text",
+     "text": "+90 KG A DAY",
+     "font": "title",
+     "size": 100,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 180,
+     "in": "@ninety"
+    },
+    {
+     "type": "guy",
+     "x": 1650,
+     "y": 900,
+     "pose": "stand",
+     "face": "wow",
+     "in": "@adult"
+    },
+    {
+     "type": "text",
+     "text": "= ONE ADULT",
+     "font": "title",
+     "size": 64,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1650,
+     "y": 520,
+     "in": "@adult"
+    }
+   ]
+  },
+  {
+   "id": "w11",
+   "say": "So is there any whale that could actually swallow a person? Yes. Just one. The sperm whale. It's the biggest predator with teeth on the planet, growing up to about sixteen meters long, and its giant square head takes up about a third of its body.",
+   "bg": "deep",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.07,
+    "shake": [
+     {
+      "at": "@sperm",
+      "dur": 0.6,
+      "amt": 8
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@any",
+     "name": "think",
+     "vol": 0.4
+    },
+    {
+     "at": "@Yes",
+     "name": "drumroll",
+     "vol": 0.35
+    },
+    {
+     "at": "@sperm",
+     "name": "thud",
+     "vol": 0.5
+    },
+    {
+     "at": "@predator",
+     "name": "snap",
+     "vol": 0.45
+    },
+    {
+     "at": "@sixteen",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@third",
+     "name": "pop",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "text",
+     "text": "ANY WHALE?",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 300,
+     "in": "@any",
+     "out": "@sperm"
+    },
+    {
+     "type": "text",
+     "text": "JUST ONE...",
+     "font": "title",
+     "size": 80,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 460,
+     "in": "@Just",
+     "out": "@sperm"
+    },
+    {
+     "type": "spermwhale",
+     "x": 960,
+     "y": 560,
+     "s": 1.15,
+     "open": 0.7,
+     "openAt": 3.0,
+     "in": "@sperm"
+    },
+    {
+     "type": "text",
+     "text": "THE SPERM WHALE",
+     "font": "title",
+     "size": 100,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 140,
+     "in": "@sperm",
+     "out": "@sixteen"
+    },
+    {
+     "type": "text",
+     "text": "UP TO ~16 M",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 140,
+     "in": "@sixteen",
+     "out": "@third"
+    },
+    {
+     "type": "text",
+     "text": "HEAD = 1/3 OF ITS BODY",
+     "font": "title",
+     "size": 80,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 140,
+     "in": "@third"
+    }
+   ]
+  },
+  {
+   "id": "w12",
+   "say": "Sperm whales dive more than two kilometers into the deep, hold their breath for over an hour, and hunt in total darkness, using clicks so loud they're among the loudest sounds made by any animal.",
+   "bg": "abyss",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "sfx": [
+    {
+     "at": "@dive",
+     "name": "whoosh",
+     "vol": 0.45
+    },
+    {
+     "at": "@two",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@breath",
+     "name": "clock",
+     "vol": 0.4
+    },
+    {
+     "at": "@darkness",
+     "name": "heartbeat",
+     "vol": 0.4
+    },
+    {
+     "at": "@clicks",
+     "name": "tick",
+     "vol": 0.55
+    },
+    {
+     "at": "@loudest",
+     "name": "knock",
+     "vol": 0.5
+    }
+   ],
+   "items": [
+    {
+     "type": "spermwhale",
+     "x": 1100,
+     "y": 260,
+     "s": 0.6,
+     "rot": 50,
+     "in": 0,
+     "to": [
+      {
+       "at": "@dive",
+       "x": 1100,
+       "y": 260
+      },
+      {
+       "at": "@darkness",
+       "x": 1000,
+       "y": 620
+      }
+     ]
+    },
+    {
+     "type": "depthchart",
+     "x": 300,
+     "y": 120,
+     "w": 260,
+     "h": 820,
+     "maxDepth": 3000,
+     "zones": [
+      [
+       "SUNLIT",
+       0,
+       "#1e5aa0"
+      ],
+      [
+       "TWILIGHT",
+       200,
+       "#123c6e"
+      ],
+      [
+       "MIDNIGHT",
+       1000,
+       "#0a2240"
+      ]
+     ],
+     "marker": 2000,
+     "in": "@two"
+    },
+    {
+     "type": "text",
+     "text": "2+ KM DOWN",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 140,
+     "in": "@two",
+     "out": "@breath"
+    },
+    {
+     "type": "text",
+     "text": "1+ HOUR, ONE BREATH",
+     "font": "title",
+     "size": 80,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 140,
+     "in": "@breath",
+     "out": "@clicks"
+    },
+    {
+     "type": "text",
+     "text": "CLICK! CLICK!",
+     "font": "title",
+     "size": 100,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 140,
+     "in": "@clicks",
+     "out": "@loudest"
+    },
+    {
+     "type": "text",
+     "text": "ONE OF THE LOUDEST\nANIMALS ON EARTH",
+     "font": "title",
+     "size": 70,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 160,
+     "in": "@loudest"
+    }
+   ]
+  },
+  {
+   "id": "w13",
+   "say": "Down there, they hunt squid, including giant squid, and they swallow their prey whole. Squid several meters long have been found inside sperm whale stomachs. So in theory, a sperm whale's throat is big enough for you.",
+   "bg": "abyss",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "sfx": [
+    {
+     "at": "@squid",
+     "name": "bubble",
+     "vol": 0.4
+    },
+    {
+     "at": "@giant",
+     "name": "boing",
+     "vol": 0.4
+    },
+    {
+     "at": "@whole",
+     "name": "pop",
+     "vol": 0.45
+    },
+    {
+     "at": "@several",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@theory",
+     "name": "drumroll",
+     "vol": 0.35
+    },
+    {
+     "at": "@enough",
+     "name": "thud",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "squid",
+     "x": 1400,
+     "y": 560,
+     "s": 1.0,
+     "in": "@squid",
+     "out": "@whole",
+     "to": [
+      {
+       "at": "@giant",
+       "x": 1400
+      },
+      {
+       "at": "@whole",
+       "x": 900
+      }
+     ]
+    },
+    {
+     "type": "spermwhale",
+     "x": 600,
+     "y": 560,
+     "s": 0.9,
+     "open": 1,
+     "openAt": 0.5,
+     "closeAt": 5.0,
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "GIANT SQUID",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 180,
+     "in": "@giant",
+     "out": "@whole"
+    },
+    {
+     "type": "text",
+     "text": "SWALLOWED WHOLE",
+     "font": "title",
+     "size": 90,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 180,
+     "in": "@whole",
+     "out": "@theory"
+    },
+    {
+     "type": "text",
+     "text": "BIG ENOUGH FOR YOU?!",
+     "font": "title",
+     "size": 80,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 180,
+     "in": "@theory"
+    }
+   ]
+  },
+  {
+   "id": "w13b",
+   "say": "Those hunts leave marks. Many sperm whales are covered in round scars from the suckers of squid fighting for their lives. But nobody has ever filmed a sperm whale fighting a giant squid in the deep. We only know about these battles from the clues they leave behind.",
+   "bg": "abyss",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "sfx": [
+    {
+     "at": "@marks",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@scars",
+     "name": "pop",
+     "vol": 0.45
+    },
+    {
+     "at": "@suckers",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@filmed",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@clues",
+     "name": "think",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "spermwhale",
+     "x": 800,
+     "y": 560,
+     "s": 1.1,
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "SUCKER SCARS",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 180,
+     "in": "@scars",
+     "out": "@filmed"
+    },
+    {
+     "type": "arrow",
+     "x": 1400,
+     "y": 300,
+     "x2": 1050,
+     "y2": 470,
+     "color": "#ffd54a",
+     "in": "@scars",
+     "out": "@filmed"
+    },
+    {
+     "type": "text",
+     "text": "NEVER FILMED",
+     "font": "title",
+     "size": 100,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 180,
+     "in": "@filmed",
+     "out": "@clues"
+    },
+    {
+     "type": "text",
+     "text": "ONLY CLUES",
+     "font": "title",
+     "size": 100,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 180,
+     "in": "@clues"
+    }
+   ]
+  },
+  {
+   "id": "w14",
+   "say": "So let's imagine the worst. A sperm whale grabs you and swallows. First, you slide down a dark, slimy tunnel. There's no light at all, and the walls squeeze you along with powerful muscles.",
+   "bg": "gut",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.08,
+    "shake": [
+     {
+      "at": "@squeeze",
+      "dur": 1.5,
+      "amt": 8
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@worst",
+     "name": "drumroll",
+     "vol": 0.35
+    },
+    {
+     "at": "@grabs",
+     "name": "snap",
+     "vol": 0.5
+    },
+    {
+     "at": "@slide",
+     "name": "whoosh",
+     "vol": 0.45
+    },
+    {
+     "at": "@slimy",
+     "name": "bubble",
+     "vol": 0.45
+    },
+    {
+     "at": "@light",
+     "name": "wrong",
+     "vol": 0.35
+    },
+    {
+     "at": "@squeeze",
+     "name": "rumble",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "bubbles",
+     "x": 960,
+     "y": 560,
+     "w": 1200,
+     "h": 700,
+     "n": 10,
+     "in": "@slimy"
+    },
+    {
+     "type": "guy",
+     "x": 960,
+     "y": 600,
+     "pose": "fall",
+     "face": "scared",
+     "keys": [
+      {
+       "at": "@squeeze",
+       "pose": "scared",
+       "face": "scared"
+      }
+     ],
+     "s": 0.8,
+     "acc": [
+      "goggles"
+     ],
+     "in": "@slide",
+     "to": [
+      {
+       "at": "@slide",
+       "y": 300
+      },
+      {
+       "at": "@squeeze",
+       "y": 640
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "DARK + SLIMY",
+     "font": "title",
+     "size": 90,
+     "color": "#c5e1a5",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 160,
+     "in": "@slimy",
+     "out": "@squeeze"
+    },
+    {
+     "type": "shade",
+     "color": "#1a0505",
+     "opacity": 0.55,
+     "in": "@light"
+    },
+    {
+     "type": "text",
+     "text": "SQUEEZE!",
+     "font": "title",
+     "size": 100,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 160,
+     "in": "@squeeze"
+    }
+   ]
+  },
+  {
+   "id": "w15",
+   "say": "Then you reach the stomach. A sperm whale's stomach has several chambers, a bit like a cow's. The first one is a tough, muscular bag that crushes and churns whatever goes in, because the whale doesn't chew.",
+   "bg": "gut",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@stomach",
+     "name": "thud",
+     "vol": 0.45
+    },
+    {
+     "at": "@chambers",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@cow",
+     "name": "boing",
+     "vol": 0.4
+    },
+    {
+     "at": "@crushes",
+     "name": "rumble",
+     "vol": 0.5
+    },
+    {
+     "at": "@chew",
+     "name": "wrong",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "stomach",
+     "x": 960,
+     "y": 600,
+     "w": 1500,
+     "h": 460,
+     "n": 3,
+     "in": "@stomach"
+    },
+    {
+     "type": "text",
+     "text": "SEVERAL CHAMBERS",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 150,
+     "in": "@chambers",
+     "out": "@crushes"
+    },
+    {
+     "type": "guy",
+     "x": 520,
+     "y": 720,
+     "pose": "scared",
+     "face": "scared",
+     "keys": [
+      {
+       "at": "@crushes",
+       "pose": "shiver",
+       "face": "scared"
+      }
+     ],
+     "s": 0.55,
+     "acc": [
+      "goggles"
+     ],
+     "in": "@stomach"
+    },
+    {
+     "type": "text",
+     "text": "CRUSH + CHURN",
+     "font": "title",
+     "size": 100,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 150,
+     "in": "@crushes",
+     "out": "@chew"
+    },
+    {
+     "type": "text",
+     "text": "NO CHEWING NEEDED",
+     "font": "title",
+     "size": 80,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 150,
+     "in": "@chew"
+    }
+   ]
+  },
+  {
+   "id": "w16",
+   "say": "It's warm in there, around thirty seven degrees, the same as your body. But there's one thing there's none of: air. With no oxygen to breathe, you'd pass out within a few minutes.",
+   "bg": "gut",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "sfx": [
+    {
+     "at": "@warm",
+     "name": "fire",
+     "vol": 0.35
+    },
+    {
+     "at": "@thirty",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@none",
+     "name": "drumroll",
+     "vol": 0.35
+    },
+    {
+     "at": "@air",
+     "name": "wrong",
+     "vol": 0.5
+    },
+    {
+     "at": "@pass",
+     "name": "thud",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "thermo",
+     "x": 1500,
+     "y": 560,
+     "from": 0.4,
+     "to": 0.7,
+     "dur": 2,
+     "in": "@warm"
+    },
+    {
+     "type": "text",
+     "text": "~37 °C",
+     "font": "title",
+     "size": 100,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1500,
+     "y": 180,
+     "in": "@thirty"
+    },
+    {
+     "type": "guy",
+     "x": 760,
+     "y": 900,
+     "pose": "stand",
+     "face": "worried",
+     "keys": [
+      {
+       "at": "@air",
+       "pose": "scared",
+       "face": "shock"
+      },
+      {
+       "at": "@pass",
+       "pose": "lie",
+       "face": "dizzy"
+      }
+     ],
+     "acc": [
+      "goggles"
+     ]
+    },
+    {
+     "type": "text",
+     "text": "NO AIR",
+     "font": "title",
+     "size": 120,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 760,
+     "y": 220,
+     "in": "@air"
+    },
+    {
+     "type": "text",
+     "text": "OUT IN MINUTES",
+     "font": "title",
+     "size": 70,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 760,
+     "y": 360,
+     "in": "@pass"
+    }
+   ]
+  },
+  {
+   "id": "w17",
+   "say": "And then the digestive juices would slowly get to work, just like they do on a squid. So unlike in the old stories, there would be no living inside a whale and waiting to be rescued.",
+   "bg": "gut",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@digestive",
+     "name": "bubble",
+     "vol": 0.45
+    },
+    {
+     "at": "@squid",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@stories",
+     "name": "magic",
+     "vol": 0.4
+    },
+    {
+     "at": "@living",
+     "name": "wrong",
+     "vol": 0.45
+    },
+    {
+     "at": "@rescued",
+     "name": "wrong",
+     "vol": 0.35
+    }
+   ],
+   "items": [
+    {
+     "type": "stomach",
+     "x": 960,
+     "y": 620,
+     "w": 1500,
+     "h": 440,
+     "n": 3,
+     "in": 0
+    },
+    {
+     "type": "bubbles",
+     "x": 960,
+     "y": 620,
+     "w": 900,
+     "h": 300,
+     "n": 14,
+     "in": "@digestive"
+    },
+    {
+     "type": "text",
+     "text": "DIGESTIVE JUICES",
+     "font": "title",
+     "size": 90,
+     "color": "#c5e1a5",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 150,
+     "in": "@digestive",
+     "out": "@stories"
+    },
+    {
+     "type": "books",
+     "x": 960,
+     "y": 320,
+     "in": "@stories",
+     "out": "@living"
+    },
+    {
+     "type": "text",
+     "text": "NOT LIKE THE STORIES",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 150,
+     "in": "@stories"
+    },
+    {
+     "type": "text",
+     "text": "NO RESCUE",
+     "font": "title",
+     "size": 100,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 300,
+     "in": "@living"
+    }
+   ]
+  },
+  {
+   "id": "w17b",
+   "say": "Could you cut your way out? Even with a knife, you'd have to slice through thick layers of muscle, and then blubber that can be around thirty centimeters thick, all in total darkness, with no air. Spoiler: it wouldn't work.",
+   "bg": "gut",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@cut",
+     "name": "scratch",
+     "vol": 0.45
+    },
+    {
+     "at": "@muscle",
+     "name": "thud",
+     "vol": 0.4
+    },
+    {
+     "at": "@blubber",
+     "name": "thud",
+     "vol": 0.45
+    },
+    {
+     "at": "@darkness",
+     "name": "heartbeat",
+     "vol": 0.4
+    },
+    {
+     "at": "@Spoiler",
+     "name": "wrong",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "text",
+     "text": "CUT YOUR WAY OUT?",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 140,
+     "in": "@cut",
+     "out": "@Spoiler"
+    },
+    {
+     "type": "box",
+     "x": 960,
+     "y": 380,
+     "w": 1100,
+     "h": 120,
+     "color": "#c62828",
+     "text": "STOMACH WALL",
+     "textColor": "#ffffff",
+     "size": 50,
+     "in": "@cut"
+    },
+    {
+     "type": "box",
+     "x": 960,
+     "y": 530,
+     "w": 1100,
+     "h": 160,
+     "color": "#e57373",
+     "text": "MUSCLE",
+     "textColor": "#ffffff",
+     "size": 56,
+     "in": "@muscle"
+    },
+    {
+     "type": "box",
+     "x": 960,
+     "y": 760,
+     "w": 1100,
+     "h": 280,
+     "color": "#fff3e0",
+     "text": "~30 CM OF BLUBBER",
+     "textColor": "#1f1d1a",
+     "size": 60,
+     "in": "@blubber"
+    },
+    {
+     "type": "shade",
+     "color": "#0b0505",
+     "opacity": 0.6,
+     "in": "@darkness"
+    },
+    {
+     "type": "text",
+     "text": "IT WOULDN'T WORK",
+     "font": "title",
+     "size": 100,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 140,
+     "in": "@Spoiler"
+    }
+   ]
+  },
+  {
+   "id": "w18",
+   "say": "There is one famous story that says otherwise. In 1891, a sailor named James Bartley was supposedly swallowed by a sperm whale and found alive inside it the next day, his skin bleached white by stomach acid.",
+   "bg": "paper",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@famous",
+     "name": "magic",
+     "vol": 0.4
+    },
+    {
+     "at": "@1891",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@supposedly",
+     "name": "think",
+     "vol": 0.4
+    },
+    {
+     "at": "@alive",
+     "name": "cheer",
+     "vol": 0.3
+    },
+    {
+     "at": "@bleached",
+     "name": "wrong",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "letter",
+     "x": 600,
+     "y": 540,
+     "in": "@famous"
+    },
+    {
+     "type": "text",
+     "text": "1891",
+     "font": "title",
+     "size": 110,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 600,
+     "y": 200,
+     "in": "@1891"
+    },
+    {
+     "type": "guy",
+     "x": 1350,
+     "y": 900,
+     "pose": "stand",
+     "face": "blank",
+     "keys": [
+      {
+       "at": "@alive",
+       "pose": "shrug",
+       "face": "shock"
+      }
+     ],
+     "shirt": "#fafafa",
+     "in": "@sailor"
+    },
+    {
+     "type": "text",
+     "text": "FOUND ALIVE?",
+     "font": "title",
+     "size": 90,
+     "color": "#66bb6a",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 220,
+     "in": "@alive",
+     "out": "@bleached"
+    },
+    {
+     "type": "text",
+     "text": "BLEACHED WHITE?",
+     "font": "title",
+     "size": 90,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 220,
+     "in": "@bleached"
+    }
+   ]
+  },
+  {
+   "id": "w19",
+   "say": "But when historians dug into it, the story fell apart. The captain's wife said no sailor had ever been lost overboard on that voyage. It was almost certainly a tall tale, told and retold until people believed it.",
+   "bg": "paper",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@historians",
+     "name": "typing",
+     "vol": 0.4
+    },
+    {
+     "at": "@apart",
+     "name": "thud",
+     "vol": 0.45
+    },
+    {
+     "at": "@wife",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@lost",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@tall",
+     "name": "boing",
+     "vol": 0.4
+    },
+    {
+     "at": "@believed",
+     "name": "magic",
+     "vol": 0.35
+    }
+   ],
+   "items": [
+    {
+     "type": "guy",
+     "x": 500,
+     "y": 900,
+     "pose": "read",
+     "face": "think",
+     "keys": [
+      {
+       "at": "@apart",
+       "pose": "facepalm",
+       "face": "blank"
+      }
+     ],
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "FELL APART",
+     "font": "title",
+     "size": 100,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 220,
+     "in": "@apart",
+     "out": "@wife"
+    },
+    {
+     "type": "text",
+     "text": "\"NOBODY WAS LOST\"",
+     "font": "title",
+     "size": 80,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 220,
+     "in": "@wife",
+     "out": "@tall"
+    },
+    {
+     "type": "text",
+     "text": "A TALL TALE",
+     "font": "title",
+     "size": 110,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 220,
+     "in": "@tall"
+    },
+    {
+     "type": "text",
+     "text": "MYTH",
+     "font": "title",
+     "size": 160,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 520,
+     "in": "@tall",
+     "rot": -12
+    }
+   ]
+  },
+  {
+   "id": "w20",
+   "say": "Sperm whales do make one strange treasure, though. The hard beaks of the squid they eat can't be digested, and some get wrapped in a waxy lump inside the whale's gut. It's called ambergris.",
+   "bg": "abyss",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@treasure",
+     "name": "sparkle",
+     "vol": 0.45
+    },
+    {
+     "at": "@beaks",
+     "name": "snap",
+     "vol": 0.4
+    },
+    {
+     "at": "@digested",
+     "name": "wrong",
+     "vol": 0.35
+    },
+    {
+     "at": "@waxy",
+     "name": "bubble",
+     "vol": 0.4
+    },
+    {
+     "at": "@ambergris",
+     "name": "ding",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "spermwhale",
+     "x": 900,
+     "y": 560,
+     "s": 1.0,
+     "in": 0,
+     "out": "@waxy"
+    },
+    {
+     "type": "text",
+     "text": "WHALE TREASURE?",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 140,
+     "in": "@treasure",
+     "out": "@beaks"
+    },
+    {
+     "type": "text",
+     "text": "SQUID BEAKS: CAN'T DIGEST",
+     "font": "title",
+     "size": 70,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 140,
+     "in": "@beaks",
+     "out": "@waxy"
+    },
+    {
+     "type": "rock",
+     "x": 960,
+     "y": 640,
+     "w": 360,
+     "h": 200,
+     "color": "#c9b48a",
+     "in": "@waxy"
+    },
+    {
+     "type": "text",
+     "text": "AMBERGRIS",
+     "font": "title",
+     "size": 120,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 260,
+     "in": "@ambergris"
+    }
+   ]
+  },
+  {
+   "id": "w21",
+   "say": "When it's finally released, ambergris floats, and can wash up on beaches years later. It's been used to make perfume for centuries, and a big lump can be worth a small fortune. People have found it while walking their dogs.",
+   "bg": "sky",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@floats",
+     "name": "splash",
+     "vol": 0.4
+    },
+    {
+     "at": "@beaches",
+     "name": "whoosh",
+     "vol": 0.35
+    },
+    {
+     "at": "@perfume",
+     "name": "sparkle",
+     "vol": 0.45
+    },
+    {
+     "at": "@fortune",
+     "name": "cash",
+     "vol": 0.5
+    },
+    {
+     "at": "@dogs",
+     "name": "bark",
+     "vol": 0.5
+    }
+   ],
+   "items": [
+    {
+     "type": "sea",
+     "x": 960,
+     "y": 980,
+     "w": 2400,
+     "color": "#2f7fb8",
+     "in": 0
+    },
+    {
+     "type": "rock",
+     "x": 1300,
+     "y": 900,
+     "w": 200,
+     "h": 110,
+     "color": "#c9b48a",
+     "in": "@beaches"
+    },
+    {
+     "type": "text",
+     "text": "PERFUME",
+     "font": "title",
+     "size": 100,
+     "color": "#f8bbd0",
+     "outline": "#1f1d1a",
+     "x": 760,
+     "y": 200,
+     "in": "@perfume",
+     "out": "@fortune"
+    },
+    {
+     "type": "text",
+     "text": "A SMALL FORTUNE",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 760,
+     "y": 200,
+     "in": "@fortune"
+    },
+    {
+     "type": "money",
+     "x": 760,
+     "y": 420,
+     "in": "@fortune",
+     "out": "@dogs"
+    },
+    {
+     "type": "guy",
+     "x": 700,
+     "y": 900,
+     "pose": "walk",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@dogs",
+       "pose": "point",
+       "face": "wow"
+      }
+     ],
+     "in": "@dogs"
+    },
+    {
+     "type": "dog",
+     "x": 960,
+     "y": 900,
+     "in": "@dogs"
+    }
+   ]
+  },
+  {
+   "id": "w22",
+   "say": "So should you be scared of whales? Not really. Even orcas, the ocean's top predators, have no record of ever killing a person in the wild. And humpbacks have even been seen chasing orcas away from seals they were trying to eat.",
+   "bg": "ocean",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@scared",
+     "name": "think",
+     "vol": 0.4
+    },
+    {
+     "at": "@Not",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@orcas",
+     "name": "snap",
+     "vol": 0.4
+    },
+    {
+     "at": "@killing",
+     "name": "wrong",
+     "vol": 0.35
+    },
+    {
+     "at": "@humpbacks",
+     "name": "whoosh",
+     "vol": 0.45
+    },
+    {
+     "at": "@seals",
+     "name": "cheer",
+     "vol": 0.3
+    }
+   ],
+   "items": [
+    {
+     "type": "text",
+     "text": "SCARED OF WHALES?",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 160,
+     "in": "@scared",
+     "out": "@Not"
+    },
+    {
+     "type": "text",
+     "text": "NOT REALLY",
+     "font": "title",
+     "size": 100,
+     "color": "#66bb6a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 160,
+     "in": "@Not",
+     "out": "@orcas"
+    },
+    {
+     "type": "dolphin",
+     "x": 760,
+     "y": 600,
+     "s": 1.2,
+     "in": "@orcas",
+     "out": "@humpbacks"
+    },
+    {
+     "type": "text",
+     "text": "ORCAS: NO RECORDED\nKILLS IN THE WILD",
+     "font": "title",
+     "size": 70,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 180,
+     "in": "@orcas",
+     "out": "@humpbacks"
+    },
+    {
+     "type": "humpback",
+     "x": 760,
+     "y": 600,
+     "s": 0.9,
+     "in": "@humpbacks"
+    },
+    {
+     "type": "text",
+     "text": "HUMPBACK BODYGUARDS",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 180,
+     "in": "@seals"
+    }
+   ]
+  },
+  {
+   "id": "w23",
+   "say": "But whales are huge, and accidents can happen. That's why in many places, the law says boats and swimmers have to stay at least a hundred meters away. Never swim toward a feeding whale, and never get between a mother and her calf.",
+   "bg": "ocean",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@huge",
+     "name": "thud",
+     "vol": 0.4
+    },
+    {
+     "at": "@law",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@hundred",
+     "name": "pop",
+     "vol": 0.45
+    },
+    {
+     "at": "@feeding",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@mother",
+     "name": "wrong",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "sea",
+     "x": 960,
+     "y": 560,
+     "w": 2400,
+     "color": "#2f7fb8",
+     "in": 0
+    },
+    {
+     "type": "boat",
+     "x": 420,
+     "y": 560,
+     "s": 0.8,
+     "in": 0
+    },
+    {
+     "type": "humpback",
+     "x": 1450,
+     "y": 680,
+     "s": 0.6,
+     "in": 0
+    },
+    {
+     "type": "arrow",
+     "x": 640,
+     "y": 420,
+     "x2": 1180,
+     "y2": 420,
+     "color": "#ffd54a",
+     "in": "@hundred"
+    },
+    {
+     "type": "text",
+     "text": "100+ METERS",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 910,
+     "y": 330,
+     "in": "@hundred"
+    },
+    {
+     "type": "checklist",
+     "x": 960,
+     "y": 780,
+     "w": 760,
+     "items": [
+      "Don't swim to a feeding whale",
+      "Never between mom and calf"
+     ],
+     "step": 2.0,
+     "in": "@Never"
+    }
+   ]
+  },
+  {
+   "id": "w23b",
+   "say": "And if you ever do get close to a humpback, listen. Male humpbacks sing long, complex songs that can last around twenty minutes, and they repeat them for hours. Even more amazing, a new song can spread from whale to whale across a whole ocean.",
+   "bg": "deep",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@listen",
+     "name": "chime",
+     "vol": 0.45
+    },
+    {
+     "at": "@sing",
+     "name": "magic",
+     "vol": 0.45
+    },
+    {
+     "at": "@twenty",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@hours",
+     "name": "clock",
+     "vol": 0.4
+    },
+    {
+     "at": "@spread",
+     "name": "sparkle",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "humpback",
+     "x": 700,
+     "y": 560,
+     "s": 0.9,
+     "in": 0
+    },
+    {
+     "type": "wifi",
+     "x": 1150,
+     "y": 420,
+     "in": "@sing"
+    },
+    {
+     "type": "text",
+     "text": "WHALE SONG",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 180,
+     "in": "@sing",
+     "out": "@twenty"
+    },
+    {
+     "type": "text",
+     "text": "~20 MIN SONGS",
+     "font": "title",
+     "size": 90,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 180,
+     "in": "@twenty",
+     "out": "@spread"
+    },
+    {
+     "type": "globe",
+     "x": 1450,
+     "y": 600,
+     "r": 200,
+     "speed": 20,
+     "in": "@spread"
+    },
+    {
+     "type": "text",
+     "text": "SPREADS ACROSS OCEANS",
+     "font": "title",
+     "size": 70,
+     "color": "#66bb6a",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 180,
+     "in": "@spread"
+    }
+   ]
+  },
+  {
+   "id": "w24",
+   "say": "And we need whales more than you might think. Whale poop is full of nutrients like iron, and it feeds tiny ocean plants called phytoplankton. Those plants produce about half of the oxygen we breathe.",
+   "bg": "reef",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@need",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@poop",
+     "name": "boing",
+     "vol": 0.45
+    },
+    {
+     "at": "@iron",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@phytoplankton",
+     "name": "sparkle",
+     "vol": 0.45
+    },
+    {
+     "at": "@half",
+     "name": "ding",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "humpback",
+     "x": 760,
+     "y": 380,
+     "s": 0.7,
+     "in": 0
+    },
+    {
+     "type": "krill",
+     "x": 900,
+     "y": 760,
+     "w": 1300,
+     "h": 260,
+     "n": 80,
+     "color": "#81c784",
+     "seed": 9,
+     "in": "@phytoplankton"
+    },
+    {
+     "type": "text",
+     "text": "WHALE POOP!",
+     "font": "title",
+     "size": 100,
+     "color": "#a1887f",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 200,
+     "in": "@poop",
+     "out": "@phytoplankton"
+    },
+    {
+     "type": "text",
+     "text": "PHYTOPLANKTON",
+     "font": "title",
+     "size": 90,
+     "color": "#66bb6a",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 200,
+     "in": "@phytoplankton",
+     "out": "@half"
+    },
+    {
+     "type": "text",
+     "text": "~HALF OUR OXYGEN",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 200,
+     "in": "@half"
+    }
+   ]
+  },
+  {
+   "id": "w25",
+   "say": "Even when a whale dies, it keeps on giving. Its body sinks to the sea floor, and this whale fall can feed whole communities of deep sea creatures for decades.",
+   "bg": "abyss",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@dies",
+     "name": "wrong",
+     "vol": 0.3
+    },
+    {
+     "at": "@sinks",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@whale#2",
+     "name": "thud",
+     "vol": 0.4
+    },
+    {
+     "at": "@communities",
+     "name": "bubble",
+     "vol": 0.4
+    },
+    {
+     "at": "@decades",
+     "name": "ding",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "bone",
+     "x": 960,
+     "y": 820,
+     "w": 700,
+     "in": "@fall"
+    },
+    {
+     "type": "whale",
+     "x": 960,
+     "y": 300,
+     "s": 0.9,
+     "color": "#6f8fb5",
+     "rot": 170,
+     "in": "@sinks",
+     "out": "@fall",
+     "to": [
+      {
+       "at": "@sinks",
+       "y": 300
+      },
+      {
+       "at": "@fall",
+       "y": 760
+      }
+     ]
+    },
+    {
+     "type": "shrimp",
+     "x": 700,
+     "y": 860,
+     "s": 0.8,
+     "in": "@communities"
+    },
+    {
+     "type": "shrimp",
+     "x": 1250,
+     "y": 760,
+     "in": "@communities"
+    },
+    {
+     "type": "fish",
+     "x": 1100,
+     "y": 620,
+     "s": 0.6,
+     "in": "@communities"
+    },
+    {
+     "type": "text",
+     "text": "WHALE FALL",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 160,
+     "in": "@fall",
+     "out": "@decades"
+    },
+    {
+     "type": "text",
+     "text": "FOOD FOR DECADES",
+     "font": "title",
+     "size": 90,
+     "color": "#66bb6a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 160,
+     "in": "@decades"
+    }
+   ]
+  },
+  {
+   "id": "w26",
+   "say": "A century ago, whales were hunted almost to extinction. But since commercial whaling was banned in the 1980s, many populations have been bouncing back. Humpbacks, once in serious trouble, are now back in big numbers in many oceans.",
+   "bg": "ocean",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@hunted",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@banned",
+     "name": "thud",
+     "vol": 0.45
+    },
+    {
+     "at": "@bouncing",
+     "name": "boing",
+     "vol": 0.4
+    },
+    {
+     "at": "@Humpbacks",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@numbers",
+     "name": "cheer",
+     "vol": 0.35
+    }
+   ],
+   "items": [
+    {
+     "type": "chart",
+     "x": 760,
+     "y": 820,
+     "w": 760,
+     "h": 460,
+     "bars": [
+      9,
+      2,
+      6
+     ],
+     "labels": [
+      "BEFORE",
+      "WHALING",
+      "TODAY"
+     ],
+     "colors": [
+      "#64b5f6",
+      "#ef5350",
+      "#66bb6a"
+     ],
+     "in": "@hunted"
+    },
+    {
+     "type": "text",
+     "text": "BANNED IN THE 1980s",
+     "font": "title",
+     "size": 70,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 220,
+     "in": "@banned"
+    },
+    {
+     "type": "humpback",
+     "x": 1450,
+     "y": 560,
+     "s": 0.5,
+     "in": "@Humpbacks"
+    },
+    {
+     "type": "text",
+     "text": "BOUNCING BACK!",
+     "font": "title",
+     "size": 80,
+     "color": "#66bb6a",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 860,
+     "in": "@numbers"
+    }
+   ]
+  },
+  {
+   "id": "w27",
+   "say": "So, if you got swallowed by a whale, it would almost certainly be a humpback, and only by accident. You'd spend a few scary seconds in the dark, and then get spat back out. Only a sperm whale could actually swallow you, and luckily, that's never been shown to happen to anyone.",
+   "bg": "ocean",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@humpback",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@accident",
+     "name": "boing",
+     "vol": 0.35
+    },
+    {
+     "at": "@scary",
+     "name": "heartbeat",
+     "vol": 0.4
+    },
+    {
+     "at": "@spat",
+     "name": "splash",
+     "vol": 0.45
+    },
+    {
+     "at": "@sperm",
+     "name": "thud",
+     "vol": 0.4
+    },
+    {
+     "at": "@never",
+     "name": "sparkle",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "humpback",
+     "x": 1350,
+     "y": 560,
+     "s": 0.8,
+     "open": 1,
+     "openAt": 6.0,
+     "closeAt": 8.0,
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 500,
+     "y": 600,
+     "pose": "float",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@scary",
+       "pose": "scared",
+       "face": "scared"
+      },
+      {
+       "at": "@spat",
+       "pose": "cheer",
+       "face": "happy"
+      }
+     ],
+     "acc": [
+      "goggles"
+     ]
+    },
+    {
+     "type": "text",
+     "text": "A HUMPBACK, BY ACCIDENT",
+     "font": "title",
+     "size": 70,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 900,
+     "y": 140,
+     "in": "@humpback"
+    },
+    {
+     "type": "text",
+     "text": "A FEW SCARY SECONDS",
+     "font": "title",
+     "size": 64,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 900,
+     "y": 240,
+     "in": "@scary"
+    },
+    {
+     "type": "text",
+     "text": "SPAT OUT!",
+     "font": "title",
+     "size": 80,
+     "color": "#66bb6a",
+     "outline": "#1f1d1a",
+     "x": 900,
+     "y": 340,
+     "in": "@spat"
+    },
+    {
+     "type": "text",
+     "text": "SPERM WHALE: NEVER SEEN",
+     "font": "title",
+     "size": 64,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 900,
+     "y": 900,
+     "in": "@sperm"
+    }
+   ]
+  },
+  {
+   "id": "w28",
+   "say": "Would you go swimming with whales if you had the chance? Tell me in the comments. And if you like what-ifs like this, subscribe, so you don't miss the next one.",
+   "bg": "reef",
+   "hold": 0.6,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.04
+   },
+   "sfx": [
+    {
+     "at": "@swimming",
+     "name": "splash",
+     "vol": 0.4
+    },
+    {
+     "at": "@comments",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@subscribe",
+     "name": "sparkle",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "humpback",
+     "x": 1400,
+     "y": 420,
+     "s": 0.7,
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 560,
+     "y": 620,
+     "pose": "float",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@comments",
+       "pose": "point",
+       "face": "grin"
+      }
+     ],
+     "acc": [
+      "goggles"
+     ]
+    },
+    {
+     "type": "text",
+     "text": "WOULD YOU?",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1100,
+     "y": 760,
+     "in": "@swimming"
+    },
+    {
+     "type": "text",
+     "text": "TELL ME IN THE COMMENTS",
+     "font": "title",
+     "size": 60,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1100,
+     "y": 890,
+     "in": "@comments"
+    }
+   ]
+  }
+ ],
+ "chapters": [
+  [
+   "w01",
+   "Swallowed!"
+  ],
+  [
+   "w02",
+   "It really happened"
+  ],
+  [
+   "w04",
+   "Two kinds of whales"
+  ],
+  [
+   "w09",
+   "The biggest mouth on Earth"
+  ],
+  [
+   "w11",
+   "The one whale that could"
+  ],
+  [
+   "w14",
+   "Inside the whale"
+  ],
+  [
+   "w18",
+   "The man in the whale?"
+  ],
+  [
+   "w20",
+   "Whale treasure"
+  ],
+  [
+   "w22",
+   "Are whales dangerous?"
+  ],
+  [
+   "w23b",
+   "Whale songs"
+  ],
+  [
+   "w24",
+   "Why we need whales"
+  ],
+  [
+   "w27",
+   "So what would happen?"
+  ]
+ ],
+ "short": {
+  "header": "What if a whale swallowed you?",
+  "scenes": [
+   {
+    "id": "wx1",
+    "say": "A diver spent thirty seconds inside a whale's mouth. Here's what happened.",
+    "bg": "deep",
+    "cam": {
+     "z0": 1.06,
+     "z1": 1.0
+    },
+    "sfx": [
+     {
+      "at": "@thirty",
+      "name": "tick",
+      "vol": 0.45
+     },
+     {
+      "at": "@mouth",
+      "name": "whoosh",
+      "vol": 0.45
+     }
+    ],
+    "items": [
+     {
+      "type": "humpback",
+      "x": 960,
+      "y": 600,
+      "s": 0.9,
+      "open": 1,
+      "openAt": 0.5,
+      "in": 0
+     },
+     {
+      "type": "text",
+      "text": "30 SECONDS\nINSIDE",
+      "font": "title",
+      "size": 110,
+      "color": "#ffd54a",
+      "outline": "#1f1d1a",
+      "x": 960,
+      "y": 230,
+      "in": "@thirty"
+     }
+    ]
+   },
+   "w02",
+   "w03",
+   "w07",
+   {
+    "id": "wo1",
+    "say": "Full video on the channel.",
+    "bg": "blue",
+    "ground": 900,
+    "hold": 0.6,
+    "items": [
+     {
+      "type": "guy",
+      "x": 960,
+      "y": 900,
+      "pose": "wave",
+      "face": "happy"
+     },
+     {
+      "type": "text",
+      "text": "FOLLOW FOR MORE\nWHAT-IFS",
+      "font": "title",
+      "size": 90,
+      "color": "#ffd54a",
+      "outline": "#1f1d1a",
+      "x": 960,
+      "y": 300,
+      "in": 0
+     }
+    ]
+   }
+  ]
+ },
+ "extra_shorts": [
+  {
+   "header": "The only whale that could swallow you 🐋",
+   "title": "The only whale that could actually swallow you 🐋 #whatif #whale",
+   "description": "Most whales can't swallow a person, even the giant blue whale. But one whale could. Full video on the channel! #whatif #whale #ocean #science #animation",
+   "scenes": [
+    "w11",
+    "w12",
+    "w13",
+    {
+     "id": "wo2",
+     "say": "Full video on the channel.",
+     "bg": "blue",
+     "ground": 900,
+     "hold": 0.6,
+     "items": [
+      {
+       "type": "guy",
+       "x": 960,
+       "y": 900,
+       "pose": "wave",
+       "face": "happy"
+      },
+      {
+       "type": "text",
+       "text": "FOLLOW FOR MORE\nWHAT-IFS",
+       "font": "title",
+       "size": 90,
+       "color": "#ffd54a",
+       "outline": "#1f1d1a",
+       "x": 960,
+       "y": 300,
+       "in": 0
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "thumb": {
+  "bg": "deep",
+  "items": [
+   {
+    "type": "humpback",
+    "x": 1300,
+    "y": 600,
+    "s": 1.25,
+    "open": 1,
+    "openDur": 0.01
+   },
+   {
+    "type": "guy",
+    "x": 1520,
+    "y": 650,
+    "s": 0.45,
+    "pose": "scared",
+    "face": "scared",
+    "acc": [
+     "goggles"
+    ]
+   },
+   {
+    "type": "text",
+    "text": "SWALLOWED!",
+    "font": "title",
+    "size": 150,
+    "color": "#ffd54a",
+    "outline": "#1f1d1a",
+    "x": 560,
+    "y": 220
+   },
+   {
+    "type": "text",
+    "text": "30 SECONDS INSIDE",
+    "font": "title",
+    "size": 80,
+    "color": "#ffffff",
+    "outline": "#1f1d1a",
+    "x": 560,
+    "y": 380
+   }
+  ]
+ },
+ "meta": {
+  "titles": [
+   "What If You Got Swallowed by a Whale?",
+   "What Really Happens If a Whale Swallows You? (Animated)",
+   "Could a Whale Actually Swallow You? The Surprising Answer"
+  ],
+  "description": "What would really happen if you got swallowed by a whale?\n\nIn this animated what-if, we look at the real divers who ended up inside a humpback's mouth, why most whales can't swallow a person, the one whale that actually could, what it would be like inside a sperm whale's stomach, the legend of the man in the whale, whale treasure, and why whales matter so much for the planet.\n\nChapters\n0:00 Swallowed!\nNumbers are rounded estimates. Always keep a safe distance from whales and follow local rules.\n\nWould you go swimming with whales? Tell me in the comments!\n\n#whatif #whale #ocean #science #animation",
+  "tags": [
+   "what if",
+   "whale",
+   "what if you got swallowed by a whale",
+   "swallowed by a whale",
+   "humpback whale",
+   "sperm whale",
+   "blue whale",
+   "baleen",
+   "ambergris",
+   "ocean",
+   "marine life",
+   "science",
+   "stick figure animation",
+   "hypothetical"
+  ],
+  "short_title": "He spent 30 seconds inside a whale 🐋 #whatif #whale",
+  "short_description": "A diver was scooped up by a humpback whale and spent about thirty seconds inside its mouth. Here's what happened, and why it spat him out. Full video on the channel! #whatif #whale #ocean #animation",
+  "pinned_comment": "Fun fact: baleen is made of keratin, the same stuff as your fingernails. Would you go swimming with whales? 🐋👇"
+ }
+}

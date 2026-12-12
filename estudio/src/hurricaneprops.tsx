@@ -44,18 +44,18 @@ export const Hurricane: PropFC = ({it, t, lt}) => {
   const g = easeOut(lt / 1.2);
   const cloud = str(it.color, '#f5f7fa');
   const rot = -dir * t * spin; // no SVG o y cresce para baixo: o sinal troca para ficar anti-horário com dir=1
-  const arms = [0, 1, 2, 3].map((i) => spiral(r * 0.32, r * (0.95 - i * 0.07), (i * Math.PI) / 2, 0.55, -dir));
+  const arms = [0, 1, 2, 3, 4].map((i) => spiral(r * 0.3, r * (0.98 - (i % 2) * 0.1), (i * Math.PI * 2) / 5, 0.62, -dir));
   return (
     <g transform={`scale(${0.6 + 0.4 * g})`} opacity={g}>
       <g transform={`rotate(${rot})`}>
         {arms.map((d, i) => (
-          <path key={`ao${i}`} d={d} fill="none" stroke={INK} strokeWidth={r * 0.2 + 8} strokeLinecap="round" />
+          <path key={`ao${i}`} d={d} fill="none" stroke={INK} strokeWidth={r * 0.17 + 8} strokeLinecap="round" />
         ))}
         {arms.map((d, i) => (
-          <path key={`ai${i}`} d={d} fill="none" stroke={cloud} strokeWidth={r * 0.2} strokeLinecap="round" />
+          <path key={`ai${i}`} d={d} fill="none" stroke={cloud} strokeWidth={r * 0.17} strokeLinecap="round" />
         ))}
-        <circle cx={0} cy={0} r={r * 0.42 + 5} fill={INK} />
-        <circle cx={0} cy={0} r={r * 0.42} fill={cloud} />
+        <circle cx={0} cy={0} r={r * 0.47 + 5} fill={INK} />
+        <circle cx={0} cy={0} r={r * 0.47} fill={cloud} />
         {/* faixas de sombra a sugerir a rotação */}
         {[0, 1, 2].map((i) => (
           <path key={`s${i}`} d={spiral(eye * 1.6, r * 0.4, (i * Math.PI * 2) / 3, 0.35, -dir, 20)} fill="none" stroke="#cfd8dc" strokeWidth={r * 0.05} strokeLinecap="round" />
