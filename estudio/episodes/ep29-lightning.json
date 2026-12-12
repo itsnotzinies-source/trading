@@ -1,0 +1,3938 @@
+{
+ "id": "ep29-lightning",
+ "title": "What If You Got Struck by Lightning?",
+ "voice": "am_michael",
+ "speed": 1.05,
+ "accent": "#ffca28",
+ "captions": "long",
+ "music": {
+  "mood": "tense",
+  "seed": 291,
+  "vol": 0.07
+ },
+ "scenes": [
+  {
+   "id": "l01",
+   "say": "You're standing in an open field when the sky turns black. The hair on your arms starts to rise. Then, in a split second, a bolt of lightning hotter than the surface of the Sun comes straight for you. So, what would really happen if you got struck by lightning?",
+   "bg": "storm",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.07,
+    "punch": [
+     {
+      "at": "@bolt",
+      "amt": 0.08
+     }
+    ],
+    "shake": [
+     {
+      "at": "@bolt",
+      "dur": 0.6,
+      "amt": 14
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@black",
+     "name": "rumble",
+     "vol": 0.4
+    },
+    {
+     "at": "@rise",
+     "name": "zip",
+     "vol": 0.3
+    },
+    {
+     "at": "@bolt",
+     "name": "zip",
+     "vol": 0.5
+    },
+    {
+     "at": "@bolt+0.05",
+     "name": "thud",
+     "vol": 0.55
+    },
+    {
+     "at": "@bolt+0.1",
+     "name": "rumble",
+     "vol": 0.55
+    },
+    {
+     "at": "@struck",
+     "name": "drumroll",
+     "vol": 0.3
+    }
+   ],
+   "items": [
+    {
+     "type": "storm",
+     "x": 960,
+     "y": 150,
+     "s": 2.6,
+     "rain": false,
+     "fill": "#78909c"
+    },
+    {
+     "type": "guy",
+     "x": 960,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@hair",
+       "pose": "stand",
+       "face": "worried"
+      },
+      {
+       "at": "@rise",
+       "pose": "scared",
+       "face": "scared"
+      },
+      {
+       "at": "@bolt",
+       "pose": "shock",
+       "face": "shock"
+      }
+     ]
+    },
+    {
+     "type": "streamer",
+     "x": 960,
+     "y": 490,
+     "in": "@rise",
+     "out": "@bolt"
+    },
+    {
+     "type": "lightning",
+     "x": 960,
+     "y": 240,
+     "h": 250,
+     "bright": true,
+     "in": "@bolt",
+     "branches": 3,
+     "out": "@So"
+    },
+    {
+     "type": "shade",
+     "color": "#ffffff",
+     "opacity": 0.85,
+     "fadeDur": 0.04,
+     "in": "@bolt",
+     "out": "@bolt+0.18"
+    },
+    {
+     "type": "text",
+     "text": "HOTTER THAN THE SUN",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 160,
+     "in": "@hotter",
+     "out": "@So"
+    },
+    {
+     "type": "text",
+     "text": "STRUCK BY\nLIGHTNING?",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1500,
+     "y": 400,
+     "in": "@struck"
+    }
+   ]
+  },
+  {
+   "id": "l02",
+   "say": "Here's the deal. We'll slow everything down, and follow the strike millisecond by millisecond, from the cloud, to your body, to what happens after. And yes, you can survive it. Most people do.",
+   "bg": "storm",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@slow",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@millisecond",
+     "name": "tick",
+     "vol": 0.4
+    },
+    {
+     "at": "@cloud",
+     "name": "rumble",
+     "vol": 0.3
+    },
+    {
+     "at": "@survive",
+     "name": "chime",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "storm",
+     "x": 500,
+     "y": 160,
+     "s": 1.6,
+     "rain": false,
+     "fill": "#78909c"
+    },
+    {
+     "type": "clock",
+     "x": 1400,
+     "y": 400,
+     "r": 140,
+     "spin": 0.1,
+     "in": "@slow"
+    },
+    {
+     "type": "text",
+     "text": "SLOW MOTION",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 650,
+     "in": "@slow"
+    },
+    {
+     "type": "guy",
+     "x": 600,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@survive",
+       "pose": "cheer",
+       "face": "happy"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "MOST PEOPLE SURVIVE",
+     "font": "title",
+     "size": 70,
+     "color": "#ffffff",
+     "x": 1300,
+     "y": 820,
+     "in": "@Most",
+     "box": "#66bb6a"
+    }
+   ]
+  },
+  {
+   "id": "l03",
+   "say": "First, where does lightning come from? Inside a storm cloud, strong winds toss ice crystals and tiny hailstones up and down. They crash into each other millions of times, and that rubs off electric charge, a bit like rubbing a balloon on your hair.",
+   "bg": "storm",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@winds",
+     "name": "whoosh",
+     "vol": 0.45
+    },
+    {
+     "at": "@ice",
+     "name": "sparkle",
+     "vol": 0.4
+    },
+    {
+     "at": "@crash",
+     "name": "snap",
+     "vol": 0.4
+    },
+    {
+     "at": "@charge",
+     "name": "zip",
+     "vol": 0.4
+    },
+    {
+     "at": "@balloon",
+     "name": "boing",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "storm",
+     "x": 800,
+     "y": 420,
+     "s": 4.2,
+     "rain": false,
+     "fill": "#78909c"
+    },
+    {
+     "type": "dust",
+     "x": 800,
+     "y": 470,
+     "w": 900,
+     "n": 26,
+     "color": "#e3f2fd",
+     "in": "@ice"
+    },
+    {
+     "type": "text",
+     "text": "ICE + HAIL",
+     "font": "title",
+     "size": 80,
+     "color": "#e3f2fd",
+     "outline": "#1f1d1a",
+     "x": 800,
+     "y": 140,
+     "in": "@ice",
+     "out": "@charge"
+    },
+    {
+     "type": "text",
+     "text": "ELECTRIC CHARGE",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 800,
+     "y": 140,
+     "in": "@charge"
+    },
+    {
+     "type": "guy",
+     "x": 1620,
+     "y": 950,
+     "pose": "holdUp",
+     "face": "grin",
+     "s": 0.75,
+     "hold": "balloon",
+     "in": "@balloon"
+    }
+   ]
+  },
+  {
+   "id": "l04",
+   "say": "Light ice crystals carry positive charge to the top of the cloud. Heavier pieces carry negative charge to the bottom. Soon the cloud is like a giant battery, with millions of volts building up between it and the ground.",
+   "bg": "storm",
+   "ground": 1000,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@positive",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@negative",
+     "name": "thud",
+     "vol": 0.4
+    },
+    {
+     "at": "@battery",
+     "name": "zip",
+     "vol": 0.45
+    },
+    {
+     "at": "@millions",
+     "name": "rumble",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "storm",
+     "x": 960,
+     "y": 440,
+     "s": 4.4,
+     "rain": false,
+     "fill": "#78909c"
+    },
+    {
+     "type": "text",
+     "text": "+",
+     "font": "title",
+     "size": 90,
+     "color": "#ff8a80",
+     "outline": "#1f1d1a",
+     "x": 560,
+     "y": 250,
+     "in": "@positive"
+    },
+    {
+     "type": "text",
+     "text": "+",
+     "font": "title",
+     "size": 90,
+     "color": "#ff8a80",
+     "outline": "#1f1d1a",
+     "x": 760,
+     "y": 250,
+     "in": "@positive"
+    },
+    {
+     "type": "text",
+     "text": "+",
+     "font": "title",
+     "size": 90,
+     "color": "#ff8a80",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 250,
+     "in": "@positive"
+    },
+    {
+     "type": "text",
+     "text": "+",
+     "font": "title",
+     "size": 90,
+     "color": "#ff8a80",
+     "outline": "#1f1d1a",
+     "x": 1160,
+     "y": 250,
+     "in": "@positive"
+    },
+    {
+     "type": "text",
+     "text": "+",
+     "font": "title",
+     "size": 90,
+     "color": "#ff8a80",
+     "outline": "#1f1d1a",
+     "x": 1360,
+     "y": 250,
+     "in": "@positive"
+    },
+    {
+     "type": "text",
+     "text": "−",
+     "font": "title",
+     "size": 110,
+     "color": "#82b1ff",
+     "outline": "#1f1d1a",
+     "x": 560,
+     "y": 560,
+     "in": "@negative"
+    },
+    {
+     "type": "text",
+     "text": "−",
+     "font": "title",
+     "size": 110,
+     "color": "#82b1ff",
+     "outline": "#1f1d1a",
+     "x": 760,
+     "y": 560,
+     "in": "@negative"
+    },
+    {
+     "type": "text",
+     "text": "−",
+     "font": "title",
+     "size": 110,
+     "color": "#82b1ff",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 560,
+     "in": "@negative"
+    },
+    {
+     "type": "text",
+     "text": "−",
+     "font": "title",
+     "size": 110,
+     "color": "#82b1ff",
+     "outline": "#1f1d1a",
+     "x": 1160,
+     "y": 560,
+     "in": "@negative"
+    },
+    {
+     "type": "text",
+     "text": "−",
+     "font": "title",
+     "size": 110,
+     "color": "#82b1ff",
+     "outline": "#1f1d1a",
+     "x": 1360,
+     "y": 560,
+     "in": "@negative"
+    },
+    {
+     "type": "battery",
+     "x": 1700,
+     "y": 820,
+     "from": 0.1,
+     "to": 1.0,
+     "dur": 3,
+     "in": "@battery"
+    },
+    {
+     "type": "text",
+     "text": "A GIANT BATTERY",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 760,
+     "y": 860,
+     "in": "@battery"
+    }
+   ]
+  },
+  {
+   "id": "l05",
+   "say": "Then the cloud lets go. A faint spark called a leader creeps down toward the ground, in jumps of about fifty meters at a time. It zigzags, splits into branches, and feels its way down, looking for a path.",
+   "bg": "storm",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "sfx": [
+    {
+     "at": "@go",
+     "name": "zip",
+     "vol": 0.45
+    },
+    {
+     "at": "@leader",
+     "name": "zip",
+     "vol": 0.35
+    },
+    {
+     "at": "@jumps",
+     "name": "tick",
+     "vol": 0.4
+    },
+    {
+     "at": "@zigzags",
+     "name": "zip",
+     "vol": 0.35
+    },
+    {
+     "at": "@branches",
+     "name": "snap",
+     "vol": 0.35
+    }
+   ],
+   "items": [
+    {
+     "type": "storm",
+     "x": 900,
+     "y": 150,
+     "s": 2.6,
+     "rain": false,
+     "fill": "#78909c"
+    },
+    {
+     "type": "lightning",
+     "x": 900,
+     "y": 240,
+     "h": 620,
+     "dx": 80,
+     "branches": 6,
+     "seed": 12,
+     "grow": 6,
+     "in": "@leader"
+    },
+    {
+     "type": "text",
+     "text": "THE LEADER",
+     "font": "title",
+     "size": 90,
+     "color": "#e1bee7",
+     "outline": "#1f1d1a",
+     "x": 1500,
+     "y": 300,
+     "in": "@leader"
+    },
+    {
+     "type": "text",
+     "text": "~50 M JUMPS",
+     "font": "title",
+     "size": 70,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1500,
+     "y": 450,
+     "in": "@jumps"
+    }
+   ]
+  },
+  {
+   "id": "l05b",
+   "say": "But why would it pick you? Lightning tends to hit the tallest thing around. So standing alone in an open field, on a hilltop, or in a boat on a lake makes you the perfect target. That's why people fishing, hiking, or playing golf get struck more often than you'd think.",
+   "bg": "storm",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@pick",
+     "name": "think",
+     "vol": 0.4
+    },
+    {
+     "at": "@tallest",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@alone",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@hilltop",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@boat",
+     "name": "splash",
+     "vol": 0.35
+    },
+    {
+     "at": "@target",
+     "name": "wrong",
+     "vol": 0.45
+    },
+    {
+     "at": "@fishing",
+     "name": "pop",
+     "vol": 0.35
+    }
+   ],
+   "items": [
+    {
+     "type": "storm",
+     "x": 700,
+     "y": 130,
+     "s": 2.2,
+     "rain": false,
+     "fill": "#78909c"
+    },
+    {
+     "type": "hill",
+     "x": 700,
+     "y": 900,
+     "w": 1100,
+     "h": 220,
+     "color": "#4e7a45"
+    },
+    {
+     "type": "guy",
+     "x": 700,
+     "y": 690,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@target",
+       "pose": "scared",
+       "face": "scared"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "TALLEST THING AROUND",
+     "font": "title",
+     "size": 70,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 700,
+     "y": 330,
+     "in": "@tallest",
+     "out": "@target"
+    },
+    {
+     "type": "text",
+     "text": "PERFECT TARGET",
+     "font": "title",
+     "size": 90,
+     "color": "#ffffff",
+     "x": 700,
+     "y": 330,
+     "in": "@target",
+     "box": "#e53935"
+    },
+    {
+     "type": "checklist",
+     "x": 1500,
+     "y": 520,
+     "w": 520,
+     "items": [
+      "Open fields",
+      "Hilltops",
+      "Boats on lakes",
+      "Fishing, hiking, golf"
+     ],
+     "step": 1.4,
+     "in": "@alone"
+    }
+   ]
+  },
+  {
+   "id": "l06",
+   "say": "And this is where you come in. As the leader gets close, the ground, trees, and people below start sending sparks back up to meet it. These are called streamers. That tingling feeling, with your hair standing on end? It's a warning. You might be about to send one.",
+   "bg": "storm",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06,
+    "punch": [
+     {
+      "at": "@warning",
+      "amt": 0.07
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@close",
+     "name": "zip",
+     "vol": 0.35
+    },
+    {
+     "at": "@sparks",
+     "name": "zip",
+     "vol": 0.4
+    },
+    {
+     "at": "@streamers",
+     "name": "sparkle",
+     "vol": 0.4
+    },
+    {
+     "at": "@tingling",
+     "name": "zip",
+     "vol": 0.35
+    },
+    {
+     "at": "@warning",
+     "name": "alarm",
+     "vol": 0.3
+    }
+   ],
+   "items": [
+    {
+     "type": "storm",
+     "x": 900,
+     "y": 130,
+     "s": 2.4,
+     "rain": false,
+     "fill": "#78909c"
+    },
+    {
+     "type": "lightning",
+     "x": 900,
+     "y": 220,
+     "h": 330,
+     "dx": 40,
+     "branches": 3,
+     "seed": 12
+    },
+    {
+     "type": "tree",
+     "x": 1450,
+     "y": 900,
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 900,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@tingling",
+       "pose": "scared",
+       "face": "scared"
+      },
+      {
+       "at": "@warning",
+       "pose": "shock",
+       "face": "wow"
+      }
+     ]
+    },
+    {
+     "type": "streamer",
+     "x": 900,
+     "y": 490,
+     "in": "@sparks"
+    },
+    {
+     "type": "streamer",
+     "x": 1450,
+     "y": 560,
+     "h": 90,
+     "in": "@sparks"
+    },
+    {
+     "type": "text",
+     "text": "STREAMERS",
+     "font": "title",
+     "size": 90,
+     "color": "#e1bee7",
+     "outline": "#1f1d1a",
+     "x": 450,
+     "y": 300,
+     "in": "@streamers",
+     "out": "@warning"
+    },
+    {
+     "type": "text",
+     "text": "WARNING!",
+     "font": "title",
+     "size": 100,
+     "color": "#ffffff",
+     "x": 450,
+     "y": 300,
+     "in": "@warning",
+     "box": "#e53935"
+    }
+   ]
+  },
+  {
+   "id": "l07",
+   "say": "Then, the leader touches your streamer, and the circuit is complete. A huge current races back up the path at up to a third of the speed of light. That's the bright flash you actually see, and it all happens in a few millionths of a second.",
+   "bg": "storm",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06,
+    "punch": [
+     {
+      "at": "@complete",
+      "amt": 0.09
+     }
+    ],
+    "shake": [
+     {
+      "at": "@complete",
+      "dur": 0.7,
+      "amt": 16
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@touches",
+     "name": "zip",
+     "vol": 0.4
+    },
+    {
+     "at": "@complete",
+     "name": "zip",
+     "vol": 0.5
+    },
+    {
+     "at": "@complete+0.05",
+     "name": "thud",
+     "vol": 0.55
+    },
+    {
+     "at": "@complete+0.1",
+     "name": "rumble",
+     "vol": 0.55
+    },
+    {
+     "at": "@races",
+     "name": "whooshup",
+     "vol": 0.45
+    },
+    {
+     "at": "@millionths",
+     "name": "tick",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "storm",
+     "x": 900,
+     "y": 130,
+     "s": 2.4,
+     "rain": false,
+     "fill": "#78909c"
+    },
+    {
+     "type": "lightning",
+     "x": 900,
+     "y": 220,
+     "h": 270,
+     "branches": 3,
+     "seed": 12,
+     "out": "@complete"
+    },
+    {
+     "type": "lightning",
+     "x": 900,
+     "y": 220,
+     "h": 270,
+     "bright": true,
+     "in": "@complete",
+     "branches": 3,
+     "seed": 12
+    },
+    {
+     "type": "shade",
+     "color": "#ffffff",
+     "opacity": 0.85,
+     "fadeDur": 0.04,
+     "in": "@complete",
+     "out": "@complete+0.18"
+    },
+    {
+     "type": "guy",
+     "x": 900,
+     "y": 900,
+     "pose": "stand",
+     "face": "scared",
+     "keys": [
+      {
+       "at": "@complete",
+       "pose": "shock",
+       "face": "shock"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "1/3 SPEED OF LIGHT",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 300,
+     "in": "@third",
+     "out": "@millionths"
+    },
+    {
+     "type": "text",
+     "text": "A FEW MILLIONTHS\nOF A SECOND",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 300,
+     "in": "@millionths"
+    }
+   ]
+  },
+  {
+   "id": "l08",
+   "say": "The channel of that bolt is only about as wide as your thumb. But inside, it's around thirty thousand degrees Celsius. That's about five times hotter than the surface of the Sun.",
+   "bg": "storm",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "sfx": [
+    {
+     "at": "@thumb",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@thirty",
+     "name": "fire",
+     "vol": 0.5
+    },
+    {
+     "at": "@five",
+     "name": "ding",
+     "vol": 0.5
+    }
+   ],
+   "items": [
+    {
+     "type": "lightning",
+     "x": 500,
+     "y": -60,
+     "h": 1200,
+     "bright": true,
+     "in": 0,
+     "branches": 2,
+     "seed": 4
+    },
+    {
+     "type": "text",
+     "text": "AS WIDE AS\nA THUMB",
+     "font": "title",
+     "size": 80,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 260,
+     "in": "@thumb",
+     "out": "@thirty"
+    },
+    {
+     "type": "bignum",
+     "x": 1300,
+     "y": 300,
+     "value": 30000,
+     "suffix": " °C",
+     "size": 130,
+     "color": "#ffd54a",
+     "in": "@thirty"
+    },
+    {
+     "type": "sun",
+     "x": 1300,
+     "y": 700,
+     "r": 110,
+     "in": "@Sun"
+    },
+    {
+     "type": "text",
+     "text": "× 5",
+     "font": "title",
+     "size": 120,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1560,
+     "y": 700,
+     "in": "@five"
+    }
+   ]
+  },
+  {
+   "id": "l09",
+   "say": "A typical strike carries around three hundred million volts, and thirty thousand amps. A wall socket at home gives you a couple of hundred volts at most, and even that can be deadly.",
+   "bg": "storm",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@three",
+     "name": "zip",
+     "vol": 0.5
+    },
+    {
+     "at": "@thirty",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@socket",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@deadly",
+     "name": "wrong",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "lightning",
+     "x": 250,
+     "y": -60,
+     "h": 1200,
+     "bright": true,
+     "in": 0,
+     "branches": 2,
+     "seed": 9
+    },
+    {
+     "type": "bignum",
+     "x": 1100,
+     "y": 300,
+     "value": 300000000,
+     "size": 120,
+     "label": "VOLTS",
+     "labelColor": "#ffffff",
+     "color": "#ffd54a",
+     "in": "@three"
+    },
+    {
+     "type": "text",
+     "text": "30,000 AMPS",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1100,
+     "y": 560,
+     "in": "@thirty"
+    },
+    {
+     "type": "box",
+     "x": 1100,
+     "y": 800,
+     "w": 560,
+     "h": 120,
+     "text": "WALL SOCKET: ~230 V",
+     "size": 40,
+     "color": "#eceff1",
+     "in": "@socket"
+    }
+   ]
+  },
+  {
+   "id": "l10",
+   "say": "And the whole flash is usually over in less than half a second. It often flickers, because it's really several strikes in a row, racing down the same path.",
+   "bg": "storm",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@flash",
+     "name": "zip",
+     "vol": 0.45
+    },
+    {
+     "at": "@half",
+     "name": "tick",
+     "vol": 0.4
+    },
+    {
+     "at": "@flickers",
+     "name": "zip",
+     "vol": 0.4
+    },
+    {
+     "at": "@several",
+     "name": "zip",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "storm",
+     "x": 600,
+     "y": 140,
+     "s": 2.2,
+     "rain": false,
+     "fill": "#78909c"
+    },
+    {
+     "type": "lightning",
+     "x": 600,
+     "y": 230,
+     "h": 670,
+     "bright": true,
+     "in": "@flickers",
+     "branches": 3,
+     "seed": 21,
+     "out": "@flickers+0.3"
+    },
+    {
+     "type": "lightning",
+     "x": 600,
+     "y": 230,
+     "h": 670,
+     "bright": true,
+     "in": "@flickers+0.5",
+     "branches": 3,
+     "seed": 21,
+     "out": "@flickers+0.8"
+    },
+    {
+     "type": "lightning",
+     "x": 600,
+     "y": 230,
+     "h": 670,
+     "bright": true,
+     "in": "@several",
+     "branches": 3,
+     "seed": 21
+    },
+    {
+     "type": "text",
+     "text": "< 0.5 SECONDS",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 300,
+     "in": "@half"
+    },
+    {
+     "type": "text",
+     "text": "SEVERAL STRIKES,\nSAME PATH",
+     "font": "title",
+     "size": 70,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 520,
+     "in": "@several"
+    }
+   ]
+  },
+  {
+   "id": "l11",
+   "say": "Now, the boom. The bolt heats the air so fast that it explodes outward, faster than sound. That's thunder. Light reaches you almost instantly, but sound only travels about a kilometer every three seconds. So count the gap, and you'll know how far away the storm is.",
+   "bg": "storm",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05,
+    "shake": [
+     {
+      "at": "@boom",
+      "dur": 0.8,
+      "amt": 12
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@boom",
+     "name": "zip",
+     "vol": 0.5
+    },
+    {
+     "at": "@boom+0.05",
+     "name": "thud",
+     "vol": 0.65
+    },
+    {
+     "at": "@boom+0.1",
+     "name": "rumble",
+     "vol": 0.65
+    },
+    {
+     "at": "@explodes",
+     "name": "rumble",
+     "vol": 0.5
+    },
+    {
+     "at": "@thunder",
+     "name": "rumble",
+     "vol": 0.45
+    },
+    {
+     "at": "@count",
+     "name": "tick",
+     "vol": 0.4
+    },
+    {
+     "at": "@gap",
+     "name": "tock",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "storm",
+     "x": 450,
+     "y": 140,
+     "s": 2.0,
+     "rain": false,
+     "fill": "#78909c"
+    },
+    {
+     "type": "lightning",
+     "x": 450,
+     "y": 220,
+     "h": 680,
+     "bright": true,
+     "in": "@boom",
+     "branches": 3,
+     "seed": 5
+    },
+    {
+     "type": "shock",
+     "x": 450,
+     "y": 560,
+     "every": 0.6,
+     "max": 900,
+     "color": "#ffffff",
+     "in": "@explodes"
+    },
+    {
+     "type": "text",
+     "text": "BOOM!",
+     "font": "title",
+     "size": 130,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 250,
+     "in": "@boom",
+     "out": "@thunder"
+    },
+    {
+     "type": "text",
+     "text": "THUNDER",
+     "font": "title",
+     "size": 110,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 250,
+     "in": "@thunder"
+    },
+    {
+     "type": "guy",
+     "x": 1450,
+     "y": 900,
+     "pose": "think",
+     "face": "think",
+     "keys": [
+      {
+       "at": "@gap",
+       "pose": "point",
+       "face": "excited"
+      }
+     ],
+     "in": "@count"
+    },
+    {
+     "type": "text",
+     "text": "3 SECONDS ≈ 1 KM",
+     "font": "title",
+     "size": 80,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 450,
+     "in": "@three"
+    }
+   ]
+  },
+  {
+   "id": "l12",
+   "say": "But back to you. What does all that do to a body? Surprisingly, a lot of the current can flow over the outside of you, across wet skin and clothes, instead of through your insides. Doctors call it flashover, and it's one reason so many people survive.",
+   "bg": "storm",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@body",
+     "name": "thud",
+     "vol": 0.4
+    },
+    {
+     "at": "@outside",
+     "name": "zip",
+     "vol": 0.45
+    },
+    {
+     "at": "@wet",
+     "name": "splash",
+     "vol": 0.35
+    },
+    {
+     "at": "@flashover",
+     "name": "sparkle",
+     "vol": 0.45
+    },
+    {
+     "at": "@survive",
+     "name": "chime",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "blob",
+     "x": 760,
+     "y": 690,
+     "r": 260,
+     "color": "#fff59d",
+     "opacity": 0.45,
+     "in": "@outside"
+    },
+    {
+     "type": "guy",
+     "x": 760,
+     "y": 900,
+     "pose": "shock",
+     "face": "shock",
+     "keys": [
+      {
+       "at": "@survive",
+       "pose": "stand",
+       "face": "worried"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "OVER THE SKIN,\nNOT THROUGH",
+     "font": "title",
+     "size": 70,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 330,
+     "in": "@outside",
+     "out": "@flashover"
+    },
+    {
+     "type": "text",
+     "text": "FLASHOVER",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 330,
+     "in": "@flashover"
+    }
+   ]
+  },
+  {
+   "id": "l13",
+   "say": "The biggest danger is your heart. A jolt like this can make it stop beating. Often it starts again on its own, but your breathing can stay stopped. That's why fast CPR saves lives.",
+   "bg": "storm",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06,
+    "punch": [
+     {
+      "at": "@stop",
+      "amt": 0.07
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@heart",
+     "name": "heartbeat",
+     "vol": 0.55
+    },
+    {
+     "at": "@jolt",
+     "name": "zip",
+     "vol": 0.5
+    },
+    {
+     "at": "@stop",
+     "name": "thud",
+     "vol": 0.5
+    },
+    {
+     "at": "@starts",
+     "name": "heartbeat",
+     "vol": 0.55
+    },
+    {
+     "at": "@CPR",
+     "name": "chime",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "heart",
+     "x": 700,
+     "y": 500,
+     "bpm": 75,
+     "out": "@stop"
+    },
+    {
+     "type": "heart",
+     "x": 700,
+     "y": 500,
+     "bpm": 0,
+     "in": "@stop",
+     "out": "@starts",
+     "enter": "none"
+    },
+    {
+     "type": "heart",
+     "x": 700,
+     "y": 500,
+     "bpm": 90,
+     "in": "@starts",
+     "enter": "none"
+    },
+    {
+     "type": "lightning",
+     "x": 700,
+     "y": -80,
+     "h": 380,
+     "bright": true,
+     "in": "@jolt",
+     "branches": 1,
+     "seed": 3,
+     "out": "@jolt+0.5"
+    },
+    {
+     "type": "text",
+     "text": "STOPPED!",
+     "font": "title",
+     "size": 100,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 350,
+     "in": "@stop",
+     "out": "@starts"
+    },
+    {
+     "type": "text",
+     "text": "BREATHING CAN\nSTAY STOPPED",
+     "font": "title",
+     "size": 70,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 350,
+     "in": "@breathing",
+     "out": "@CPR"
+    },
+    {
+     "type": "text",
+     "text": "FAST CPR\nSAVES LIVES",
+     "font": "title",
+     "size": 100,
+     "color": "#ffffff",
+     "x": 1400,
+     "y": 350,
+     "in": "@CPR",
+     "box": "#66bb6a"
+    }
+   ]
+  },
+  {
+   "id": "l14",
+   "say": "And here's a myth to drop right now. A person who's been struck does not stay electrified. It's completely safe to touch them, and help right away.",
+   "bg": "storm",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@myth",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@electrified",
+     "name": "zip",
+     "vol": 0.4
+    },
+    {
+     "at": "@safe",
+     "name": "chime",
+     "vol": 0.45
+    },
+    {
+     "at": "@help",
+     "name": "pop",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "text",
+     "text": "STILL ELECTRIFIED?",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 220,
+     "in": "@myth",
+     "out": "@safe"
+    },
+    {
+     "type": "mark",
+     "kind": "x",
+     "x": 960,
+     "y": 220,
+     "in": "@not",
+     "out": "@safe"
+    },
+    {
+     "type": "text",
+     "text": "SAFE TO TOUCH",
+     "font": "title",
+     "size": 100,
+     "color": "#ffffff",
+     "x": 960,
+     "y": 220,
+     "in": "@safe",
+     "box": "#66bb6a"
+    },
+    {
+     "type": "guy",
+     "x": 800,
+     "y": 880,
+     "pose": "lie",
+     "face": "tired"
+    },
+    {
+     "type": "guy",
+     "x": 1150,
+     "y": 900,
+     "pose": "kneel",
+     "face": "worried",
+     "keys": [
+      {
+       "at": "@help",
+       "pose": "push",
+       "face": "determined"
+      }
+     ],
+     "dir": -1,
+     "in": "@help"
+    }
+   ]
+  },
+  {
+   "id": "l15",
+   "say": "The current also scrambles your nervous system. People who get struck can be knocked out, forget what happened, or find their legs won't move for a while. And the thunder, right next to their head, can burst their eardrums.",
+   "bg": "brain",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@scrambles",
+     "name": "glitch",
+     "vol": 0.45
+    },
+    {
+     "at": "@knocked",
+     "name": "thud",
+     "vol": 0.4
+    },
+    {
+     "at": "@forget",
+     "name": "think",
+     "vol": 0.4
+    },
+    {
+     "at": "@legs",
+     "name": "boing",
+     "vol": 0.35
+    },
+    {
+     "at": "@burst",
+     "name": "thud",
+     "vol": 0.5
+    }
+   ],
+   "items": [
+    {
+     "type": "neuron",
+     "x": 150,
+     "y": 300,
+     "len": 1000,
+     "speed": 2.5,
+     "in": 0
+    },
+    {
+     "type": "checklist",
+     "x": 1350,
+     "y": 500,
+     "w": 620,
+     "items": [
+      "Knocked out",
+      "Memory loss",
+      "Legs won't move",
+      "Burst eardrums"
+     ],
+     "step": 1.6,
+     "in": "@knocked"
+    },
+    {
+     "type": "burst",
+     "x": 1650,
+     "y": 880,
+     "r": 90,
+     "in": "@burst"
+    }
+   ]
+  },
+  {
+   "id": "l16",
+   "say": "Then there are the strange marks. Some survivors get red, branching patterns on their skin that look like ferns. They're called Lichtenberg figures. They show the path of the current, and they usually fade within a few days.",
+   "bg": "flesh",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "sfx": [
+    {
+     "at": "@marks",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@branching",
+     "name": "zip",
+     "vol": 0.4
+    },
+    {
+     "at": "@ferns",
+     "name": "sparkle",
+     "vol": 0.4
+    },
+    {
+     "at": "@Lichtenberg",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@fade",
+     "name": "magic",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "lichtenberg",
+     "x": 650,
+     "y": 900,
+     "size": 620,
+     "grow": 2.5,
+     "in": "@branching",
+     "out": "@fade",
+     "seed": 5
+    },
+    {
+     "type": "text",
+     "text": "LICHTENBERG\nFIGURES",
+     "font": "title",
+     "size": 90,
+     "color": "#c62828",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 350,
+     "in": "@Lichtenberg"
+    },
+    {
+     "type": "text",
+     "text": "FADE IN DAYS",
+     "font": "title",
+     "size": 80,
+     "color": "#2e7d32",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 650,
+     "in": "@fade"
+    }
+   ]
+  },
+  {
+   "id": "l17",
+   "say": "And sometimes the blast is so strong that it rips off shoes and clothes, or heats up metal things like necklaces and belt buckles, leaving burns where they touched the skin.",
+   "bg": "storm",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05,
+    "shake": [
+     {
+      "at": "@rips",
+      "dur": 0.5,
+      "amt": 10
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@rips",
+     "name": "whooshup",
+     "vol": 0.5
+    },
+    {
+     "at": "@shoes",
+     "name": "boing",
+     "vol": 0.45
+    },
+    {
+     "at": "@metal",
+     "name": "fire",
+     "vol": 0.45
+    },
+    {
+     "at": "@burns",
+     "name": "wrong",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "guy",
+     "x": 700,
+     "y": 900,
+     "pose": "shock",
+     "face": "shock"
+    },
+    {
+     "type": "shoe",
+     "x": 650,
+     "y": 890,
+     "in": "@rips",
+     "to": [
+      {
+       "at": "@rips",
+       "x": 650,
+       "y": 890,
+       "rot": 0
+      },
+      {
+       "at": "@rips+1.2",
+       "x": 300,
+       "y": 250,
+       "rot": -280
+      }
+     ]
+    },
+    {
+     "type": "shoe",
+     "x": 760,
+     "y": 890,
+     "in": "@rips",
+     "to": [
+      {
+       "at": "@rips",
+       "x": 760,
+       "y": 890,
+       "rot": 0
+      },
+      {
+       "at": "@rips+1.2",
+       "x": 1150,
+       "y": 200,
+       "rot": 320
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "SHOES BLOWN OFF",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 300,
+     "in": "@shoes",
+     "out": "@metal"
+    },
+    {
+     "type": "text",
+     "text": "HOT METAL = BURNS",
+     "font": "title",
+     "size": 80,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 300,
+     "in": "@metal"
+    }
+   ]
+  },
+  {
+   "id": "l18",
+   "say": "So, would you survive? Probably. About nine out of ten people who get struck live through it. But many deal with problems for years: pain, trouble sleeping, memory issues, and ringing in their ears.",
+   "bg": "sky",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@survive",
+     "name": "drumroll",
+     "vol": 0.3
+    },
+    {
+     "at": "@Probably",
+     "name": "chime",
+     "vol": 0.45
+    },
+    {
+     "at": "@nine",
+     "name": "ding",
+     "vol": 0.5
+    },
+    {
+     "at": "@years",
+     "name": "clock",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "guy",
+     "x": 200,
+     "y": 900,
+     "pose": "stand",
+     "face": "happy",
+     "s": 0.55,
+     "in": "@nine"
+    },
+    {
+     "type": "guy",
+     "x": 370,
+     "y": 900,
+     "pose": "stand",
+     "face": "happy",
+     "s": 0.55,
+     "in": "@nine"
+    },
+    {
+     "type": "guy",
+     "x": 540,
+     "y": 900,
+     "pose": "stand",
+     "face": "happy",
+     "s": 0.55,
+     "in": "@nine"
+    },
+    {
+     "type": "guy",
+     "x": 710,
+     "y": 900,
+     "pose": "stand",
+     "face": "happy",
+     "s": 0.55,
+     "in": "@nine"
+    },
+    {
+     "type": "guy",
+     "x": 880,
+     "y": 900,
+     "pose": "stand",
+     "face": "happy",
+     "s": 0.55,
+     "in": "@nine"
+    },
+    {
+     "type": "guy",
+     "x": 1050,
+     "y": 900,
+     "pose": "stand",
+     "face": "happy",
+     "s": 0.55,
+     "in": "@nine"
+    },
+    {
+     "type": "guy",
+     "x": 1220,
+     "y": 890,
+     "pose": "lie",
+     "face": "tired",
+     "s": 0.55,
+     "in": "@nine"
+    },
+    {
+     "type": "guy",
+     "x": 1390,
+     "y": 900,
+     "pose": "stand",
+     "face": "happy",
+     "s": 0.55,
+     "in": "@nine"
+    },
+    {
+     "type": "guy",
+     "x": 1560,
+     "y": 900,
+     "pose": "stand",
+     "face": "happy",
+     "s": 0.55,
+     "in": "@nine"
+    },
+    {
+     "type": "guy",
+     "x": 1730,
+     "y": 900,
+     "pose": "stand",
+     "face": "happy",
+     "s": 0.55,
+     "in": "@nine"
+    },
+    {
+     "type": "text",
+     "text": "9 OUT OF 10 SURVIVE",
+     "font": "title",
+     "size": 100,
+     "color": "#2e7d32",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 240,
+     "in": "@nine",
+     "out": "@years"
+    },
+    {
+     "type": "text",
+     "text": "PAIN · SLEEP · MEMORY · EARS",
+     "font": "title",
+     "size": 70,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 240,
+     "in": "@years"
+    }
+   ]
+  },
+  {
+   "id": "l19",
+   "say": "One man knows this better than anyone. Roy Sullivan, a park ranger in the United States, was struck by lightning seven different times between 1942 and 1977. His hair caught fire twice. And he survived every single strike.",
+   "bg": "storm",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06,
+    "punch": [
+     {
+      "at": "@survived",
+      "amt": 0.07
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@Roy",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@seven",
+     "name": "ding",
+     "vol": 0.5
+    },
+    {
+     "at": "@struck",
+     "name": "zip",
+     "vol": 0.5
+    },
+    {
+     "at": "@struck+0.05",
+     "name": "thud",
+     "vol": 0.4
+    },
+    {
+     "at": "@struck+0.1",
+     "name": "rumble",
+     "vol": 0.4
+    },
+    {
+     "at": "@fire",
+     "name": "fire",
+     "vol": 0.5
+    },
+    {
+     "at": "@survived",
+     "name": "cheer",
+     "vol": 0.5
+    }
+   ],
+   "items": [
+    {
+     "type": "storm",
+     "x": 600,
+     "y": 130,
+     "s": 2.0,
+     "rain": false,
+     "fill": "#78909c"
+    },
+    {
+     "type": "lightning",
+     "x": 600,
+     "y": 210,
+     "h": 280,
+     "bright": true,
+     "in": "@struck",
+     "branches": 2,
+     "seed": 8,
+     "out": "@struck+0.6"
+    },
+    {
+     "type": "guy",
+     "x": 600,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@struck",
+       "pose": "shock",
+       "face": "shock"
+      },
+      {
+       "at": "@fire",
+       "pose": "scared",
+       "face": "scared"
+      },
+      {
+       "at": "@survived",
+       "pose": "cheer",
+       "face": "proud"
+      }
+     ],
+     "acc": [
+      "cap"
+     ],
+     "shirt": "#7c9a4b"
+    },
+    {
+     "type": "flame",
+     "x": 600,
+     "y": 500,
+     "size": 0.8,
+     "in": "@fire",
+     "out": "@survived"
+    },
+    {
+     "type": "text",
+     "text": "ROY SULLIVAN",
+     "font": "title",
+     "size": 80,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 200,
+     "in": "@Roy"
+    },
+    {
+     "type": "bignum",
+     "x": 1400,
+     "y": 440,
+     "value": 7,
+     "size": 200,
+     "label": "STRIKES",
+     "labelColor": "#ffffff",
+     "color": "#ffd54a",
+     "in": "@seven"
+    },
+    {
+     "type": "text",
+     "text": "1942–1977",
+     "font": "title",
+     "size": 70,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 680,
+     "in": "@1942"
+    },
+    {
+     "type": "text",
+     "text": "SURVIVED ALL 7",
+     "font": "title",
+     "size": 80,
+     "color": "#ffffff",
+     "x": 1400,
+     "y": 840,
+     "in": "@survived",
+     "box": "#66bb6a"
+    }
+   ]
+  },
+  {
+   "id": "l20",
+   "say": "But most victims are never hit directly. More often, lightning strikes something nearby, and the current spreads out through the ground, or jumps sideways from a tree to the person sheltering under it.",
+   "bg": "storm",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@strikes",
+     "name": "zip",
+     "vol": 0.5
+    },
+    {
+     "at": "@strikes+0.05",
+     "name": "thud",
+     "vol": 0.45
+    },
+    {
+     "at": "@strikes+0.1",
+     "name": "rumble",
+     "vol": 0.45
+    },
+    {
+     "at": "@spreads",
+     "name": "zip",
+     "vol": 0.45
+    },
+    {
+     "at": "@sideways",
+     "name": "zip",
+     "vol": 0.5
+    }
+   ],
+   "items": [
+    {
+     "type": "storm",
+     "x": 1100,
+     "y": 120,
+     "s": 2.0,
+     "rain": false,
+     "fill": "#78909c"
+    },
+    {
+     "type": "tree",
+     "x": 1100,
+     "y": 900,
+     "s": 1.2
+    },
+    {
+     "type": "lightning",
+     "x": 1100,
+     "y": 200,
+     "h": 230,
+     "bright": true,
+     "in": "@strikes",
+     "branches": 2,
+     "seed": 31
+    },
+    {
+     "type": "shock",
+     "x": 1100,
+     "y": 900,
+     "every": 0.5,
+     "max": 600,
+     "flat": true,
+     "color": "#ffd54a",
+     "in": "@spreads",
+     "out": "@sideways"
+    },
+    {
+     "type": "text",
+     "text": "GROUND CURRENT",
+     "font": "title",
+     "size": 60,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1100,
+     "y": 980,
+     "in": "@spreads",
+     "out": "@sideways"
+    },
+    {
+     "type": "guy",
+     "x": 880,
+     "y": 900,
+     "pose": "stand",
+     "face": "worried",
+     "keys": [
+      {
+       "at": "@sideways",
+       "pose": "shock",
+       "face": "shock"
+      }
+     ]
+    },
+    {
+     "type": "lightning",
+     "x": 1060,
+     "y": 600,
+     "h": 90,
+     "dx": -140,
+     "branches": 0,
+     "bright": true,
+     "seed": 2,
+     "in": "@sideways"
+    },
+    {
+     "type": "text",
+     "text": "SIDE FLASH",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 500,
+     "y": 300,
+     "in": "@sideways"
+    }
+   ]
+  },
+  {
+   "id": "l21",
+   "say": "That's why hiding under a tree is one of the worst things you can do in a storm. And trees have it rough too. When lightning hits one, the water inside can turn to steam so fast that the tree literally explodes.",
+   "bg": "storm",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05,
+    "shake": [
+     {
+      "at": "@explodes",
+      "dur": 0.6,
+      "amt": 14
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@worst",
+     "name": "wrong",
+     "vol": 0.45
+    },
+    {
+     "at": "@hits",
+     "name": "zip",
+     "vol": 0.5
+    },
+    {
+     "at": "@hits+0.05",
+     "name": "thud",
+     "vol": 0.45
+    },
+    {
+     "at": "@hits+0.1",
+     "name": "rumble",
+     "vol": 0.45
+    },
+    {
+     "at": "@steam",
+     "name": "bubble",
+     "vol": 0.4
+    },
+    {
+     "at": "@explodes",
+     "name": "thud",
+     "vol": 0.65
+    }
+   ],
+   "items": [
+    {
+     "type": "tree",
+     "x": 1300,
+     "y": 900,
+     "s": 1.2,
+     "out": "@explodes"
+    },
+    {
+     "type": "text",
+     "text": "WORST IDEA",
+     "font": "title",
+     "size": 100,
+     "color": "#ffffff",
+     "x": 500,
+     "y": 300,
+     "in": "@worst",
+     "box": "#e53935"
+    },
+    {
+     "type": "lightning",
+     "x": 1300,
+     "y": -60,
+     "h": 520,
+     "bright": true,
+     "in": "@hits",
+     "branches": 2,
+     "seed": 33,
+     "out": "@explodes+0.3"
+    },
+    {
+     "type": "burst",
+     "x": 1300,
+     "y": 620,
+     "r": 260,
+     "in": "@explodes"
+    },
+    {
+     "type": "dust",
+     "x": 1300,
+     "y": 640,
+     "w": 700,
+     "n": 22,
+     "color": "#8d6e63",
+     "in": "@explodes"
+    },
+    {
+     "type": "text",
+     "text": "BOOM!",
+     "font": "title",
+     "size": 120,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 250,
+     "in": "@explodes"
+    }
+   ]
+  },
+  {
+   "id": "l22",
+   "say": "Lightning that hits sand can even make glass. The heat melts the grains into hollow, twisted tubes called fulgurites. They're basically lightning, frozen in stone.",
+   "bg": "beach",
+   "ground": 760,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@hits",
+     "name": "zip",
+     "vol": 0.5
+    },
+    {
+     "at": "@hits+0.05",
+     "name": "thud",
+     "vol": 0.4
+    },
+    {
+     "at": "@hits+0.1",
+     "name": "rumble",
+     "vol": 0.4
+    },
+    {
+     "at": "@glass",
+     "name": "sparkle",
+     "vol": 0.45
+    },
+    {
+     "at": "@melts",
+     "name": "fire",
+     "vol": 0.4
+    },
+    {
+     "at": "@fulgurites",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@frozen",
+     "name": "freeze",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "lightning",
+     "x": 600,
+     "y": -60,
+     "h": 820,
+     "bright": true,
+     "in": "@hits",
+     "branches": 2,
+     "seed": 41,
+     "out": "@melts"
+    },
+    {
+     "type": "fulgurite",
+     "x": 600,
+     "y": 900,
+     "h": 300,
+     "in": "@melts"
+    },
+    {
+     "type": "text",
+     "text": "MAKES GLASS",
+     "font": "title",
+     "size": 90,
+     "color": "#1f6f8b",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 300,
+     "in": "@glass",
+     "out": "@fulgurites"
+    },
+    {
+     "type": "text",
+     "text": "FULGURITES",
+     "font": "title",
+     "size": 100,
+     "color": "#1f6f8b",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 300,
+     "in": "@fulgurites"
+    },
+    {
+     "type": "text",
+     "text": "FROZEN LIGHTNING",
+     "font": "title",
+     "size": 70,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 480,
+     "in": "@frozen"
+    }
+   ]
+  },
+  {
+   "id": "l23",
+   "say": "Now, a few more myths. Lightning never strikes the same place twice? Totally false. Tall buildings get hit again and again. The Empire State Building in New York gets struck around twenty times a year.",
+   "bg": "storm",
+   "ground": 950,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@myths",
+     "name": "drumroll",
+     "vol": 0.3
+    },
+    {
+     "at": "@false",
+     "name": "wrong",
+     "vol": 0.5
+    },
+    {
+     "at": "@again",
+     "name": "zip",
+     "vol": 0.5
+    },
+    {
+     "at": "@again+0.05",
+     "name": "thud",
+     "vol": 0.4
+    },
+    {
+     "at": "@again+0.1",
+     "name": "rumble",
+     "vol": 0.4
+    },
+    {
+     "at": "@twenty",
+     "name": "ding",
+     "vol": 0.5
+    }
+   ],
+   "items": [
+    {
+     "type": "text",
+     "text": "\"NEVER TWICE\"?",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 600,
+     "y": 250,
+     "in": "@never"
+    },
+    {
+     "type": "mark",
+     "kind": "x",
+     "x": 600,
+     "y": 250,
+     "in": "@false"
+    },
+    {
+     "type": "skyline",
+     "x": 960,
+     "y": 950,
+     "w": 1920,
+     "n": 9,
+     "night": true,
+     "in": 0
+    },
+    {
+     "type": "tower",
+     "x": 1400,
+     "y": 950,
+     "h": 700,
+     "in": "@Tall"
+    },
+    {
+     "type": "lightning",
+     "x": 1400,
+     "y": -150,
+     "h": 250,
+     "bright": true,
+     "in": "@again",
+     "branches": 2,
+     "seed": 51
+    },
+    {
+     "type": "bignum",
+     "x": 600,
+     "y": 560,
+     "value": 20,
+     "prefix": "~",
+     "suffix": "× A YEAR",
+     "size": 110,
+     "color": "#ffd54a",
+     "in": "@twenty"
+    }
+   ]
+  },
+  {
+   "id": "l24",
+   "say": "Are you safe in a car? Yes, but not because of the rubber tires. It's the metal shell. The current flows around the outside of the car and down into the ground, while you sit safely inside. Just don't touch the metal parts, and convertibles don't count.",
+   "bg": "storm",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@car",
+     "name": "honk",
+     "vol": 0.35
+    },
+    {
+     "at": "@tires",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@shell",
+     "name": "zip",
+     "vol": 0.5
+    },
+    {
+     "at": "@shell+0.05",
+     "name": "thud",
+     "vol": 0.45
+    },
+    {
+     "at": "@shell+0.1",
+     "name": "rumble",
+     "vol": 0.45
+    },
+    {
+     "at": "@ground",
+     "name": "thud",
+     "vol": 0.4
+    },
+    {
+     "at": "@convertibles",
+     "name": "boing",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "car",
+     "x": 960,
+     "y": 900,
+     "s": 1.4
+    },
+    {
+     "type": "lightning",
+     "x": 960,
+     "y": -60,
+     "h": 760,
+     "bright": true,
+     "in": "@shell",
+     "branches": 1,
+     "seed": 61,
+     "out": "@ground+0.4"
+    },
+    {
+     "type": "text",
+     "text": "NOT THE TIRES",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@tires",
+     "out": "@shell"
+    },
+    {
+     "type": "text",
+     "text": "THE METAL SHELL",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@shell",
+     "out": "@convertibles"
+    },
+    {
+     "type": "text",
+     "text": "NO CONVERTIBLES!",
+     "font": "title",
+     "size": 90,
+     "color": "#ffffff",
+     "x": 960,
+     "y": 200,
+     "in": "@convertibles",
+     "box": "#e53935"
+    }
+   ]
+  },
+  {
+   "id": "l25",
+   "say": "How often does all this happen? Around the world, lightning flashes about forty five times every second. That's almost four million flashes every single day.",
+   "bg": "space",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@world",
+     "name": "magic",
+     "vol": 0.4
+    },
+    {
+     "at": "@forty",
+     "name": "zip",
+     "vol": 0.45
+    },
+    {
+     "at": "@four",
+     "name": "ding",
+     "vol": 0.5
+    }
+   ],
+   "items": [
+    {
+     "type": "globe",
+     "x": 700,
+     "y": 540,
+     "r": 300,
+     "speed": 6
+    },
+    {
+     "type": "lightning",
+     "x": 550,
+     "y": 420,
+     "h": 70,
+     "branches": 0,
+     "bright": true,
+     "seed": 0,
+     "in": "@forty+0.00",
+     "out": "@forty+0.30"
+    },
+    {
+     "type": "lightning",
+     "x": 790,
+     "y": 480,
+     "h": 70,
+     "branches": 0,
+     "bright": true,
+     "seed": 1,
+     "in": "@forty+0.35",
+     "out": "@forty+0.65"
+    },
+    {
+     "type": "lightning",
+     "x": 640,
+     "y": 620,
+     "h": 70,
+     "branches": 0,
+     "bright": true,
+     "seed": 2,
+     "in": "@forty+0.70",
+     "out": "@forty+1.00"
+    },
+    {
+     "type": "lightning",
+     "x": 860,
+     "y": 660,
+     "h": 70,
+     "branches": 0,
+     "bright": true,
+     "seed": 3,
+     "in": "@forty+1.05",
+     "out": "@forty+1.35"
+    },
+    {
+     "type": "lightning",
+     "x": 520,
+     "y": 580,
+     "h": 70,
+     "branches": 0,
+     "bright": true,
+     "seed": 4,
+     "in": "@forty+1.40",
+     "out": "@forty+1.70"
+    },
+    {
+     "type": "lightning",
+     "x": 740,
+     "y": 360,
+     "h": 70,
+     "branches": 0,
+     "bright": true,
+     "seed": 5,
+     "in": "@forty+1.75",
+     "out": "@forty+2.05"
+    },
+    {
+     "type": "lightning",
+     "x": 820,
+     "y": 550,
+     "h": 70,
+     "branches": 0,
+     "bright": true,
+     "seed": 6,
+     "in": "@forty+2.10",
+     "out": "@forty+2.40"
+    },
+    {
+     "type": "lightning",
+     "x": 610,
+     "y": 510,
+     "h": 70,
+     "branches": 0,
+     "bright": true,
+     "seed": 7,
+     "in": "@forty+2.45",
+     "out": "@forty+2.75"
+    },
+    {
+     "type": "bignum",
+     "x": 1450,
+     "y": 380,
+     "value": 45,
+     "suffix": " / SEC",
+     "size": 140,
+     "color": "#ffd54a",
+     "in": "@forty"
+    },
+    {
+     "type": "text",
+     "text": "~4 MILLION A DAY",
+     "font": "title",
+     "size": 80,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 680,
+     "in": "@four"
+    }
+   ]
+  },
+  {
+   "id": "l26",
+   "say": "The lightning capital of the world is Lake Maracaibo, in Venezuela. Storms there light up the sky on well over a hundred nights a year, sometimes with more than twenty flashes a minute.",
+   "bg": "night",
+   "ground": 820,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@capital",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@Storms",
+     "name": "zip",
+     "vol": 0.5
+    },
+    {
+     "at": "@Storms+0.05",
+     "name": "thud",
+     "vol": 0.4
+    },
+    {
+     "at": "@Storms+0.1",
+     "name": "rumble",
+     "vol": 0.4
+    },
+    {
+     "at": "@hundred",
+     "name": "zip",
+     "vol": 0.4
+    },
+    {
+     "at": "@twenty",
+     "name": "zip",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "sea",
+     "x": 960,
+     "y": 820,
+     "w": 1920
+    },
+    {
+     "type": "storm",
+     "x": 500,
+     "y": 140,
+     "s": 1.8,
+     "rain": false,
+     "fill": "#78909c"
+    },
+    {
+     "type": "storm",
+     "x": 1400,
+     "y": 120,
+     "s": 2.0,
+     "rain": false,
+     "fill": "#78909c"
+    },
+    {
+     "type": "lightning",
+     "x": 500,
+     "y": 210,
+     "h": 600,
+     "bright": true,
+     "in": "@Storms",
+     "branches": 2,
+     "seed": 71
+    },
+    {
+     "type": "lightning",
+     "x": 1400,
+     "y": 200,
+     "h": 610,
+     "bright": true,
+     "in": "@hundred",
+     "branches": 2,
+     "seed": 72
+    },
+    {
+     "type": "lightning",
+     "x": 900,
+     "y": -50,
+     "h": 860,
+     "bright": true,
+     "in": "@twenty",
+     "branches": 3,
+     "seed": 73
+    },
+    {
+     "type": "text",
+     "text": "LAKE MARACAIBO",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 380,
+     "in": "@Maracaibo",
+     "out": "@hundred"
+    },
+    {
+     "type": "text",
+     "text": "100+ STORMY NIGHTS",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 380,
+     "in": "@hundred",
+     "out": "@twenty"
+    },
+    {
+     "type": "text",
+     "text": "20+ FLASHES A MINUTE",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 380,
+     "in": "@twenty"
+    }
+   ]
+  },
+  {
+   "id": "l26b",
+   "say": "And lightning doesn't only go down. High above some storms, scientists have photographed giant red flashes called sprites, shooting up toward space, and lasting just a few thousandths of a second. Spacecraft have even spotted lightning on Jupiter and Saturn.",
+   "bg": "space",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@down",
+     "name": "whoosh",
+     "vol": 0.35
+    },
+    {
+     "at": "@red",
+     "name": "magic",
+     "vol": 0.45
+    },
+    {
+     "at": "@sprites",
+     "name": "sparkle",
+     "vol": 0.45
+    },
+    {
+     "at": "@thousandths",
+     "name": "tick",
+     "vol": 0.4
+    },
+    {
+     "at": "@Jupiter",
+     "name": "zip",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "globe",
+     "x": 960,
+     "y": 1500,
+     "r": 800,
+     "speed": 2
+    },
+    {
+     "type": "storm",
+     "x": 960,
+     "y": 640,
+     "s": 2.4,
+     "rain": false,
+     "fill": "#78909c"
+    },
+    {
+     "type": "jelly",
+     "x": 800,
+     "y": 380,
+     "color": "#ff5252",
+     "glow": true,
+     "s": 1.3,
+     "in": "@red+0.0",
+     "out": "@Spacecraft"
+    },
+    {
+     "type": "jelly",
+     "x": 1000,
+     "y": 380,
+     "color": "#ff5252",
+     "glow": true,
+     "s": 1.6,
+     "in": "@red+0.25",
+     "out": "@Spacecraft"
+    },
+    {
+     "type": "jelly",
+     "x": 1180,
+     "y": 380,
+     "color": "#ff5252",
+     "glow": true,
+     "s": 1.2,
+     "in": "@red+0.5",
+     "out": "@Spacecraft"
+    },
+    {
+     "type": "text",
+     "text": "SPRITES",
+     "font": "title",
+     "size": 100,
+     "color": "#ff8a80",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 150,
+     "in": "@sprites",
+     "out": "@Spacecraft"
+    },
+    {
+     "type": "gasgiant",
+     "x": 600,
+     "y": 300,
+     "r": 150,
+     "in": "@Jupiter"
+    },
+    {
+     "type": "lightning",
+     "x": 600,
+     "y": 230,
+     "h": 80,
+     "bright": true,
+     "in": "@Jupiter",
+     "branches": 0,
+     "seed": 5
+    },
+    {
+     "type": "text",
+     "text": "LIGHTNING ON JUPITER\n& SATURN",
+     "font": "title",
+     "size": 70,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 250,
+     "in": "@Jupiter"
+    }
+   ]
+  },
+  {
+   "id": "l27",
+   "say": "So what are your chances of getting hit? In the United States, it's about one in fifteen thousand over a whole lifetime. Small, but not zero. And most strikes happen in summer, to people outside doing everyday things.",
+   "bg": "sky",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@chances",
+     "name": "think",
+     "vol": 0.4
+    },
+    {
+     "at": "@fifteen",
+     "name": "ding",
+     "vol": 0.5
+    },
+    {
+     "at": "@zero",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@summer",
+     "name": "chirp",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "bignum",
+     "x": 960,
+     "y": 300,
+     "value": 15000,
+     "prefix": "1 IN ",
+     "size": 140,
+     "label": "LIFETIME ODDS (US)",
+     "labelColor": "#1f6f8b",
+     "color": "#1f6f8b",
+     "in": "@fifteen"
+    },
+    {
+     "type": "sun",
+     "x": 1650,
+     "y": 200,
+     "r": 90,
+     "in": "@summer"
+    },
+    {
+     "type": "guy",
+     "x": 600,
+     "y": 900,
+     "pose": "walk",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@summer",
+       "pose": "wave",
+       "face": "happy"
+      }
+     ],
+     "in": "@summer"
+    },
+    {
+     "type": "guy",
+     "x": 1250,
+     "y": 900,
+     "pose": "stand",
+     "face": "happy",
+     "hold": "mug",
+     "in": "@summer"
+    }
+   ]
+  },
+  {
+   "id": "l28",
+   "say": "And here's the scary part. Lightning can strike as far as fifteen kilometers away from a storm. People call these bolts from the blue, because they seem to come out of a clear sky.",
+   "bg": "sky",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06,
+    "punch": [
+     {
+      "at": "@bolts",
+      "amt": 0.07
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@scary",
+     "name": "drumroll",
+     "vol": 0.3
+    },
+    {
+     "at": "@fifteen",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@bolts",
+     "name": "zip",
+     "vol": 0.5
+    },
+    {
+     "at": "@bolts+0.05",
+     "name": "thud",
+     "vol": 0.5
+    },
+    {
+     "at": "@bolts+0.1",
+     "name": "rumble",
+     "vol": 0.5
+    },
+    {
+     "at": "@clear",
+     "name": "wrong",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "storm",
+     "x": 250,
+     "y": 130,
+     "s": 1.5,
+     "rain": false,
+     "fill": "#607d8b"
+    },
+    {
+     "type": "sun",
+     "x": 1650,
+     "y": 180,
+     "r": 90
+    },
+    {
+     "type": "text",
+     "text": "UP TO ~15 KM AWAY",
+     "font": "title",
+     "size": 90,
+     "color": "#1f6f8b",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 300,
+     "in": "@fifteen"
+    },
+    {
+     "type": "lightning",
+     "x": 320,
+     "y": 200,
+     "h": 290,
+     "bright": true,
+     "in": "@bolts",
+     "dx": 1150,
+     "branches": 2,
+     "seed": 81
+    },
+    {
+     "type": "guy",
+     "x": 1470,
+     "y": 900,
+     "pose": "stand",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@bolts",
+       "pose": "shock",
+       "face": "shock"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "A BOLT FROM\nTHE BLUE",
+     "font": "title",
+     "size": 100,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 300,
+     "in": "@bolts+0.6"
+    }
+   ]
+  },
+  {
+   "id": "l29",
+   "say": "So, the golden rule: when thunder roars, go indoors. If you can hear thunder, you're close enough to be struck. Get inside a building or a hard-topped car, and wait thirty minutes after the last rumble before heading back out.",
+   "bg": "storm",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@golden",
+     "name": "chime",
+     "vol": 0.45
+    },
+    {
+     "at": "@roars",
+     "name": "rumble",
+     "vol": 0.5
+    },
+    {
+     "at": "@indoors",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@thirty",
+     "name": "clock",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "storm",
+     "x": 400,
+     "y": 130,
+     "s": 1.8,
+     "rain": false,
+     "fill": "#78909c"
+    },
+    {
+     "type": "house",
+     "x": 1450,
+     "y": 900,
+     "lit": true
+    },
+    {
+     "type": "guy",
+     "x": 500,
+     "y": 900,
+     "pose": "run",
+     "face": "scared",
+     "to": [
+      {
+       "at": "@indoors",
+       "x": 500
+      },
+      {
+       "at": "@close",
+       "x": 1300
+      }
+     ],
+     "out": "@close+0.2"
+    },
+    {
+     "type": "text",
+     "text": "WHEN THUNDER ROARS,\nGO INDOORS!",
+     "font": "title",
+     "size": 80,
+     "color": "#ffffff",
+     "x": 800,
+     "y": 330,
+     "in": "@thunder",
+     "box": "#ffd54a",
+     "out": "@thirty"
+    },
+    {
+     "type": "clock",
+     "x": 800,
+     "y": 420,
+     "r": 120,
+     "spin": 2,
+     "in": "@thirty"
+    },
+    {
+     "type": "text",
+     "text": "WAIT 30 MIN",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 800,
+     "y": 640,
+     "in": "@thirty"
+    }
+   ]
+  },
+  {
+   "id": "l30",
+   "say": "And once you're inside, stay away from water pipes and anything plugged into the wall. Lightning can travel through plumbing and wiring. So maybe save that shower until the storm has passed.",
+   "bg": "room",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@pipes",
+     "name": "splash",
+     "vol": 0.35
+    },
+    {
+     "at": "@plugged",
+     "name": "zip",
+     "vol": 0.4
+    },
+    {
+     "at": "@plumbing",
+     "name": "zip",
+     "vol": 0.45
+    },
+    {
+     "at": "@shower",
+     "name": "splash",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "window",
+     "x": 400,
+     "y": 400,
+     "in": 0
+    },
+    {
+     "type": "tub",
+     "x": 1350,
+     "y": 900,
+     "w": 520
+    },
+    {
+     "type": "text",
+     "text": "NO SHOWERS",
+     "font": "title",
+     "size": 90,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 300,
+     "in": "@shower"
+    },
+    {
+     "type": "mark",
+     "kind": "x",
+     "x": 1350,
+     "y": 640,
+     "in": "@shower"
+    },
+    {
+     "type": "text",
+     "text": "AVOID PIPES\n& PLUGS",
+     "font": "title",
+     "size": 70,
+     "color": "#1f6f8b",
+     "outline": "#1f1d1a",
+     "x": 650,
+     "y": 760,
+     "in": "@pipes"
+    },
+    {
+     "type": "guy",
+     "x": 800,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@shower",
+       "pose": "shrug",
+       "face": "smirk"
+      }
+     ],
+     "s": 0.9
+    }
+   ]
+  },
+  {
+   "id": "l31",
+   "say": "So if you got struck by lightning, three hundred million volts and air five times hotter than the Sun would hit you in a few millionths of a second. Your heart might stop, your shoes might fly off, and you could end up with ferns on your skin. But with a bit of luck, and fast CPR, you'd probably live to tell the story.",
+   "bg": "storm",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "sfx": [
+    {
+     "at": "@three",
+     "name": "zip",
+     "vol": 0.4
+    },
+    {
+     "at": "@five",
+     "name": "fire",
+     "vol": 0.35
+    },
+    {
+     "at": "@heart",
+     "name": "heartbeat",
+     "vol": 0.45
+    },
+    {
+     "at": "@shoes",
+     "name": "boing",
+     "vol": 0.35
+    },
+    {
+     "at": "@ferns",
+     "name": "sparkle",
+     "vol": 0.35
+    },
+    {
+     "at": "@luck",
+     "name": "chime",
+     "vol": 0.45
+    },
+    {
+     "at": "@story",
+     "name": "cheer",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "text",
+     "text": "300 MILLION VOLTS",
+     "font": "title",
+     "size": 70,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 200,
+     "in": "@three"
+    },
+    {
+     "type": "text",
+     "text": "5× HOTTER THAN THE SUN",
+     "font": "title",
+     "size": 60,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 320,
+     "in": "@five"
+    },
+    {
+     "type": "text",
+     "text": "HEART MAY STOP",
+     "font": "title",
+     "size": 60,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 440,
+     "in": "@heart"
+    },
+    {
+     "type": "text",
+     "text": "SHOES FLY OFF",
+     "font": "title",
+     "size": 60,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 560,
+     "in": "@shoes"
+    },
+    {
+     "type": "text",
+     "text": "FERNS ON YOUR SKIN",
+     "font": "title",
+     "size": 60,
+     "color": "#ef9a9a",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 680,
+     "in": "@ferns"
+    },
+    {
+     "type": "guy",
+     "x": 550,
+     "y": 900,
+     "pose": "stand",
+     "face": "worried",
+     "keys": [
+      {
+       "at": "@luck",
+       "pose": "cheer",
+       "face": "proud"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l32",
+   "say": "Have you ever been close to a lightning strike? Tell me in the comments. And if you want more what-ifs like this one, you know what to do.",
+   "bg": "storm",
+   "ground": 900,
+   "hold": 0.8,
+   "cam": {
+    "z0": 1.06,
+    "z1": 1.0
+   },
+   "sfx": [
+    {
+     "at": "@close",
+     "name": "zip",
+     "vol": 0.35
+    },
+    {
+     "at": "@comments",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@what-ifs",
+     "name": "whooshup",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "storm",
+     "x": 500,
+     "y": 130,
+     "s": 1.8,
+     "rain": false,
+     "fill": "#78909c"
+    },
+    {
+     "type": "lightning",
+     "x": 500,
+     "y": 210,
+     "h": 680,
+     "bright": true,
+     "in": 0,
+     "branches": 2,
+     "seed": 91
+    },
+    {
+     "type": "text",
+     "text": "EVER BEEN CLOSE\nTO A STRIKE?",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 330,
+     "in": "@close"
+    },
+    {
+     "type": "guy",
+     "x": 1300,
+     "y": 900,
+     "pose": "stand",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@comments",
+       "pose": "pointUp",
+       "face": "excited"
+      },
+      {
+       "at": "@what-ifs",
+       "pose": "wave",
+       "face": "grin"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "chapters": [
+  [
+   "l01",
+   "The strike"
+  ],
+  [
+   "l03",
+   "How lightning forms"
+  ],
+  [
+   "l07",
+   "The moment it hits"
+  ],
+  [
+   "l12",
+   "What it does to your body"
+  ],
+  [
+   "l18",
+   "Would you survive?"
+  ],
+  [
+   "l20",
+   "Side flashes and exploding trees"
+  ],
+  [
+   "l23",
+   "Lightning myths"
+  ],
+  [
+   "l25",
+   "How often it strikes"
+  ],
+  [
+   "l29",
+   "How to stay safe"
+  ]
+ ],
+ "short": {
+  "header": "What if lightning hit you?",
+  "scenes": [
+   {
+    "id": "lx1",
+    "say": "Lightning is five times hotter than the Sun. Here's what happens if it hits you.",
+    "bg": "storm",
+    "ground": 900,
+    "cam": {
+     "z0": 1.06,
+     "z1": 1.0
+    },
+    "sfx": [
+     {
+      "at": "@hits",
+      "name": "zip",
+      "vol": 0.5
+     },
+     {
+      "at": "@hits+0.05",
+      "name": "thud",
+      "vol": 0.5
+     },
+     {
+      "at": "@hits+0.1",
+      "name": "rumble",
+      "vol": 0.5
+     }
+    ],
+    "items": [
+     {
+      "type": "storm",
+      "x": 960,
+      "y": 150,
+      "s": 2.4,
+      "rain": false,
+      "fill": "#78909c"
+     },
+     {
+      "type": "guy",
+      "x": 960,
+      "y": 900,
+      "pose": "stand",
+      "face": "scared",
+      "keys": [
+       {
+        "at": "@hits",
+        "pose": "shock",
+        "face": "shock"
+       }
+      ]
+     },
+     {
+      "type": "lightning",
+      "x": 960,
+      "y": 240,
+      "h": 250,
+      "bright": true,
+      "in": "@hits",
+      "branches": 3,
+      "seed": 12
+     },
+     {
+      "type": "shade",
+      "color": "#ffffff",
+      "opacity": 0.85,
+      "fadeDur": 0.04,
+      "in": "@hits",
+      "out": "@hits+0.18"
+     }
+    ]
+   },
+   "l07",
+   "l08",
+   "l13",
+   {
+    "id": "lo1",
+    "say": "Full video on the channel.",
+    "bg": "blue",
+    "ground": 900,
+    "hold": 0.6,
+    "items": [
+     {
+      "type": "guy",
+      "x": 600,
+      "y": 900,
+      "pose": "shrug",
+      "face": "smirk",
+      "keys": [
+       {
+        "at": "@full",
+        "pose": "pointUp",
+        "face": "excited"
+       }
+      ]
+     },
+     {
+      "type": "text",
+      "text": "FULL VIDEO\nON THE CHANNEL",
+      "font": "title",
+      "size": 96,
+      "color": "#2f7fb8",
+      "outline": "#1f1d1a",
+      "x": 1250,
+      "y": 450,
+      "in": "@full"
+     }
+    ]
+   }
+  ]
+ },
+ "extra_shorts": [
+  {
+   "header": "Struck by lightning 7 times",
+   "title": "He was struck by lightning 7 times ⚡ #whatif #lightning",
+   "description": "One park ranger survived seven lightning strikes. Plus the myths you probably still believe. Full video on the channel! #whatif #lightning #science #animation",
+   "scenes": [
+    "l19",
+    "l23",
+    "l24",
+    {
+     "id": "lo2",
+     "say": "Full video on the channel.",
+     "bg": "blue",
+     "ground": 900,
+     "hold": 0.6,
+     "items": [
+      {
+       "type": "guy",
+       "x": 600,
+       "y": 900,
+       "pose": "shrug",
+       "face": "smirk",
+       "keys": [
+        {
+         "at": "@full",
+         "pose": "pointUp",
+         "face": "excited"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "text": "FULL VIDEO\nON THE CHANNEL",
+       "font": "title",
+       "size": 96,
+       "color": "#2f7fb8",
+       "outline": "#1f1d1a",
+       "x": 1250,
+       "y": 450,
+       "in": "@full"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "thumb": {
+  "bg": "storm",
+  "ground": 900,
+  "items": [
+   {
+    "type": "storm",
+    "x": 700,
+    "y": 130,
+    "s": 2.6,
+    "rain": false,
+    "fill": "#78909c"
+   },
+   {
+    "type": "guy",
+    "x": 700,
+    "y": 900,
+    "s": 1.0,
+    "pose": "shock",
+    "face": "shock"
+   },
+   {
+    "type": "lightning",
+    "x": 700,
+    "y": 220,
+    "h": 270,
+    "bright": true,
+    "branches": 3,
+    "seed": 12,
+    "flicker": false
+   },
+   {
+    "type": "text",
+    "text": "300 MILLION\nVOLTS",
+    "font": "title",
+    "size": 140,
+    "color": "#ffd54a",
+    "outline": "#1f1d1a",
+    "x": 1420,
+    "y": 360
+   },
+   {
+    "type": "text",
+    "text": "WOULD YOU LIVE?",
+    "font": "title",
+    "size": 80,
+    "color": "#ffffff",
+    "outline": "#1f1d1a",
+    "x": 1420,
+    "y": 640
+   }
+  ]
+ },
+ "meta": {
+  "titles": [
+   "What If You Got Struck by Lightning?",
+   "What Really Happens When Lightning Hits You (Animated)",
+   "300 Million Volts: Surviving a Lightning Strike"
+  ],
+  "description": "What would really happen if a bolt of lightning hit you?\n\nIn this animated what-if, we slow down a lightning strike millisecond by millisecond: how storms charge up like giant batteries, the invisible leader and the streamers that rise to meet it, a channel five times hotter than the Sun, and what 300 million volts do to a human body. Then we meet a man who was struck seven times, bust lightning myths, and finish with the simple rule that keeps you safe.\n\nChapters\n0:00 The challenge\nNumbers are rounded estimates. If someone is struck, call emergency services and start CPR: they are safe to touch.\n\nHave you ever been close to a lightning strike? Tell me in the comments!\n\n#whatif #lightning #science #weather #animation",
+  "tags": [
+   "what if",
+   "struck by lightning",
+   "lightning",
+   "what happens if lightning hits you",
+   "thunderstorm",
+   "lightning facts",
+   "thunder",
+   "lichtenberg figures",
+   "roy sullivan",
+   "lightning myths",
+   "lightning safety",
+   "science",
+   "weather",
+   "stick figure animation",
+   "hypothetical"
+  ],
+  "short_title": "What lightning does to your body ⚡ #whatif #lightning",
+  "short_description": "Lightning is five times hotter than the Sun. Here's what happens if it hits you. Full video on the channel! #whatif #lightning #science #animation",
+  "pinned_comment": "Count the seconds between the flash and the thunder, divide by 3, and you get the distance in km. Have you ever been close to a strike? ⚡👇"
+ }
+}

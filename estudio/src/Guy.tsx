@@ -436,6 +436,15 @@ const Held: React.FC<{kind: string; color: string; k: number; text?: string}> = 
           <REllipse cx={-4} cy={-160} w={70} h={86} o={{fill: color, fillStyle: 'solid', strokeWidth: 4, roughness: 0.7}} k={k} />
         </g>
       );
+    case 'umbrella':
+      return (
+        <g>
+          <line x1={0} y1={30} x2={0} y2={-150} stroke={INK} strokeWidth={6} strokeLinecap="round" />
+          <path d="M 0 30 Q 0 48 -16 44" fill="none" stroke={INK} strokeWidth={6} strokeLinecap="round" />
+          <RPath d="M -110 -150 Q 0 -260 110 -150 Q 82 -166 55 -150 Q 27 -166 0 -150 Q -27 -166 -55 -150 Q -82 -166 -110 -150 Z" o={{fill: color, fillStyle: 'solid', strokeWidth: 4, roughness: 0.7}} k={k} />
+          <line x1={0} y1={-205} x2={0} y2={-240} stroke="#90a4ae" strokeWidth={6} strokeLinecap="round" />
+        </g>
+      );
     case 'torch':
       return (
         <g>
