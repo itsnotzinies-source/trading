@@ -18,6 +18,8 @@ from openpyxl import Workbook
 from openpyxl.styles import Alignment, Font, PatternFill
 from openpyxl.utils import get_column_letter
 
+from estado import hd_name, hd_ready, rendering, shorts_of
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, 'out', 'calendario')
 CHANNEL = 'Beanie Ponders'
@@ -44,9 +46,12 @@ def social_caption(title, desc):
 
 def load():
     eps = []
+    busy = rendering()
     for p in sorted(glob.glob(os.path.join(ROOT, 'episodes', '*.json'))):
         ep = json.load(open(p))
-        if os.path.exists(os.path.join(ROOT, 'out', ep['id'], f"{ep['id']}.mp4")):
+        # um episódio novo entra quando o longo existe; se ainda está a renderizar, só quando já tem um Short
+        if os.path.exists(os.path.join(ROOT, 'out', ep['id'], f"{ep['id']}.mp4")) and (ep['id'] not in busy or shorts_of(ep['id'])):
+            ep['hd'] = hd_ready(ep['id'], busy)
             # a descrição final (com capítulos) é escrita pelo build em out/<id>/<id>_meta.json
             mp = os.path.join(ROOT, 'out', ep['id'], f"{ep['id']}_meta.json")
             if os.path.exists(mp):
@@ -76,8 +81,10 @@ def build(eps, start=START):
                           'file': f, 'title': '', 'text': social_caption(st, sd), 'tags': '', 'pinned': '', 'thumb': '', 'srt': ''})
             posts.sort(key=lambda p: p['time'])
             date = start + dt.timedelta(days=len(days))
+            for p in posts:
+                p['hd_file'] = hd_name(len(days) + 1, date.isoformat(), eid, p['kind'])
             days.append({'day': len(days) + 1, 'date': date.isoformat(), 'weekday': WEEKDAYS[date.weekday()],
-                         'episode': ep['title'], 'posts': posts})
+                         'episode': ep['title'], 'hd': ep.get('hd', False), 'posts': posts})
     return days
 
 
@@ -93,9 +100,9 @@ def xlsx(days, path, start=START):
     ws['B1'].number_format = 'dd/mm/yyyy'
     ws['B1'].fill = yellow
     ws['C1'] = 'Muda esta data e todas as outras acompanham. Horas de Portugal.'
-    cols = ['Dia', 'Data', 'Dia da semana', 'Hora', 'Onde', 'O quê', 'Episódio', 'Ficheiro (dentro do zip do episódio)',
+    cols = ['Dia', 'Data', 'Dia da semana', 'Hora', 'Onde', 'O quê', 'Episódio', 'Ficheiro HD (enviado na conversa)', 'HD pronto?',
             'Título', 'Descrição / legenda', 'Tags', 'Comentário fixado', 'Miniatura', 'Legendas', 'Agendado?']
-    widths = [6, 12, 13, 7, 18, 12, 40, 34, 44, 70, 40, 40, 26, 22, 11]
+    widths = [6, 12, 13, 7, 18, 12, 40, 44, 11, 44, 70, 40, 40, 26, 22, 11]
     for c, (name, w) in enumerate(zip(cols, widths), 1):
         cell = ws.cell(row=3, column=c, value=name)
         cell.font = Font(bold=True)
@@ -106,7 +113,7 @@ def xlsx(days, path, start=START):
         for p in d['posts']:
             vals = [d['day'], f'=$B$1+A{r}-1',
                     f'=CHOOSE(WEEKDAY(B{r},2),"segunda","terça","quarta","quinta","sexta","sábado","domingo")',
-                    p['time'], p['where'], p['kind'], d['episode'], p['file'], p['title'], p['text'],
+                    p['time'], p['where'], p['kind'], d['episode'], p['hd_file'], 'sim' if d['hd'] else 'a caminho', p['title'], p['text'],
                     p['tags'], p['pinned'], p['thumb'], p['srt'], '']
             for c, v in enumerate(vals, 1):
                 cell = ws.cell(row=r, column=c, value=v)
@@ -129,7 +136,8 @@ def main():
     json.dump(cal, open(os.path.join(OUT, 'calendario.json'), 'w'), ensure_ascii=False, indent=1)
     xlsx(days, os.path.join(OUT, 'Beanie_Ponders_calendario.xlsx'), start)
     n = sum(len(d['posts']) for d in days)
-    print(f"{len(days)} dias, de {days[0]['date']} a {days[-1]['date']}, {n} publicações")
+    hd = sum(1 for d in days if d['hd'])
+    print(f"{len(days)} dias, de {days[0]['date']} a {days[-1]['date']}, {n} publicações, {hd} dias com HD pronto")
 
 
 if __name__ == '__main__':
