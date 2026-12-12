@@ -103,10 +103,11 @@ export const Fallen: PropFC = ({it, k}) => {
     if (Math.abs(x) < 60) continue;
     const dir = x < 0 ? -1 : 1;
     trees.push(
-      <g key={i} transform={`translate(${x} 0) rotate(${dir * 82})`}>
-        <line x1={0} y1={0} x2={0} y2={-120} stroke="#6d4c41" strokeWidth={12} strokeLinecap="round" />
-        <line x1={0} y1={-40} x2={-24} y2={-70} stroke="#6d4c41" strokeWidth={6} />
-        <line x1={0} y1={-70} x2={22} y2={-96} stroke="#6d4c41" strokeWidth={6} />
+      <g key={i} transform={`translate(${x} ${-8 - (i % 3) * 10}) rotate(${dir * 80})`}>
+        <line x1={0} y1={0} x2={0} y2={-210} stroke={INK} strokeWidth={20} strokeLinecap="round" />
+        <line x1={0} y1={0} x2={0} y2={-210} stroke="#8d6e63" strokeWidth={13} strokeLinecap="round" />
+        <line x1={0} y1={-70} x2={-40} y2={-120} stroke="#6d4c41" strokeWidth={8} strokeLinecap="round" />
+        <line x1={0} y1={-120} x2={36} y2={-168} stroke="#6d4c41" strokeWidth={8} strokeLinecap="round" />
       </g>,
     );
   }
