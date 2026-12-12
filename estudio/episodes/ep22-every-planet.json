@@ -4999,6 +4999,48 @@
    ]
   }
  ],
+ "chapters": [
+  [
+   "p01",
+   "The mission"
+  ],
+  [
+   "p05",
+   "Mercury"
+  ],
+  [
+   "p09",
+   "Venus"
+  ],
+  [
+   "p14",
+   "Mars"
+  ],
+  [
+   "p18",
+   "The asteroid belt and Jupiter"
+  ],
+  [
+   "p23",
+   "Saturn"
+  ],
+  [
+   "p27",
+   "Uranus"
+  ],
+  [
+   "p29",
+   "Neptune"
+  ],
+  [
+   "p32",
+   "Bonus stop: Pluto"
+  ],
+  [
+   "p34",
+   "Back home on Earth"
+  ]
+ ],
  "short": {
   "header": "What if you landed on Venus?",
   "scenes": [

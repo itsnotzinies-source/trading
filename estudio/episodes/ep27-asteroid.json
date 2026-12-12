@@ -3719,6 +3719,40 @@
    ]
   }
  ],
+ "chapters": [
+  [
+   "a01",
+   "Space rocks"
+  ],
+  [
+   "a05",
+   "Famous impacts"
+  ],
+  [
+   "a08",
+   "The big one hits"
+  ],
+  [
+   "a13",
+   "Tsunamis and fire"
+  ],
+  [
+   "a17",
+   "Impact winter"
+  ],
+  [
+   "a19",
+   "What happened to the dinosaurs"
+  ],
+  [
+   "a22",
+   "Could we stop it?"
+  ],
+  [
+   "a28",
+   "Time is the key"
+  ]
+ ],
  "short": {
   "header": "What if a giant asteroid hit Earth?",
   "scenes": [

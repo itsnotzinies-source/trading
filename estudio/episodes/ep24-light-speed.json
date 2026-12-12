@@ -3151,6 +3151,40 @@
    ]
   }
  ],
+ "chapters": [
+  [
+   "c01",
+   "The challenge"
+  ],
+  [
+   "c03",
+   "How fast is light?"
+  ],
+  [
+   "c08",
+   "Leaving the solar system"
+  ],
+  [
+   "c11",
+   "Why you can't reach light speed"
+  ],
+  [
+   "c13",
+   "Time slows down"
+  ],
+  [
+   "c18",
+   "Shrinking space and strange colors"
+  ],
+  [
+   "c21",
+   "The dangers"
+  ],
+  [
+   "c25",
+   "How far could you go?"
+  ]
+ ],
  "short": {
   "header": "What if you traveled near the speed of light?",
   "scenes": [

@@ -4132,6 +4132,40 @@
    ]
   }
  ],
+ "chapters": [
+  [
+   "i01",
+   "Moving in"
+  ],
+  [
+   "i03",
+   "Launch and free fall"
+  ],
+  [
+   "i09",
+   "What floating does to your body"
+  ],
+  [
+   "i15",
+   "Food and water"
+  ],
+  [
+   "i19",
+   "Toilets, showers and sleep"
+  ],
+  [
+   "i25",
+   "Spacewalks"
+  ],
+  [
+   "i28",
+   "The view from the cupola"
+  ],
+  [
+   "i34",
+   "Coming home"
+  ]
+ ],
  "short": {
   "header": "What if you lived on the space station?",
   "scenes": [

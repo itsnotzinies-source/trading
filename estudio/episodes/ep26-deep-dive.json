@@ -3914,6 +3914,36 @@
    ]
   }
  ],
+ "chapters": [
+  [
+   "d01",
+   "The dive"
+  ],
+  [
+   "d04",
+   "The sunlight zone"
+  ],
+  [
+   "d08",
+   "Into the twilight zone"
+  ],
+  [
+   "d12",
+   "The midnight zone"
+  ],
+  [
+   "d16",
+   "The abyss"
+  ],
+  [
+   "d20",
+   "The trenches"
+  ],
+  [
+   "d26",
+   "Challenger Deep"
+  ]
+ ],
  "short": {
   "header": "What lives at the bottom of the ocean?",
   "scenes": [
