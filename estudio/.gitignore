@@ -1,0 +1,11 @@
+node_modules/
+.venv-tts/
+out/
+build/
+public/ep/
+public/sfx/
+public/music/
+*.wav
+*.mp3
+*.mp4
+.cache/
