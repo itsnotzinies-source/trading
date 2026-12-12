@@ -1,0 +1,3317 @@
+{
+ "id": "ep35-desert-island",
+ "title": "What If You Were Stranded on a Desert Island?",
+ "voice": "am_michael",
+ "speed": 1.05,
+ "accent": "#ffb300",
+ "captions": "long",
+ "music": {
+  "mood": "calm",
+  "seed": 335,
+  "vol": 0.07
+ },
+ "scenes": [
+  {
+   "id": "i01",
+   "say": "You wake up face down on warm, white sand. Your boat is gone. Behind you there's a tiny island with a few palm trees, and in every direction, nothing but ocean. No phone signal. No people. No plan. What would really happen if you were stranded on a desert island?",
+   "bg": "beach",
+   "ground": 900,
+   "cam": {
+    "z0": 1.08,
+    "z1": 1.0
+   },
+   "sfx": [
+    {
+     "at": "@wake",
+     "name": "snore",
+     "vol": 0.35
+    },
+    {
+     "at": "@gone",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@palm",
+     "name": "swish",
+     "vol": 0.35
+    },
+    {
+     "at": "@ocean",
+     "name": "splash",
+     "vol": 0.4
+    },
+    {
+     "at": "@signal",
+     "name": "glitch",
+     "vol": 0.4
+    },
+    {
+     "at": "@plan",
+     "name": "drumroll",
+     "vol": 0.35
+    },
+    {
+     "at": "@island#2",
+     "name": "thud",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "palm",
+     "x": 1500,
+     "y": 900,
+     "h": 430,
+     "lean": -60,
+     "in": 0
+    },
+    {
+     "type": "palm",
+     "x": 1720,
+     "y": 900,
+     "h": 360,
+     "lean": 50,
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 700,
+     "y": 900,
+     "pose": "lie",
+     "face": "asleep",
+     "keys": [
+      {
+       "at": "@gone",
+       "pose": "stand",
+       "face": "shock"
+      },
+      {
+       "at": "@ocean",
+       "pose": "stand",
+       "face": "worried"
+      },
+      {
+       "at": "@signal",
+       "pose": "phone",
+       "face": "sad"
+      },
+      {
+       "at": "@plan",
+       "pose": "shrug",
+       "face": "worried"
+      }
+     ],
+     "shirt": "#90a4ae"
+    },
+    {
+     "type": "text",
+     "text": "BOAT: GONE",
+     "font": "title",
+     "size": 80,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 700,
+     "y": 300,
+     "in": "@gone",
+     "out": "@ocean"
+    },
+    {
+     "type": "text",
+     "text": "NO SIGNAL",
+     "font": "title",
+     "size": 90,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 700,
+     "y": 300,
+     "in": "@signal",
+     "out": "@plan"
+    },
+    {
+     "type": "text",
+     "text": "STRANDED?",
+     "font": "title",
+     "size": 130,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 230,
+     "in": "@stranded"
+    }
+   ]
+  },
+  {
+   "id": "i02",
+   "say": "Survival experts have a simple rule of thumb called the rule of threes. You can survive about three minutes without air, about three days without water, and about three weeks without food. So your first job isn't finding food. It's finding water.",
+   "bg": "yellow",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@rule",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@minutes",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@days",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@weeks",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@food#2",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@water#2",
+     "name": "splash",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "text",
+     "text": "THE RULE OF 3",
+     "font": "title",
+     "size": 110,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 160,
+     "in": "@rule"
+    },
+    {
+     "type": "checklist",
+     "x": 960,
+     "y": 360,
+     "w": 760,
+     "items": [
+      "3 minutes without AIR",
+      "3 days without WATER",
+      "3 weeks without FOOD"
+     ],
+     "step": 2.6,
+     "in": "@minutes"
+    },
+    {
+     "type": "text",
+     "text": "#1: WATER",
+     "font": "title",
+     "size": 110,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 860,
+     "in": "@water#2"
+    }
+   ]
+  },
+  {
+   "id": "i03",
+   "say": "You're surrounded by water, but you can't drink any of it. Seawater is about three times saltier than your blood. Your kidneys can't make urine that salty, so to get rid of all that salt, your body uses up even more water than you drank. The more seawater you drink, the thirstier you get.",
+   "bg": "beach",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@surrounded",
+     "name": "splash",
+     "vol": 0.4
+    },
+    {
+     "at": "@drink",
+     "name": "wrong",
+     "vol": 0.45
+    },
+    {
+     "at": "@three",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@kidneys",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@more",
+     "name": "whoosh",
+     "vol": 0.35
+    },
+    {
+     "at": "@thirstier",
+     "name": "wrong",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "sea",
+     "x": 960,
+     "y": 800,
+     "w": 2400,
+     "color": "#2f9ed8",
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 600,
+     "y": 900,
+     "pose": "stand",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@drink",
+       "pose": "stand",
+       "face": "disgust"
+      },
+      {
+       "at": "@thirstier",
+       "pose": "tired",
+       "face": "sad"
+      }
+     ],
+     "shirt": "#90a4ae"
+    },
+    {
+     "type": "text",
+     "text": "DON'T DRINK IT!",
+     "font": "title",
+     "size": 90,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 200,
+     "in": "@drink",
+     "out": "@three"
+    },
+    {
+     "type": "text",
+     "text": "~3× SALTIER\nTHAN BLOOD",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 220,
+     "in": "@three",
+     "out": "@kidneys"
+    },
+    {
+     "type": "kidney",
+     "x": 1300,
+     "y": 500,
+     "s": 0.9,
+     "in": "@kidneys",
+     "out": "@thirstier"
+    },
+    {
+     "type": "text",
+     "text": "MORE THIRST",
+     "font": "title",
+     "size": 100,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 200,
+     "in": "@thirstier"
+    }
+   ]
+  },
+  {
+   "id": "i04",
+   "say": "So where do you find fresh water? The best source is rain. Catch it with big leaves, a tarp, or anything that can hold water. Green coconuts are another gift. Each one holds a cup or two of clean, slightly sweet water, and the white meat inside is full of energy.",
+   "bg": "beach",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@fresh",
+     "name": "think",
+     "vol": 0.4
+    },
+    {
+     "at": "@rain",
+     "name": "splash",
+     "vol": 0.45
+    },
+    {
+     "at": "@leaves",
+     "name": "swish",
+     "vol": 0.35
+    },
+    {
+     "at": "@coconuts",
+     "name": "knock",
+     "vol": 0.45
+    },
+    {
+     "at": "@cup",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@meat",
+     "name": "ding",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "rain",
+     "x": 600,
+     "y": 380,
+     "w": 900,
+     "n": 30,
+     "color": "#b3e5fc",
+     "in": "@rain",
+     "out": "@coconuts"
+    },
+    {
+     "type": "storm",
+     "x": 600,
+     "y": 150,
+     "s": 1.0,
+     "rain": false,
+     "in": "@rain",
+     "out": "@coconuts"
+    },
+    {
+     "type": "guy",
+     "x": 600,
+     "y": 900,
+     "pose": "holdUp",
+     "face": "happy",
+     "shirt": "#90a4ae",
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "RAIN!",
+     "font": "title",
+     "size": 110,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 200,
+     "in": "@rain",
+     "out": "@coconuts"
+    },
+    {
+     "type": "palm",
+     "x": 1450,
+     "y": 900,
+     "h": 420,
+     "lean": -40,
+     "nuts": 4,
+     "in": "@coconuts"
+    },
+    {
+     "type": "coconut",
+     "x": 1150,
+     "y": 830,
+     "r": 60,
+     "in": "@coconuts",
+     "out": "@cup"
+    },
+    {
+     "type": "coconut",
+     "x": 1150,
+     "y": 830,
+     "r": 60,
+     "open": true,
+     "in": "@cup"
+    },
+    {
+     "type": "text",
+     "text": "A CUP OR TWO\nOF WATER",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1100,
+     "y": 260,
+     "in": "@cup"
+    }
+   ]
+  },
+  {
+   "id": "i05",
+   "say": "If it doesn't rain, you can build a solar still. Dig a hole in damp sand, put a cup in the middle, and cover the hole with plastic, with a small stone on top. The sun evaporates water from the sand, it drips off the plastic into the cup, and the salt stays behind. It's slow, but every drop counts.",
+   "bg": "beach",
+   "ground": 600,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@solar",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@Dig",
+     "name": "scratch",
+     "vol": 0.45
+    },
+    {
+     "at": "@cup",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@plastic",
+     "name": "swish",
+     "vol": 0.4
+    },
+    {
+     "at": "@stone",
+     "name": "knock",
+     "vol": 0.4
+    },
+    {
+     "at": "@drips",
+     "name": "bubble",
+     "vol": 0.45
+    },
+    {
+     "at": "@slow",
+     "name": "clock",
+     "vol": 0.35
+    }
+   ],
+   "items": [
+    {
+     "type": "sun",
+     "x": 1650,
+     "y": 150,
+     "in": 0
+    },
+    {
+     "type": "solarstill",
+     "x": 960,
+     "y": 600,
+     "w": 700,
+     "d": 300,
+     "fillDur": 14,
+     "in": "@Dig"
+    },
+    {
+     "type": "text",
+     "text": "SOLAR STILL",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 600,
+     "y": 160,
+     "in": "@solar",
+     "out": "@drips"
+    },
+    {
+     "type": "text",
+     "text": "WATER RISES, SALT STAYS",
+     "font": "title",
+     "size": 80,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 760,
+     "y": 160,
+     "in": "@drips",
+     "out": "@slow"
+    },
+    {
+     "type": "text",
+     "text": "SLOW... BUT IT WORKS",
+     "font": "title",
+     "size": 80,
+     "color": "#66bb6a",
+     "outline": "#1f1d1a",
+     "x": 760,
+     "y": 160,
+     "in": "@slow"
+    }
+   ]
+  },
+  {
+   "id": "i06",
+   "say": "Next, shelter. On a tropical island, the sun can be just as dangerous as the cold. Sunburn and heat can drain your water fast. So build your camp in the shade, well above the high tide line, and not right under a palm tree, because coconuts are heavy, and they do fall.",
+   "bg": "beach",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@shelter",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@sun",
+     "name": "fire",
+     "vol": 0.4
+    },
+    {
+     "at": "@Sunburn",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@shade",
+     "name": "swish",
+     "vol": 0.35
+    },
+    {
+     "at": "@tide",
+     "name": "splash",
+     "vol": 0.4
+    },
+    {
+     "at": "@coconuts",
+     "name": "boing",
+     "vol": 0.4
+    },
+    {
+     "at": "@fall",
+     "name": "thud",
+     "vol": 0.5
+    }
+   ],
+   "items": [
+    {
+     "type": "sun",
+     "x": 300,
+     "y": 160,
+     "in": 0
+    },
+    {
+     "type": "sea",
+     "x": 960,
+     "y": 980,
+     "w": 2400,
+     "color": "#2f9ed8",
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 760,
+     "y": 900,
+     "pose": "tired",
+     "face": "tired",
+     "keys": [
+      {
+       "at": "@shade",
+       "pose": "walk",
+       "face": "neutral"
+      },
+      {
+       "at": "@fall",
+       "pose": "scared",
+       "face": "shock"
+      }
+     ],
+     "shirt": "#90a4ae",
+     "to": [
+      {
+       "at": "@shade",
+       "x": 760
+      },
+      {
+       "at": "@tide",
+       "x": 1300
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "SUN = DANGER",
+     "font": "title",
+     "size": 90,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 760,
+     "y": 250,
+     "in": "@sun",
+     "out": "@shade"
+    },
+    {
+     "type": "text",
+     "text": "ABOVE HIGH TIDE",
+     "font": "title",
+     "size": 80,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 900,
+     "y": 250,
+     "in": "@tide",
+     "out": "@coconuts"
+    },
+    {
+     "type": "palm",
+     "x": 1500,
+     "y": 900,
+     "h": 440,
+     "lean": -50,
+     "nuts": 4,
+     "in": "@coconuts"
+    },
+    {
+     "type": "coconut",
+     "x": 1460,
+     "y": 470,
+     "r": 34,
+     "in": "@fall",
+     "to": [
+      {
+       "at": "@fall",
+       "y": 470
+      },
+      {
+       "at": "@fall+0.6",
+       "y": 860
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "NOT UNDER THE PALM!",
+     "font": "title",
+     "size": 80,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 900,
+     "y": 250,
+     "in": "@coconuts"
+    }
+   ]
+  },
+  {
+   "id": "i07",
+   "say": "A simple lean-to works well. Lean branches against a fallen tree or between two trunks, and pile palm fronds on top to block the sun and rain. If you can, build a raised bed too, so you're off the sand, away from crabs and insects, and not losing body heat to the ground.",
+   "bg": "beach",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@lean",
+     "name": "knock",
+     "vol": 0.4
+    },
+    {
+     "at": "@branches",
+     "name": "snap",
+     "vol": 0.4
+    },
+    {
+     "at": "@fronds",
+     "name": "swish",
+     "vol": 0.45
+    },
+    {
+     "at": "@raised",
+     "name": "knock",
+     "vol": 0.4
+    },
+    {
+     "at": "@crabs",
+     "name": "pop",
+     "vol": 0.45
+    },
+    {
+     "at": "@heat",
+     "name": "ding",
+     "vol": 0.35
+    }
+   ],
+   "items": [
+    {
+     "type": "shelter",
+     "x": 960,
+     "y": 900,
+     "w": 560,
+     "h": 320,
+     "bed": false,
+     "in": "@lean",
+     "out": "@raised"
+    },
+    {
+     "type": "shelter",
+     "x": 960,
+     "y": 900,
+     "w": 560,
+     "h": 320,
+     "in": "@raised"
+    },
+    {
+     "type": "text",
+     "text": "A LEAN-TO",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@lean",
+     "out": "@raised"
+    },
+    {
+     "type": "text",
+     "text": "RAISED BED",
+     "font": "title",
+     "size": 100,
+     "color": "#66bb6a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@raised"
+    },
+    {
+     "type": "crab",
+     "x": 1500,
+     "y": 900,
+     "in": "@crabs",
+     "to": [
+      {
+       "at": "@crabs",
+       "x": 1500
+      },
+      {
+       "at": "end",
+       "x": 1700
+      }
+     ]
+    },
+    {
+     "type": "guy",
+     "x": 500,
+     "y": 900,
+     "pose": "point",
+     "face": "grin",
+     "shirt": "#90a4ae",
+     "in": "@lean"
+    }
+   ]
+  },
+  {
+   "id": "i08",
+   "say": "And here's something people don't expect. Even in the tropics, nights can feel cold, especially if you're wet, tired and sitting in the wind. That's one more reason you need the next thing on the list.",
+   "bg": "night",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@expect",
+     "name": "think",
+     "vol": 0.4
+    },
+    {
+     "at": "@cold",
+     "name": "freeze",
+     "vol": 0.45
+    },
+    {
+     "at": "@wet",
+     "name": "splash",
+     "vol": 0.35
+    },
+    {
+     "at": "@wind",
+     "name": "whoosh",
+     "vol": 0.45
+    },
+    {
+     "at": "@next",
+     "name": "drumroll",
+     "vol": 0.35
+    }
+   ],
+   "items": [
+    {
+     "type": "shelter",
+     "x": 1300,
+     "y": 900,
+     "w": 520,
+     "h": 300,
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 700,
+     "y": 900,
+     "pose": "shiver",
+     "face": "worried",
+     "shirt": "#90a4ae"
+    },
+    {
+     "type": "wind",
+     "x": 960,
+     "y": 520,
+     "w": 1900,
+     "h": 700,
+     "n": 14,
+     "speed": 2.4,
+     "color": "#c5cae9",
+     "in": "@wind"
+    },
+    {
+     "type": "text",
+     "text": "COLD NIGHTS?!",
+     "font": "title",
+     "size": 100,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 700,
+     "y": 250,
+     "in": "@cold"
+    },
+    {
+     "type": "text",
+     "text": "NEXT: FIRE",
+     "font": "title",
+     "size": 80,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 700,
+     "y": 400,
+     "in": "@next"
+    }
+   ]
+  },
+  {
+   "id": "i09",
+   "say": "Fire. It keeps you warm, lets you boil water and cook food, keeps bugs away, and at night, it's a beacon that ships and planes can see from far away. And honestly, sitting next to a fire just makes everything feel a little less hopeless.",
+   "bg": "night",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@Fire",
+     "name": "fire",
+     "vol": 0.5
+    },
+    {
+     "at": "@warm",
+     "name": "ding",
+     "vol": 0.35
+    },
+    {
+     "at": "@boil",
+     "name": "bubble",
+     "vol": 0.4
+    },
+    {
+     "at": "@bugs",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@beacon",
+     "name": "sparkle",
+     "vol": 0.45
+    },
+    {
+     "at": "@hopeless",
+     "name": "chime",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "fire",
+     "x": 960,
+     "y": 900,
+     "s": 1.4,
+     "in": "@Fire"
+    },
+    {
+     "type": "guy",
+     "x": 640,
+     "y": 900,
+     "pose": "sit",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@hopeless",
+       "pose": "sit",
+       "face": "happy"
+      }
+     ],
+     "shirt": "#90a4ae"
+    },
+    {
+     "type": "checklist",
+     "x": 1420,
+     "y": 300,
+     "w": 520,
+     "items": [
+      "Warmth",
+      "Boil water",
+      "Cook food",
+      "No bugs",
+      "A signal"
+     ],
+     "step": 1.1,
+     "in": "@warm"
+    },
+    {
+     "type": "text",
+     "text": "FEELS LIKE HOME",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 160,
+     "in": "@hopeless"
+    }
+   ]
+  },
+  {
+   "id": "i10",
+   "say": "Starting one without matches is hard. Rubbing sticks together really can work, but it takes skill, dry wood and a lot of patience. An easier trick is to focus sunlight with a lens. Glasses can work, and so can a clear plastic bottle filled with water, or even a clear plastic bag of water.",
+   "bg": "beach",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@matches",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@Rubbing",
+     "name": "scratch",
+     "vol": 0.5
+    },
+    {
+     "at": "@patience",
+     "name": "clock",
+     "vol": 0.4
+    },
+    {
+     "at": "@focus",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@Glasses",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@bottle",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@bag",
+     "name": "pop",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "guy",
+     "x": 600,
+     "y": 900,
+     "pose": "kneel",
+     "face": "determined",
+     "keys": [
+      {
+       "at": "@patience",
+       "pose": "kneel",
+       "face": "tired"
+      },
+      {
+       "at": "@focus",
+       "pose": "hold",
+       "face": "grin"
+      }
+     ],
+     "shirt": "#90a4ae"
+    },
+    {
+     "type": "text",
+     "text": "NO MATCHES",
+     "font": "title",
+     "size": 90,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 200,
+     "in": "@matches",
+     "out": "@Rubbing"
+    },
+    {
+     "type": "text",
+     "text": "FRICTION = HARD",
+     "font": "title",
+     "size": 90,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 200,
+     "in": "@Rubbing",
+     "out": "@focus"
+    },
+    {
+     "type": "sun",
+     "x": 1650,
+     "y": 140,
+     "in": "@focus"
+    },
+    {
+     "type": "arrow",
+     "x": 1580,
+     "y": 230,
+     "x2": 1100,
+     "y2": 700,
+     "color": "#ffd54a",
+     "in": "@focus"
+    },
+    {
+     "type": "text",
+     "text": "USE A LENS",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1250,
+     "y": 320,
+     "in": "@focus"
+    },
+    {
+     "type": "checklist",
+     "x": 1250,
+     "y": 460,
+     "w": 520,
+     "items": [
+      "Glasses",
+      "Bottle of water",
+      "Bag of water"
+     ],
+     "step": 1.2,
+     "in": "@Glasses"
+    }
+   ]
+  },
+  {
+   "id": "i11",
+   "say": "Now, food. You won't starve quickly, but without food you'll get weak, slow and grumpy. Coconuts are your best friend. At low tide, look for crabs, clams and snails among the rocks. And with a sharpened stick, some patience, and a lot of misses, you might spear a fish.",
+   "bg": "beach",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@food",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@grumpy",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@Coconuts",
+     "name": "knock",
+     "vol": 0.45
+    },
+    {
+     "at": "@crabs",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@clams",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@spear",
+     "name": "whoosh",
+     "vol": 0.45
+    },
+    {
+     "at": "@fish",
+     "name": "splash",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "sea",
+     "x": 960,
+     "y": 1000,
+     "w": 2400,
+     "color": "#2f9ed8",
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 600,
+     "y": 900,
+     "pose": "stand",
+     "face": "tired",
+     "keys": [
+      {
+       "at": "@Coconuts",
+       "pose": "hold",
+       "face": "happy"
+      },
+      {
+       "at": "@spear",
+       "pose": "push",
+       "face": "determined"
+      }
+     ],
+     "shirt": "#90a4ae"
+    },
+    {
+     "type": "text",
+     "text": "WEAK · SLOW · GRUMPY",
+     "font": "title",
+     "size": 70,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 200,
+     "in": "@weak",
+     "out": "@Coconuts"
+    },
+    {
+     "type": "coconut",
+     "x": 1300,
+     "y": 480,
+     "r": 70,
+     "in": "@Coconuts",
+     "out": "@crabs"
+    },
+    {
+     "type": "crab",
+     "x": 1200,
+     "y": 900,
+     "in": "@crabs"
+    },
+    {
+     "type": "crab",
+     "x": 1450,
+     "y": 900,
+     "s": 0.7,
+     "in": "@clams"
+    },
+    {
+     "type": "fish",
+     "x": 1350,
+     "y": 500,
+     "s": 0.8,
+     "in": "@fish"
+    },
+    {
+     "type": "text",
+     "text": "LOW TIDE = DINNER",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 200,
+     "in": "@tide"
+    }
+   ]
+  },
+  {
+   "id": "i12",
+   "say": "But be careful what you eat. Some tropical reef fish carry a toxin called ciguatera that cooking doesn't destroy. Pretty cone shells can hide a venomous snail. And never eat plants or berries you don't recognize. On a desert island, food poisoning could be the end of you.",
+   "bg": "reef",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@careful",
+     "name": "alarm",
+     "vol": 0.35
+    },
+    {
+     "at": "@toxin",
+     "name": "wrong",
+     "vol": 0.45
+    },
+    {
+     "at": "@cooking",
+     "name": "fire",
+     "vol": 0.35
+    },
+    {
+     "at": "@cone",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@venomous",
+     "name": "wrong",
+     "vol": 0.45
+    },
+    {
+     "at": "@berries",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@end",
+     "name": "thud",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "fish",
+     "x": 600,
+     "y": 420,
+     "s": 1.1,
+     "color": "#ffb74d",
+     "in": "@reef"
+    },
+    {
+     "type": "text",
+     "text": "CIGUATERA",
+     "font": "title",
+     "size": 90,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 600,
+     "y": 200,
+     "in": "@ciguatera"
+    },
+    {
+     "type": "text",
+     "text": "COOKING WON'T HELP",
+     "font": "title",
+     "size": 64,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 600,
+     "y": 650,
+     "in": "@cooking"
+    },
+    {
+     "type": "rock",
+     "x": 1400,
+     "y": 480,
+     "w": 140,
+     "h": 200,
+     "color": "#d7a86e",
+     "in": "@cone"
+    },
+    {
+     "type": "text",
+     "text": "CONE SNAIL: VENOM",
+     "font": "title",
+     "size": 80,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 200,
+     "in": "@venomous"
+    },
+    {
+     "type": "text",
+     "text": "UNKNOWN BERRIES? NO.",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 880,
+     "in": "@berries"
+    }
+   ]
+  },
+  {
+   "id": "i13",
+   "say": "Of course, the real goal is getting rescued. Write a giant S O S on the beach with rocks, logs or seaweed. It needs to be huge, with each letter several meters tall, so a pilot can spot it from the air.",
+   "bg": "beach",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@rescued",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@giant",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@rocks",
+     "name": "knock",
+     "vol": 0.4
+    },
+    {
+     "at": "@logs",
+     "name": "knock",
+     "vol": 0.4
+    },
+    {
+     "at": "@huge",
+     "name": "boing",
+     "vol": 0.4
+    },
+    {
+     "at": "@pilot",
+     "name": "whoosh",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "text",
+     "text": "S O S",
+     "font": "title",
+     "size": 260,
+     "color": "#8d6e63",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 820,
+     "in": "@giant"
+    },
+    {
+     "type": "guy",
+     "x": 400,
+     "y": 900,
+     "pose": "point",
+     "face": "determined",
+     "shirt": "#90a4ae"
+    },
+    {
+     "type": "text",
+     "text": "MAKE IT HUGE",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 220,
+     "in": "@huge"
+    },
+    {
+     "type": "plane",
+     "x": -200,
+     "y": 220,
+     "s": 0.6,
+     "in": "@pilot",
+     "to": [
+      {
+       "at": "@pilot",
+       "x": -200
+      },
+      {
+       "at": "end",
+       "x": 2200
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "i14",
+   "say": "Fire helps too. Three fires in a triangle is a recognized distress signal. During the day, throw green leaves on the flames to make thick white smoke. And a mirror, or anything shiny, can flash sunlight at a ship or plane many kilometers away.",
+   "bg": "beach",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@Three",
+     "name": "fire",
+     "vol": 0.45
+    },
+    {
+     "at": "@distress",
+     "name": "alarm",
+     "vol": 0.35
+    },
+    {
+     "at": "@green",
+     "name": "swish",
+     "vol": 0.35
+    },
+    {
+     "at": "@smoke",
+     "name": "whoosh",
+     "vol": 0.45
+    },
+    {
+     "at": "@mirror",
+     "name": "sparkle",
+     "vol": 0.5
+    },
+    {
+     "at": "@kilometers",
+     "name": "ding",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "fire",
+     "x": 500,
+     "y": 900,
+     "s": 0.8,
+     "in": "@Three"
+    },
+    {
+     "type": "fire",
+     "x": 760,
+     "y": 900,
+     "s": 0.8,
+     "in": "@Three+0.3"
+    },
+    {
+     "type": "fire",
+     "x": 630,
+     "y": 780,
+     "s": 0.8,
+     "in": "@Three+0.6"
+    },
+    {
+     "type": "text",
+     "text": "3 FIRES = HELP",
+     "font": "title",
+     "size": 90,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 630,
+     "y": 260,
+     "in": "@distress",
+     "out": "@mirror"
+    },
+    {
+     "type": "cloud",
+     "x": 630,
+     "y": 520,
+     "w": 320,
+     "color": "#eceff1",
+     "in": "@smoke",
+     "out": "@mirror",
+     "to": [
+      {
+       "at": "@smoke",
+       "y": 600
+      },
+      {
+       "at": "@mirror",
+       "y": 400
+      }
+     ]
+    },
+    {
+     "type": "guy",
+     "x": 1250,
+     "y": 900,
+     "pose": "holdUp",
+     "face": "determined",
+     "shirt": "#90a4ae",
+     "in": "@mirror"
+    },
+    {
+     "type": "burst",
+     "x": 1300,
+     "y": 560,
+     "r": 90,
+     "color": "#fff59d",
+     "in": "@mirror"
+    },
+    {
+     "type": "arrow",
+     "x": 1320,
+     "y": 540,
+     "x2": 1800,
+     "y2": 250,
+     "color": "#fff59d",
+     "in": "@mirror"
+    },
+    {
+     "type": "text",
+     "text": "FLASH!",
+     "font": "title",
+     "size": 110,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1500,
+     "y": 200,
+     "in": "@mirror"
+    }
+   ]
+  },
+  {
+   "id": "i15",
+   "say": "What about a message in a bottle? It's a terrible rescue plan. Bottles drift wherever the currents take them, and the oldest message in a bottle ever found had been floating around, or buried in sand, for more than a hundred and thirty years.",
+   "bg": "ocean",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@message",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@terrible",
+     "name": "wrong",
+     "vol": 0.45
+    },
+    {
+     "at": "@drift",
+     "name": "splash",
+     "vol": 0.35
+    },
+    {
+     "at": "@oldest",
+     "name": "drumroll",
+     "vol": 0.35
+    },
+    {
+     "at": "@thirty",
+     "name": "thud",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "sea",
+     "x": 960,
+     "y": 620,
+     "w": 2400,
+     "color": "#2f9ed8",
+     "in": 0
+    },
+    {
+     "type": "msgbottle",
+     "x": 760,
+     "y": 620,
+     "float": true,
+     "in": "@message",
+     "to": [
+      {
+       "at": "@drift",
+       "x": 760
+      },
+      {
+       "at": "end",
+       "x": 1100
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "TERRIBLE PLAN",
+     "font": "title",
+     "size": 100,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@terrible",
+     "out": "@oldest"
+    },
+    {
+     "type": "text",
+     "text": "130+ YEARS",
+     "font": "title",
+     "size": 110,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@thirty"
+    }
+   ]
+  },
+  {
+   "id": "i16",
+   "say": "People have survived this for real. In 1704, a Scottish sailor named Alexander Selkirk argued with his captain and ended up alone on an island off the coast of Chile. He stayed there for more than four years, hunting wild goats and dressing in their skins.",
+   "bg": "grassland",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@real",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@1704",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@argued",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@alone",
+     "name": "chime",
+     "vol": 0.35
+    },
+    {
+     "at": "@four",
+     "name": "clock",
+     "vol": 0.4
+    },
+    {
+     "at": "@goats",
+     "name": "boing",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "text",
+     "text": "1704",
+     "font": "title",
+     "size": 110,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 600,
+     "y": 180,
+     "in": "@1704"
+    },
+    {
+     "type": "guy",
+     "x": 600,
+     "y": 900,
+     "pose": "stand",
+     "face": "angry",
+     "keys": [
+      {
+       "at": "@alone",
+       "pose": "stand",
+       "face": "sad"
+      },
+      {
+       "at": "@goats",
+       "pose": "run",
+       "face": "determined"
+      }
+     ],
+     "shirt": "#a1887f",
+     "in": "@Selkirk",
+     "to": [
+      {
+       "at": "@goats",
+       "x": 600
+      },
+      {
+       "at": "end",
+       "x": 900
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "ALEXANDER SELKIRK",
+     "font": "title",
+     "size": 70,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 180,
+     "in": "@Selkirk"
+    },
+    {
+     "type": "text",
+     "text": "4+ YEARS ALONE",
+     "font": "title",
+     "size": 80,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 300,
+     "in": "@four"
+    },
+    {
+     "type": "goat",
+     "x": 1350,
+     "y": 900,
+     "in": "@goats",
+     "to": [
+      {
+       "at": "@goats",
+       "x": 1350
+      },
+      {
+       "at": "end",
+       "x": 1650
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "i17",
+   "say": "When a ship finally rescued him in 1709, the crew found a wild-looking man who could barely speak at first, because he hadn't talked to anyone in years. His story is believed to have helped inspire the famous novel Robinson Crusoe.",
+   "bg": "beach",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@rescued",
+     "name": "cheer",
+     "vol": 0.35
+    },
+    {
+     "at": "@1709",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@wild",
+     "name": "boing",
+     "vol": 0.4
+    },
+    {
+     "at": "@speak",
+     "name": "wrong",
+     "vol": 0.35
+    },
+    {
+     "at": "@novel",
+     "name": "magic",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "sea",
+     "x": 960,
+     "y": 820,
+     "w": 2400,
+     "color": "#2f9ed8",
+     "in": 0
+    },
+    {
+     "type": "boat",
+     "x": 1500,
+     "y": 820,
+     "s": 1.0,
+     "in": "@ship",
+     "to": [
+      {
+       "at": "@ship",
+       "x": 2100
+      },
+      {
+       "at": "@rescued",
+       "x": 1500
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "RESCUED, 1709",
+     "font": "title",
+     "size": 90,
+     "color": "#66bb6a",
+     "outline": "#1f1d1a",
+     "x": 700,
+     "y": 180,
+     "in": "@1709"
+    },
+    {
+     "type": "guy",
+     "x": 700,
+     "y": 900,
+     "pose": "wave",
+     "face": "wow",
+     "keys": [
+      {
+       "at": "@speak",
+       "pose": "shrug",
+       "face": "blank"
+      }
+     ],
+     "shirt": "#a1887f",
+     "acc": [
+      "beard"
+     ]
+    },
+    {
+     "type": "books",
+     "x": 1100,
+     "y": 560,
+     "in": "@novel"
+    },
+    {
+     "type": "text",
+     "text": "ROBINSON CRUSOE",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1100,
+     "y": 380,
+     "in": "@Robinson"
+    }
+   ]
+  },
+  {
+   "id": "i18",
+   "say": "Then there's the true story of six teenage boys from Tonga. In 1965, they set off in a borrowed boat, got caught in a storm, and drifted for days until they reached an uninhabited island. They lived there for fifteen months before a passing fisherman found them.",
+   "bg": "ocean",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05,
+    "shake": [
+     {
+      "at": "@storm",
+      "dur": 1.2,
+      "amt": 10
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@six",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@1965",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@storm",
+     "name": "rumble",
+     "vol": 0.5
+    },
+    {
+     "at": "@drifted",
+     "name": "splash",
+     "vol": 0.4
+    },
+    {
+     "at": "@island",
+     "name": "cheer",
+     "vol": 0.3
+    },
+    {
+     "at": "@fifteen",
+     "name": "clock",
+     "vol": 0.45
+    },
+    {
+     "at": "@fisherman",
+     "name": "ding",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "sea",
+     "x": 960,
+     "y": 720,
+     "w": 2400,
+     "color": "#2f9ed8",
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "TONGA, 1965",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 160,
+     "in": "@1965",
+     "out": "@storm"
+    },
+    {
+     "type": "storm",
+     "x": 960,
+     "y": 200,
+     "s": 1.4,
+     "rain": true,
+     "in": "@storm",
+     "out": "@island"
+    },
+    {
+     "type": "boat",
+     "x": 700,
+     "y": 720,
+     "s": 0.6,
+     "in": "@set",
+     "out": "@island"
+    },
+    {
+     "type": "island",
+     "x": 1350,
+     "y": 720,
+     "w": 900,
+     "h": 150,
+     "palms": 2,
+     "in": "@island"
+    },
+    {
+     "type": "text",
+     "text": "15 MONTHS",
+     "font": "title",
+     "size": 110,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 600,
+     "y": 260,
+     "in": "@fifteen"
+    }
+   ]
+  },
+  {
+   "id": "i19",
+   "say": "And they didn't fall apart. They made rules, took turns cooking, gardening and keeping watch, and kept a fire burning the whole time. When one boy broke his leg, the others set it with sticks. They settled fights by cooling off on opposite ends of the island, then making up.",
+   "bg": "beach",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@rules",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@cooking",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@gardening",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@watch",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@fire",
+     "name": "fire",
+     "vol": 0.45
+    },
+    {
+     "at": "@broke",
+     "name": "snap",
+     "vol": 0.45
+    },
+    {
+     "at": "@fights",
+     "name": "wrong",
+     "vol": 0.35
+    },
+    {
+     "at": "@making",
+     "name": "cheer",
+     "vol": 0.35
+    }
+   ],
+   "items": [
+    {
+     "type": "fire",
+     "x": 960,
+     "y": 900,
+     "s": 1.1,
+     "in": "@fire"
+    },
+    {
+     "type": "guy",
+     "x": 500,
+     "y": 900,
+     "pose": "stand",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@fights",
+       "pose": "hips",
+       "face": "angry"
+      },
+      {
+       "at": "@making",
+       "pose": "cheer",
+       "face": "happy"
+      }
+     ],
+     "s": 0.85
+    },
+    {
+     "type": "guy",
+     "x": 700,
+     "y": 900,
+     "pose": "point",
+     "face": "grin",
+     "keys": [
+      {
+       "at": "@fights",
+       "pose": "hips",
+       "face": "angry"
+      },
+      {
+       "at": "@making",
+       "pose": "cheer",
+       "face": "happy"
+      }
+     ],
+     "s": 0.8,
+     "shirt": "#4fc3f7"
+    },
+    {
+     "type": "guy",
+     "x": 1250,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@broke",
+       "pose": "sad",
+       "face": "cry"
+      },
+      {
+       "at": "@making",
+       "pose": "cheer",
+       "face": "happy"
+      }
+     ],
+     "s": 0.85,
+     "shirt": "#ef5350"
+    },
+    {
+     "type": "guy",
+     "x": 1450,
+     "y": 900,
+     "pose": "think",
+     "face": "think",
+     "keys": [
+      {
+       "at": "@making",
+       "pose": "cheer",
+       "face": "happy"
+      }
+     ],
+     "s": 0.8,
+     "shirt": "#66bb6a"
+    },
+    {
+     "type": "checklist",
+     "x": 960,
+     "y": 220,
+     "w": 640,
+     "items": [
+      "Rules",
+      "Shifts",
+      "Fire always on"
+     ],
+     "step": 1.4,
+     "in": "@rules",
+     "out": "@broke"
+    },
+    {
+     "type": "text",
+     "text": "TEAMWORK",
+     "font": "title",
+     "size": 110,
+     "color": "#66bb6a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 220,
+     "in": "@broke"
+    }
+   ]
+  },
+  {
+   "id": "i20",
+   "say": "And sometimes the ocean itself is the island. In 2012, a fisherman named José Salvador Alvarenga drifted across the Pacific in a small boat for more than a year, catching fish, turtles and birds with his bare hands and drinking rainwater, until he washed up in the Marshall Islands.",
+   "bg": "ocean",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@ocean",
+     "name": "splash",
+     "vol": 0.4
+    },
+    {
+     "at": "@2012",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@drifted",
+     "name": "whoosh",
+     "vol": 0.35
+    },
+    {
+     "at": "@year",
+     "name": "clock",
+     "vol": 0.45
+    },
+    {
+     "at": "@fish#2",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@turtles",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@birds",
+     "name": "chirp",
+     "vol": 0.4
+    },
+    {
+     "at": "@Marshall",
+     "name": "cheer",
+     "vol": 0.35
+    }
+   ],
+   "items": [
+    {
+     "type": "sea",
+     "x": 960,
+     "y": 700,
+     "w": 2400,
+     "color": "#2f9ed8",
+     "in": 0
+    },
+    {
+     "type": "boat",
+     "x": 960,
+     "y": 700,
+     "s": 0.8,
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "2012",
+     "font": "title",
+     "size": 110,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 160,
+     "in": "@2012",
+     "out": "@year"
+    },
+    {
+     "type": "text",
+     "text": "MORE THAN A YEAR\nAT SEA",
+     "font": "title",
+     "size": 80,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 180,
+     "in": "@year",
+     "out": "@Marshall"
+    },
+    {
+     "type": "fish",
+     "x": 500,
+     "y": 850,
+     "s": 0.6,
+     "in": "@fish#2"
+    },
+    {
+     "type": "turtle",
+     "x": 1400,
+     "y": 870,
+     "s": 0.6,
+     "in": "@turtles"
+    },
+    {
+     "type": "bird",
+     "x": 1500,
+     "y": 420,
+     "s": 0.6,
+     "in": "@birds"
+    },
+    {
+     "type": "text",
+     "text": "MARSHALL ISLANDS",
+     "font": "title",
+     "size": 80,
+     "color": "#66bb6a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 180,
+     "in": "@Marshall"
+    }
+   ]
+  },
+  {
+   "id": "i21",
+   "say": "Survivors often say the hardest part isn't hunger. It's the loneliness, and the waiting. What helps is a routine. Get up with the sun, fetch water, fix the shelter, add a scratch to your calendar, and give yourself small goals for every single day.",
+   "bg": "dusk",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@hardest",
+     "name": "think",
+     "vol": 0.4
+    },
+    {
+     "at": "@loneliness",
+     "name": "chime",
+     "vol": 0.4
+    },
+    {
+     "at": "@routine",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@water",
+     "name": "splash",
+     "vol": 0.35
+    },
+    {
+     "at": "@shelter",
+     "name": "knock",
+     "vol": 0.35
+    },
+    {
+     "at": "@scratch",
+     "name": "scratch",
+     "vol": 0.45
+    },
+    {
+     "at": "@goals",
+     "name": "sparkle",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "palm",
+     "x": 1500,
+     "y": 900,
+     "h": 420,
+     "lean": -40,
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 700,
+     "y": 900,
+     "pose": "sitSad",
+     "face": "sad",
+     "keys": [
+      {
+       "at": "@routine",
+       "pose": "stand",
+       "face": "determined"
+      },
+      {
+       "at": "@goals",
+       "pose": "cheer",
+       "face": "happy"
+      }
+     ],
+     "shirt": "#90a4ae"
+    },
+    {
+     "type": "text",
+     "text": "LONELINESS",
+     "font": "title",
+     "size": 100,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 700,
+     "y": 250,
+     "in": "@loneliness",
+     "out": "@routine"
+    },
+    {
+     "type": "checklist",
+     "x": 1150,
+     "y": 220,
+     "w": 520,
+     "items": [
+      "Water",
+      "Shelter",
+      "Calendar",
+      "Small goals"
+     ],
+     "step": 1.4,
+     "in": "@water"
+    },
+    {
+     "type": "text",
+     "text": "|||| |||| ||",
+     "font": "title",
+     "size": 70,
+     "color": "#5d4037",
+     "outline": "#1f1d1a",
+     "x": 1500,
+     "y": 760,
+     "in": "@scratch"
+    }
+   ]
+  },
+  {
+   "id": "i22",
+   "say": "So what's most likely to get you? Probably not sharks. The biggest dangers are dehydration, sunburn, and small injuries. A tiny scrape from sharp coral can get badly infected in the heat, and with no doctor around, keeping cuts clean really matters.",
+   "bg": "reef",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@likely",
+     "name": "think",
+     "vol": 0.4
+    },
+    {
+     "at": "@sharks",
+     "name": "wrong",
+     "vol": 0.35
+    },
+    {
+     "at": "@dehydration",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@sunburn",
+     "name": "fire",
+     "vol": 0.4
+    },
+    {
+     "at": "@injuries",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@coral",
+     "name": "snap",
+     "vol": 0.45
+    },
+    {
+     "at": "@clean",
+     "name": "sparkle",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "text",
+     "text": "SHARKS?",
+     "font": "title",
+     "size": 100,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 180,
+     "in": "@sharks",
+     "out": "@dehydration"
+    },
+    {
+     "type": "checklist",
+     "x": 960,
+     "y": 220,
+     "w": 640,
+     "items": [
+      "Dehydration",
+      "Sunburn",
+      "Small injuries"
+     ],
+     "step": 1.2,
+     "in": "@dehydration",
+     "out": "@coral"
+    },
+    {
+     "type": "coral",
+     "x": 700,
+     "y": 900,
+     "in": "@coral"
+    },
+    {
+     "type": "guy",
+     "x": 1150,
+     "y": 900,
+     "pose": "stand",
+     "face": "worried",
+     "keys": [
+      {
+       "at": "@clean",
+       "pose": "point",
+       "face": "determined"
+      }
+     ],
+     "shirt": "#90a4ae",
+     "in": "@coral"
+    },
+    {
+     "type": "text",
+     "text": "A TINY SCRAPE",
+     "font": "title",
+     "size": 90,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@coral",
+     "out": "@clean"
+    },
+    {
+     "type": "text",
+     "text": "KEEP CUTS CLEAN",
+     "font": "title",
+     "size": 90,
+     "color": "#66bb6a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@clean"
+    }
+   ]
+  },
+  {
+   "id": "i23",
+   "say": "And keep an eye on the weather. Tropical storms can bring huge waves and flooding, and a low, flat island has nowhere to hide. If a storm is coming, move to the highest ground you can find and tie down anything you can't afford to lose.",
+   "bg": "storm",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06,
+    "shake": [
+     {
+      "at": "@waves",
+      "dur": 1.5,
+      "amt": 10
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@weather",
+     "name": "think",
+     "vol": 0.35
+    },
+    {
+     "at": "@storms",
+     "name": "rumble",
+     "vol": 0.5
+    },
+    {
+     "at": "@waves",
+     "name": "splash",
+     "vol": 0.5
+    },
+    {
+     "at": "@flat",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@highest",
+     "name": "whooshup",
+     "vol": 0.4
+    },
+    {
+     "at": "@tie",
+     "name": "zip",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "island",
+     "x": 960,
+     "y": 760,
+     "w": 1400,
+     "h": 150,
+     "palms": 2,
+     "in": 0
+    },
+    {
+     "type": "wave",
+     "x": 960,
+     "y": 780,
+     "amp": 70,
+     "period": 1.8,
+     "color": "#2f7fb8",
+     "in": "@waves"
+    },
+    {
+     "type": "rain",
+     "x": 960,
+     "y": 400,
+     "w": 2000,
+     "n": 50,
+     "color": "#b3e5fc",
+     "in": "@storms"
+    },
+    {
+     "type": "text",
+     "text": "NOWHERE TO HIDE",
+     "font": "title",
+     "size": 90,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@flat",
+     "out": "@highest"
+    },
+    {
+     "type": "text",
+     "text": "GO HIGH, TIE IT DOWN",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@highest"
+    }
+   ]
+  },
+  {
+   "id": "i24",
+   "say": "Could you actually live like this for years? Some people have chosen to. A New Zealander named Tom Neale spent many years living alone on a tiny atoll in the Cook Islands, fishing, gardening and fixing up an old hut, and wrote a whole book about it.",
+   "bg": "beach",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@years",
+     "name": "think",
+     "vol": 0.4
+    },
+    {
+     "at": "@chosen",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@Neale",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@atoll",
+     "name": "splash",
+     "vol": 0.35
+    },
+    {
+     "at": "@fishing",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@book",
+     "name": "magic",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "sea",
+     "x": 960,
+     "y": 980,
+     "w": 2400,
+     "color": "#2f9ed8",
+     "in": 0
+    },
+    {
+     "type": "shelter",
+     "x": 1350,
+     "y": 900,
+     "w": 520,
+     "h": 300,
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 700,
+     "y": 900,
+     "pose": "stand",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@book",
+       "pose": "read",
+       "face": "happy"
+      }
+     ],
+     "acc": [
+      "beard"
+     ],
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "BY CHOICE!",
+     "font": "title",
+     "size": 100,
+     "color": "#66bb6a",
+     "outline": "#1f1d1a",
+     "x": 700,
+     "y": 230,
+     "in": "@chosen",
+     "out": "@Neale"
+    },
+    {
+     "type": "text",
+     "text": "TOM NEALE",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 700,
+     "y": 230,
+     "in": "@Neale"
+    },
+    {
+     "type": "text",
+     "text": "YEARS ALONE ON AN ATOLL",
+     "font": "title",
+     "size": 70,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 360,
+     "in": "@atoll"
+    }
+   ]
+  },
+  {
+   "id": "i25",
+   "say": "Today, your chances would be much better than Selkirk's. Satellite phones and emergency beacons can send your exact position to rescuers in minutes. That's why sailors are told to always carry one. The best survival tool is the one that means you never have to survive at all.",
+   "bg": "space",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@chances",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@Satellite",
+     "name": "tick",
+     "vol": 0.45
+    },
+    {
+     "at": "@beacons",
+     "name": "alarm",
+     "vol": 0.35
+    },
+    {
+     "at": "@minutes",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@carry",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@never",
+     "name": "sparkle",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "globe",
+     "x": 960,
+     "y": 1100,
+     "r": 640,
+     "speed": 6,
+     "in": 0
+    },
+    {
+     "type": "satellite",
+     "x": 1400,
+     "y": 260,
+     "s": 0.8,
+     "float": true,
+     "in": "@Satellite"
+    },
+    {
+     "type": "wifi",
+     "x": 1250,
+     "y": 380,
+     "in": "@beacons"
+    },
+    {
+     "type": "text",
+     "text": "RESCUE IN MINUTES",
+     "font": "title",
+     "size": 90,
+     "color": "#66bb6a",
+     "outline": "#1f1d1a",
+     "x": 700,
+     "y": 220,
+     "in": "@minutes"
+    },
+    {
+     "type": "text",
+     "text": "ALWAYS CARRY A BEACON",
+     "font": "title",
+     "size": 64,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 700,
+     "y": 340,
+     "in": "@carry"
+    }
+   ]
+  },
+  {
+   "id": "i26",
+   "say": "So, if you were stranded on a desert island, your first days would be all about water, shade and fire. Then food, signals, and keeping your spirits up. With a bit of luck, a lot of patience, and a giant S O S on the beach, you'd have a real shot at making it home.",
+   "bg": "beach",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@water",
+     "name": "splash",
+     "vol": 0.4
+    },
+    {
+     "at": "@shade",
+     "name": "swish",
+     "vol": 0.35
+    },
+    {
+     "at": "@fire",
+     "name": "fire",
+     "vol": 0.4
+    },
+    {
+     "at": "@signals",
+     "name": "sparkle",
+     "vol": 0.4
+    },
+    {
+     "at": "@spirits",
+     "name": "chime",
+     "vol": 0.35
+    },
+    {
+     "at": "@home",
+     "name": "cheer",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "palm",
+     "x": 1600,
+     "y": 900,
+     "h": 420,
+     "lean": -50,
+     "in": 0
+    },
+    {
+     "type": "fire",
+     "x": 1300,
+     "y": 900,
+     "s": 0.8,
+     "in": "@fire"
+    },
+    {
+     "type": "guy",
+     "x": 600,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@home",
+       "pose": "cheer",
+       "face": "happy"
+      }
+     ],
+     "shirt": "#90a4ae"
+    },
+    {
+     "type": "text",
+     "text": "WATER",
+     "font": "title",
+     "size": 64,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 1000,
+     "y": 150,
+     "in": "@water"
+    },
+    {
+     "type": "text",
+     "text": "SHADE",
+     "font": "title",
+     "size": 64,
+     "color": "#66bb6a",
+     "outline": "#1f1d1a",
+     "x": 1000,
+     "y": 230,
+     "in": "@shade"
+    },
+    {
+     "type": "text",
+     "text": "FIRE",
+     "font": "title",
+     "size": 64,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1000,
+     "y": 310,
+     "in": "@fire"
+    },
+    {
+     "type": "text",
+     "text": "SIGNALS",
+     "font": "title",
+     "size": 64,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1000,
+     "y": 390,
+     "in": "@signals"
+    },
+    {
+     "type": "text",
+     "text": "HOPE",
+     "font": "title",
+     "size": 64,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1000,
+     "y": 470,
+     "in": "@spirits"
+    }
+   ]
+  },
+  {
+   "id": "i27",
+   "say": "If you could bring just one item to a desert island, what would it be? Tell me in the comments. And if you like what-ifs like this, subscribe, so you don't miss the next one.",
+   "bg": "beach",
+   "ground": 900,
+   "hold": 0.6,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.04
+   },
+   "sfx": [
+    {
+     "at": "@one",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@comments",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@subscribe",
+     "name": "sparkle",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "palm",
+     "x": 1550,
+     "y": 900,
+     "h": 440,
+     "lean": -60,
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 560,
+     "y": 900,
+     "pose": "wave",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@comments",
+       "pose": "point",
+       "face": "grin"
+      }
+     ],
+     "shirt": "#90a4ae"
+    },
+    {
+     "type": "text",
+     "text": "ONE ITEM?",
+     "font": "title",
+     "size": 110,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1050,
+     "y": 230,
+     "in": "@one"
+    },
+    {
+     "type": "text",
+     "text": "TELL ME IN THE COMMENTS",
+     "font": "title",
+     "size": 60,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1050,
+     "y": 370,
+     "in": "@comments"
+    }
+   ]
+  }
+ ],
+ "chapters": [
+  [
+   "i01",
+   "Stranded"
+  ],
+  [
+   "i02",
+   "The rule of threes"
+  ],
+  [
+   "i03",
+   "Water"
+  ],
+  [
+   "i06",
+   "Shelter"
+  ],
+  [
+   "i09",
+   "Fire"
+  ],
+  [
+   "i11",
+   "Food"
+  ],
+  [
+   "i13",
+   "Getting rescued"
+  ],
+  [
+   "i16",
+   "Real castaways"
+  ],
+  [
+   "i21",
+   "Staying sane"
+  ],
+  [
+   "i22",
+   "The real dangers"
+  ],
+  [
+   "i24",
+   "Could you stay forever?"
+  ],
+  [
+   "i26",
+   "So what would happen?"
+  ]
+ ],
+ "short": {
+  "header": "What if you were stranded on an island?",
+  "scenes": [
+   {
+    "id": "ix1",
+    "say": "Stranded on a desert island? Here's the one thing you must never do.",
+    "bg": "beach",
+    "ground": 900,
+    "cam": {
+     "z0": 1.06,
+     "z1": 1.0
+    },
+    "sfx": [
+     {
+      "at": "@Stranded",
+      "name": "splash",
+      "vol": 0.4
+     },
+     {
+      "at": "@never",
+      "name": "alarm",
+      "vol": 0.4
+     }
+    ],
+    "items": [
+     {
+      "type": "palm",
+      "x": 1500,
+      "y": 900,
+      "h": 430,
+      "lean": -60,
+      "in": 0
+     },
+     {
+      "type": "guy",
+      "x": 700,
+      "y": 900,
+      "pose": "stand",
+      "face": "worried",
+      "shirt": "#90a4ae"
+     },
+     {
+      "type": "text",
+      "text": "NEVER DO THIS",
+      "font": "title",
+      "size": 120,
+      "color": "#e53935",
+      "outline": "#1f1d1a",
+      "x": 960,
+      "y": 230,
+      "in": "@never"
+     }
+    ]
+   },
+   "i03",
+   "i04",
+   {
+    "id": "io1",
+    "say": "Full video on the channel.",
+    "bg": "blue",
+    "ground": 900,
+    "hold": 0.6,
+    "items": [
+     {
+      "type": "guy",
+      "x": 960,
+      "y": 900,
+      "pose": "wave",
+      "face": "happy"
+     },
+     {
+      "type": "text",
+      "text": "FOLLOW FOR MORE\nWHAT-IFS",
+      "font": "title",
+      "size": 90,
+      "color": "#ffd54a",
+      "outline": "#1f1d1a",
+      "x": 960,
+      "y": 300,
+      "in": 0
+     }
+    ]
+   }
+  ]
+ },
+ "extra_shorts": [
+  {
+   "header": "6 boys, 15 months on an island 🏝️",
+   "title": "6 boys stranded on an island for 15 months 🏝️ #whatif #survival",
+   "description": "In 1965, six teenage boys from Tonga were stranded on an uninhabited island for 15 months, and they made it, together. Full video on the channel! #whatif #survival #truestory #animation",
+   "scenes": [
+    "i18",
+    "i19",
+    {
+     "id": "io2",
+     "say": "Full video on the channel.",
+     "bg": "blue",
+     "ground": 900,
+     "hold": 0.6,
+     "items": [
+      {
+       "type": "guy",
+       "x": 960,
+       "y": 900,
+       "pose": "wave",
+       "face": "happy"
+      },
+      {
+       "type": "text",
+       "text": "FOLLOW FOR MORE\nWHAT-IFS",
+       "font": "title",
+       "size": 90,
+       "color": "#ffd54a",
+       "outline": "#1f1d1a",
+       "x": 960,
+       "y": 300,
+       "in": 0
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "thumb": {
+  "bg": "beach",
+  "ground": 900,
+  "items": [
+   {
+    "type": "sea",
+    "x": 960,
+    "y": 960,
+    "w": 2400,
+    "color": "#2f9ed8"
+   },
+   {
+    "type": "palm",
+    "x": 1500,
+    "y": 900,
+    "h": 520,
+    "lean": -80,
+    "nuts": 4
+   },
+   {
+    "type": "palm",
+    "x": 1750,
+    "y": 900,
+    "h": 420,
+    "lean": 60
+   },
+   {
+    "type": "text",
+    "text": "S O S",
+    "font": "title",
+    "size": 200,
+    "color": "#8d6e63",
+    "outline": "#1f1d1a",
+    "x": 1350,
+    "y": 830
+   },
+   {
+    "type": "guy",
+    "x": 430,
+    "y": 900,
+    "s": 1.05,
+    "pose": "shrug",
+    "face": "worried",
+    "shirt": "#90a4ae"
+   },
+   {
+    "type": "text",
+    "text": "STRANDED",
+    "font": "title",
+    "size": 150,
+    "color": "#ffd54a",
+    "outline": "#1f1d1a",
+    "x": 760,
+    "y": 220
+   },
+   {
+    "type": "text",
+    "text": "COULD YOU SURVIVE?",
+    "font": "title",
+    "size": 70,
+    "color": "#ffffff",
+    "outline": "#1f1d1a",
+    "x": 760,
+    "y": 370
+   }
+  ]
+ },
+ "meta": {
+  "titles": [
+   "What If You Were Stranded on a Desert Island?",
+   "How to Survive on a Desert Island (Animated)",
+   "Stranded on a Desert Island: Could You Make It Home?"
+  ],
+  "description": "What would really happen if you were stranded on a desert island?\n\nIn this animated what-if, we follow the rule of threes: finding fresh water (and why seawater makes it worse), building shelter, starting a fire without matches, finding safe food, and getting rescued. Plus the true stories of Alexander Selkirk, the six Tongan boys who survived 15 months together, and a fisherman who drifted across the Pacific for over a year.\n\nChapters\n0:00 Stranded\nThis is entertainment, not a survival course. Numbers are rounded estimates.\n\nIf you could bring one item to a desert island, what would it be? Tell me in the comments!\n\n#whatif #survival #desertisland #science #animation",
+  "tags": [
+   "what if",
+   "desert island",
+   "stranded on a desert island",
+   "survival",
+   "how to survive",
+   "castaway",
+   "rule of threes",
+   "solar still",
+   "alexander selkirk",
+   "robinson crusoe",
+   "tongan boys",
+   "real lord of the flies",
+   "stick figure animation",
+   "hypothetical"
+  ],
+  "short_title": "Never do this on a desert island 🏝️ #whatif #survival",
+  "short_description": "Stranded on a desert island? Here's the one thing you must never do, and where to find water instead. Full video on the channel! #whatif #survival #animation",
+  "pinned_comment": "Fun fact: the six Tongan boys kept their fire burning for 15 months straight. What ONE item would you bring to a desert island? 🏝️👇"
+ }
+}
