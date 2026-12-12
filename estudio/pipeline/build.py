@@ -316,7 +316,13 @@ def render(comp, props_path, out_path, still=False, frame=None):
         if frame is not None:
             cmd.append(f'--frame={frame}')
     else:
-        cmd += ['--codec=h264', '--crf=20', '--audio-bitrate=192k', '--x264-preset=veryfast', '--concurrency=4']
+        # Qualidade de upload: frames JPEG 100, CRF 16, cor bt709 em gama limitada.
+        # O longo sai em 2560x1440: o desenho é vetorial, por isso as linhas ficam mais nítidas,
+        # e o YouTube dá um codec melhor a vídeos 1440p, o que melhora também a reprodução em 1080p.
+        cmd += ['--codec=h264', '--crf=16', '--audio-bitrate=192k', '--x264-preset=fast', '--concurrency=4',
+                '--image-format=jpeg', '--jpeg-quality=100', '--pixel-format=yuv420p', '--color-space=bt709']
+        if comp == 'Episode':
+            cmd.append('--scale=1.3333333333333333')
     t0 = time.time()
     r = subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True)
     if r.returncode != 0:
