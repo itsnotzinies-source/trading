@@ -19,6 +19,7 @@ import {AshPlume, LavaBomb, LavaLake, PyroFlow, Volcano} from './volcanoprops';
 import {CatScale, Dropsonde, EyeWall, HunterPlane, Hurricane} from './hurricaneprops';
 import {Baleen, Boat, Humpback, Kayak, Krill, SpermWhale, Spout, Stomach} from './whaleprops';
 import {Coconut, Crab, Goat, Island, MsgBottle, Palm, Shelter, SolarStill} from './islandprops';
+import {AltChart, Debris, Tether} from './suitprops';
 
 export type PropFC = React.FC<{it: Item; t: number; lt: number; k: number; accent: string; dark?: boolean}>;
 
@@ -2271,6 +2272,7 @@ export const PROPS: Record<string, PropFC> = {
   hurricane: Hurricane, eyewall: EyeWall, dropsonde: Dropsonde, catscale: CatScale, hunter: HunterPlane,
   spermwhale: SpermWhale, humpback: Humpback, spout: Spout, krill: Krill, baleen: Baleen, stomach: Stomach, boat: Boat, kayak: Kayak,
   island: Island, palm: Palm, coconut: Coconut, shelter: Shelter, solarstill: SolarStill, crab: Crab, goat: Goat, msgbottle: MsgBottle,
+  altchart: AltChart, tether: Tether, debris: Debris,
   gasgiant: GasGiant,
   pluto: Pluto,
   tub: Tub,

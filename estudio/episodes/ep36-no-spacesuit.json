@@ -1,0 +1,2998 @@
+{
+ "id": "ep36-no-spacesuit",
+ "title": "What If You Went to Space Without a Spacesuit?",
+ "voice": "am_michael",
+ "speed": 1.05,
+ "accent": "#7e57c2",
+ "captions": "long",
+ "music": {
+  "mood": "space",
+  "seed": 336,
+  "vol": 0.07
+ },
+ "scenes": [
+  {
+   "id": "a01",
+   "say": "The airlock door slides open. Below you, the Earth turns slowly, blue and white and impossibly big. There's just one problem. You forgot your spacesuit. You're floating out into space in a T-shirt. What would really happen if you went into space without a spacesuit?",
+   "bg": "space",
+   "cam": {
+    "z0": 1.08,
+    "z1": 1.0
+   },
+   "sfx": [
+    {
+     "at": "@airlock",
+     "name": "whoosh",
+     "vol": 0.45
+    },
+    {
+     "at": "@Earth",
+     "name": "sparkle",
+     "vol": 0.4
+    },
+    {
+     "at": "@problem",
+     "name": "drumroll",
+     "vol": 0.35
+    },
+    {
+     "at": "@forgot",
+     "name": "wrong",
+     "vol": 0.45
+    },
+    {
+     "at": "@T-shirt",
+     "name": "boing",
+     "vol": 0.4
+    },
+    {
+     "at": "@spacesuit#2",
+     "name": "thud",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "globe",
+     "x": 960,
+     "y": 1500,
+     "r": 900,
+     "speed": 4,
+     "in": 0
+    },
+    {
+     "type": "station",
+     "x": 1350,
+     "y": 280,
+     "s": 0.9,
+     "in": 0
+    },
+    {
+     "type": "door",
+     "x": 1350,
+     "y": 420,
+     "open": true,
+     "s": 0.6,
+     "in": "@airlock"
+    },
+    {
+     "type": "guy",
+     "x": 900,
+     "y": 600,
+     "pose": "float",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@forgot",
+       "pose": "float",
+       "face": "shock"
+      },
+      {
+       "at": "@T-shirt",
+       "pose": "scared",
+       "face": "scared"
+      }
+     ],
+     "float": true,
+     "in": "@airlock",
+     "to": [
+      {
+       "at": "@airlock",
+       "x": 1250
+      },
+      {
+       "at": "@forgot",
+       "x": 900
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "NO SPACESUIT",
+     "font": "title",
+     "size": 100,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 900,
+     "y": 160,
+     "in": "@forgot",
+     "out": "@spacesuit#2"
+    },
+    {
+     "type": "text",
+     "text": "NO SPACESUIT?!",
+     "font": "title",
+     "size": 110,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 160,
+     "in": "@spacesuit#2"
+    }
+   ]
+  },
+  {
+   "id": "a02",
+   "say": "In the movies, people in space either freeze solid in an instant, or their heads swell up and explode. The truth is stranger than both, and if you're very lucky and very quick, you might even survive.",
+   "bg": "tdark",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@movies",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@freeze",
+     "name": "freeze",
+     "vol": 0.45
+    },
+    {
+     "at": "@explode",
+     "name": "boing",
+     "vol": 0.45
+    },
+    {
+     "at": "@stranger",
+     "name": "magic",
+     "vol": 0.4
+    },
+    {
+     "at": "@survive",
+     "name": "sparkle",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "tv",
+     "x": 700,
+     "y": 560,
+     "text": "BOOM!",
+     "in": "@movies"
+    },
+    {
+     "type": "text",
+     "text": "FREEZE?",
+     "font": "title",
+     "size": 90,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 300,
+     "in": "@freeze"
+    },
+    {
+     "type": "text",
+     "text": "EXPLODE?",
+     "font": "title",
+     "size": 90,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 430,
+     "in": "@explode"
+    },
+    {
+     "type": "text",
+     "text": "NOPE",
+     "font": "title",
+     "size": 140,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 620,
+     "in": "@stranger"
+    },
+    {
+     "type": "text",
+     "text": "YOU MIGHT SURVIVE",
+     "font": "title",
+     "size": 80,
+     "color": "#66bb6a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 900,
+     "in": "@survive"
+    }
+   ]
+  },
+  {
+   "id": "a03",
+   "say": "First, where does space even begin? There's no hard edge. The air just gets thinner and thinner the higher you go. But by tradition, space starts about a hundred kilometers up, at what's called the Kármán line.",
+   "bg": "night",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@begin",
+     "name": "think",
+     "vol": 0.4
+    },
+    {
+     "at": "@edge",
+     "name": "wrong",
+     "vol": 0.35
+    },
+    {
+     "at": "@thinner",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@hundred",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@line",
+     "name": "pop",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "altchart",
+     "x": 300,
+     "y": 960,
+     "h": 820,
+     "w": 900,
+     "max": 110,
+     "step": 1.0,
+     "marks": [
+      [
+       "KÁRMÁN LINE: SPACE!",
+       100,
+       "#ffd54a"
+      ]
+     ],
+     "in": "@hundred"
+    },
+    {
+     "type": "text",
+     "text": "NO HARD EDGE",
+     "font": "title",
+     "size": 90,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1100,
+     "y": 300,
+     "in": "@edge",
+     "out": "@hundred"
+    },
+    {
+     "type": "text",
+     "text": "AIR GETS THINNER...",
+     "font": "title",
+     "size": 70,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 1100,
+     "y": 440,
+     "in": "@thinner",
+     "out": "@hundred"
+    }
+   ]
+  },
+  {
+   "id": "a04",
+   "say": "But you'd be in trouble long before that. At around nineteen kilometers up, the air pressure is so low that water boils at the temperature of your body. It's called the Armstrong limit. Above it, even pilots of high flying spy planes have to wear pressure suits.",
+   "bg": "night",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@trouble",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@nineteen",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@boils",
+     "name": "bubble",
+     "vol": 0.5
+    },
+    {
+     "at": "@Armstrong",
+     "name": "pop",
+     "vol": 0.45
+    },
+    {
+     "at": "@spy",
+     "name": "whoosh",
+     "vol": 0.45
+    },
+    {
+     "at": "@suits",
+     "name": "zip",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "altchart",
+     "x": 300,
+     "y": 960,
+     "h": 820,
+     "w": 700,
+     "max": 30,
+     "step": 1.0,
+     "marks": [
+      [
+       "AIRLINERS",
+       11,
+       "#ffffff"
+      ],
+      [
+       "ARMSTRONG LIMIT",
+       19,
+       "#ff7043"
+      ]
+     ],
+     "in": 0
+    },
+    {
+     "type": "plane",
+     "x": 1350,
+     "y": 640,
+     "s": 0.6,
+     "in": 0
+    },
+    {
+     "type": "bubbles",
+     "x": 1500,
+     "y": 420,
+     "w": 120,
+     "h": 240,
+     "n": 8,
+     "in": "@boils"
+    },
+    {
+     "type": "text",
+     "text": "WATER BOILS\nAT 37 °C",
+     "font": "title",
+     "size": 70,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1500,
+     "y": 200,
+     "in": "@boils",
+     "out": "@spy"
+    },
+    {
+     "type": "text",
+     "text": "PRESSURE SUIT\nREQUIRED",
+     "font": "title",
+     "size": 70,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1500,
+     "y": 200,
+     "in": "@spy"
+    }
+   ]
+  },
+  {
+   "id": "a05",
+   "say": "So, you're out the door. The single most important thing to do is the opposite of what feels natural. Don't hold your breath. With no pressure outside, the air in your lungs would expand and could tear them apart. Breathe out, and let it go.",
+   "bg": "space",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "sfx": [
+    {
+     "at": "@door",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@opposite",
+     "name": "drumroll",
+     "vol": 0.35
+    },
+    {
+     "at": "@hold",
+     "name": "wrong",
+     "vol": 0.5
+    },
+    {
+     "at": "@expand",
+     "name": "boing",
+     "vol": 0.45
+    },
+    {
+     "at": "@tear",
+     "name": "snap",
+     "vol": 0.45
+    },
+    {
+     "at": "@Breathe",
+     "name": "whoosh",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "globe",
+     "x": 960,
+     "y": 1500,
+     "r": 900,
+     "speed": 4,
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 760,
+     "y": 600,
+     "pose": "float",
+     "face": "worried",
+     "keys": [
+      {
+       "at": "@hold",
+       "pose": "float",
+       "face": "shock"
+      },
+      {
+       "at": "@Breathe",
+       "pose": "float",
+       "face": "neutral"
+      }
+     ],
+     "float": true
+    },
+    {
+     "type": "text",
+     "text": "DON'T HOLD\nYOUR BREATH",
+     "font": "title",
+     "size": 90,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 260,
+     "in": "@hold",
+     "out": "@Breathe"
+    },
+    {
+     "type": "blob",
+     "x": 1400,
+     "y": 560,
+     "r": 80,
+     "color": "#f48fb1",
+     "in": "@lungs",
+     "out": "@Breathe",
+     "to": [
+      {
+       "at": "@expand",
+       "s": 1.0
+      },
+      {
+       "at": "@tear",
+       "s": 1.6
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "BREATHE OUT!",
+     "font": "title",
+     "size": 100,
+     "color": "#66bb6a",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 260,
+     "in": "@Breathe"
+    }
+   ]
+  },
+  {
+   "id": "a06",
+   "say": "Within seconds, the moisture on your tongue and in your eyes would start to bubble, because in a vacuum, water boils even at body temperature. It wouldn't feel hot. It would feel cold, as the evaporating water carries heat away.",
+   "bg": "space",
+   "cam": {
+    "z0": 1.04,
+    "z1": 1.12
+   },
+   "sfx": [
+    {
+     "at": "@seconds",
+     "name": "tick",
+     "vol": 0.45
+    },
+    {
+     "at": "@tongue",
+     "name": "bubble",
+     "vol": 0.45
+    },
+    {
+     "at": "@bubble",
+     "name": "bubble",
+     "vol": 0.5
+    },
+    {
+     "at": "@hot",
+     "name": "fire",
+     "vol": 0.35
+    },
+    {
+     "at": "@cold",
+     "name": "freeze",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "guy",
+     "x": 760,
+     "y": 640,
+     "pose": "float",
+     "face": "shock",
+     "keys": [
+      {
+       "at": "@cold",
+       "pose": "shiver",
+       "face": "worried"
+      }
+     ],
+     "s": 1.3,
+     "float": true
+    },
+    {
+     "type": "bubbles",
+     "x": 800,
+     "y": 260,
+     "w": 90,
+     "h": 160,
+     "n": 8,
+     "in": "@tongue"
+    },
+    {
+     "type": "text",
+     "text": "SALIVA BUBBLES",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 260,
+     "in": "@bubble",
+     "out": "@hot"
+    },
+    {
+     "type": "text",
+     "text": "NOT HOT...",
+     "font": "title",
+     "size": 90,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 260,
+     "in": "@hot",
+     "out": "@cold"
+    },
+    {
+     "type": "text",
+     "text": "...COLD!",
+     "font": "title",
+     "size": 110,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 260,
+     "in": "@cold"
+    }
+   ]
+  },
+  {
+   "id": "a07",
+   "say": "Your body would start to swell, as the water in your tissues turns into vapor. You could puff up noticeably, maybe even to twice your normal size in places. But you wouldn't explode. Your skin is tough and stretchy enough to hold everything in, and the blood in your veins stays liquid, because your heart keeps it under pressure.",
+   "bg": "space",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "sfx": [
+    {
+     "at": "@swell",
+     "name": "boing",
+     "vol": 0.45
+    },
+    {
+     "at": "@puff",
+     "name": "boing",
+     "vol": 0.45
+    },
+    {
+     "at": "@twice",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@explode",
+     "name": "wrong",
+     "vol": 0.45
+    },
+    {
+     "at": "@skin",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@blood",
+     "name": "heartbeat",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "guy",
+     "x": 760,
+     "y": 640,
+     "pose": "float",
+     "face": "worried",
+     "keys": [
+      {
+       "at": "@explode",
+       "pose": "float",
+       "face": "blank"
+      }
+     ],
+     "float": true,
+     "to": [
+      {
+       "at": "@swell",
+       "s": 1.0
+      },
+      {
+       "at": "@twice",
+       "s": 1.35
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "SWELLING",
+     "font": "title",
+     "size": 100,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 230,
+     "in": "@swell",
+     "out": "@explode"
+    },
+    {
+     "type": "text",
+     "text": "NO EXPLOSION",
+     "font": "title",
+     "size": 100,
+     "color": "#66bb6a",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 230,
+     "in": "@explode",
+     "out": "@blood"
+    },
+    {
+     "type": "text",
+     "text": "SKIN HOLDS IT IN",
+     "font": "title",
+     "size": 70,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 360,
+     "in": "@skin",
+     "out": "@blood"
+    },
+    {
+     "type": "heart",
+     "x": 1400,
+     "y": 520,
+     "in": "@blood"
+    },
+    {
+     "type": "text",
+     "text": "BLOOD STAYS LIQUID",
+     "font": "title",
+     "size": 80,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 230,
+     "in": "@blood"
+    }
+   ]
+  },
+  {
+   "id": "a08",
+   "say": "The real killer is oxygen. In a vacuum, your lungs work backwards. Instead of pulling oxygen into your blood, they let it leak out. After about fifteen seconds, your brain would run out of oxygen, and you'd pass out.",
+   "bg": "space",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "sfx": [
+    {
+     "at": "@killer",
+     "name": "drumroll",
+     "vol": 0.35
+    },
+    {
+     "at": "@backwards",
+     "name": "wrong",
+     "vol": 0.45
+    },
+    {
+     "at": "@leak",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@fifteen",
+     "name": "clock",
+     "vol": 0.5
+    },
+    {
+     "at": "@pass",
+     "name": "thud",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "globe",
+     "x": 960,
+     "y": 1500,
+     "r": 900,
+     "speed": 4,
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "THE REAL KILLER",
+     "font": "title",
+     "size": 90,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 160,
+     "in": "@killer",
+     "out": "@backwards"
+    },
+    {
+     "type": "text",
+     "text": "LUNGS WORK BACKWARDS",
+     "font": "title",
+     "size": 80,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 160,
+     "in": "@backwards",
+     "out": "@fifteen"
+    },
+    {
+     "type": "guy",
+     "x": 760,
+     "y": 600,
+     "pose": "float",
+     "face": "worried",
+     "keys": [
+      {
+       "at": "@pass",
+       "pose": "float",
+       "face": "asleep"
+      }
+     ],
+     "float": true
+    },
+    {
+     "type": "bignum",
+     "x": 1400,
+     "y": 460,
+     "value": 15,
+     "suffix": " s",
+     "size": 170,
+     "color": "#ffd54a",
+     "count": true,
+     "in": "@fifteen",
+     "label": "UNTIL YOU PASS OUT"
+    }
+   ]
+  },
+  {
+   "id": "a09",
+   "say": "So would you freeze? Not right away. Space is cold, but a vacuum is also an amazing insulator, like the inside of a thermos flask. There's no air to carry your heat away, so you'd only cool down slowly, by giving off heat as invisible infrared light.",
+   "bg": "space",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@freeze",
+     "name": "freeze",
+     "vol": 0.45
+    },
+    {
+     "at": "@Not",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@insulator",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@thermos",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@slowly",
+     "name": "clock",
+     "vol": 0.35
+    },
+    {
+     "at": "@infrared",
+     "name": "sparkle",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "text",
+     "text": "FREEZE?",
+     "font": "title",
+     "size": 100,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 160,
+     "in": "@freeze",
+     "out": "@Not"
+    },
+    {
+     "type": "text",
+     "text": "NOT RIGHT AWAY",
+     "font": "title",
+     "size": 90,
+     "color": "#66bb6a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 160,
+     "in": "@Not",
+     "out": "@thermos"
+    },
+    {
+     "type": "bottle",
+     "x": 1400,
+     "y": 760,
+     "color": "#90a4ae",
+     "label": "THERMOS",
+     "in": "@thermos"
+    },
+    {
+     "type": "text",
+     "text": "VACUUM = INSULATOR",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 160,
+     "in": "@thermos"
+    },
+    {
+     "type": "guy",
+     "x": 700,
+     "y": 640,
+     "pose": "float",
+     "face": "neutral",
+     "float": true
+    },
+    {
+     "type": "wifi",
+     "x": 860,
+     "y": 420,
+     "in": "@infrared"
+    }
+   ]
+  },
+  {
+   "id": "a10",
+   "say": "The sun is a bigger problem. Up there, there's no air to filter its ultraviolet light, so any skin facing the sun would burn fast. In orbit, the surface of an object can heat up to over a hundred degrees in sunlight, and drop far below minus a hundred in the shade.",
+   "bg": "space",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@sun",
+     "name": "fire",
+     "vol": 0.45
+    },
+    {
+     "at": "@ultraviolet",
+     "name": "zip",
+     "vol": 0.4
+    },
+    {
+     "at": "@burn",
+     "name": "fire",
+     "vol": 0.45
+    },
+    {
+     "at": "@hundred",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@minus",
+     "name": "freeze",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "sun",
+     "x": 300,
+     "y": 300,
+     "s": 1.4,
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 900,
+     "y": 640,
+     "pose": "float",
+     "face": "worried",
+     "keys": [
+      {
+       "at": "@burn",
+       "pose": "float",
+       "face": "shock"
+      }
+     ],
+     "float": true
+    },
+    {
+     "type": "text",
+     "text": "UV BURNS",
+     "font": "title",
+     "size": 100,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 220,
+     "in": "@burn"
+    },
+    {
+     "type": "text",
+     "text": "SUN: +100 °C",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 460,
+     "in": "@hundred"
+    },
+    {
+     "type": "text",
+     "text": "SHADE: −100 °C",
+     "font": "title",
+     "size": 80,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 600,
+     "in": "@minus"
+    }
+   ]
+  },
+  {
+   "id": "a11",
+   "say": "Here's the good news. If someone pulled you back inside and repressurized the airlock within about a minute and a half, you'd probably survive. Experiments on animals in the 1960s suggest the human body can take that much. Any longer, and your chances drop fast.",
+   "bg": "module",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@good",
+     "name": "sparkle",
+     "vol": 0.45
+    },
+    {
+     "at": "@pulled",
+     "name": "whoosh",
+     "vol": 0.45
+    },
+    {
+     "at": "@repressurized",
+     "name": "whoosh",
+     "vol": 0.45
+    },
+    {
+     "at": "@minute",
+     "name": "clock",
+     "vol": 0.45
+    },
+    {
+     "at": "@survive",
+     "name": "cheer",
+     "vol": 0.35
+    },
+    {
+     "at": "@drop",
+     "name": "wrong",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "text",
+     "text": "GOOD NEWS",
+     "font": "title",
+     "size": 100,
+     "color": "#66bb6a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 160,
+     "in": "@good",
+     "out": "@minute"
+    },
+    {
+     "type": "clock",
+     "x": 1400,
+     "y": 480,
+     "r": 140,
+     "h": 12,
+     "m": 0,
+     "spin": true,
+     "in": "@minute"
+    },
+    {
+     "type": "text",
+     "text": "~90 SECONDS",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 200,
+     "in": "@minute"
+    },
+    {
+     "type": "guy",
+     "x": 700,
+     "y": 900,
+     "pose": "lie",
+     "face": "asleep",
+     "keys": [
+      {
+       "at": "@repressurized",
+       "pose": "stand",
+       "face": "dizzy"
+      },
+      {
+       "at": "@survive",
+       "pose": "cheer",
+       "face": "happy"
+      }
+     ],
+     "in": "@pulled"
+    }
+   ]
+  },
+  {
+   "id": "a12",
+   "say": "We know a little about what it feels like, thanks to an accident. In 1966, a NASA engineer named Jim LeBlanc was testing a spacesuit inside a vacuum chamber when a hose came loose. He passed out in about fifteen seconds. His last memory was feeling the saliva on his tongue start to bubble.",
+   "bg": "office",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@accident",
+     "name": "alarm",
+     "vol": 0.4
+    },
+    {
+     "at": "@1966",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@vacuum",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@hose",
+     "name": "snap",
+     "vol": 0.5
+    },
+    {
+     "at": "@fifteen",
+     "name": "clock",
+     "vol": 0.45
+    },
+    {
+     "at": "@bubble",
+     "name": "bubble",
+     "vol": 0.5
+    }
+   ],
+   "items": [
+    {
+     "type": "box",
+     "x": 1300,
+     "y": 640,
+     "w": 640,
+     "h": 520,
+     "color": "#b0bec5",
+     "text": "VACUUM CHAMBER",
+     "textColor": "#1f1d1a",
+     "size": 40,
+     "in": "@vacuum"
+    },
+    {
+     "type": "guy",
+     "x": 1300,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@hose",
+       "pose": "shock",
+       "face": "shock"
+      },
+      {
+       "at": "@fifteen",
+       "pose": "lie",
+       "face": "asleep"
+      }
+     ],
+     "acc": [
+      "helmet"
+     ],
+     "shirt": "#eceff1",
+     "in": "@vacuum"
+    },
+    {
+     "type": "text",
+     "text": "1966",
+     "font": "title",
+     "size": 110,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 500,
+     "y": 200,
+     "in": "@1966"
+    },
+    {
+     "type": "text",
+     "text": "HOSE CAME LOOSE",
+     "font": "title",
+     "size": 70,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 500,
+     "y": 340,
+     "in": "@hose",
+     "out": "@bubble"
+    },
+    {
+     "type": "text",
+     "text": "\"MY SALIVA\nWAS BUBBLING\"",
+     "font": "title",
+     "size": 64,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 500,
+     "y": 380,
+     "in": "@bubble"
+    }
+   ]
+  },
+  {
+   "id": "a13",
+   "say": "Engineers repressurized the chamber within seconds, and he woke up fine. Others weren't so lucky. In 1971, the three cosmonauts of Soyuz 11 died when a valve opened during their return to Earth. They weren't wearing suits. They're still the only people ever to have died in space.",
+   "bg": "space",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@repressurized",
+     "name": "whoosh",
+     "vol": 0.45
+    },
+    {
+     "at": "@fine",
+     "name": "cheer",
+     "vol": 0.3
+    },
+    {
+     "at": "@lucky",
+     "name": "wrong",
+     "vol": 0.35
+    },
+    {
+     "at": "@1971",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@valve",
+     "name": "snap",
+     "vol": 0.45
+    },
+    {
+     "at": "@only",
+     "name": "chime",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "text",
+     "text": "HE WAS FINE",
+     "font": "title",
+     "size": 90,
+     "color": "#66bb6a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 160,
+     "in": "@fine",
+     "out": "@lucky"
+    },
+    {
+     "type": "capsule",
+     "x": 760,
+     "y": 560,
+     "s": 1.0,
+     "in": "@1971"
+    },
+    {
+     "type": "text",
+     "text": "SOYUZ 11, 1971",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 220,
+     "in": "@1971"
+    },
+    {
+     "type": "text",
+     "text": "A VALVE OPENED",
+     "font": "title",
+     "size": 70,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 360,
+     "in": "@valve",
+     "out": "@only"
+    },
+    {
+     "type": "text",
+     "text": "THE ONLY DEATHS\nIN SPACE",
+     "font": "title",
+     "size": 70,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 380,
+     "in": "@only"
+    }
+   ]
+  },
+  {
+   "id": "a14",
+   "say": "That's why astronauts take their suits so seriously. A spacesuit is really a tiny, personal spaceship. It gives you air to breathe and pressure to keep your body working. It keeps you at the right temperature, and protects you from sunlight, radiation, and tiny bits of space dust.",
+   "bg": "space",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@seriously",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@spaceship",
+     "name": "whooshup",
+     "vol": 0.45
+    },
+    {
+     "at": "@air",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@pressure",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@temperature",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@sunlight",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@dust",
+     "name": "pop",
+     "vol": 0.35
+    }
+   ],
+   "items": [
+    {
+     "type": "guy",
+     "x": 640,
+     "y": 860,
+     "pose": "stand",
+     "face": "proud",
+     "s": 1.2,
+     "acc": [
+      "helmet"
+     ],
+     "shirt": "#eceff1"
+    },
+    {
+     "type": "text",
+     "text": "A PERSONAL SPACESHIP",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 150,
+     "in": "@spaceship"
+    },
+    {
+     "type": "checklist",
+     "x": 1350,
+     "y": 300,
+     "w": 560,
+     "items": [
+      "Air",
+      "Pressure",
+      "Temperature",
+      "Sun & radiation shield",
+      "Dust armor"
+     ],
+     "step": 1.3,
+     "in": "@air"
+    }
+   ]
+  },
+  {
+   "id": "a15",
+   "say": "Here's a surprise. A spacewalk suit is only pumped up to about a third of normal air pressure, with pure oxygen. If it were inflated to full pressure, it would be as stiff as a car tire, and you could barely bend your arms.",
+   "bg": "blue",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@surprise",
+     "name": "magic",
+     "vol": 0.4
+    },
+    {
+     "at": "@third",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@oxygen",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@full",
+     "name": "boing",
+     "vol": 0.4
+    },
+    {
+     "at": "@tire",
+     "name": "thud",
+     "vol": 0.45
+    },
+    {
+     "at": "@bend",
+     "name": "wrong",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "guy",
+     "x": 600,
+     "y": 900,
+     "pose": "stand",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@full",
+       "pose": "hips",
+       "face": "shock"
+      },
+      {
+       "at": "@bend",
+       "pose": "stand",
+       "face": "angry"
+      }
+     ],
+     "acc": [
+      "helmet"
+     ],
+     "shirt": "#eceff1",
+     "to": [
+      {
+       "at": "@full",
+       "s": 1.0
+      },
+      {
+       "at": "@tire",
+       "s": 1.15
+      }
+     ]
+    },
+    {
+     "type": "gauge",
+     "x": 1350,
+     "y": 560,
+     "r": 220,
+     "from": 0.0,
+     "to": 0.33,
+     "dur": 2,
+     "label": "PRESSURE",
+     "in": "@third"
+    },
+    {
+     "type": "text",
+     "text": "~1/3 PRESSURE",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 200,
+     "in": "@third",
+     "out": "@full"
+    },
+    {
+     "type": "text",
+     "text": "FULL = STIFF AS A TIRE",
+     "font": "title",
+     "size": 70,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 200,
+     "in": "@tire"
+    }
+   ]
+  },
+  {
+   "id": "a16",
+   "say": "But going from the station's normal air to low pressure pure oxygen is risky. Dissolved nitrogen in your blood could form bubbles, like opening a fizzy drink. That's the bends. So astronauts breathe pure oxygen for hours before a spacewalk, to flush the nitrogen out.",
+   "bg": "module",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@risky",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@nitrogen",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@bubbles",
+     "name": "bubble",
+     "vol": 0.5
+    },
+    {
+     "at": "@fizzy",
+     "name": "pop",
+     "vol": 0.45
+    },
+    {
+     "at": "@bends",
+     "name": "thud",
+     "vol": 0.45
+    },
+    {
+     "at": "@hours",
+     "name": "clock",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "can",
+     "x": 1400,
+     "y": 640,
+     "in": "@fizzy"
+    },
+    {
+     "type": "bubbles",
+     "x": 1400,
+     "y": 420,
+     "w": 120,
+     "h": 240,
+     "n": 10,
+     "in": "@fizzy"
+    },
+    {
+     "type": "text",
+     "text": "NITROGEN BUBBLES",
+     "font": "title",
+     "size": 80,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 180,
+     "in": "@bubbles",
+     "out": "@bends"
+    },
+    {
+     "type": "text",
+     "text": "= THE BENDS",
+     "font": "title",
+     "size": 100,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 180,
+     "in": "@bends",
+     "out": "@hours"
+    },
+    {
+     "type": "guy",
+     "x": 600,
+     "y": 900,
+     "pose": "sit",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@hours",
+       "pose": "sit",
+       "face": "tired"
+      }
+     ],
+     "acc": [
+      "helmet"
+     ],
+     "shirt": "#eceff1",
+     "in": "@hours"
+    },
+    {
+     "type": "text",
+     "text": "HOURS OF PURE O₂",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 180,
+     "in": "@hours"
+    }
+   ]
+  },
+  {
+   "id": "a17",
+   "say": "Under the suit, astronauts wear long underwear laced with thin tubes of cold water, around ninety meters of tubing in total, to carry away body heat. The suit itself has more than a dozen layers, and on Earth, the whole thing with its backpack weighs more than a hundred kilograms.",
+   "bg": "blue",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@underwear",
+     "name": "boing",
+     "vol": 0.4
+    },
+    {
+     "at": "@tubes",
+     "name": "bubble",
+     "vol": 0.4
+    },
+    {
+     "at": "@ninety",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@dozen",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@hundred",
+     "name": "thud",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "guy",
+     "x": 600,
+     "y": 900,
+     "pose": "stand",
+     "face": "grin",
+     "keys": [
+      {
+       "at": "@hundred",
+       "pose": "tired",
+       "face": "tired"
+      }
+     ],
+     "shirt": "#4fc3f7"
+    },
+    {
+     "type": "text",
+     "text": "COOLING UNDERWEAR",
+     "font": "title",
+     "size": 80,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 180,
+     "in": "@underwear",
+     "out": "@dozen"
+    },
+    {
+     "type": "text",
+     "text": "~90 M OF TUBES",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 320,
+     "in": "@ninety",
+     "out": "@dozen"
+    },
+    {
+     "type": "text",
+     "text": "12+ LAYERS",
+     "font": "title",
+     "size": 100,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 180,
+     "in": "@dozen",
+     "out": "@hundred"
+    },
+    {
+     "type": "bignum",
+     "x": 1300,
+     "y": 460,
+     "value": 100,
+     "prefix": ">",
+     "suffix": " kg",
+     "size": 140,
+     "color": "#ff7043",
+     "in": "@hundred",
+     "label": "ON EARTH"
+    }
+   ]
+  },
+  {
+   "id": "a18",
+   "say": "The hardest part to design is the gloves. Every grip means squeezing against the pressure inside, so after hours of work, astronauts' hands ache, and some have even had fingernails come loose. Imagine doing delicate repairs while wearing thick, inflated oven mitts.",
+   "bg": "space",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "sfx": [
+    {
+     "at": "@gloves",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@squeezing",
+     "name": "boing",
+     "vol": 0.4
+    },
+    {
+     "at": "@ache",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@fingernails",
+     "name": "wrong",
+     "vol": 0.45
+    },
+    {
+     "at": "@mitts",
+     "name": "boing",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "station",
+     "x": 1300,
+     "y": 500,
+     "s": 1.2,
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 700,
+     "y": 640,
+     "pose": "push",
+     "face": "determined",
+     "keys": [
+      {
+       "at": "@ache",
+       "pose": "push",
+       "face": "tired"
+      },
+      {
+       "at": "@fingernails",
+       "pose": "shock",
+       "face": "shock"
+      }
+     ],
+     "float": true,
+     "acc": [
+      "helmet"
+     ],
+     "shirt": "#eceff1"
+    },
+    {
+     "type": "text",
+     "text": "THE GLOVES",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 160,
+     "in": "@gloves",
+     "out": "@fingernails"
+    },
+    {
+     "type": "text",
+     "text": "SORE HANDS, LOOSE NAILS",
+     "font": "title",
+     "size": 70,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 160,
+     "in": "@fingernails",
+     "out": "@mitts"
+    },
+    {
+     "type": "text",
+     "text": "LIKE OVEN MITTS",
+     "font": "title",
+     "size": 90,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 160,
+     "in": "@mitts"
+    }
+   ]
+  },
+  {
+   "id": "a19",
+   "say": "Even with a suit, things can go wrong. In 1965, Alexei Leonov made the first spacewalk ever. But out in the vacuum, his suit ballooned up so much he couldn't fit back through the hatch. He had to let air out of his own suit, to a dangerously low pressure, just to squeeze back in.",
+   "bg": "space",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "sfx": [
+    {
+     "at": "@wrong",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@1965",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@first",
+     "name": "sparkle",
+     "vol": 0.4
+    },
+    {
+     "at": "@ballooned",
+     "name": "boing",
+     "vol": 0.5
+    },
+    {
+     "at": "@hatch",
+     "name": "knock",
+     "vol": 0.45
+    },
+    {
+     "at": "@air",
+     "name": "whoosh",
+     "vol": 0.45
+    },
+    {
+     "at": "@squeeze",
+     "name": "zip",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "globe",
+     "x": 960,
+     "y": 1500,
+     "r": 900,
+     "speed": 4,
+     "in": 0
+    },
+    {
+     "type": "capsule",
+     "x": 1350,
+     "y": 380,
+     "s": 0.9,
+     "in": 0
+    },
+    {
+     "type": "tether",
+     "x": 1300,
+     "y": 420,
+     "dx": -500,
+     "dy": 200,
+     "in": "@first"
+    },
+    {
+     "type": "guy",
+     "x": 800,
+     "y": 660,
+     "pose": "float",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@ballooned",
+       "pose": "float",
+       "face": "shock"
+      },
+      {
+       "at": "@air",
+       "pose": "float",
+       "face": "determined"
+      }
+     ],
+     "float": true,
+     "acc": [
+      "helmet"
+     ],
+     "shirt": "#eceff1",
+     "to": [
+      {
+       "at": "@ballooned",
+       "s": 1.0
+      },
+      {
+       "at": "@hatch",
+       "s": 1.25
+      },
+      {
+       "at": "@squeeze",
+       "s": 1.0
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "FIRST SPACEWALK, 1965",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 140,
+     "in": "@1965",
+     "out": "@ballooned"
+    },
+    {
+     "type": "text",
+     "text": "SUIT TOO BIG TO FIT!",
+     "font": "title",
+     "size": 80,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 140,
+     "in": "@ballooned",
+     "out": "@air"
+    },
+    {
+     "type": "text",
+     "text": "LET THE AIR OUT",
+     "font": "title",
+     "size": 90,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 140,
+     "in": "@air"
+    }
+   ]
+  },
+  {
+   "id": "a20",
+   "say": "And in 2013, an astronaut named Luca Parmitano felt water pooling inside his helmet during a spacewalk. It crept over his eyes and nose, and in zero gravity, it just clung to his face. Half blind, he followed his safety cable back to the airlock and made it inside safely.",
+   "bg": "space",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "sfx": [
+    {
+     "at": "@2013",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@water",
+     "name": "bubble",
+     "vol": 0.45
+    },
+    {
+     "at": "@eyes",
+     "name": "wrong",
+     "vol": 0.45
+    },
+    {
+     "at": "@clung",
+     "name": "bubble",
+     "vol": 0.4
+    },
+    {
+     "at": "@cable",
+     "name": "zip",
+     "vol": 0.4
+    },
+    {
+     "at": "@safely",
+     "name": "cheer",
+     "vol": 0.35
+    }
+   ],
+   "items": [
+    {
+     "type": "station",
+     "x": 1400,
+     "y": 420,
+     "s": 1.0,
+     "in": 0
+    },
+    {
+     "type": "tether",
+     "x": 1250,
+     "y": 480,
+     "dx": -500,
+     "dy": 160,
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 750,
+     "y": 680,
+     "pose": "float",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@water",
+       "pose": "float",
+       "face": "worried"
+      },
+      {
+       "at": "@eyes",
+       "pose": "float",
+       "face": "scared"
+      },
+      {
+       "at": "@safely",
+       "pose": "cheer",
+       "face": "happy"
+      }
+     ],
+     "float": true,
+     "acc": [
+      "helmet"
+     ],
+     "shirt": "#eceff1",
+     "to": [
+      {
+       "at": "@cable",
+       "x": 750,
+       "y": 680
+      },
+      {
+       "at": "@safely",
+       "x": 1150,
+       "y": 600
+      }
+     ]
+    },
+    {
+     "type": "drop",
+     "x": 770,
+     "y": 420,
+     "r": 40,
+     "in": "@water",
+     "out": "@safely"
+    },
+    {
+     "type": "text",
+     "text": "WATER IN THE HELMET",
+     "font": "title",
+     "size": 80,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 140,
+     "in": "@water",
+     "out": "@cable"
+    },
+    {
+     "type": "text",
+     "text": "FOLLOW THE CABLE",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 140,
+     "in": "@cable"
+    }
+   ]
+  },
+  {
+   "id": "a21",
+   "say": "That cable is no joke. Spacewalkers are always clipped to the station, because if you drift away, there's nothing to push against. As a last resort, NASA suits even carry a small jetpack, so a drifting astronaut can fly themselves back.",
+   "bg": "space",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@cable",
+     "name": "zip",
+     "vol": 0.4
+    },
+    {
+     "at": "@clipped",
+     "name": "snap",
+     "vol": 0.45
+    },
+    {
+     "at": "@drift",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@nothing",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@jetpack",
+     "name": "whooshup",
+     "vol": 0.5
+    },
+    {
+     "at": "@back",
+     "name": "cheer",
+     "vol": 0.35
+    }
+   ],
+   "items": [
+    {
+     "type": "globe",
+     "x": 960,
+     "y": 1500,
+     "r": 900,
+     "speed": 4,
+     "in": 0
+    },
+    {
+     "type": "station",
+     "x": 1350,
+     "y": 380,
+     "s": 1.0,
+     "in": 0
+    },
+    {
+     "type": "tether",
+     "x": 1200,
+     "y": 440,
+     "dx": -420,
+     "dy": 200,
+     "in": 0,
+     "out": "@drift"
+    },
+    {
+     "type": "guy",
+     "x": 780,
+     "y": 640,
+     "pose": "float",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@drift",
+       "pose": "float",
+       "face": "scared"
+      },
+      {
+       "at": "@jetpack",
+       "pose": "fly",
+       "face": "determined"
+      },
+      {
+       "at": "@back",
+       "pose": "cheer",
+       "face": "happy"
+      }
+     ],
+     "float": true,
+     "acc": [
+      "helmet"
+     ],
+     "shirt": "#eceff1",
+     "to": [
+      {
+       "at": "@drift",
+       "x": 780,
+       "y": 640
+      },
+      {
+       "at": "@jetpack",
+       "x": 500,
+       "y": 760
+      },
+      {
+       "at": "@back",
+       "x": 1100,
+       "y": 520
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "ALWAYS CLIPPED ON",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 140,
+     "in": "@clipped",
+     "out": "@drift"
+    },
+    {
+     "type": "text",
+     "text": "NOTHING TO PUSH ON",
+     "font": "title",
+     "size": 80,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 140,
+     "in": "@nothing",
+     "out": "@jetpack"
+    },
+    {
+     "type": "text",
+     "text": "MINI JETPACK!",
+     "font": "title",
+     "size": 100,
+     "color": "#66bb6a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 140,
+     "in": "@jetpack"
+    }
+   ]
+  },
+  {
+   "id": "a22",
+   "say": "There's another danger you can't even see. Tiny bits of debris and space dust whip around Earth faster than a bullet, many kilometers every second. In 2016, a flake of paint or metal just a fraction of a millimeter across chipped one of the space station's windows.",
+   "bg": "space",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@danger",
+     "name": "alarm",
+     "vol": 0.35
+    },
+    {
+     "at": "@debris",
+     "name": "whoosh",
+     "vol": 0.45
+    },
+    {
+     "at": "@bullet",
+     "name": "whoosh",
+     "vol": 0.5
+    },
+    {
+     "at": "@2016",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@chipped",
+     "name": "snap",
+     "vol": 0.5
+    }
+   ],
+   "items": [
+    {
+     "type": "globe",
+     "x": 960,
+     "y": 1500,
+     "r": 900,
+     "speed": 4,
+     "in": 0
+    },
+    {
+     "type": "debris",
+     "x": 960,
+     "y": 400,
+     "n": 12,
+     "w": 2200,
+     "h": 600,
+     "speed": 2600,
+     "in": "@debris"
+    },
+    {
+     "type": "text",
+     "text": "FASTER THAN A BULLET",
+     "font": "title",
+     "size": 80,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 140,
+     "in": "@bullet",
+     "out": "@2016"
+    },
+    {
+     "type": "cupola",
+     "x": 960,
+     "y": 560,
+     "s": 0.9,
+     "in": "@2016"
+    },
+    {
+     "type": "text",
+     "text": "A CHIPPED WINDOW",
+     "font": "title",
+     "size": 90,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 140,
+     "in": "@chipped"
+    }
+   ]
+  },
+  {
+   "id": "a23",
+   "say": "And it's not just orbit. On the Moon, you'd need a suit too, and one tough enough to handle sharp lunar dust that sticks to everything. Even on Mars, the air is so thin, less than one percent of Earth's, that stepping outside without a pressure suit would be almost as bad as open space.",
+   "bg": "mars",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@Moon",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@dust",
+     "name": "scratch",
+     "vol": 0.45
+    },
+    {
+     "at": "@Mars",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@percent",
+     "name": "pop",
+     "vol": 0.45
+    },
+    {
+     "at": "@bad",
+     "name": "wrong",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "planet",
+     "x": 1500,
+     "y": 260,
+     "r": 120,
+     "color": "#bdbdbd",
+     "in": "@Moon",
+     "out": "@Mars"
+    },
+    {
+     "type": "text",
+     "text": "MOON DUST: SHARP!",
+     "font": "title",
+     "size": 70,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 460,
+     "in": "@dust",
+     "out": "@Mars"
+    },
+    {
+     "type": "guy",
+     "x": 600,
+     "y": 900,
+     "pose": "walk",
+     "face": "neutral",
+     "acc": [
+      "helmet"
+     ],
+     "shirt": "#eceff1"
+    },
+    {
+     "type": "text",
+     "text": "MARS AIR: <1%",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 260,
+     "in": "@percent"
+    },
+    {
+     "type": "text",
+     "text": "STILL NEED A SUIT",
+     "font": "title",
+     "size": 70,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 400,
+     "in": "@bad"
+    }
+   ]
+  },
+  {
+   "id": "a24",
+   "say": "That's why new suits are being designed for the next trips to the Moon, with better joints, so astronauts can walk, kneel and pick up rocks without fighting their own clothes every step of the way.",
+   "bg": "moon",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@new",
+     "name": "sparkle",
+     "vol": 0.45
+    },
+    {
+     "at": "@joints",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@walk",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@kneel",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@rocks",
+     "name": "knock",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "globe",
+     "x": 1550,
+     "y": 220,
+     "r": 110,
+     "speed": 10,
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 700,
+     "y": 900,
+     "pose": "walk",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@kneel",
+       "pose": "kneel",
+       "face": "grin"
+      },
+      {
+       "at": "@rocks",
+       "pose": "hold",
+       "face": "proud"
+      }
+     ],
+     "acc": [
+      "helmet"
+     ],
+     "shirt": "#eceff1"
+    },
+    {
+     "type": "rock",
+     "x": 900,
+     "y": 900,
+     "w": 120,
+     "h": 70,
+     "in": "@rocks"
+    },
+    {
+     "type": "text",
+     "text": "NEW MOON SUITS",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1200,
+     "y": 400,
+     "in": "@new"
+    },
+    {
+     "type": "text",
+     "text": "BETTER JOINTS",
+     "font": "title",
+     "size": 70,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1200,
+     "y": 530,
+     "in": "@joints"
+    }
+   ]
+  },
+  {
+   "id": "a25",
+   "say": "So, if you went into space without a spacesuit, you wouldn't explode or freeze solid. You'd breathe out, feel your spit start to bubble, swell up, and pass out in about fifteen seconds. Get pulled back inside within about a minute and a half, and you'd probably live to tell the story.",
+   "bg": "space",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@explode",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@breathe",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@bubble",
+     "name": "bubble",
+     "vol": 0.45
+    },
+    {
+     "at": "@swell",
+     "name": "boing",
+     "vol": 0.4
+    },
+    {
+     "at": "@fifteen",
+     "name": "clock",
+     "vol": 0.45
+    },
+    {
+     "at": "@live",
+     "name": "cheer",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "globe",
+     "x": 960,
+     "y": 1500,
+     "r": 900,
+     "speed": 4,
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 500,
+     "y": 600,
+     "pose": "float",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@pass",
+       "pose": "float",
+       "face": "asleep"
+      },
+      {
+       "at": "@live",
+       "pose": "cheer",
+       "face": "happy"
+      }
+     ],
+     "float": true
+    },
+    {
+     "type": "text",
+     "text": "NO EXPLOSION",
+     "font": "title",
+     "size": 64,
+     "color": "#66bb6a",
+     "outline": "#1f1d1a",
+     "x": 1150,
+     "y": 140,
+     "in": "@explode"
+    },
+    {
+     "type": "text",
+     "text": "BREATHE OUT",
+     "font": "title",
+     "size": 64,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 1150,
+     "y": 230,
+     "in": "@breathe"
+    },
+    {
+     "type": "text",
+     "text": "SPIT BUBBLES",
+     "font": "title",
+     "size": 64,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1150,
+     "y": 320,
+     "in": "@bubble"
+    },
+    {
+     "type": "text",
+     "text": "~15 S TO PASS OUT",
+     "font": "title",
+     "size": 64,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1150,
+     "y": 410,
+     "in": "@fifteen"
+    },
+    {
+     "type": "text",
+     "text": "~90 S TO BE SAVED",
+     "font": "title",
+     "size": 64,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1150,
+     "y": 500,
+     "in": "@minute"
+    }
+   ]
+  },
+  {
+   "id": "a26",
+   "say": "Would you go on a spacewalk if you had the chance? Tell me in the comments. And if you like what-ifs like this, subscribe, so you don't miss the next one.",
+   "bg": "space",
+   "hold": 0.6,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.04
+   },
+   "sfx": [
+    {
+     "at": "@spacewalk",
+     "name": "whooshup",
+     "vol": 0.4
+    },
+    {
+     "at": "@comments",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@subscribe",
+     "name": "sparkle",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "globe",
+     "x": 960,
+     "y": 1500,
+     "r": 900,
+     "speed": 4,
+     "in": 0
+    },
+    {
+     "type": "station",
+     "x": 1450,
+     "y": 300,
+     "s": 0.8,
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 600,
+     "y": 640,
+     "pose": "wave",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@comments",
+       "pose": "point",
+       "face": "grin"
+      }
+     ],
+     "float": true,
+     "acc": [
+      "helmet"
+     ],
+     "shirt": "#eceff1"
+    },
+    {
+     "type": "text",
+     "text": "WOULD YOU?",
+     "font": "title",
+     "size": 110,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1100,
+     "y": 560,
+     "in": "@spacewalk"
+    },
+    {
+     "type": "text",
+     "text": "TELL ME IN THE COMMENTS",
+     "font": "title",
+     "size": 60,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1100,
+     "y": 700,
+     "in": "@comments"
+    }
+   ]
+  }
+ ],
+ "chapters": [
+  [
+   "a01",
+   "No spacesuit!"
+  ],
+  [
+   "a03",
+   "Where does space begin?"
+  ],
+  [
+   "a05",
+   "The first 15 seconds"
+  ],
+  [
+   "a09",
+   "Hot or cold?"
+  ],
+  [
+   "a11",
+   "Could you survive?"
+  ],
+  [
+   "a14",
+   "What a spacesuit does"
+  ],
+  [
+   "a19",
+   "Spacewalks gone wrong"
+  ],
+  [
+   "a22",
+   "Invisible bullets"
+  ],
+  [
+   "a23",
+   "The Moon and Mars"
+  ],
+  [
+   "a25",
+   "So what would happen?"
+  ]
+ ],
+ "short": {
+  "header": "What if you went to space without a suit?",
+  "scenes": [
+   {
+    "id": "ax1",
+    "say": "If you ever end up in space without a suit, do not hold your breath. Here's why.",
+    "bg": "space",
+    "cam": {
+     "z0": 1.06,
+     "z1": 1.0
+    },
+    "sfx": [
+     {
+      "at": "@space",
+      "name": "whoosh",
+      "vol": 0.4
+     },
+     {
+      "at": "@hold",
+      "name": "alarm",
+      "vol": 0.45
+     }
+    ],
+    "items": [
+     {
+      "type": "globe",
+      "x": 960,
+      "y": 1500,
+      "r": 900,
+      "speed": 4,
+      "in": 0
+     },
+     {
+      "type": "guy",
+      "x": 960,
+      "y": 640,
+      "pose": "float",
+      "face": "scared",
+      "float": true
+     },
+     {
+      "type": "text",
+      "text": "DON'T HOLD\nYOUR BREATH",
+      "font": "title",
+      "size": 100,
+      "color": "#e53935",
+      "outline": "#1f1d1a",
+      "x": 960,
+      "y": 230,
+      "in": "@hold"
+     }
+    ]
+   },
+   "a05",
+   "a06",
+   "a08",
+   {
+    "id": "ao1",
+    "say": "Full video on the channel.",
+    "bg": "blue",
+    "ground": 900,
+    "hold": 0.6,
+    "items": [
+     {
+      "type": "guy",
+      "x": 960,
+      "y": 900,
+      "pose": "wave",
+      "face": "happy"
+     },
+     {
+      "type": "text",
+      "text": "FOLLOW FOR MORE\nWHAT-IFS",
+      "font": "title",
+      "size": 90,
+      "color": "#ffd54a",
+      "outline": "#1f1d1a",
+      "x": 960,
+      "y": 300,
+      "in": 0
+     }
+    ]
+   }
+  ]
+ },
+ "extra_shorts": [
+  {
+   "header": "He felt his saliva boil 😳",
+   "title": "This engineer felt his saliva boil in a vacuum 😳 #whatif #space",
+   "description": "In 1966, a NASA engineer was exposed to a near vacuum during a spacesuit test. Here's what he remembered. Full video on the channel! #whatif #space #science #animation",
+   "scenes": [
+    "a12",
+    "a13",
+    {
+     "id": "ao2",
+     "say": "Full video on the channel.",
+     "bg": "blue",
+     "ground": 900,
+     "hold": 0.6,
+     "items": [
+      {
+       "type": "guy",
+       "x": 960,
+       "y": 900,
+       "pose": "wave",
+       "face": "happy"
+      },
+      {
+       "type": "text",
+       "text": "FOLLOW FOR MORE\nWHAT-IFS",
+       "font": "title",
+       "size": 90,
+       "color": "#ffd54a",
+       "outline": "#1f1d1a",
+       "x": 960,
+       "y": 300,
+       "in": 0
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "thumb": {
+  "bg": "space",
+  "items": [
+   {
+    "type": "globe",
+    "x": 960,
+    "y": 1500,
+    "r": 900,
+    "speed": 4
+   },
+   {
+    "type": "station",
+    "x": 1550,
+    "y": 260,
+    "s": 0.8
+   },
+   {
+    "type": "guy",
+    "x": 1350,
+    "y": 700,
+    "s": 1.2,
+    "pose": "scared",
+    "face": "scared"
+   },
+   {
+    "type": "text",
+    "text": "NO SUIT?!",
+    "font": "title",
+    "size": 170,
+    "color": "#ffd54a",
+    "outline": "#1f1d1a",
+    "x": 600,
+    "y": 240
+   },
+   {
+    "type": "text",
+    "text": "15 SECONDS",
+    "font": "title",
+    "size": 90,
+    "color": "#ffffff",
+    "outline": "#1f1d1a",
+    "x": 600,
+    "y": 410
+   }
+  ]
+ },
+ "meta": {
+  "titles": [
+   "What If You Went to Space Without a Spacesuit?",
+   "What Happens to Your Body in Space Without a Suit? (Animated)",
+   "You Wouldn't Explode: Space Without a Spacesuit Explained"
+  ],
+  "description": "What would really happen if you went into space without a spacesuit?\n\nIn this animated what-if, we find out why you wouldn't explode or freeze solid, why you must never hold your breath, what happens in the first fifteen seconds, and how long you'd have to be rescued. Plus the real vacuum accidents, how spacesuits actually work, and the spacewalks that went wrong.\n\nChapters\n0:00 No spacesuit!\nNumbers are rounded estimates.\n\nWould you go on a spacewalk? Tell me in the comments!\n\n#whatif #space #spacesuit #science #animation",
+  "tags": [
+   "what if",
+   "space without a spacesuit",
+   "spacesuit",
+   "vacuum",
+   "space",
+   "spacewalk",
+   "astronaut",
+   "armstrong limit",
+   "karman line",
+   "what happens in space without a suit",
+   "iss",
+   "science",
+   "stick figure animation",
+   "hypothetical"
+  ],
+  "short_title": "Never hold your breath in space 😳 #whatif #space",
+  "short_description": "If you ever end up in space without a suit, do not hold your breath. Here's what would happen in the first 15 seconds. Full video on the channel! #whatif #space #science #animation",
+  "pinned_comment": "Fun fact: a spacewalk suit is only pumped up to about a third of normal air pressure, or it would be as stiff as a tire. Would you go on a spacewalk? 🚀👇"
+ }
+}
