@@ -70,6 +70,7 @@ export const BG: Record<string, {top: string; bottom?: string; floor?: string; s
   mantle: {top: '#5a1f12', bottom: '#a8401c', floor: '#3b150c'},
   outercore: {top: '#b8560f', bottom: '#f09a2e'},
   innercore: {top: '#ffe7a0', bottom: '#ffc94d'},
+  module: {top: '#dfe4e8', bottom: '#c3cbd2'},
 };
 
 const DARK = new Set(['night', 'space', 'underground', 'tdark', 'bluesunset', 'deep', 'abyss', 'moon', 'mercury', 'jupiterdeep', 'neptune', 'pluto', 'mantle', 'outercore']);

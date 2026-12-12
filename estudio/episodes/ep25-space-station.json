@@ -1,0 +1,4323 @@
+{
+ "id": "ep25-space-station",
+ "title": "What If You Lived on the Space Station?",
+ "voice": "am_michael",
+ "speed": 1.05,
+ "accent": "#4fc3f7",
+ "captions": "long",
+ "music": {
+  "mood": "space",
+  "seed": 251,
+  "vol": 0.08
+ },
+ "scenes": [
+  {
+   "id": "i01",
+   "say": "You're about to move into the International Space Station. Four hundred kilometers above your head, racing around the Earth at twenty eight thousand kilometers an hour. You'll see sixteen sunrises every day, drink water that used to be someone's pee, and grow a few centimeters taller. So, what would it really be like to live up there?",
+   "bg": "space",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06,
+    "punch": [
+     {
+      "at": "@pee",
+      "amt": 0.07
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@Station",
+     "name": "whooshup",
+     "vol": 0.45
+    },
+    {
+     "at": "@Four",
+     "name": "ding",
+     "vol": 0.35
+    },
+    {
+     "at": "@racing",
+     "name": "whoosh",
+     "vol": 0.45
+    },
+    {
+     "at": "@sixteen",
+     "name": "sparkle",
+     "vol": 0.4
+    },
+    {
+     "at": "@pee",
+     "name": "boing",
+     "vol": 0.45
+    },
+    {
+     "at": "@taller",
+     "name": "magic",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "globe",
+     "x": 960,
+     "y": 1400,
+     "r": 700,
+     "speed": 8,
+     "out": "@sixteen"
+    },
+    {
+     "type": "station",
+     "x": 960,
+     "y": 420,
+     "w": 520,
+     "in": "@Station",
+     "out": "@sixteen"
+    },
+    {
+     "type": "text",
+     "text": "400 KM UP",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 160,
+     "in": "@Four",
+     "out": "@racing"
+    },
+    {
+     "type": "text",
+     "text": "28,000 KM/H",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 160,
+     "in": "@racing",
+     "out": "@sixteen"
+    },
+    {
+     "type": "text",
+     "text": "16 SUNRISES\nA DAY",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 300,
+     "in": "@sixteen",
+     "out": "@pee"
+    },
+    {
+     "type": "sun",
+     "x": 1350,
+     "y": 620,
+     "r": 80,
+     "in": "@sixteen",
+     "out": "@pee"
+    },
+    {
+     "type": "blob",
+     "x": 1350,
+     "y": 500,
+     "r": 90,
+     "color": "#fff176",
+     "in": "@pee",
+     "out": "@taller"
+    },
+    {
+     "type": "text",
+     "text": "RECYCLED PEE",
+     "font": "title",
+     "size": 70,
+     "color": "#fff176",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 720,
+     "in": "@pee",
+     "out": "@taller"
+    },
+    {
+     "type": "text",
+     "text": "+5 CM",
+     "font": "title",
+     "size": 130,
+     "color": "#a5d6a7",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 420,
+     "in": "@taller"
+    },
+    {
+     "type": "guy",
+     "x": 560,
+     "y": 820,
+     "pose": "float",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@pee",
+       "pose": "shock",
+       "face": "scared",
+       "y": 820
+      },
+      {
+       "at": "@taller",
+       "pose": "cheer",
+       "face": "excited",
+       "y": 820
+      }
+     ],
+     "in": "@sixteen"
+    }
+   ]
+  },
+  {
+   "id": "i02",
+   "say": "Here's the deal. You've passed all the training, and you're spending six months on board, which is a normal mission. And forget the glamour. You're going there to work.",
+   "bg": "blue",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@training",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@six",
+     "name": "tick",
+     "vol": 0.4
+    },
+    {
+     "at": "@glamour",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@work",
+     "name": "snap",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "checklist",
+     "x": 1350,
+     "y": 470,
+     "items": [
+      "TRAINING",
+      "MEDICAL",
+      "SPACEWALK"
+     ],
+     "in": "@training",
+     "out": "@six"
+    },
+    {
+     "type": "calendar",
+     "x": 1350,
+     "y": 470,
+     "in": "@six",
+     "out": "@glamour",
+     "top": "MONTHS",
+     "text": "6"
+    },
+    {
+     "type": "text",
+     "text": "6 MONTHS",
+     "font": "title",
+     "size": 90,
+     "color": "#2f7fb8",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 720,
+     "in": "@six",
+     "out": "@glamour"
+    },
+    {
+     "type": "text",
+     "text": "NO GLAMOUR",
+     "font": "title",
+     "size": 90,
+     "color": "#ffffff",
+     "x": 1350,
+     "y": 380,
+     "in": "@glamour",
+     "box": "#e53935",
+     "out": "@work"
+    },
+    {
+     "type": "text",
+     "text": "JUST WORK",
+     "font": "title",
+     "size": 100,
+     "color": "#ffffff",
+     "x": 1350,
+     "y": 380,
+     "in": "@work",
+     "box": "#2f7fb8"
+    },
+    {
+     "type": "guy",
+     "x": 600,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@training",
+       "pose": "hips",
+       "face": "proud"
+      },
+      {
+       "at": "@six",
+       "pose": "point",
+       "face": "happy"
+      },
+      {
+       "at": "@glamour",
+       "pose": "shrug",
+       "face": "smirk"
+      },
+      {
+       "at": "@work",
+       "pose": "type",
+       "face": "neutral"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "i03",
+   "say": "First, you have to get there. You strap into a capsule on top of a rocket, and in about nine minutes you go from standing still to orbit. On the way up, you're pressed into your seat with up to about four times your own weight.",
+   "bg": "sky",
+   "ground": 950,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06,
+    "punch": [
+     {
+      "at": "@four",
+      "amt": 0.06
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@strap",
+     "name": "snap",
+     "vol": 0.4
+    },
+    {
+     "at": "@rocket",
+     "name": "rumble",
+     "vol": 0.55
+    },
+    {
+     "at": "@nine",
+     "name": "whooshup",
+     "vol": 0.55
+    },
+    {
+     "at": "@four",
+     "name": "thud",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "rocket",
+     "x": 1300,
+     "y": 700,
+     "s": 1.4,
+     "in": "@strap",
+     "to": [
+      {
+       "at": "@nine",
+       "y": 700
+      },
+      {
+       "at": "end",
+       "y": -300
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "~9 MINUTES",
+     "font": "title",
+     "size": 90,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 650,
+     "y": 260,
+     "in": "@nine",
+     "out": "@four"
+    },
+    {
+     "type": "text",
+     "text": "4× YOUR WEIGHT",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 650,
+     "y": 260,
+     "in": "@four"
+    },
+    {
+     "type": "guy",
+     "x": 650,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@strap",
+       "pose": "hips",
+       "face": "proud"
+      },
+      {
+       "at": "@nine",
+       "pose": "shock",
+       "face": "wow"
+      },
+      {
+       "at": "@four",
+       "pose": "scared",
+       "face": "tired"
+      }
+     ],
+     "acc": [
+      "helmet"
+     ],
+     "shirt": "#eceff1"
+    }
+   ]
+  },
+  {
+   "id": "i04",
+   "say": "Then the engines cut off, and suddenly, everything floats. Your pen, your hair, the dust in the cabin. Your body is still in gravity. It's just that now, you're falling.",
+   "bg": "module",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@cut",
+     "name": "thud",
+     "vol": 0.4
+    },
+    {
+     "at": "@floats",
+     "name": "magic",
+     "vol": 0.45
+    },
+    {
+     "at": "@pen",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@dust",
+     "name": "sparkle",
+     "vol": 0.35
+    },
+    {
+     "at": "@falling",
+     "name": "whoosh",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "cabin",
+     "x": 960,
+     "y": 540
+    },
+    {
+     "type": "phone",
+     "x": 1300,
+     "y": 520,
+     "in": "@pen",
+     "rot": 20,
+     "to": [
+      {
+       "at": "@pen",
+       "y": 520,
+       "rot": 20
+      },
+      {
+       "at": "end",
+       "y": 420,
+       "rot": 60
+      }
+     ],
+     "s": 0.4
+    },
+    {
+     "type": "blob",
+     "x": 1450,
+     "y": 650,
+     "r": 30,
+     "color": "#ffcc80",
+     "in": "@dust",
+     "to": [
+      {
+       "at": "@dust",
+       "x": 1450
+      },
+      {
+       "at": "end",
+       "x": 1350,
+       "y": 560
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "FALLING?",
+     "font": "title",
+     "size": 110,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 260,
+     "in": "@falling"
+    },
+    {
+     "type": "guy",
+     "x": 700,
+     "y": 860,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@floats",
+       "pose": "float",
+       "face": "wow",
+       "y": 760
+      },
+      {
+       "at": "@falling",
+       "pose": "float",
+       "face": "think",
+       "y": 740
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "i05",
+   "say": "Wait, falling? Yes. Up at the station, gravity is still about ninety percent as strong as down here. The trick is that the station is moving sideways so fast that, as it falls, the Earth curves away underneath it. It keeps falling, and keeps missing. That's what an orbit is.",
+   "bg": "space",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@ninety",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@sideways",
+     "name": "whoosh",
+     "vol": 0.45
+    },
+    {
+     "at": "@curves",
+     "name": "swish",
+     "vol": 0.4
+    },
+    {
+     "at": "@missing",
+     "name": "boing",
+     "vol": 0.4
+    },
+    {
+     "at": "@orbit",
+     "name": "chime",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "globe",
+     "x": 760,
+     "y": 560,
+     "r": 260,
+     "speed": 8
+    },
+    {
+     "type": "text",
+     "text": "90% GRAVITY",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 760,
+     "y": 140,
+     "in": "@ninety",
+     "out": "@sideways"
+    },
+    {
+     "type": "station",
+     "x": 760,
+     "y": 200,
+     "w": 200,
+     "in": "@sideways",
+     "orbit": {
+      "cx": 760,
+      "cy": 560,
+      "rx": 390,
+      "ry": 390,
+      "a0": -90,
+      "speed": 40
+     }
+    },
+    {
+     "type": "arrow",
+     "x": 860,
+     "y": 150,
+     "x2": 300,
+     "y2": 0,
+     "in": "@sideways",
+     "out": "@curves",
+     "color": "#a5d6a7"
+    },
+    {
+     "type": "text",
+     "text": "SIDEWAYS\nFAST",
+     "font": "title",
+     "size": 80,
+     "color": "#a5d6a7",
+     "outline": "#1f1d1a",
+     "x": 1550,
+     "y": 300,
+     "in": "@sideways",
+     "out": "@missing"
+    },
+    {
+     "type": "text",
+     "text": "FALLS...\nAND MISSES",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1550,
+     "y": 300,
+     "in": "@missing",
+     "out": "@orbit"
+    },
+    {
+     "type": "text",
+     "text": "ORBIT!",
+     "font": "title",
+     "size": 120,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1550,
+     "y": 300,
+     "in": "@orbit"
+    }
+   ]
+  },
+  {
+   "id": "i06",
+   "say": "Imagine throwing a ball. Throw it harder, and it lands farther away. Throw it at about eight kilometers every second, and the ground curves away as fast as the ball drops. It never lands. You and the station are doing exactly that, all the time.",
+   "bg": "space",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@throwing",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@harder",
+     "name": "whoosh",
+     "vol": 0.45
+    },
+    {
+     "at": "@eight",
+     "name": "whooshup",
+     "vol": 0.5
+    },
+    {
+     "at": "@never",
+     "name": "sparkle",
+     "vol": 0.4
+    },
+    {
+     "at": "@exactly",
+     "name": "ding",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "globe",
+     "x": 960,
+     "y": 1250,
+     "r": 720,
+     "speed": 8
+    },
+    {
+     "type": "mountain",
+     "x": 960,
+     "y": 560,
+     "h": 120,
+     "w": 200,
+     "snow": true
+    },
+    {
+     "type": "guy",
+     "x": 960,
+     "y": 450,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@throwing",
+       "pose": "point",
+       "face": "happy"
+      },
+      {
+       "at": "@eight",
+       "pose": "cheer",
+       "face": "excited"
+      },
+      {
+       "at": "@exactly",
+       "pose": "pointUp",
+       "face": "grin"
+      }
+     ],
+     "s": 0.5
+    },
+    {
+     "type": "arrow",
+     "x": 990,
+     "y": 400,
+     "x2": 220,
+     "y2": 180,
+     "bend": -0.4,
+     "in": "@throwing",
+     "color": "#ffcc80"
+    },
+    {
+     "type": "arrow",
+     "x": 990,
+     "y": 400,
+     "x2": 450,
+     "y2": 280,
+     "bend": -0.4,
+     "in": "@harder",
+     "color": "#ffb74d"
+    },
+    {
+     "type": "arrow",
+     "x": 990,
+     "y": 400,
+     "x2": 800,
+     "y2": 560,
+     "bend": -0.35,
+     "in": "@eight",
+     "color": "#a5d6a7"
+    },
+    {
+     "type": "text",
+     "text": "8 KM PER SECOND",
+     "font": "title",
+     "size": 90,
+     "color": "#a5d6a7",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 150,
+     "in": "@eight"
+    },
+    {
+     "type": "text",
+     "text": "NEVER LANDS",
+     "font": "title",
+     "size": 70,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1500,
+     "y": 300,
+     "in": "@never"
+    }
+   ]
+  },
+  {
+   "id": "i07",
+   "say": "The station itself is huge. Counting its giant solar panels, it's about as big as a football field, and it weighs around four hundred and twenty tons. Inside, there's more room than in a house with six bedrooms.",
+   "bg": "space",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@huge",
+     "name": "whooshup",
+     "vol": 0.4
+    },
+    {
+     "at": "@football",
+     "name": "cheer",
+     "vol": 0.3
+    },
+    {
+     "at": "@tons",
+     "name": "thud",
+     "vol": 0.45
+    },
+    {
+     "at": "@six",
+     "name": "ding",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "station",
+     "x": 960,
+     "y": 430,
+     "w": 1100
+    },
+    {
+     "type": "text",
+     "text": "FOOTBALL FIELD",
+     "font": "title",
+     "size": 90,
+     "color": "#a5d6a7",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 160,
+     "in": "@football",
+     "out": "@tons"
+    },
+    {
+     "type": "text",
+     "text": "~420 TONS",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 160,
+     "in": "@tons",
+     "out": "@Inside"
+    },
+    {
+     "type": "house",
+     "x": 960,
+     "y": 960,
+     "size": 1.0,
+     "in": "@Inside"
+    },
+    {
+     "type": "text",
+     "text": "6 BEDROOMS",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 160,
+     "in": "@six"
+    }
+   ]
+  },
+  {
+   "id": "i08",
+   "say": "And people have lived on it without a break since November 2000. That means that every single day for more than twenty five years, there's been someone living off the planet.",
+   "bg": "space",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@November",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@every",
+     "name": "tick",
+     "vol": 0.35
+    },
+    {
+     "at": "@twenty",
+     "name": "sparkle",
+     "vol": 0.45
+    },
+    {
+     "at": "@off",
+     "name": "whooshup",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "globe",
+     "x": 500,
+     "y": 560,
+     "r": 240,
+     "speed": 8
+    },
+    {
+     "type": "station",
+     "x": 500,
+     "y": 560,
+     "w": 240,
+     "orbit": {
+      "cx": 500,
+      "cy": 560,
+      "rx": 360,
+      "ry": 360,
+      "a0": 0,
+      "speed": 50
+     }
+    },
+    {
+     "type": "text",
+     "text": "SINCE\nNOV 2000",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 330,
+     "in": "@November"
+    },
+    {
+     "type": "text",
+     "text": "25+ YEARS\nNON-STOP",
+     "font": "title",
+     "size": 90,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 680,
+     "in": "@twenty"
+    }
+   ]
+  },
+  {
+   "id": "i09",
+   "say": "There's no up or down in there. Walls, floor and ceiling are all the same, so everything is covered in handrails, laptops, and bags held on with velcro. If you let go of something, it just drifts away. Small things get lost all the time, and often turn up days later, stuck on an air filter.",
+   "bg": "module",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "sfx": [
+    {
+     "at": "@up",
+     "name": "boing",
+     "vol": 0.4
+    },
+    {
+     "at": "@handrails",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@velcro",
+     "name": "scratch",
+     "vol": 0.45
+    },
+    {
+     "at": "@drifts",
+     "name": "whoosh",
+     "vol": 0.35
+    },
+    {
+     "at": "@lost",
+     "name": "wrong",
+     "vol": 0.35
+    },
+    {
+     "at": "@filter",
+     "name": "ding",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "cabin",
+     "x": 960,
+     "y": 540
+    },
+    {
+     "type": "text",
+     "text": "NO UP.\nNO DOWN.",
+     "font": "title",
+     "size": 90,
+     "color": "#37474f",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 260,
+     "in": "@up",
+     "out": "@handrails"
+    },
+    {
+     "type": "text",
+     "text": "VELCRO\nEVERYWHERE",
+     "font": "title",
+     "size": 90,
+     "color": "#37474f",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 260,
+     "in": "@velcro",
+     "out": "@drifts"
+    },
+    {
+     "type": "mug",
+     "x": 1150,
+     "y": 560,
+     "in": "@drifts",
+     "rot": 30,
+     "to": [
+      {
+       "at": "@drifts",
+       "x": 1150,
+       "y": 560
+      },
+      {
+       "at": "@filter",
+       "x": 1550,
+       "y": 330
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "FOUND ON\nTHE AIR FILTER",
+     "font": "title",
+     "size": 70,
+     "color": "#37474f",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 760,
+     "in": "@filter"
+    },
+    {
+     "type": "guy",
+     "x": 650,
+     "y": 640,
+     "pose": "lie",
+     "face": "wow",
+     "keys": [
+      {
+       "at": "@handrails",
+       "pose": "float",
+       "face": "happy",
+       "y": 800
+      },
+      {
+       "at": "@drifts",
+       "pose": "point",
+       "face": "worried",
+       "y": 800
+      },
+      {
+       "at": "@lost",
+       "pose": "shrug",
+       "face": "tired",
+       "y": 800
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "i10",
+   "say": "Your body notices right away. Without gravity pulling your fluids down, they float up to your head. Your face gets puffy and your legs get skinny. Astronauts call it puffy face, bird legs.",
+   "bg": "module",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06,
+    "punch": [
+     {
+      "at": "@bird",
+      "amt": 0.06
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@fluids",
+     "name": "bubble",
+     "vol": 0.45
+    },
+    {
+     "at": "@puffy",
+     "name": "boing",
+     "vol": 0.45
+    },
+    {
+     "at": "@skinny",
+     "name": "zip",
+     "vol": 0.4
+    },
+    {
+     "at": "@bird",
+     "name": "chirp",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "cabin",
+     "x": 960,
+     "y": 540
+    },
+    {
+     "type": "arrow",
+     "x": 1050,
+     "y": 760,
+     "x2": 0,
+     "y2": -380,
+     "in": "@fluids",
+     "color": "#4fc3f7"
+    },
+    {
+     "type": "text",
+     "text": "PUFFY FACE",
+     "font": "title",
+     "size": 90,
+     "color": "#e65100",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 330,
+     "in": "@puffy"
+    },
+    {
+     "type": "text",
+     "text": "BIRD LEGS",
+     "font": "title",
+     "size": 90,
+     "color": "#e65100",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 700,
+     "in": "@bird"
+    },
+    {
+     "type": "guy",
+     "x": 800,
+     "y": 840,
+     "pose": "float",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@puffy",
+       "pose": "float",
+       "face": "worried",
+       "y": 840
+      },
+      {
+       "at": "@bird",
+       "pose": "shrug",
+       "face": "smirk",
+       "y": 840
+      }
+     ],
+     "s": 1.15
+    }
+   ]
+  },
+  {
+   "id": "i11",
+   "say": "Your spine also stretches out, and you can grow up to about five centimeters taller. Sadly, it doesn't last. Back on Earth, gravity squishes you back down within days.",
+   "bg": "module",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@spine",
+     "name": "magic",
+     "vol": 0.4
+    },
+    {
+     "at": "@five",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@Sadly",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@squishes",
+     "name": "thud",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "cabin",
+     "x": 960,
+     "y": 540
+    },
+    {
+     "type": "arrow",
+     "x": 1050,
+     "y": 840,
+     "x2": 0,
+     "y2": -460,
+     "in": "@five",
+     "out": "@Sadly",
+     "color": "#66bb6a"
+    },
+    {
+     "type": "text",
+     "text": "+5 CM",
+     "font": "title",
+     "size": 130,
+     "color": "#2e7d32",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 320,
+     "in": "@five",
+     "out": "@Sadly"
+    },
+    {
+     "type": "text",
+     "text": "ONLY FOR\nA WHILE",
+     "font": "title",
+     "size": 90,
+     "color": "#c62828",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 320,
+     "in": "@Sadly"
+    },
+    {
+     "type": "guy",
+     "x": 800,
+     "y": 840,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@spine",
+       "pose": "stretch",
+       "face": "happy"
+      }
+     ],
+     "out": "@Sadly",
+     "stretch": {
+      "at": "@five",
+      "dur": 1.0,
+      "amt": 1.14,
+      "dir": "y",
+      "feet": true
+     }
+    },
+    {
+     "type": "guy",
+     "x": 800,
+     "y": 840,
+     "pose": "sad",
+     "face": "sad",
+     "keys": [
+      {
+       "at": "@squishes",
+       "pose": "shrug",
+       "face": "tired"
+      }
+     ],
+     "enter": "none",
+     "in": "@Sadly"
+    }
+   ]
+  },
+  {
+   "id": "i12",
+   "say": "Your nose gets stuffy, and food tastes bland, which is one reason astronauts love hot sauce. And in the first few days, more than half of all astronauts feel sick, because their inner ear can't tell which way is down. It's called space sickness.",
+   "bg": "module",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@stuffy",
+     "name": "snore",
+     "vol": 0.35
+    },
+    {
+     "at": "@hot",
+     "name": "fire",
+     "vol": 0.35
+    },
+    {
+     "at": "@sick",
+     "name": "wrong",
+     "vol": 0.45
+    },
+    {
+     "at": "@inner",
+     "name": "glitch",
+     "vol": 0.35
+    },
+    {
+     "at": "@sickness",
+     "name": "boing",
+     "vol": 0.35
+    }
+   ],
+   "items": [
+    {
+     "type": "cabin",
+     "x": 960,
+     "y": 540
+    },
+    {
+     "type": "bottle",
+     "x": 1350,
+     "y": 820,
+     "label": "HOT SAUCE",
+     "color": "#e53935",
+     "in": "@hot",
+     "out": "@sick"
+    },
+    {
+     "type": "text",
+     "text": "BLAND FOOD",
+     "font": "title",
+     "size": 80,
+     "color": "#37474f",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 280,
+     "in": "@bland",
+     "out": "@sick"
+    },
+    {
+     "type": "text",
+     "text": "SPACE\nSICKNESS",
+     "font": "title",
+     "size": 110,
+     "color": "#43a047",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 330,
+     "in": "@sick"
+    },
+    {
+     "type": "guy",
+     "x": 700,
+     "y": 820,
+     "pose": "float",
+     "face": "tired",
+     "keys": [
+      {
+       "at": "@hot",
+       "pose": "holdUp",
+       "face": "grin",
+       "y": 820
+      },
+      {
+       "at": "@sick",
+       "pose": "lie",
+       "face": "sad",
+       "y": 700
+      },
+      {
+       "at": "@inner",
+       "pose": "fall",
+       "face": "worried",
+       "y": 820
+      },
+      {
+       "at": "@sickness",
+       "pose": "float",
+       "face": "tired",
+       "y": 820
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "i13",
+   "say": "The worst part is what happens to your bones and muscles. Without weight to carry, your body stops bothering. You can lose around one to one and a half percent of your bone mass every month. That's about as much as an elderly person loses in a whole year.",
+   "bg": "paper",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@bones",
+     "name": "thud",
+     "vol": 0.4
+    },
+    {
+     "at": "@bothering",
+     "name": "snore",
+     "vol": 0.35
+    },
+    {
+     "at": "@one",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@month",
+     "name": "tick",
+     "vol": 0.35
+    },
+    {
+     "at": "@elderly",
+     "name": "wrong",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "bone",
+     "x": 1350,
+     "y": 380,
+     "w": 560,
+     "in": "@bones",
+     "out": "@one"
+    },
+    {
+     "type": "bone",
+     "x": 1350,
+     "y": 380,
+     "w": 560,
+     "holes": 0.9,
+     "in": "@one"
+    },
+    {
+     "type": "text",
+     "text": "-1% TO -1.5%\nPER MONTH",
+     "font": "title",
+     "size": 90,
+     "color": "#c62828",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 640,
+     "in": "@one"
+    },
+    {
+     "type": "text",
+     "text": "= 1 YEAR OF\nOLD AGE",
+     "font": "title",
+     "size": 70,
+     "color": "#2f7fb8",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 880,
+     "in": "@elderly"
+    },
+    {
+     "type": "guy",
+     "x": 550,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@bones",
+       "pose": "think",
+       "face": "worried"
+      },
+      {
+       "at": "@bothering",
+       "pose": "lie",
+       "face": "tired",
+       "y": 900
+      },
+      {
+       "at": "@elderly",
+       "pose": "cane",
+       "face": "tired",
+       "y": 900
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "i14",
+   "say": "So you exercise for about two hours every single day. You run on a treadmill with bungee cords holding you down, and you lift weights on a machine that uses vacuum cylinders, because a dumbbell up here weighs nothing.",
+   "bg": "module",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@two",
+     "name": "clock",
+     "vol": 0.4
+    },
+    {
+     "at": "@treadmill",
+     "name": "swish",
+     "vol": 0.4
+    },
+    {
+     "at": "@bungee",
+     "name": "boing",
+     "vol": 0.45
+    },
+    {
+     "at": "@vacuum",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@nothing",
+     "name": "pop",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "cabin",
+     "x": 960,
+     "y": 540
+    },
+    {
+     "type": "text",
+     "text": "2 HOURS\nA DAY",
+     "font": "title",
+     "size": 100,
+     "color": "#37474f",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 300,
+     "in": "@two",
+     "out": "@treadmill"
+    },
+    {
+     "type": "treadmill",
+     "x": 750,
+     "y": 880,
+     "in": "@treadmill"
+    },
+    {
+     "type": "guy",
+     "x": 750,
+     "y": 880,
+     "pose": "run",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@bungee",
+       "pose": "run",
+       "face": "tired"
+      },
+      {
+       "at": "@vacuum",
+       "pose": "run",
+       "face": "neutral"
+      }
+     ],
+     "in": "@treadmill"
+    },
+    {
+     "type": "text",
+     "text": "BUNGEE CORDS",
+     "font": "title",
+     "size": 80,
+     "color": "#e65100",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 300,
+     "in": "@bungee",
+     "out": "@vacuum"
+    },
+    {
+     "type": "text",
+     "text": "DUMBBELL\n= 0 KG",
+     "font": "title",
+     "size": 90,
+     "color": "#37474f",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 300,
+     "in": "@nothing"
+    }
+   ]
+  },
+  {
+   "id": "i15",
+   "say": "What about food? Most of it comes in pouches and cans, and you add water to a lot of it. Bread is a problem, because the crumbs float into your eyes and into the machines. So astronauts use tortillas instead.",
+   "bg": "module",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@food",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@water",
+     "name": "bubble",
+     "vol": 0.4
+    },
+    {
+     "at": "@crumbs",
+     "name": "scratch",
+     "vol": 0.35
+    },
+    {
+     "at": "@tortillas",
+     "name": "ding",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "cabin",
+     "x": 960,
+     "y": 540
+    },
+    {
+     "type": "can",
+     "x": 1250,
+     "y": 650,
+     "text": "SOUP",
+     "in": "@pouches",
+     "out": "@Bread"
+    },
+    {
+     "type": "box",
+     "x": 1500,
+     "y": 720,
+     "w": 160,
+     "h": 120,
+     "text": "MEAL",
+     "size": 34,
+     "in": "@pouches",
+     "out": "@Bread"
+    },
+    {
+     "type": "text",
+     "text": "CRUMBS = DANGER",
+     "font": "title",
+     "size": 80,
+     "color": "#ffffff",
+     "x": 1350,
+     "y": 300,
+     "in": "@crumbs",
+     "box": "#e53935",
+     "out": "@tortillas"
+    },
+    {
+     "type": "tortilla",
+     "x": 1350,
+     "y": 600,
+     "r": 150,
+     "in": "@tortillas"
+    },
+    {
+     "type": "text",
+     "text": "TORTILLAS!",
+     "font": "title",
+     "size": 100,
+     "color": "#e65100",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 300,
+     "in": "@tortillas"
+    },
+    {
+     "type": "guy",
+     "x": 650,
+     "y": 820,
+     "pose": "float",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@food",
+       "pose": "think",
+       "face": "think",
+       "y": 820
+      },
+      {
+       "at": "@crumbs",
+       "pose": "scared",
+       "face": "worried",
+       "y": 820
+      },
+      {
+       "at": "@tortillas",
+       "pose": "cheer",
+       "face": "excited",
+       "y": 820
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "i16",
+   "say": "Salt and pepper come as liquids, because tiny grains would float away and get into everything. The salt is dissolved in water, and the pepper is mixed with oil.",
+   "bg": "module",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@Salt",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@liquids",
+     "name": "bubble",
+     "vol": 0.45
+    },
+    {
+     "at": "@grains",
+     "name": "sparkle",
+     "vol": 0.35
+    },
+    {
+     "at": "@oil",
+     "name": "bubble",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "cabin",
+     "x": 960,
+     "y": 540
+    },
+    {
+     "type": "bottle",
+     "x": 1200,
+     "y": 800,
+     "label": "SALT",
+     "color": "#eceff1",
+     "in": "@Salt"
+    },
+    {
+     "type": "bottle",
+     "x": 1450,
+     "y": 800,
+     "label": "PEPPER",
+     "color": "#6d4c41",
+     "in": "@pepper"
+    },
+    {
+     "type": "text",
+     "text": "LIQUID!",
+     "font": "title",
+     "size": 110,
+     "color": "#37474f",
+     "outline": "#1f1d1a",
+     "x": 1325,
+     "y": 300,
+     "in": "@liquids"
+    },
+    {
+     "type": "text",
+     "text": "SALT + WATER",
+     "font": "title",
+     "size": 60,
+     "color": "#2f7fb8",
+     "outline": "#1f1d1a",
+     "x": 1325,
+     "y": 480,
+     "in": "@dissolved"
+    },
+    {
+     "type": "text",
+     "text": "PEPPER + OIL",
+     "font": "title",
+     "size": 60,
+     "color": "#6d4c41",
+     "outline": "#1f1d1a",
+     "x": 1325,
+     "y": 550,
+     "in": "@oil"
+    },
+    {
+     "type": "guy",
+     "x": 650,
+     "y": 820,
+     "pose": "float",
+     "face": "think",
+     "keys": [
+      {
+       "at": "@liquids",
+       "pose": "shock",
+       "face": "wow",
+       "y": 820
+      },
+      {
+       "at": "@oil",
+       "pose": "hips",
+       "face": "happy",
+       "y": 820
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "i17",
+   "say": "Water is precious, because launching it on a rocket is very expensive. So the station recycles about ninety eight percent of its water, including your sweat, the moisture in your breath, and yes, your pee. As astronauts like to say: yesterday's coffee is tomorrow's coffee.",
+   "bg": "module",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06,
+    "punch": [
+     {
+      "at": "@pee",
+      "amt": 0.07
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@precious",
+     "name": "sparkle",
+     "vol": 0.4
+    },
+    {
+     "at": "@ninety",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@sweat",
+     "name": "bubble",
+     "vol": 0.35
+    },
+    {
+     "at": "@pee",
+     "name": "boing",
+     "vol": 0.5
+    },
+    {
+     "at": "@coffee",
+     "name": "chime",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "cabin",
+     "x": 960,
+     "y": 540
+    },
+    {
+     "type": "box",
+     "x": 1350,
+     "y": 780,
+     "w": 300,
+     "h": 260,
+     "text": "RECYCLER",
+     "size": 40,
+     "color": "#b0bec5",
+     "in": "@ninety"
+    },
+    {
+     "type": "text",
+     "text": "98% RECYCLED",
+     "font": "title",
+     "size": 100,
+     "color": "#37474f",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 260,
+     "in": "@ninety",
+     "out": "@pee"
+    },
+    {
+     "type": "drop",
+     "x": 1150,
+     "y": 420,
+     "r": 40,
+     "in": "@sweat",
+     "out": "@pee"
+    },
+    {
+     "type": "drop",
+     "x": 1350,
+     "y": 420,
+     "r": 40,
+     "in": "@breath",
+     "out": "@pee"
+    },
+    {
+     "type": "text",
+     "text": "...AND PEE",
+     "font": "title",
+     "size": 110,
+     "color": "#f9a825",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 260,
+     "in": "@pee",
+     "out": "@coffee"
+    },
+    {
+     "type": "mug",
+     "x": 1350,
+     "y": 420,
+     "in": "@coffee",
+     "s": 1.4
+    },
+    {
+     "type": "text",
+     "text": "YESTERDAY'S COFFEE",
+     "font": "title",
+     "size": 70,
+     "color": "#37474f",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 250,
+     "in": "@coffee"
+    },
+    {
+     "type": "guy",
+     "x": 650,
+     "y": 820,
+     "pose": "float",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@pee",
+       "pose": "shock",
+       "face": "scared",
+       "y": 820
+      },
+      {
+       "at": "@coffee",
+       "pose": "hold",
+       "face": "grin",
+       "y": 820,
+       "hold": "mug"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "i18",
+   "say": "And water does strange things up here. Squeeze a little out of a pouch, and it floats as a wobbling ball. And if you cry, your tears don't fall. They stick to your eyes in a growing blob, and you have to wipe them away.",
+   "bg": "module",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.07
+   },
+   "sfx": [
+    {
+     "at": "@strange",
+     "name": "magic",
+     "vol": 0.4
+    },
+    {
+     "at": "@Squeeze",
+     "name": "splash",
+     "vol": 0.4
+    },
+    {
+     "at": "@wobbling",
+     "name": "boing",
+     "vol": 0.4
+    },
+    {
+     "at": "@stick",
+     "name": "bubble",
+     "vol": 0.4
+    },
+    {
+     "at": "@wipe",
+     "name": "swish",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "cabin",
+     "x": 960,
+     "y": 540
+    },
+    {
+     "type": "blob",
+     "x": 1350,
+     "y": 480,
+     "r": 110,
+     "in": "@Squeeze",
+     "out": "@cry"
+    },
+    {
+     "type": "text",
+     "text": "WOBBLY WATER",
+     "font": "title",
+     "size": 80,
+     "color": "#2f7fb8",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 760,
+     "in": "@wobbling",
+     "out": "@cry"
+    },
+    {
+     "type": "text",
+     "text": "TEARS DON'T FALL",
+     "font": "title",
+     "size": 80,
+     "color": "#2f7fb8",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 300,
+     "in": "@tears"
+    },
+    {
+     "type": "blob",
+     "x": 760,
+     "y": 470,
+     "r": 34,
+     "in": "@stick"
+    },
+    {
+     "type": "guy",
+     "x": 800,
+     "y": 820,
+     "pose": "float",
+     "face": "happy",
+     "out": "@cry"
+    },
+    {
+     "type": "guy",
+     "x": 800,
+     "y": 820,
+     "pose": "sad",
+     "face": "sad",
+     "keys": [
+      {
+       "at": "@wipe",
+       "pose": "facepalm",
+       "face": "tired"
+      }
+     ],
+     "acc": [
+      "tears"
+     ],
+     "enter": "none",
+     "in": "@cry"
+    }
+   ]
+  },
+  {
+   "id": "i19",
+   "say": "Then there's the toilet. It doesn't flush with water. It uses air. Fans suck everything away, so nothing floats around the cabin. The newest one cost NASA about twenty three million dollars.",
+   "bg": "module",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06,
+    "punch": [
+     {
+      "at": "@twenty",
+      "amt": 0.07
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@toilet",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@air",
+     "name": "whoosh",
+     "vol": 0.45
+    },
+    {
+     "at": "@suck",
+     "name": "whoosh",
+     "vol": 0.5
+    },
+    {
+     "at": "@twenty",
+     "name": "cash",
+     "vol": 0.5
+    }
+   ],
+   "items": [
+    {
+     "type": "cabin",
+     "x": 960,
+     "y": 540
+    },
+    {
+     "type": "spacetoilet",
+     "x": 1300,
+     "y": 920,
+     "in": "@toilet",
+     "fan": false,
+     "out": "@air"
+    },
+    {
+     "type": "spacetoilet",
+     "x": 1300,
+     "y": 920,
+     "in": "@air",
+     "fan": true
+    },
+    {
+     "type": "text",
+     "text": "IT USES AIR",
+     "font": "title",
+     "size": 90,
+     "color": "#37474f",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 250,
+     "in": "@air",
+     "out": "@twenty"
+    },
+    {
+     "type": "text",
+     "text": "$23 MILLION",
+     "font": "title",
+     "size": 110,
+     "color": "#2e7d32",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 250,
+     "in": "@twenty"
+    },
+    {
+     "type": "guy",
+     "x": 650,
+     "y": 820,
+     "pose": "float",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@toilet",
+       "pose": "think",
+       "face": "think",
+       "y": 820
+      },
+      {
+       "at": "@suck",
+       "pose": "shock",
+       "face": "wow",
+       "y": 820
+      },
+      {
+       "at": "@twenty",
+       "pose": "shock",
+       "face": "scared",
+       "y": 820
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "i20",
+   "say": "There's no shower either. You wash with a wet towel and a no-rinse shampoo. And there's no washing machine. You wear your clothes for days, and then they're thrown away.",
+   "bg": "module",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@shower",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@towel",
+     "name": "swish",
+     "vol": 0.35
+    },
+    {
+     "at": "@washing",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@thrown",
+     "name": "whoosh",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "cabin",
+     "x": 960,
+     "y": 540
+    },
+    {
+     "type": "text",
+     "text": "NO SHOWER",
+     "font": "title",
+     "size": 90,
+     "color": "#ffffff",
+     "x": 1350,
+     "y": 260,
+     "in": "@shower",
+     "box": "#e53935",
+     "out": "@washing"
+    },
+    {
+     "type": "text",
+     "text": "NO WASHING\nMACHINE",
+     "font": "title",
+     "size": 90,
+     "color": "#ffffff",
+     "x": 1350,
+     "y": 280,
+     "in": "@washing",
+     "box": "#e53935",
+     "out": "@thrown"
+    },
+    {
+     "type": "shirt",
+     "x": 1350,
+     "y": 600,
+     "in": "@clothes",
+     "to": [
+      {
+       "at": "@thrown",
+       "x": 1350,
+       "y": 600
+      },
+      {
+       "at": "end",
+       "x": 1650,
+       "y": 250
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "WEAR, THEN TOSS",
+     "font": "title",
+     "size": 80,
+     "color": "#37474f",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 260,
+     "in": "@thrown"
+    },
+    {
+     "type": "guy",
+     "x": 650,
+     "y": 820,
+     "pose": "float",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@towel",
+       "pose": "float",
+       "face": "happy",
+       "y": 820
+      },
+      {
+       "at": "@washing",
+       "pose": "shrug",
+       "face": "smirk",
+       "y": 820
+      },
+      {
+       "at": "@thrown",
+       "pose": "point",
+       "face": "grin",
+       "y": 820
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "i21",
+   "say": "To sleep, you zip yourself into a sleeping bag tied to the wall of a tiny cabin, about the size of a phone booth. You can sleep standing up or upside down, it really doesn't matter. But you need a fan blowing on you.",
+   "bg": "module",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@zip",
+     "name": "zip",
+     "vol": 0.45
+    },
+    {
+     "at": "@phone",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@upside",
+     "name": "boing",
+     "vol": 0.4
+    },
+    {
+     "at": "@fan",
+     "name": "whoosh",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "cabin",
+     "x": 960,
+     "y": 540
+    },
+    {
+     "type": "guy",
+     "x": 800,
+     "y": 860,
+     "pose": "stand",
+     "face": "closed",
+     "keys": [
+      {
+       "at": "@upside",
+       "pose": "stand",
+       "face": "closed",
+       "y": 860
+      }
+     ],
+     "in": "@zip"
+    },
+    {
+     "type": "sleepbag",
+     "x": 800,
+     "y": 870,
+     "in": "@zip"
+    },
+    {
+     "type": "zzz",
+     "x": 900,
+     "y": 420,
+     "in": "@zip"
+    },
+    {
+     "type": "text",
+     "text": "PHONE BOOTH\nSIZED",
+     "font": "title",
+     "size": 80,
+     "color": "#37474f",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 300,
+     "in": "@phone",
+     "out": "@fan"
+    },
+    {
+     "type": "text",
+     "text": "NEED A FAN!",
+     "font": "title",
+     "size": 90,
+     "color": "#ffffff",
+     "x": 1400,
+     "y": 300,
+     "in": "@fan",
+     "box": "#2f7fb8"
+    }
+   ]
+  },
+  {
+   "id": "i22",
+   "say": "Here's why. Warm air doesn't rise when nothing weighs anything, so the carbon dioxide you breathe out can collect around your face in an invisible bubble. Without a fan, you could wake up with a pounding headache, gasping for air.",
+   "bg": "module",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "sfx": [
+    {
+     "at": "@rise",
+     "name": "wrong",
+     "vol": 0.35
+    },
+    {
+     "at": "@carbon",
+     "name": "bubble",
+     "vol": 0.45
+    },
+    {
+     "at": "@bubble",
+     "name": "bubble",
+     "vol": 0.45
+    },
+    {
+     "at": "@headache",
+     "name": "heartbeat",
+     "vol": 0.45
+    },
+    {
+     "at": "@gasping",
+     "name": "wrong",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "cabin",
+     "x": 960,
+     "y": 540
+    },
+    {
+     "type": "guy",
+     "x": 800,
+     "y": 860,
+     "pose": "stand",
+     "face": "closed",
+     "keys": [
+      {
+       "at": "@headache",
+       "pose": "stand",
+       "face": "tired"
+      },
+      {
+       "at": "@gasping",
+       "pose": "stand",
+       "face": "scared"
+      }
+     ]
+    },
+    {
+     "type": "sleepbag",
+     "x": 800,
+     "y": 870
+    },
+    {
+     "type": "blob",
+     "x": 800,
+     "y": 520,
+     "r": 130,
+     "color": "#b0bec5",
+     "opacity": 0.55,
+     "in": "@bubble"
+    },
+    {
+     "type": "text",
+     "text": "CO2",
+     "font": "title",
+     "size": 70,
+     "color": "#546e7a",
+     "outline": "#1f1d1a",
+     "x": 800,
+     "y": 330,
+     "in": "@carbon"
+    },
+    {
+     "type": "text",
+     "text": "CO2 BUBBLE",
+     "font": "title",
+     "size": 90,
+     "color": "#37474f",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 300,
+     "in": "@bubble",
+     "out": "@headache"
+    },
+    {
+     "type": "text",
+     "text": "HEADACHE!",
+     "font": "title",
+     "size": 100,
+     "color": "#ffffff",
+     "x": 1400,
+     "y": 300,
+     "in": "@headache",
+     "box": "#e53935"
+    }
+   ]
+  },
+  {
+   "id": "i23",
+   "say": "Even fire behaves differently. Without gravity, hot air doesn't float upward, so a flame can't stretch up. It turns into a slow, blue, glowing ball. Which looks amazing, and is exactly why fire is one of the biggest dangers on the station.",
+   "bg": "module",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "sfx": [
+    {
+     "at": "@fire",
+     "name": "fire",
+     "vol": 0.4
+    },
+    {
+     "at": "@stretch",
+     "name": "swish",
+     "vol": 0.35
+    },
+    {
+     "at": "@blue",
+     "name": "magic",
+     "vol": 0.45
+    },
+    {
+     "at": "@dangers",
+     "name": "alarm",
+     "vol": 0.35
+    }
+   ],
+   "items": [
+    {
+     "type": "cabin",
+     "x": 960,
+     "y": 540
+    },
+    {
+     "type": "flame",
+     "x": 700,
+     "y": 620,
+     "kind": "earth",
+     "candle": true,
+     "size": 1.5,
+     "in": "@fire"
+    },
+    {
+     "type": "text",
+     "text": "ON EARTH",
+     "font": "title",
+     "size": 70,
+     "color": "#37474f",
+     "outline": "#1f1d1a",
+     "x": 700,
+     "y": 300,
+     "in": "@fire"
+    },
+    {
+     "type": "flame",
+     "x": 1250,
+     "y": 620,
+     "kind": "space",
+     "candle": true,
+     "size": 1.5,
+     "in": "@blue"
+    },
+    {
+     "type": "text",
+     "text": "IN SPACE",
+     "font": "title",
+     "size": 70,
+     "color": "#2f7fb8",
+     "outline": "#1f1d1a",
+     "x": 1250,
+     "y": 300,
+     "in": "@blue"
+    },
+    {
+     "type": "text",
+     "text": "DANGER!",
+     "font": "title",
+     "size": 90,
+     "color": "#ffffff",
+     "x": 960,
+     "y": 900,
+     "in": "@dangers",
+     "box": "#e53935"
+    }
+   ]
+  },
+  {
+   "id": "i24",
+   "say": "And when astronauts come back inside from a spacewalk, they notice a strange smell on their suits. Many describe it as seared steak, hot metal, or welding fumes. That's the smell of space.",
+   "bg": "module",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@smell",
+     "name": "magic",
+     "vol": 0.4
+    },
+    {
+     "at": "@steak",
+     "name": "fire",
+     "vol": 0.35
+    },
+    {
+     "at": "@metal",
+     "name": "snap",
+     "vol": 0.35
+    },
+    {
+     "at": "@welding",
+     "name": "zip",
+     "vol": 0.35
+    },
+    {
+     "at": "@space#2",
+     "name": "sparkle",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "cabin",
+     "x": 960,
+     "y": 540
+    },
+    {
+     "type": "text",
+     "text": "SEARED STEAK?",
+     "font": "title",
+     "size": 80,
+     "color": "#6d4c41",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 300,
+     "in": "@steak"
+    },
+    {
+     "type": "text",
+     "text": "HOT METAL?",
+     "font": "title",
+     "size": 80,
+     "color": "#546e7a",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 440,
+     "in": "@metal"
+    },
+    {
+     "type": "text",
+     "text": "WELDING FUMES?",
+     "font": "title",
+     "size": 80,
+     "color": "#e65100",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 580,
+     "in": "@welding"
+    },
+    {
+     "type": "text",
+     "text": "= THE SMELL OF SPACE",
+     "font": "title",
+     "size": 70,
+     "color": "#2f7fb8",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 780,
+     "in": "@space#2"
+    },
+    {
+     "type": "guy",
+     "x": 650,
+     "y": 820,
+     "pose": "float",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@smell",
+       "pose": "think",
+       "face": "think",
+       "y": 820
+      },
+      {
+       "at": "@space#2",
+       "pose": "shock",
+       "face": "wow",
+       "y": 820
+      }
+     ],
+     "acc": [
+      "helmet"
+     ],
+     "shirt": "#eceff1"
+    }
+   ]
+  },
+  {
+   "id": "i25",
+   "say": "Spacewalks are one of the hardest jobs up there. You spend around six or seven hours outside, in a suit that's basically a tiny spaceship, clipped to the station with tethers, because drifting away is not an option.",
+   "bg": "space",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@hardest",
+     "name": "drumroll",
+     "vol": 0.3
+    },
+    {
+     "at": "@six",
+     "name": "clock",
+     "vol": 0.4
+    },
+    {
+     "at": "@suit",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@tethers",
+     "name": "snap",
+     "vol": 0.4
+    },
+    {
+     "at": "@drifting",
+     "name": "wrong",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "globe",
+     "x": 960,
+     "y": 1500,
+     "r": 800,
+     "speed": 8
+    },
+    {
+     "type": "station",
+     "x": 800,
+     "y": 330,
+     "w": 1000
+    },
+    {
+     "type": "arrow",
+     "x": 900,
+     "y": 380,
+     "x2": 300,
+     "y2": 180,
+     "bend": 0.3,
+     "in": "@tethers",
+     "color": "#ffca28"
+    },
+    {
+     "type": "guy",
+     "x": 1250,
+     "y": 720,
+     "pose": "float",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@six",
+       "pose": "point",
+       "face": "neutral",
+       "y": 720
+      },
+      {
+       "at": "@drifting",
+       "pose": "scared",
+       "face": "worried",
+       "y": 720
+      }
+     ],
+     "acc": [
+      "helmet"
+     ],
+     "shirt": "#eceff1"
+    },
+    {
+     "type": "text",
+     "text": "6–7 HOURS OUTSIDE",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 900,
+     "in": "@six",
+     "out": "@tethers"
+    },
+    {
+     "type": "text",
+     "text": "ALWAYS CLIPPED ON",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 900,
+     "in": "@tethers"
+    }
+   ]
+  },
+  {
+   "id": "i26",
+   "say": "Most days, though, you work on experiments. Growing plants and crystals, testing medicines and materials, and studying the most interesting experiment on board: you.",
+   "bg": "module",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06,
+    "punch": [
+     {
+      "at": "@you#2",
+      "amt": 0.06
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@experiments",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@plants",
+     "name": "sparkle",
+     "vol": 0.35
+    },
+    {
+     "at": "@medicines",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@you#2",
+     "name": "chime",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "cabin",
+     "x": 960,
+     "y": 540
+    },
+    {
+     "type": "flower",
+     "x": 1200,
+     "y": 760,
+     "in": "@plants"
+    },
+    {
+     "type": "glass",
+     "x": 1450,
+     "y": 760,
+     "in": "@medicines"
+    },
+    {
+     "type": "text",
+     "text": "EXPERIMENTS",
+     "font": "title",
+     "size": 90,
+     "color": "#37474f",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 280,
+     "in": "@experiments",
+     "out": "@you#2"
+    },
+    {
+     "type": "text",
+     "text": "...AND YOU!",
+     "font": "title",
+     "size": 110,
+     "color": "#e65100",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 280,
+     "in": "@you#2"
+    },
+    {
+     "type": "guy",
+     "x": 650,
+     "y": 820,
+     "pose": "float",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@experiments",
+       "pose": "type",
+       "face": "think",
+       "y": 820
+      },
+      {
+       "at": "@you#2",
+       "pose": "shock",
+       "face": "wow",
+       "y": 820
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "i27",
+   "say": "Because up there, you also get a lot more radiation. Earth's magnetic field still shields you, but in about a week on the station, you can absorb as much as a person on the ground gets in a whole year. Some astronauts even see flashes of light with their eyes closed. Those are cosmic rays, zipping right through their eyes.",
+   "bg": "space",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@radiation",
+     "name": "glitch",
+     "vol": 0.4
+    },
+    {
+     "at": "@magnetic",
+     "name": "magic",
+     "vol": 0.4
+    },
+    {
+     "at": "@week",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@flashes",
+     "name": "zip",
+     "vol": 0.45
+    },
+    {
+     "at": "@cosmic",
+     "name": "zip",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "globe",
+     "x": 600,
+     "y": 560,
+     "r": 220,
+     "speed": 8
+    },
+    {
+     "type": "magfield",
+     "x": 600,
+     "y": 560,
+     "r": 220,
+     "n": 3,
+     "in": "@magnetic"
+    },
+    {
+     "type": "station",
+     "x": 600,
+     "y": 560,
+     "w": 160,
+     "orbit": {
+      "cx": 600,
+      "cy": 560,
+      "rx": 300,
+      "ry": 300,
+      "a0": -60,
+      "speed": 45
+     }
+    },
+    {
+     "type": "text",
+     "text": "1 WEEK UP THERE",
+     "font": "title",
+     "size": 70,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 300,
+     "in": "@week",
+     "out": "@flashes"
+    },
+    {
+     "type": "text",
+     "text": "≈ 1 YEAR ON EARTH",
+     "font": "title",
+     "size": 70,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 410,
+     "in": "@week+0.6",
+     "out": "@flashes"
+    },
+    {
+     "type": "burst",
+     "x": 1450,
+     "y": 420,
+     "in": "@flashes",
+     "color": "#ffffff"
+    },
+    {
+     "type": "text",
+     "text": "COSMIC RAYS",
+     "font": "title",
+     "size": 80,
+     "color": "#82b1ff",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 720,
+     "in": "@cosmic"
+    }
+   ]
+  },
+  {
+   "id": "i28",
+   "say": "But there's a reward. The cupola: a dome with seven windows, pointing straight at the Earth. It's where astronauts go to take photos, or just to stare.",
+   "bg": "space",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.08
+   },
+   "sfx": [
+    {
+     "at": "@reward",
+     "name": "sparkle",
+     "vol": 0.45
+    },
+    {
+     "at": "@cupola",
+     "name": "chime",
+     "vol": 0.45
+    },
+    {
+     "at": "@seven",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@photos",
+     "name": "snap",
+     "vol": 0.45
+    },
+    {
+     "at": "@stare",
+     "name": "magic",
+     "vol": 0.35
+    }
+   ],
+   "items": [
+    {
+     "type": "cupola",
+     "x": 1150,
+     "y": 540,
+     "r": 420,
+     "in": "@cupola",
+     "speed": 25
+    },
+    {
+     "type": "text",
+     "text": "THE CUPOLA",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1150,
+     "y": 70,
+     "in": "@cupola"
+    },
+    {
+     "type": "text",
+     "text": "7 WINDOWS",
+     "font": "title",
+     "size": 70,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 300,
+     "y": 300,
+     "in": "@seven"
+    },
+    {
+     "type": "guy",
+     "x": 330,
+     "y": 900,
+     "pose": "float",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@photos",
+       "pose": "phone",
+       "face": "happy",
+       "y": 900,
+       "hold": "phone"
+      },
+      {
+       "at": "@stare",
+       "pose": "float",
+       "face": "wow",
+       "y": 900,
+       "hold": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "i29",
+   "say": "Remember the speed? Twenty eight thousand kilometers an hour. You cross the entire United States in about ten minutes, and go around the whole planet in about ninety.",
+   "bg": "space",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@speed",
+     "name": "whoosh",
+     "vol": 0.45
+    },
+    {
+     "at": "@Twenty",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@United",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@ten",
+     "name": "clock",
+     "vol": 0.4
+    },
+    {
+     "at": "@ninety",
+     "name": "chime",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "globe",
+     "x": 960,
+     "y": 560,
+     "r": 260,
+     "speed": 8
+    },
+    {
+     "type": "station",
+     "x": 960,
+     "y": 200,
+     "w": 200,
+     "orbit": {
+      "cx": 960,
+      "cy": 560,
+      "rx": 380,
+      "ry": 380,
+      "a0": -90,
+      "speed": 70
+     }
+    },
+    {
+     "type": "text",
+     "text": "28,000 KM/H",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 120,
+     "in": "@Twenty",
+     "out": "@United"
+    },
+    {
+     "type": "text",
+     "text": "USA: ~10 MIN",
+     "font": "title",
+     "size": 80,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 400,
+     "y": 300,
+     "in": "@ten"
+    },
+    {
+     "type": "text",
+     "text": "EARTH: ~90 MIN",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1520,
+     "y": 300,
+     "in": "@ninety"
+    }
+   ]
+  },
+  {
+   "id": "i30",
+   "say": "So you get a sunrise or a sunset roughly every forty five minutes. Sixteen sunrises, every single day. Day, night, day, night. That's why the station runs on a clock, not on the Sun. It uses London time.",
+   "bg": "space",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@sunrise",
+     "name": "sparkle",
+     "vol": 0.4
+    },
+    {
+     "at": "@forty",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@Sixteen",
+     "name": "chime",
+     "vol": 0.45
+    },
+    {
+     "at": "@Day",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@clock",
+     "name": "clock",
+     "vol": 0.45
+    },
+    {
+     "at": "@London",
+     "name": "ding",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "sun",
+     "x": 960,
+     "y": 700,
+     "r": 90,
+     "in": 0,
+     "to": [
+      {
+       "at": 0,
+       "y": 760
+      },
+      {
+       "at": "@forty",
+       "y": 560
+      },
+      {
+       "at": "@Sixteen",
+       "y": 760
+      },
+      {
+       "at": "@Day",
+       "y": 560
+      },
+      {
+       "at": "@clock",
+       "y": 760
+      }
+     ]
+    },
+    {
+     "type": "globe",
+     "x": 960,
+     "y": 1350,
+     "r": 650,
+     "speed": 8
+    },
+    {
+     "type": "text",
+     "text": "EVERY 45 MIN",
+     "font": "title",
+     "size": 80,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 150,
+     "in": "@forty",
+     "out": "@Sixteen"
+    },
+    {
+     "type": "bignum",
+     "x": 960,
+     "y": 260,
+     "value": 16,
+     "suffix": " SUNRISES",
+     "size": 120,
+     "label": "EVERY DAY",
+     "labelColor": "#ffffff",
+     "color": "#ffd54a",
+     "in": "@Sixteen",
+     "out": "@clock"
+    },
+    {
+     "type": "clock",
+     "x": 960,
+     "y": 300,
+     "r": 110,
+     "h": 12,
+     "m": 0,
+     "spin": true,
+     "in": "@clock"
+    },
+    {
+     "type": "text",
+     "text": "LONDON TIME",
+     "font": "title",
+     "size": 70,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 300,
+     "in": "@London"
+    }
+   ]
+  },
+  {
+   "id": "i31",
+   "say": "At night, you see cities glowing like spider webs, lightning flashing inside storms from above, and the green curtains of the aurora, right below you.",
+   "bg": "space",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "sfx": [
+    {
+     "at": "@cities",
+     "name": "sparkle",
+     "vol": 0.4
+    },
+    {
+     "at": "@lightning",
+     "name": "zip",
+     "vol": 0.45
+    },
+    {
+     "at": "@aurora",
+     "name": "magic",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "cupola",
+     "x": 960,
+     "y": 560,
+     "r": 420,
+     "night": true
+    },
+    {
+     "type": "text",
+     "text": "CITY LIGHTS",
+     "font": "title",
+     "size": 70,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 300,
+     "y": 250,
+     "in": "@cities"
+    },
+    {
+     "type": "bolt",
+     "x": 1650,
+     "y": 470,
+     "in": "@lightning",
+     "s": 0.7
+    },
+    {
+     "type": "text",
+     "text": "LIGHTNING",
+     "font": "title",
+     "size": 70,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1650,
+     "y": 650,
+     "in": "@lightning"
+    },
+    {
+     "type": "aurora",
+     "x": 960,
+     "y": 120,
+     "w": 1600,
+     "h": 200,
+     "in": "@aurora"
+    },
+    {
+     "type": "text",
+     "text": "AURORA",
+     "font": "title",
+     "size": 80,
+     "color": "#69f0ae",
+     "outline": "#1f1d1a",
+     "x": 300,
+     "y": 800,
+     "in": "@aurora"
+    }
+   ]
+  },
+  {
+   "id": "i32",
+   "say": "Back home, scientists study what all of this does to you. NASA even compared astronaut Scott Kelly, who spent almost a year in space, with his identical twin brother Mark, who stayed on Earth. And the good news: most of the changes went back to normal after he came home.",
+   "bg": "paper",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@scientists",
+     "name": "think",
+     "vol": 0.35
+    },
+    {
+     "at": "@Scott",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@year",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@twin",
+     "name": "chime",
+     "vol": 0.4
+    },
+    {
+     "at": "@good",
+     "name": "cheer",
+     "vol": 0.35
+    }
+   ],
+   "items": [
+    {
+     "type": "guy",
+     "x": 700,
+     "y": 850,
+     "pose": "float",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@twin",
+       "pose": "point",
+       "face": "happy",
+       "y": 850
+      }
+     ],
+     "acc": [
+      "helmet"
+     ],
+     "shirt": "#eceff1",
+     "in": "@Scott"
+    },
+    {
+     "type": "text",
+     "text": "IN SPACE\n~1 YEAR",
+     "font": "title",
+     "size": 70,
+     "color": "#2f7fb8",
+     "outline": "#1f1d1a",
+     "x": 700,
+     "y": 300,
+     "in": "@year"
+    },
+    {
+     "type": "guy",
+     "x": 1250,
+     "y": 900,
+     "pose": "stand",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@good",
+       "pose": "cheer",
+       "face": "excited"
+      }
+     ],
+     "in": "@twin"
+    },
+    {
+     "type": "text",
+     "text": "ON EARTH",
+     "font": "title",
+     "size": 70,
+     "color": "#2e7d32",
+     "outline": "#1f1d1a",
+     "x": 1250,
+     "y": 300,
+     "in": "@twin"
+    },
+    {
+     "type": "text",
+     "text": "MOSTLY BACK\nTO NORMAL",
+     "font": "title",
+     "size": 80,
+     "color": "#2e7d32",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 140,
+     "in": "@good"
+    }
+   ]
+  },
+  {
+   "id": "i33",
+   "say": "And thanks to relativity, because you're moving so fast, your clock runs a tiny bit slower. After six months up there, you'd come home about five thousandths of a second younger than if you'd stayed on the ground.",
+   "bg": "space",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@relativity",
+     "name": "magic",
+     "vol": 0.4
+    },
+    {
+     "at": "@slower",
+     "name": "tock",
+     "vol": 0.4
+    },
+    {
+     "at": "@six",
+     "name": "tick",
+     "vol": 0.4
+    },
+    {
+     "at": "@five",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@younger",
+     "name": "sparkle",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "clock",
+     "x": 960,
+     "y": 420,
+     "r": 130,
+     "h": 10,
+     "m": 10,
+     "spin": true,
+     "in": "@clock"
+    },
+    {
+     "type": "text",
+     "text": "RELATIVITY",
+     "font": "title",
+     "size": 90,
+     "color": "#82b1ff",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 140,
+     "in": "@relativity"
+    },
+    {
+     "type": "text",
+     "text": "0.005 SECONDS\nYOUNGER",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 760,
+     "in": "@five"
+    },
+    {
+     "type": "guy",
+     "x": 450,
+     "y": 850,
+     "pose": "float",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@younger",
+       "pose": "cheer",
+       "face": "grin",
+       "y": 850
+      }
+     ],
+     "acc": [
+      "helmet"
+     ],
+     "shirt": "#eceff1"
+    }
+   ]
+  },
+  {
+   "id": "i34",
+   "say": "Six months later, it's time to go home. Your capsule slams into the atmosphere, and gets wrapped in a glowing ball of plasma, hotter than lava. Then the parachutes open, and you land, in the ocean or on the plains of Kazakhstan.",
+   "bg": "space",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "sfx": [
+    {
+     "at": "@home",
+     "name": "whooshup",
+     "vol": 0.4
+    },
+    {
+     "at": "@slams",
+     "name": "rumble",
+     "vol": 0.55
+    },
+    {
+     "at": "@plasma",
+     "name": "fire",
+     "vol": 0.45
+    },
+    {
+     "at": "@parachutes",
+     "name": "whoosh",
+     "vol": 0.45
+    },
+    {
+     "at": "@land",
+     "name": "splash",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "capsule",
+     "x": 960,
+     "y": 450,
+     "heat": true,
+     "rot": -25,
+     "in": "@slams",
+     "out": "@parachutes"
+    },
+    {
+     "type": "text",
+     "text": "HOTTER THAN LAVA",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 850,
+     "in": "@plasma",
+     "out": "@parachutes"
+    },
+    {
+     "type": "shade",
+     "in": "@parachutes",
+     "color": "#9fd3f5",
+     "opacity": 1
+    },
+    {
+     "type": "capsule",
+     "x": 960,
+     "y": 650,
+     "chute": true,
+     "in": "@parachutes",
+     "to": [
+      {
+       "at": "@parachutes",
+       "y": 600
+      },
+      {
+       "at": "end",
+       "y": 760
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "SPLASH!",
+     "font": "title",
+     "size": 90,
+     "color": "#2f7fb8",
+     "outline": "#1f1d1a",
+     "x": 1500,
+     "y": 300,
+     "in": "@land"
+    }
+   ]
+  },
+  {
+   "id": "i35",
+   "say": "Back on Earth, everything feels incredibly heavy. Your head feels like a bowling ball, you can barely walk in a straight line, and some astronauts let go of things in mid-air, expecting them to float. They don't.",
+   "bg": "room",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06,
+    "punch": [
+     {
+      "at": "@don't",
+      "amt": 0.07
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@heavy",
+     "name": "thud",
+     "vol": 0.45
+    },
+    {
+     "at": "@bowling",
+     "name": "thud",
+     "vol": 0.4
+    },
+    {
+     "at": "@straight",
+     "name": "boing",
+     "vol": 0.4
+    },
+    {
+     "at": "@float",
+     "name": "magic",
+     "vol": 0.3
+    },
+    {
+     "at": "@don't",
+     "name": "thud",
+     "vol": 0.5
+    }
+   ],
+   "items": [
+    {
+     "type": "text",
+     "text": "SO HEAVY",
+     "font": "title",
+     "size": 100,
+     "color": "#c62828",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 260,
+     "in": "@heavy",
+     "out": "@let"
+    },
+    {
+     "type": "mug",
+     "x": 820,
+     "y": 560,
+     "in": "@let",
+     "to": [
+      {
+       "at": "@don't",
+       "y": 560
+      },
+      {
+       "at": "@don't+0.35",
+       "y": 880
+      }
+     ]
+    },
+    {
+     "type": "burst",
+     "x": 820,
+     "y": 860,
+     "in": "@don't+0.35"
+    },
+    {
+     "type": "text",
+     "text": "THEY DON'T",
+     "font": "title",
+     "size": 100,
+     "color": "#ffffff",
+     "x": 1350,
+     "y": 260,
+     "in": "@don't",
+     "box": "#e53935"
+    },
+    {
+     "type": "guy",
+     "x": 600,
+     "y": 900,
+     "pose": "stand",
+     "face": "tired",
+     "keys": [
+      {
+       "at": "@bowling",
+       "pose": "facepalm",
+       "face": "tired"
+      },
+      {
+       "at": "@straight",
+       "pose": "walk",
+       "face": "worried"
+      },
+      {
+       "at": "@let",
+       "pose": "holdUp",
+       "face": "happy",
+       "x": 650,
+       "hold": "mug"
+      },
+      {
+       "at": "@don't",
+       "pose": "shock",
+       "face": "scared",
+       "x": 650,
+       "hold": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "i36",
+   "say": "And the station itself won't be up there forever. Around 2030, the plan is to steer it down into a remote part of the Pacific Ocean, where most of it will burn up on the way. New space stations are supposed to take its place.",
+   "bg": "space",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@forever",
+     "name": "wrong",
+     "vol": 0.35
+    },
+    {
+     "at": "@2030",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@steer",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@burn",
+     "name": "fire",
+     "vol": 0.45
+    },
+    {
+     "at": "@New",
+     "name": "whooshup",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "globe",
+     "x": 960,
+     "y": 1400,
+     "r": 800,
+     "speed": 8
+    },
+    {
+     "type": "station",
+     "x": 1300,
+     "y": 300,
+     "w": 420,
+     "out": "@burn",
+     "to": [
+      {
+       "at": "@steer",
+       "x": 1300,
+       "y": 300
+      },
+      {
+       "at": "@burn",
+       "x": 1000,
+       "y": 520
+      }
+     ]
+    },
+    {
+     "type": "station",
+     "x": 1000,
+     "y": 520,
+     "w": 420,
+     "burn": true,
+     "in": "@burn",
+     "out": "@New",
+     "rot": 20,
+     "to": [
+      {
+       "at": "@burn",
+       "x": 1000,
+       "y": 520
+      },
+      {
+       "at": "@New",
+       "x": 760,
+       "y": 700
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "~2030",
+     "font": "title",
+     "size": 110,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 500,
+     "y": 220,
+     "in": "@2030"
+    },
+    {
+     "type": "text",
+     "text": "PACIFIC OCEAN",
+     "font": "title",
+     "size": 70,
+     "color": "#82b1ff",
+     "outline": "#1f1d1a",
+     "x": 500,
+     "y": 360,
+     "in": "@Pacific",
+     "out": "@New"
+    },
+    {
+     "type": "station",
+     "x": 960,
+     "y": 300,
+     "w": 380,
+     "in": "@New"
+    },
+    {
+     "type": "text",
+     "text": "NEW STATIONS",
+     "font": "title",
+     "size": 80,
+     "color": "#a5d6a7",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 120,
+     "in": "@New"
+    }
+   ]
+  },
+  {
+   "id": "i37",
+   "say": "So, living on the space station means floating all day, drinking recycled pee, growing taller, losing bone, and watching sixteen sunrises a day. Hard work, strange smells, and the best view anyone has ever had.",
+   "bg": "module",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "sfx": [
+    {
+     "at": "@floating",
+     "name": "magic",
+     "vol": 0.35
+    },
+    {
+     "at": "@pee",
+     "name": "boing",
+     "vol": 0.4
+    },
+    {
+     "at": "@taller",
+     "name": "ding",
+     "vol": 0.35
+    },
+    {
+     "at": "@bone",
+     "name": "thud",
+     "vol": 0.35
+    },
+    {
+     "at": "@sixteen",
+     "name": "sparkle",
+     "vol": 0.4
+    },
+    {
+     "at": "@view",
+     "name": "chime",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "cabin",
+     "x": 960,
+     "y": 540
+    },
+    {
+     "type": "text",
+     "text": "RECYCLED PEE",
+     "font": "title",
+     "size": 70,
+     "color": "#f9a825",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 260,
+     "in": "@pee",
+     "out": "@sixteen"
+    },
+    {
+     "type": "text",
+     "text": "+5 CM",
+     "font": "title",
+     "size": 70,
+     "color": "#2e7d32",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 380,
+     "in": "@taller",
+     "out": "@sixteen"
+    },
+    {
+     "type": "text",
+     "text": "-BONE",
+     "font": "title",
+     "size": 70,
+     "color": "#c62828",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 500,
+     "in": "@bone",
+     "out": "@sixteen"
+    },
+    {
+     "type": "text",
+     "text": "16 SUNRISES",
+     "font": "title",
+     "size": 90,
+     "color": "#e65100",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 300,
+     "in": "@sixteen",
+     "out": "@view"
+    },
+    {
+     "type": "text",
+     "text": "BEST VIEW EVER",
+     "font": "title",
+     "size": 90,
+     "color": "#2f7fb8",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 300,
+     "in": "@view"
+    },
+    {
+     "type": "guy",
+     "x": 650,
+     "y": 820,
+     "pose": "float",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@pee",
+       "pose": "shock",
+       "face": "scared",
+       "y": 820
+      },
+      {
+       "at": "@taller",
+       "pose": "stretch",
+       "face": "happy",
+       "y": 820
+      },
+      {
+       "at": "@view",
+       "pose": "cheer",
+       "face": "excited",
+       "y": 820
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "i38",
+   "say": "So, would you spend six months up there? Tell me in the comments. And if you want to join me on the next trip, you know what to do.",
+   "bg": "space",
+   "hold": 0.8,
+   "cam": {
+    "z0": 1.06,
+    "z1": 1.0
+   },
+   "sfx": [
+    {
+     "at": "@six",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@comments",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@trip",
+     "name": "whooshup",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "station",
+     "x": 1500,
+     "y": 250,
+     "w": 520
+    },
+    {
+     "type": "globe",
+     "x": 300,
+     "y": 1050,
+     "r": 380,
+     "speed": 8
+    },
+    {
+     "type": "text",
+     "text": "WOULD YOU\nGO?",
+     "font": "title",
+     "size": 120,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 380,
+     "in": "@six"
+    },
+    {
+     "type": "guy",
+     "x": 960,
+     "y": 900,
+     "pose": "float",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@six",
+       "pose": "point",
+       "face": "excited",
+       "y": 900
+      },
+      {
+       "at": "@comments",
+       "pose": "pointUp",
+       "face": "happy",
+       "y": 900
+      },
+      {
+       "at": "@trip",
+       "pose": "wave",
+       "face": "grin",
+       "y": 900
+      }
+     ],
+     "acc": [
+      "helmet"
+     ],
+     "shirt": "#eceff1"
+    }
+   ]
+  }
+ ],
+ "short": {
+  "header": "What if you lived on the space station?",
+  "scenes": [
+   {
+    "id": "sx1",
+    "say": "Living on the space station sounds amazing. Until you find out how the water works.",
+    "bg": "space",
+    "cam": {
+     "z0": 1.06,
+     "z1": 1.0
+    },
+    "sfx": [
+     {
+      "at": "@amazing",
+      "name": "sparkle",
+      "vol": 0.45
+     },
+     {
+      "at": "@water",
+      "name": "boing",
+      "vol": 0.45
+     }
+    ],
+    "items": [
+     {
+      "type": "station",
+      "x": 960,
+      "y": 520,
+      "w": 700
+     },
+     {
+      "type": "globe",
+      "x": 960,
+      "y": 1500,
+      "r": 700,
+      "speed": 8
+     }
+    ]
+   },
+   "i17",
+   "i19",
+   "i18",
+   {
+    "id": "so1",
+    "say": "Full video on the channel.",
+    "bg": "blue",
+    "ground": 900,
+    "hold": 0.6,
+    "items": [
+     {
+      "type": "guy",
+      "x": 600,
+      "y": 900,
+      "pose": "shrug",
+      "face": "smirk",
+      "keys": [
+       {
+        "at": "@full",
+        "pose": "pointUp",
+        "face": "excited"
+       }
+      ]
+     },
+     {
+      "type": "text",
+      "text": "FULL VIDEO\nON THE CHANNEL",
+      "font": "title",
+      "size": 96,
+      "color": "#2f7fb8",
+      "outline": "#1f1d1a",
+      "x": 1250,
+      "y": 450,
+      "in": "@full"
+     }
+    ]
+   }
+  ]
+ },
+ "extra_shorts": [
+  {
+   "header": "What happens to your body in space?",
+   "title": "What space does to your body 🚀 #whatif #space",
+   "description": "Puffy face, bird legs, and 5 extra centimeters. Full video on the channel! #whatif #space #iss #animation",
+   "scenes": [
+    "i10",
+    "i11",
+    "i13",
+    {
+     "id": "so2",
+     "say": "And it gets weirder. Full video on the channel.",
+     "bg": "blue",
+     "ground": 900,
+     "hold": 0.6,
+     "items": [
+      {
+       "type": "guy",
+       "x": 600,
+       "y": 900,
+       "pose": "shrug",
+       "face": "smirk",
+       "keys": [
+        {
+         "at": "@full",
+         "pose": "pointUp",
+         "face": "excited"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "text": "FULL VIDEO\nON THE CHANNEL",
+       "font": "title",
+       "size": 96,
+       "color": "#2f7fb8",
+       "outline": "#1f1d1a",
+       "x": 1250,
+       "y": 450,
+       "in": "@full"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "thumb": {
+  "bg": "module",
+  "items": [
+   {
+    "type": "cabin",
+    "x": 960,
+    "y": 540
+   },
+   {
+    "type": "blob",
+    "x": 1350,
+    "y": 420,
+    "r": 170,
+    "color": "#fff176"
+   },
+   {
+    "type": "guy",
+    "x": 560,
+    "y": 900,
+    "s": 1.25,
+    "pose": "shock",
+    "face": "scared"
+   },
+   {
+    "type": "text",
+    "text": "IT WAS\nPEE?!",
+    "font": "title",
+    "size": 150,
+    "color": "#ffd54a",
+    "outline": "#1f1d1a",
+    "x": 1350,
+    "y": 820
+   }
+  ]
+ },
+ "meta": {
+  "titles": [
+   "What If You Lived on the Space Station?",
+   "I Lived on the Space Station for 6 Months (Animated)",
+   "What Living on the ISS Really Does to You"
+  ],
+  "description": "What would it really be like to live on the International Space Station for six months?\n\nIn this animated what-if, we ride a rocket to orbit in 9 minutes, learn why astronauts float even though gravity up there is still about 90% as strong, and find out what space does to your body: puffy face, bird legs, 5 extra centimeters and bone loss. Then daily life: tortillas instead of bread, liquid salt and pepper, a $23 million toilet, recycled pee, tears that don't fall, fires that burn as blue balls, 16 sunrises a day, and the long fall home.\n\nChapters\n0:00 The challenge\nNumbers are rounded estimates.\n\nWould you spend six months up there? Tell me in the comments!\n\n#whatif #space #iss #astronaut #animation",
+  "tags": [
+   "what if",
+   "what if you lived on the space station",
+   "international space station",
+   "iss",
+   "life on the iss",
+   "astronaut",
+   "space station",
+   "living in space",
+   "microgravity",
+   "space toilet",
+   "orbit",
+   "space",
+   "science",
+   "stick figure animation",
+   "hypothetical",
+   "animated story"
+  ],
+  "short_title": "Astronauts drink recycled pee?! 🚀 #whatif #space",
+  "short_description": "98% of the water on the space station is recycled. Yes, including that. Full video on the channel! #whatif #iss #space #animation",
+  "pinned_comment": "Six months on the space station: tortillas, recycled coffee and 16 sunrises a day. Would you go? 🚀👇"
+ }
+}

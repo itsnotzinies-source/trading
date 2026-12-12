@@ -66,3 +66,45 @@ export const Warp: PropFC = ({it, lt}) => {
   }
   return <g>{lines}</g>;
 };
+
+// Estação Espacial Internacional simplificada (origem: centro). w = largura total
+export const Station: PropFC = ({it, t}) => {
+  const w = num(it.w, 700);
+  const u = w / 700;
+  const panel = (x: number, y: number, key: string) => (
+    <g key={key} transform={`translate(${x} ${y})`}>
+      <rect x={-34 * u} y={-110 * u} width={68 * u} height={220 * u} fill="#3f5fa8" stroke={INK} strokeWidth={4} />
+      {[...Array(6)].map((_, i) => (
+        <line key={i} x1={-34 * u} y1={(-110 + (i + 1) * 31.4) * u} x2={34 * u} y2={(-110 + (i + 1) * 31.4) * u} stroke="#9fb7e8" strokeWidth={2} />
+      ))}
+      <line x1={0} y1={-110 * u} x2={0} y2={110 * u} stroke="#9fb7e8" strokeWidth={2} />
+    </g>
+  );
+  const blink = Math.sin(t * 6) > 0.6;
+  const fl = 1 + Math.sin(t * 13) * 0.08;
+  return (
+    <g>
+      {it.burn ? (
+        <g transform={`scale(${fl})`}>
+          <path d={`M ${-w * 0.55} ${-120 * u} Q ${-w * 1.3} ${-260 * u} ${-w * 1.6} ${-60 * u} Q ${-w * 1.2} ${40 * u} ${-w * 0.55} ${130 * u} Z`} fill="#ff6d00" opacity={0.9} />
+          <path d={`M ${-w * 0.5} ${-70 * u} Q ${-w} ${-150 * u} ${-w * 1.2} ${-30 * u} Q ${-w * 0.9} ${40 * u} ${-w * 0.5} ${80 * u} Z`} fill="#ffd54f" opacity={0.95} />
+          <ellipse cx={0} cy={0} rx={w * 0.62} ry={170 * u} fill="#ff9100" opacity={0.7} />
+        </g>
+      ) : null}
+      {/* treliça */}
+      <rect x={-w / 2} y={-10 * u} width={w} height={20 * u} fill="#b0b7c3" stroke={INK} strokeWidth={4} />
+      {[...Array(14)].map((_, i) => (
+        <line key={i} x1={-w / 2 + (i * w) / 14} y1={-10 * u} x2={-w / 2 + ((i + 1) * w) / 14} y2={10 * u} stroke={INK} strokeWidth={2} />
+      ))}
+      {[-310, -230, 230, 310].map((x, i) => panel(x * u, 0, `p${i}`))}
+      {/* módulos */}
+      <rect x={-120 * u} y={20 * u} width={240 * u} height={44 * u} rx={20 * u} fill="#eceff1" stroke={INK} strokeWidth={4} />
+      <rect x={-22 * u} y={-60 * u} width={44 * u} height={150 * u} rx={18 * u} fill="#e0e4e8" stroke={INK} strokeWidth={4} />
+      <rect x={-80 * u} y={64 * u} width={160 * u} height={34 * u} rx={15 * u} fill="#f5f5f5" stroke={INK} strokeWidth={4} />
+      {/* radiadores */}
+      <rect x={-160 * u} y={-70 * u} width={34 * u} height={60 * u} fill="#fafafa" stroke={INK} strokeWidth={3} />
+      <rect x={126 * u} y={-70 * u} width={34 * u} height={60 * u} fill="#fafafa" stroke={INK} strokeWidth={3} />
+      <circle cx={w / 2 - 6} cy={0} r={6 * u} fill={blink ? '#ff5252' : '#7f1d1d'} />
+    </g>
+  );
+};

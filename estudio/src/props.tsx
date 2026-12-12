@@ -7,7 +7,8 @@ import type {Item} from './types';
 import {Crater, Dome, Dust} from './moonprops';
 import {DiamondRain, GasGiant, Pluto, Tub, Wind} from './planetprops';
 import {Aurora, EarthCut, MagField, Strata} from './earthprops';
-import {Galaxy, Warp} from './spaceprops';
+import {Galaxy, Station, Warp} from './spaceprops';
+import {Blob, Bone, Bottle, Cabin, Capsule, Cupola, Flame, SleepBag, SpaceToilet, Tortilla, Treadmill} from './issprops';
 
 export type PropFC = React.FC<{it: Item; t: number; lt: number; k: number; accent: string; dark?: boolean}>;
 
@@ -2210,6 +2211,18 @@ export const PROPS: Record<string, PropFC> = {
   aurora: Aurora,
   galaxy: Galaxy,
   warp: Warp,
+  station: Station,
+  cabin: Cabin,
+  cupola: Cupola,
+  blob: Blob,
+  flame: Flame,
+  spacetoilet: SpaceToilet,
+  sleepbag: SleepBag,
+  treadmill: Treadmill,
+  bone: Bone,
+  tortilla: Tortilla,
+  bottle: Bottle,
+  capsule: Capsule,
   gasgiant: GasGiant,
   pluto: Pluto,
   tub: Tub,

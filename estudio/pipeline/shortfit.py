@@ -12,6 +12,7 @@ MARGIN = 30
 
 # meia largura aproximada (a escala s=1) dos adereços mais comuns
 PROP_HALF = {
+    'spacetoilet': 230, 'sleepbag': 100, 'treadmill': 180, 'tortilla': 110, 'bottle': 55, 'capsule': 120, 'flame': 50,
     'tub': 280, 'crater': 130, 'dome': 210, 'ball': 50, 'scale': 120, 'eye': 135, 'shirt': 110, 'frog': 150, 'penguin': 70, 'hourglass': 80, 'chart': 280, 'tree': 160, 'house': 180, 'car': 150, 'rocket': 80, 'phone': 90, 'calendar': 150, 'window': 150,
     'dog': 100, 'ant': 70, 'shoe': 250, 'whale': 350, 'fish': 80, 'angler': 220, 'jelly': 70, 'turtle': 120,
     'sub': 220, 'crowd': 250, 'tv': 150, 'desk': 200, 'bed': 220, 'flag': 60, 'owl': 60, 'deer': 120,
@@ -22,12 +23,12 @@ PROP_HALF = {
     'ticket': 90, 'quake': 200, 'glass': 40, 'card': 70, 'letter': 70, 'papermap': 120, 'lamp': 60,
     'nightstand': 60, 'clock': 120, 'digital': 160, 'chair': 70, 'books': 80, 'shelf': 140, 'can': 50,
     'bolt': 60, 'trash': 60, 'leaf': 60, 'cube': 120, 'drop': 60, 'fire': 70, 'blanket': 200,
-    'bee': 80, 'flower': 70, 'fruit': 75, 'dino': 340,
+    'bee': 80, 'flower': 70, 'fruit': 75, 'dino': 340, 'station': 350,
 }
 # elementos de cenário que podem (e devem) sair das margens
 DECOR = {'diamonds', 'wind', 'shade', 'confetti', 'stars', 'rain', 'sea', 'wave', 'road', 'skyline', 'zzz', 'burst', 'bubbles',
          'vines', 'tunnel', 'crack', 'axis', 'cable', 'frame', 'hill', 'arrow', 'grass', 'skyring', 'meteors', 'dust',
-         'strata', 'warp', 'aurora'}
+         'strata', 'warp', 'aurora', 'cabin'}
 
 
 def item_half(it):
@@ -59,6 +60,13 @@ def item_half(it):
     if t == 'blackhole':
         r = float(it.get('r', 110))
         return None if r > 300 else r * 2.4
+    if t == 'cupola':
+        r = float(it.get('r', 380))
+        return None if r > 450 else r * s
+    if t == 'blob':
+        return float(it.get('r', 60)) * 1.1 * s
+    if t == 'bone':
+        return float(it.get('w', 420)) / 2 * s
     if t == 'earthcut':
         r = float(it.get('r', 300))
         return None if r > 450 else r * (2.1 if it.get('labels') else 1.08)
