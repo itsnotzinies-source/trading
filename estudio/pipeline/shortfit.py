@@ -26,7 +26,8 @@ PROP_HALF = {
 }
 # elementos de cenário que podem (e devem) sair das margens
 DECOR = {'diamonds', 'wind', 'shade', 'confetti', 'stars', 'rain', 'sea', 'wave', 'road', 'skyline', 'zzz', 'burst', 'bubbles',
-         'vines', 'tunnel', 'crack', 'axis', 'cable', 'frame', 'hill', 'arrow', 'grass', 'skyring', 'meteors', 'dust'}
+         'vines', 'tunnel', 'crack', 'axis', 'cable', 'frame', 'hill', 'arrow', 'grass', 'skyring', 'meteors', 'dust',
+         'strata', 'warp', 'aurora'}
 
 
 def item_half(it):
@@ -58,6 +59,14 @@ def item_half(it):
     if t == 'blackhole':
         r = float(it.get('r', 110))
         return None if r > 300 else r * 2.4
+    if t == 'earthcut':
+        r = float(it.get('r', 300))
+        return None if r > 450 else r * (2.1 if it.get('labels') else 1.08)
+    if t == 'magfield':
+        r = float(it.get('r', 200))
+        return None if r > 200 else r * (1.6 + 0.75 * float(it.get('n', 4)))
+    if t == 'galaxy':
+        return float(it.get('r', 220)) * 1.1
     if t in ('fullmoon', 'planet', 'globe', 'moon', 'ringglobe', 'gasgiant', 'pluto'):
         r = float(it.get('r', 100))
         ringed = it.get('ring') or t == 'ringglobe' or (t == 'gasgiant' and it.get('kind') in ('saturn', 'uranus') and it.get('ring') is not False)

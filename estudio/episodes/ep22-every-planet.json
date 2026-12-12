@@ -1,0 +1,5251 @@
+{
+ "id": "ep22-every-planet",
+ "title": "What If You Spent a Day on Every Planet?",
+ "voice": "am_michael",
+ "speed": 1.05,
+ "accent": "#ffb74d",
+ "captions": "long",
+ "music": {
+  "mood": "space",
+  "seed": 211,
+  "vol": 0.08
+ },
+ "scenes": [
+  {
+   "id": "p01",
+   "say": "You're standing on a planet where a single day lasts longer than a whole year. Tomorrow, you'll be on a planet with no ground at all. And out of the eight planets in our solar system, there's exactly one where you could take off your helmet and survive. So let's spend one day on every single planet.",
+   "bg": "venus",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06,
+    "punch": [
+     {
+      "at": "@every",
+      "amt": 0.07
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@day",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@ground",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@helmet",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@every",
+     "name": "magic",
+     "vol": 0.5
+    }
+   ],
+   "items": [
+    {
+     "type": "globe",
+     "x": 1350,
+     "y": 330,
+     "r": 150,
+     "speed": 3,
+     "sea": "#e8c27e",
+     "land": "#cf9c52",
+     "out": "@ground"
+    },
+    {
+     "type": "text",
+     "text": "1 DAY > 1 YEAR",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 570,
+     "in": "@day",
+     "out": "@ground"
+    },
+    {
+     "type": "gasgiant",
+     "kind": "jupiter",
+     "x": 1350,
+     "y": 330,
+     "r": 170,
+     "in": "@ground",
+     "out": "@helmet"
+    },
+    {
+     "type": "text",
+     "text": "NO GROUND",
+     "font": "title",
+     "size": 90,
+     "color": "#ffffff",
+     "x": 1350,
+     "y": 590,
+     "in": "@ground",
+     "box": "#e53935",
+     "out": "@helmet"
+    },
+    {
+     "type": "globe",
+     "x": 1350,
+     "y": 330,
+     "r": 150,
+     "speed": 8,
+     "in": "@helmet",
+     "out": "@every"
+    },
+    {
+     "type": "text",
+     "text": "ONLY ONE\nIS SAFE",
+     "font": "title",
+     "size": 80,
+     "color": "#81d4fa",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 600,
+     "in": "@helmet",
+     "out": "@every"
+    },
+    {
+     "type": "text",
+     "text": "A DAY ON\nEVERY PLANET",
+     "font": "title",
+     "size": 120,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 420,
+     "in": "@every"
+    },
+    {
+     "type": "guy",
+     "x": 550,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "acc": [
+      "helmet"
+     ],
+     "shirt": "#eceff1",
+     "keys": [
+      {
+       "at": "@day",
+       "pose": "shock",
+       "face": "wow"
+      },
+      {
+       "at": "@ground",
+       "pose": "scared",
+       "face": "worried"
+      },
+      {
+       "at": "@helmet",
+       "pose": "think",
+       "face": "think"
+      },
+      {
+       "at": "@every",
+       "pose": "cheer",
+       "face": "excited"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p02",
+   "say": "Here are the rules. You get a rocket, and a magic space suit that keeps you alive no matter what. But on every planet, we'll also check one thing: how long you'd last without it. We start closest to the Sun, and work our way out.",
+   "bg": "space",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@rocket",
+     "name": "whooshup",
+     "vol": 0.45
+    },
+    {
+     "at": "@suit",
+     "name": "sparkle",
+     "vol": 0.45
+    },
+    {
+     "at": "@without",
+     "name": "tick",
+     "vol": 0.4
+    },
+    {
+     "at": "@Sun",
+     "name": "whoosh",
+     "vol": 0.35
+    }
+   ],
+   "items": [
+    {
+     "type": "rocket",
+     "x": 1650,
+     "y": 0,
+     "s": 0.9,
+     "in": "@rocket",
+     "to": [
+      {
+       "at": "@rocket",
+       "y": 1150
+      },
+      {
+       "at": "@suit",
+       "y": 700
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "MAGIC SUIT",
+     "font": "title",
+     "size": 90,
+     "color": "#ffffff",
+     "x": 1150,
+     "y": 300,
+     "in": "@suit",
+     "box": "#43a047",
+     "out": "@Sun"
+    },
+    {
+     "type": "text",
+     "text": "HOW LONG\nWITHOUT IT?",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1150,
+     "y": 520,
+     "in": "@without",
+     "out": "@Sun"
+    },
+    {
+     "type": "sun",
+     "x": 1350,
+     "y": 450,
+     "r": 150,
+     "in": "@Sun"
+    },
+    {
+     "type": "guy",
+     "x": 550,
+     "y": 760,
+     "pose": "float",
+     "face": "happy",
+     "acc": [
+      "helmet"
+     ],
+     "shirt": "#eceff1",
+     "keys": [
+      {
+       "at": "@rocket",
+       "pose": "point",
+       "face": "excited",
+       "y": 760
+      },
+      {
+       "at": "@suit",
+       "pose": "hips",
+       "face": "proud",
+       "y": 760
+      },
+      {
+       "at": "@without",
+       "pose": "think",
+       "face": "worried",
+       "y": 760
+      },
+      {
+       "at": "@Sun",
+       "pose": "pointUp",
+       "face": "wow",
+       "y": 760
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p03",
+   "say": "Our solar system has eight planets. Four small, rocky ones close to the Sun: Mercury, Venus, Earth and Mars. Then four giants, made mostly of gas and ice: Jupiter, Saturn, Uranus and Neptune. And the space between them is enormous.",
+   "bg": "space",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.04
+   },
+   "sfx": [
+    {
+     "at": "@Mercury",
+     "name": "pop",
+     "vol": 0.3
+    },
+    {
+     "at": "@Venus",
+     "name": "pop",
+     "vol": 0.3
+    },
+    {
+     "at": "@Earth",
+     "name": "pop",
+     "vol": 0.3
+    },
+    {
+     "at": "@Mars",
+     "name": "pop",
+     "vol": 0.3
+    },
+    {
+     "at": "@Jupiter",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@Saturn",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@Uranus",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@Neptune",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@enormous",
+     "name": "whoosh",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "sun",
+     "x": -40,
+     "y": 560,
+     "r": 230
+    },
+    {
+     "type": "globe",
+     "x": 330,
+     "y": 560,
+     "r": 20,
+     "speed": 4,
+     "sea": "#a39e95",
+     "land": "#857f76",
+     "craters": true,
+     "in": "@Mercury"
+    },
+    {
+     "type": "globe",
+     "x": 445,
+     "y": 560,
+     "r": 32,
+     "speed": 3,
+     "sea": "#e8c27e",
+     "land": "#cf9c52",
+     "in": "@Venus"
+    },
+    {
+     "type": "globe",
+     "x": 570,
+     "y": 560,
+     "r": 34,
+     "speed": 8,
+     "in": "@Earth"
+    },
+    {
+     "type": "globe",
+     "x": 690,
+     "y": 560,
+     "r": 24,
+     "speed": 6,
+     "sea": "#d36c3c",
+     "land": "#a84a25",
+     "in": "@Mars"
+    },
+    {
+     "type": "gasgiant",
+     "kind": "jupiter",
+     "x": 900,
+     "y": 560,
+     "r": 90,
+     "in": "@Jupiter"
+    },
+    {
+     "type": "gasgiant",
+     "kind": "saturn",
+     "x": 1170,
+     "y": 560,
+     "r": 72,
+     "in": "@Saturn"
+    },
+    {
+     "type": "gasgiant",
+     "kind": "uranus",
+     "x": 1440,
+     "y": 560,
+     "r": 50,
+     "in": "@Uranus"
+    },
+    {
+     "type": "gasgiant",
+     "kind": "neptune",
+     "x": 1660,
+     "y": 560,
+     "r": 48,
+     "in": "@Neptune"
+    },
+    {
+     "type": "text",
+     "text": "ROCKY",
+     "font": "title",
+     "size": 60,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 510,
+     "y": 420,
+     "in": "@rocky"
+    },
+    {
+     "type": "text",
+     "text": "GIANTS",
+     "font": "title",
+     "size": 60,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1280,
+     "y": 380,
+     "in": "@giants"
+    },
+    {
+     "type": "arrow",
+     "x": 300,
+     "y": 760,
+     "x2": 1400,
+     "y2": 0,
+     "bend": 0.02,
+     "in": "@enormous",
+     "color": "#ffd54a"
+    }
+   ]
+  },
+  {
+   "id": "p04",
+   "say": "To get a feel for it: if the Sun were as tall as a door, Earth would be a tiny coin about 200 meters away. And Neptune? More than six kilometers down the road. Space is mostly, well, space.",
+   "bg": "street",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@door",
+     "name": "knock",
+     "vol": 0.4
+    },
+    {
+     "at": "@coin",
+     "name": "cash",
+     "vol": 0.35
+    },
+    {
+     "at": "@Neptune",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@well",
+     "name": "pop",
+     "vol": 0.35
+    }
+   ],
+   "items": [
+    {
+     "type": "sun",
+     "x": 330,
+     "y": 760,
+     "r": 140,
+     "in": "@door"
+    },
+    {
+     "type": "text",
+     "text": "SUN",
+     "font": "title",
+     "size": 60,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 330,
+     "y": 520,
+     "in": "@door"
+    },
+    {
+     "type": "ball",
+     "x": 1500,
+     "y": 890,
+     "d": 16,
+     "color": "#64b5f6",
+     "in": "@coin"
+    },
+    {
+     "type": "text",
+     "text": "EARTH\n200 M AWAY",
+     "font": "title",
+     "size": 60,
+     "color": "#2f7fb8",
+     "outline": "#1f1d1a",
+     "x": 1500,
+     "y": 700,
+     "in": "@coin"
+    },
+    {
+     "type": "text",
+     "text": "NEPTUNE:\n6 KM AWAY",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1500,
+     "y": 330,
+     "in": "@Neptune"
+    },
+    {
+     "type": "guy",
+     "x": 700,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "acc": [
+      "helmet"
+     ],
+     "shirt": "#eceff1",
+     "keys": [
+      {
+       "at": "@door",
+       "pose": "point",
+       "face": "happy"
+      },
+      {
+       "at": "@coin",
+       "pose": "walk",
+       "face": "happy",
+       "x": 1100
+      },
+      {
+       "at": "@Neptune",
+       "pose": "shock",
+       "face": "wow",
+       "x": 1100
+      },
+      {
+       "at": "@well",
+       "pose": "shrug",
+       "face": "smirk",
+       "x": 1100
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p05",
+   "say": "First stop: Mercury, the closest planet to the Sun. From here, the Sun looks almost three times bigger than it does from Earth. And gravity is weak, only about a third of Earth's, so you can bounce around like on the Moon.",
+   "bg": "mercury",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@Mercury",
+     "name": "magic",
+     "vol": 0.45
+    },
+    {
+     "at": "@three",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@gravity",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@bounce",
+     "name": "boing",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "text",
+     "text": "STOP 1: MERCURY",
+     "font": "title",
+     "size": 54,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 72,
+     "in": 0
+    },
+    {
+     "type": "sun",
+     "x": 360,
+     "y": 270,
+     "r": 170,
+     "in": "@Sun"
+    },
+    {
+     "type": "crater",
+     "x": 1500,
+     "y": 918,
+     "w": 240
+    },
+    {
+     "type": "crater",
+     "x": 1050,
+     "y": 918,
+     "w": 160
+    },
+    {
+     "type": "text",
+     "text": "SUN LOOKS\n3× BIGGER",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 360,
+     "in": "@three",
+     "out": "@gravity"
+    },
+    {
+     "type": "text",
+     "text": "1/3 GRAVITY",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 360,
+     "in": "@gravity"
+    },
+    {
+     "type": "guy",
+     "x": 700,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "acc": [
+      "helmet"
+     ],
+     "shirt": "#eceff1",
+     "keys": [
+      {
+       "at": "@Sun",
+       "pose": "pointUp",
+       "face": "wow"
+      },
+      {
+       "at": "@gravity",
+       "pose": "hips",
+       "face": "happy"
+      },
+      {
+       "at": "@bounce",
+       "pose": "jump",
+       "face": "excited",
+       "y": 700
+      },
+      {
+       "at": "@Moon",
+       "pose": "float",
+       "face": "grin",
+       "y": 640
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p06",
+   "say": "But here's the weird part. Mercury spins so slowly that one full day, from sunrise to sunrise, lasts 176 Earth days. That's two whole Mercury years. So you'd celebrate two birthdays before seeing a single sunset.",
+   "bg": "mercury",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@slowly",
+     "name": "tick",
+     "vol": 0.35
+    },
+    {
+     "at": "@176",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@years",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@celebrate",
+     "name": "sparkle",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "sun",
+     "x": 1700,
+     "y": 860,
+     "r": 70
+    },
+    {
+     "type": "crater",
+     "x": 300,
+     "y": 918,
+     "w": 180
+    },
+    {
+     "type": "bignum",
+     "x": 1300,
+     "y": 360,
+     "value": 176,
+     "suffix": " DAYS",
+     "size": 120,
+     "label": "ONE MERCURY DAY",
+     "labelColor": "#ffffff",
+     "labelSize": 44,
+     "in": "@176",
+     "out": "@celebrate"
+    },
+    {
+     "type": "text",
+     "text": "= 2 MERCURY YEARS",
+     "font": "title",
+     "size": 70,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 560,
+     "in": "@years",
+     "out": "@celebrate"
+    },
+    {
+     "type": "text",
+     "text": "2 BIRTHDAYS,\n0 SUNSETS",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 400,
+     "in": "@celebrate"
+    },
+    {
+     "type": "confetti",
+     "x": 960,
+     "y": 400,
+     "in": "@celebrate"
+    },
+    {
+     "type": "guy",
+     "x": 650,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "acc": [
+      "helmet"
+     ],
+     "shirt": "#eceff1",
+     "keys": [
+      {
+       "at": "@slowly",
+       "pose": "think",
+       "face": "think"
+      },
+      {
+       "at": "@176",
+       "pose": "shock",
+       "face": "wow"
+      },
+      {
+       "at": "@celebrate",
+       "pose": "celebrate",
+       "face": "excited",
+       "hold": "balloon"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p07",
+   "say": "Your day here will be extreme. On the sunny side, the ground reaches about 430 degrees Celsius, hot enough to melt lead. On the night side, it drops to minus 180. There's almost no air to spread the heat around.",
+   "bg": "mercury",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@430",
+     "name": "alarm",
+     "vol": 0.3
+    },
+    {
+     "at": "@melt",
+     "name": "bubble",
+     "vol": 0.4
+    },
+    {
+     "at": "@night",
+     "name": "freeze",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "sun",
+     "x": 300,
+     "y": 230,
+     "r": 90,
+     "out": "@night"
+    },
+    {
+     "type": "shade",
+     "x": 960,
+     "y": 540,
+     "color": "#05070f",
+     "opacity": 0.6,
+     "in": "@night"
+    },
+    {
+     "type": "thermo",
+     "x": 1050,
+     "y": 650,
+     "from": 0.4,
+     "to": 0.97,
+     "dur": 1.5,
+     "in": "@430",
+     "out": "@night"
+    },
+    {
+     "type": "thermo",
+     "x": 1050,
+     "y": 650,
+     "from": 0.97,
+     "to": 0.03,
+     "dur": 1.5,
+     "in": "@night"
+    },
+    {
+     "type": "text",
+     "text": "+430°C",
+     "font": "title",
+     "size": 120,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 380,
+     "in": "@430",
+     "out": "@night"
+    },
+    {
+     "type": "text",
+     "text": "MELTS LEAD",
+     "font": "title",
+     "size": 60,
+     "color": "#ffffff",
+     "x": 1450,
+     "y": 530,
+     "in": "@melt",
+     "box": "#e53935",
+     "out": "@night"
+    },
+    {
+     "type": "text",
+     "text": "−180°C",
+     "font": "title",
+     "size": 120,
+     "color": "#64b5f6",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 400,
+     "in": "@minus"
+    },
+    {
+     "type": "guy",
+     "x": 600,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "acc": [
+      "helmet"
+     ],
+     "shirt": "#eceff1",
+     "keys": [
+      {
+       "at": "@sunny",
+       "pose": "tired",
+       "face": "tired"
+      },
+      {
+       "at": "@night",
+       "pose": "scared",
+       "face": "scared"
+      },
+      {
+       "at": "@air",
+       "pose": "shrug",
+       "face": "worried"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p08",
+   "say": "And yet, in deep craters near the poles, where sunlight never reaches, scientists have found ice. Water ice, on the planet closest to the Sun. But without your suit? There's no air at all. You'd pass out in about 15 seconds.",
+   "bg": "mercury",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@craters",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@ice",
+     "name": "sparkle",
+     "vol": 0.45
+    },
+    {
+     "at": "@without",
+     "name": "wrong",
+     "vol": 0.35
+    },
+    {
+     "at": "@15",
+     "name": "tick",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "crater",
+     "x": 1300,
+     "y": 918,
+     "w": 360,
+     "ice": true,
+     "in": "@craters",
+     "out": "@without"
+    },
+    {
+     "type": "text",
+     "text": "WATER ICE!",
+     "font": "title",
+     "size": 90,
+     "color": "#81d4fa",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 640,
+     "in": "@ice",
+     "out": "@without"
+    },
+    {
+     "type": "text",
+     "text": "WITHOUT A SUIT:",
+     "font": "title",
+     "size": 70,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 330,
+     "in": "@without"
+    },
+    {
+     "type": "text",
+     "text": "~15 SECONDS",
+     "font": "title",
+     "size": 110,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 470,
+     "in": "@15"
+    },
+    {
+     "type": "guy",
+     "x": 600,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "acc": [
+      "helmet"
+     ],
+     "shirt": "#eceff1",
+     "keys": [
+      {
+       "at": "@craters",
+       "pose": "point",
+       "face": "happy"
+      },
+      {
+       "at": "@ice",
+       "pose": "cheer",
+       "face": "wow"
+      },
+      {
+       "at": "@without",
+       "pose": "scared",
+       "face": "worried"
+      },
+      {
+       "at": "@15",
+       "pose": "tired",
+       "face": "dizzy"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p09",
+   "say": "Next stop: Venus. It's almost the same size as Earth, and it's often called Earth's twin. But it's more like the evil twin. As you fly down, you pass through thick clouds made of sulfuric acid. And then, it gets worse.",
+   "bg": "space",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@Venus",
+     "name": "magic",
+     "vol": 0.45
+    },
+    {
+     "at": "@twin",
+     "name": "chime",
+     "vol": 0.4
+    },
+    {
+     "at": "@evil",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@clouds",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@worse",
+     "name": "rumble",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "text",
+     "text": "STOP 2: VENUS",
+     "font": "title",
+     "size": 54,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 72,
+     "in": 0
+    },
+    {
+     "type": "globe",
+     "x": 1250,
+     "y": 470,
+     "r": 190,
+     "speed": 3,
+     "sea": "#e8c27e",
+     "land": "#cf9c52",
+     "out": "@clouds"
+    },
+    {
+     "type": "globe",
+     "x": 600,
+     "y": 470,
+     "r": 180,
+     "speed": 8,
+     "in": "@size",
+     "out": "@clouds"
+    },
+    {
+     "type": "text",
+     "text": "TWINS?",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 930,
+     "y": 230,
+     "in": "@twin",
+     "out": "@evil"
+    },
+    {
+     "type": "text",
+     "text": "EVIL TWIN",
+     "font": "title",
+     "size": 80,
+     "color": "#ffffff",
+     "x": 1250,
+     "y": 760,
+     "in": "@evil",
+     "box": "#e53935",
+     "out": "@clouds"
+    },
+    {
+     "type": "cloud",
+     "x": 300,
+     "y": 760,
+     "w": 420,
+     "color": "#e2cf6a",
+     "in": "@clouds"
+    },
+    {
+     "type": "cloud",
+     "x": 900,
+     "y": 820,
+     "w": 520,
+     "color": "#e2cf6a",
+     "in": "@clouds"
+    },
+    {
+     "type": "cloud",
+     "x": 1550,
+     "y": 740,
+     "w": 460,
+     "color": "#e2cf6a",
+     "in": "@clouds"
+    },
+    {
+     "type": "cloud",
+     "x": 600,
+     "y": 520,
+     "w": 300,
+     "color": "#e2cf6a",
+     "in": "@clouds"
+    },
+    {
+     "type": "cloud",
+     "x": 1300,
+     "y": 560,
+     "w": 340,
+     "color": "#e2cf6a",
+     "in": "@clouds"
+    },
+    {
+     "type": "text",
+     "text": "SULFURIC ACID\nCLOUDS",
+     "font": "title",
+     "size": 90,
+     "color": "#ffffff",
+     "x": 960,
+     "y": 300,
+     "in": "@acid",
+     "box": "#e53935"
+    },
+    {
+     "type": "rocket",
+     "x": 960,
+     "y": 0,
+     "s": 0.7,
+     "rot": 180,
+     "in": "@fly",
+     "to": [
+      {
+       "at": "@fly",
+       "y": 350
+      },
+      {
+       "at": "end",
+       "y": 700
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p10",
+   "say": "Venus is the hottest planet in the solar system. Even hotter than Mercury, at around 465 degrees, day and night. Its thick atmosphere of carbon dioxide traps the heat, like a blanket that never comes off.",
+   "bg": "venus",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@hottest",
+     "name": "alarm",
+     "vol": 0.3
+    },
+    {
+     "at": "@465",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@carbon",
+     "name": "whoosh",
+     "vol": 0.35
+    },
+    {
+     "at": "@blanket",
+     "name": "thud",
+     "vol": 0.35
+    }
+   ],
+   "items": [
+    {
+     "type": "rock",
+     "x": 1750,
+     "y": 900,
+     "w": 220,
+     "h": 110,
+     "color": "#4a3320"
+    },
+    {
+     "type": "thermo",
+     "x": 1050,
+     "y": 650,
+     "from": 0.5,
+     "to": 0.99,
+     "dur": 1.5,
+     "in": "@465"
+    },
+    {
+     "type": "text",
+     "text": "HOTTEST\nPLANET",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 360,
+     "in": "@hottest",
+     "out": "@465"
+    },
+    {
+     "type": "text",
+     "text": "465°C",
+     "font": "title",
+     "size": 130,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 380,
+     "in": "@465",
+     "out": "@carbon"
+    },
+    {
+     "type": "text",
+     "text": "DAY AND NIGHT",
+     "font": "title",
+     "size": 60,
+     "color": "#ffffff",
+     "x": 1450,
+     "y": 530,
+     "in": "@night",
+     "box": "#e53935",
+     "out": "@carbon"
+    },
+    {
+     "type": "text",
+     "text": "CO2 TRAPS\nTHE HEAT",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 400,
+     "in": "@carbon"
+    },
+    {
+     "type": "guy",
+     "x": 600,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "acc": [
+      "helmet"
+     ],
+     "shirt": "#eceff1",
+     "keys": [
+      {
+       "at": "@hottest",
+       "pose": "shock",
+       "face": "wow"
+      },
+      {
+       "at": "@465",
+       "pose": "tired",
+       "face": "tired"
+      },
+      {
+       "at": "@blanket",
+       "pose": "facepalm",
+       "face": "dizzy"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p11",
+   "say": "Then there's the pressure. The air on Venus is so thick that standing on the surface feels like being almost a kilometer deep in the ocean. About 90 times the pressure on Earth. It would crush you like a soda can.",
+   "bg": "venus",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05,
+    "punch": [
+     {
+      "at": "@crush",
+      "amt": 0.06
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@pressure",
+     "name": "rumble",
+     "vol": 0.4
+    },
+    {
+     "at": "@kilometer",
+     "name": "bubble",
+     "vol": 0.4
+    },
+    {
+     "at": "@90",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@crush",
+     "name": "thud",
+     "vol": 0.5
+    },
+    {
+     "at": "@soda",
+     "name": "scratch",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "sub",
+     "x": 1400,
+     "y": 620,
+     "s": 0.8,
+     "in": "@kilometer",
+     "out": "@90"
+    },
+    {
+     "type": "text",
+     "text": "= 1 KM\nUNDERWATER",
+     "font": "title",
+     "size": 80,
+     "color": "#81d4fa",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 330,
+     "in": "@kilometer",
+     "out": "@90"
+    },
+    {
+     "type": "text",
+     "text": "90× PRESSURE",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 330,
+     "in": "@90"
+    },
+    {
+     "type": "can",
+     "x": 1400,
+     "y": 820,
+     "in": "@crush",
+     "text": "SODA"
+    },
+    {
+     "type": "text",
+     "text": "CRUNCH!",
+     "font": "title",
+     "size": 90,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 580,
+     "in": "@soda",
+     "rot": -8
+    },
+    {
+     "type": "guy",
+     "x": 600,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "acc": [
+      "helmet"
+     ],
+     "shirt": "#eceff1",
+     "keys": [
+      {
+       "at": "@pressure",
+       "pose": "think",
+       "face": "worried"
+      },
+      {
+       "at": "@kilometer",
+       "pose": "shock",
+       "face": "wow"
+      },
+      {
+       "at": "@crush",
+       "pose": "scared",
+       "face": "scared"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p12",
+   "say": "Venus is weird in another way, too. It spins backwards. So here, the Sun rises in the west and sets in the east. And one turn takes 243 Earth days, longer than its entire year of 225 days.",
+   "bg": "venus",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@backwards",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@rises",
+     "name": "chime",
+     "vol": 0.4
+    },
+    {
+     "at": "@243",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@225",
+     "name": "pop",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "sun",
+     "x": 1720,
+     "y": 900,
+     "r": 80,
+     "in": "@rises",
+     "to": [
+      {
+       "at": "@rises",
+       "x": 1600,
+       "y": 880
+      },
+      {
+       "at": "end",
+       "x": 1450,
+       "y": 260
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "W",
+     "font": "title",
+     "size": 60,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1840,
+     "y": 850,
+     "in": "@west"
+    },
+    {
+     "type": "text",
+     "text": "E",
+     "font": "title",
+     "size": 60,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 90,
+     "y": 850,
+     "in": "@east"
+    },
+    {
+     "type": "text",
+     "text": "IT SPINS\nBACKWARDS!",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1000,
+     "y": 360,
+     "in": "@backwards",
+     "out": "@243"
+    },
+    {
+     "type": "text",
+     "text": "1 SPIN = 243 DAYS",
+     "font": "title",
+     "size": 70,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1000,
+     "y": 330,
+     "in": "@243"
+    },
+    {
+     "type": "text",
+     "text": "1 YEAR = 225 DAYS",
+     "font": "title",
+     "size": 60,
+     "color": "#ffffff",
+     "x": 1000,
+     "y": 460,
+     "in": "@225",
+     "box": "#e53935"
+    },
+    {
+     "type": "guy",
+     "x": 450,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "acc": [
+      "helmet"
+     ],
+     "shirt": "#eceff1",
+     "keys": [
+      {
+       "at": "@backwards",
+       "pose": "shock",
+       "face": "wow"
+      },
+      {
+       "at": "@rises",
+       "pose": "point",
+       "face": "think",
+       "dir": 1
+      },
+      {
+       "at": "@243",
+       "pose": "facepalm",
+       "face": "dizzy"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p13",
+   "say": "No human has ever been there, but we have sent robots. In 1982, the Soviet probe Venera 13 landed and kept working for just over two hours, before the heat and pressure destroyed it. Without your suit, you'd be crushed and cooked almost instantly.",
+   "bg": "venus",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@robots",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@Venera",
+     "name": "chime",
+     "vol": 0.4
+    },
+    {
+     "at": "@hours",
+     "name": "clock",
+     "vol": 0.35
+    },
+    {
+     "at": "@destroyed",
+     "name": "glitch",
+     "vol": 0.4
+    },
+    {
+     "at": "@Without",
+     "name": "wrong",
+     "vol": 0.35
+    },
+    {
+     "at": "@instantly",
+     "name": "thud",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "satellite",
+     "x": 1300,
+     "y": 760,
+     "s": 0.8,
+     "in": "@robots",
+     "out": "@Without"
+    },
+    {
+     "type": "text",
+     "text": "VENERA 13",
+     "font": "title",
+     "size": 70,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 520,
+     "in": "@Venera",
+     "out": "@Without"
+    },
+    {
+     "type": "clock",
+     "x": 1700,
+     "y": 560,
+     "r": 80,
+     "spin": true,
+     "in": "@hours",
+     "out": "@Without"
+    },
+    {
+     "type": "text",
+     "text": "2 HOURS",
+     "font": "title",
+     "size": 60,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1700,
+     "y": 400,
+     "in": "@hours",
+     "out": "@Without"
+    },
+    {
+     "type": "text",
+     "text": "WITHOUT A SUIT:",
+     "font": "title",
+     "size": 70,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 330,
+     "in": "@Without"
+    },
+    {
+     "type": "text",
+     "text": "INSTANTLY",
+     "font": "title",
+     "size": 110,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 470,
+     "in": "@instantly"
+    },
+    {
+     "type": "guy",
+     "x": 600,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "acc": [
+      "helmet"
+     ],
+     "shirt": "#eceff1",
+     "keys": [
+      {
+       "at": "@robots",
+       "pose": "point",
+       "face": "happy"
+      },
+      {
+       "at": "@destroyed",
+       "pose": "shock",
+       "face": "wow"
+      },
+      {
+       "at": "@Without",
+       "pose": "scared",
+       "face": "worried"
+      },
+      {
+       "at": "@instantly",
+       "pose": "facepalm",
+       "face": "dizzy"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p14",
+   "say": "We fly past Earth for now, we'll come back to it, and land on Mars. At first it feels familiar. A day here lasts 24 hours and 37 minutes, almost exactly like home. The sky is a dusty orange. And the sunsets are blue.",
+   "bg": "mars",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@Mars",
+     "name": "magic",
+     "vol": 0.45
+    },
+    {
+     "at": "@24",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@orange",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@blue",
+     "name": "sparkle",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "text",
+     "text": "STOP 3: MARS",
+     "font": "title",
+     "size": 54,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 72,
+     "in": 0
+    },
+    {
+     "type": "globe",
+     "x": 1650,
+     "y": 220,
+     "r": 70,
+     "speed": 8,
+     "out": "@Mars"
+    },
+    {
+     "type": "clock",
+     "x": 1350,
+     "y": 560,
+     "r": 100,
+     "in": "@24",
+     "out": "@sunsets"
+    },
+    {
+     "type": "text",
+     "text": "24 H 37 MIN",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 330,
+     "in": "@24",
+     "out": "@sunsets"
+    },
+    {
+     "type": "shade",
+     "x": 960,
+     "y": 540,
+     "color": "#2a3a8a",
+     "opacity": 0.55,
+     "in": "@sunsets"
+    },
+    {
+     "type": "ball",
+     "x": 1350,
+     "y": 880,
+     "d": 120,
+     "color": "#dff0ff",
+     "in": "@sunsets"
+    },
+    {
+     "type": "text",
+     "text": "BLUE SUNSETS",
+     "font": "title",
+     "size": 90,
+     "color": "#90caf9",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 400,
+     "in": "@sunsets"
+    },
+    {
+     "type": "guy",
+     "x": 600,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "acc": [
+      "helmet"
+     ],
+     "shirt": "#eceff1",
+     "keys": [
+      {
+       "at": "@familiar",
+       "pose": "hips",
+       "face": "happy"
+      },
+      {
+       "at": "@24",
+       "pose": "point",
+       "face": "happy"
+      },
+      {
+       "at": "@sunsets",
+       "pose": "pointUp",
+       "face": "wow"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p15",
+   "say": "But it's freezing. The average temperature is around minus 60 degrees. And the air is more than a hundred times thinner than on Earth, and almost all carbon dioxide. You can't breathe it, and it can't keep you warm.",
+   "bg": "mars",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@freezing",
+     "name": "freeze",
+     "vol": 0.45
+    },
+    {
+     "at": "@thinner",
+     "name": "whoosh",
+     "vol": 0.35
+    },
+    {
+     "at": "@breathe",
+     "name": "wrong",
+     "vol": 0.35
+    }
+   ],
+   "items": [
+    {
+     "type": "thermo",
+     "x": 1050,
+     "y": 650,
+     "from": 0.5,
+     "to": 0.12,
+     "dur": 1.5,
+     "in": "@minus",
+     "out": "@thinner"
+    },
+    {
+     "type": "text",
+     "text": "−60°C",
+     "font": "title",
+     "size": 120,
+     "color": "#64b5f6",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 380,
+     "in": "@minus",
+     "out": "@thinner"
+    },
+    {
+     "type": "text",
+     "text": "AIR: 100×\nTHINNER",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 380,
+     "in": "@thinner",
+     "out": "@breathe"
+    },
+    {
+     "type": "text",
+     "text": "CAN'T\nBREATHE IT",
+     "font": "title",
+     "size": 90,
+     "color": "#ffffff",
+     "x": 1400,
+     "y": 380,
+     "in": "@breathe",
+     "box": "#e53935"
+    },
+    {
+     "type": "guy",
+     "x": 600,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "acc": [
+      "helmet"
+     ],
+     "shirt": "#eceff1",
+     "keys": [
+      {
+       "at": "@freezing",
+       "pose": "scared",
+       "face": "scared"
+      },
+      {
+       "at": "@thinner",
+       "pose": "think",
+       "face": "think"
+      },
+      {
+       "at": "@breathe",
+       "pose": "shock",
+       "face": "worried"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p16",
+   "say": "With so little pressure, water boils at a very low temperature. So without your suit, the water in your mouth and eyes would start to boil, even though it's freezing outside. You'd pass out in about 15 seconds, just like on Mercury.",
+   "bg": "mars",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@boils",
+     "name": "bubble",
+     "vol": 0.4
+    },
+    {
+     "at": "@without",
+     "name": "wrong",
+     "vol": 0.35
+    },
+    {
+     "at": "@boil",
+     "name": "bubble",
+     "vol": 0.45
+    },
+    {
+     "at": "@15",
+     "name": "tick",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "text",
+     "text": "WATER BOILS\nAT BODY TEMP",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 380,
+     "in": "@boils",
+     "out": "@without"
+    },
+    {
+     "type": "text",
+     "text": "WITHOUT A SUIT:",
+     "font": "title",
+     "size": 70,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 330,
+     "in": "@without"
+    },
+    {
+     "type": "text",
+     "text": "~15 SECONDS",
+     "font": "title",
+     "size": 110,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 470,
+     "in": "@15"
+    },
+    {
+     "type": "bubbles",
+     "x": 620,
+     "y": 430,
+     "w": 140,
+     "n": 10,
+     "in": "@boil"
+    },
+    {
+     "type": "guy",
+     "x": 600,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "acc": [
+      "helmet"
+     ],
+     "shirt": "#eceff1",
+     "keys": [
+      {
+       "at": "@boils",
+       "pose": "think",
+       "face": "think"
+      }
+     ],
+     "out": "@without"
+    },
+    {
+     "type": "guy",
+     "x": 600,
+     "y": 900,
+     "pose": "shock",
+     "face": "scared",
+     "keys": [
+      {
+       "at": "@boil",
+       "pose": "scared",
+       "face": "scared"
+      },
+      {
+       "at": "@15",
+       "pose": "tired",
+       "face": "dizzy"
+      }
+     ],
+     "in": "@without",
+     "enter": "none"
+    }
+   ]
+  },
+  {
+   "id": "p17",
+   "say": "Before you leave, check out Olympus Mons, the biggest volcano in the solar system. It's about 22 kilometers tall, roughly two and a half times the height of Mount Everest. And it's so wide that from the top, its edges would be beyond the horizon.",
+   "bg": "mars",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@Olympus",
+     "name": "rumble",
+     "vol": 0.45
+    },
+    {
+     "at": "@22",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@Everest",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@horizon",
+     "name": "whoosh",
+     "vol": 0.35
+    }
+   ],
+   "items": [
+    {
+     "type": "mountain",
+     "x": 1150,
+     "y": 900,
+     "w": 1050,
+     "h": 470,
+     "color": "#a9532c",
+     "label": "OLYMPUS MONS",
+     "in": "@Olympus"
+    },
+    {
+     "type": "mountain",
+     "x": 1760,
+     "y": 900,
+     "w": 250,
+     "h": 190,
+     "snow": true,
+     "label": "EVEREST",
+     "labelSize": 34,
+     "in": "@Everest"
+    },
+    {
+     "type": "text",
+     "text": "22 KM TALL",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1150,
+     "y": 250,
+     "in": "@22"
+    },
+    {
+     "type": "guy",
+     "x": 330,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "acc": [
+      "helmet"
+     ],
+     "shirt": "#eceff1",
+     "keys": [
+      {
+       "at": "@Olympus",
+       "pose": "pointUp",
+       "face": "wow"
+      },
+      {
+       "at": "@Everest",
+       "pose": "point",
+       "face": "think"
+      },
+      {
+       "at": "@horizon",
+       "pose": "shock",
+       "face": "wow"
+      }
+     ],
+     "s": 0.75
+    }
+   ]
+  },
+  {
+   "id": "p18",
+   "say": "Between Mars and Jupiter lies the asteroid belt. In movies, spaceships dodge rocks every second. In reality, the asteroids are so spread out that if you stood on one, you probably couldn't even see the next. Our probes fly right through.",
+   "bg": "space",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@movies",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@reality",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@stood",
+     "name": "thud",
+     "vol": 0.35
+    },
+    {
+     "at": "@probes",
+     "name": "whooshup",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "rock",
+     "x": 300,
+     "y": 300,
+     "w": 130,
+     "h": 78.0,
+     "color": "#8d8579",
+     "in": "@movies",
+     "out": "@reality"
+    },
+    {
+     "type": "rock",
+     "x": 700,
+     "y": 520,
+     "w": 90,
+     "h": 54.0,
+     "color": "#8d8579",
+     "in": "@movies",
+     "out": "@reality"
+    },
+    {
+     "type": "rock",
+     "x": 1100,
+     "y": 260,
+     "w": 150,
+     "h": 90.0,
+     "color": "#8d8579",
+     "in": "@movies",
+     "out": "@reality"
+    },
+    {
+     "type": "rock",
+     "x": 1500,
+     "y": 480,
+     "w": 110,
+     "h": 66.0,
+     "color": "#8d8579",
+     "in": "@movies",
+     "out": "@reality"
+    },
+    {
+     "type": "rock",
+     "x": 1750,
+     "y": 250,
+     "w": 90,
+     "h": 54.0,
+     "color": "#8d8579",
+     "in": "@movies",
+     "out": "@reality"
+    },
+    {
+     "type": "rock",
+     "x": 500,
+     "y": 780,
+     "w": 120,
+     "h": 72.0,
+     "color": "#8d8579",
+     "in": "@movies",
+     "out": "@reality"
+    },
+    {
+     "type": "rock",
+     "x": 1300,
+     "y": 760,
+     "w": 140,
+     "h": 84.0,
+     "color": "#8d8579",
+     "in": "@movies",
+     "out": "@reality"
+    },
+    {
+     "type": "rock",
+     "x": 900,
+     "y": 880,
+     "w": 80,
+     "h": 48.0,
+     "color": "#8d8579",
+     "in": "@movies",
+     "out": "@reality"
+    },
+    {
+     "type": "text",
+     "text": "MOVIES",
+     "font": "title",
+     "size": 70,
+     "color": "#ffffff",
+     "x": 1300,
+     "y": 140,
+     "in": "@movies",
+     "box": "#e53935",
+     "out": "@reality"
+    },
+    {
+     "type": "text",
+     "text": "REALITY",
+     "font": "title",
+     "size": 70,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 140,
+     "in": "@reality"
+    },
+    {
+     "type": "rock",
+     "x": 500,
+     "y": 760,
+     "w": 220,
+     "h": 120,
+     "color": "#8d8579",
+     "in": "@reality"
+    },
+    {
+     "type": "rock",
+     "x": 1750,
+     "y": 300,
+     "w": 40,
+     "h": 24,
+     "color": "#8d8579",
+     "in": "@next"
+    },
+    {
+     "type": "rocket",
+     "x": 0,
+     "y": 450,
+     "s": 0.6,
+     "rot": 90,
+     "in": "@probes",
+     "to": [
+      {
+       "at": "@probes",
+       "x": -100
+      },
+      {
+       "at": "end",
+       "x": 2000
+      }
+     ]
+    },
+    {
+     "type": "guy",
+     "x": 500,
+     "y": 660,
+     "pose": "stand",
+     "face": "neutral",
+     "acc": [
+      "helmet"
+     ],
+     "shirt": "#eceff1",
+     "keys": [
+      {
+       "at": "@stood",
+       "pose": "hips",
+       "face": "happy"
+      },
+      {
+       "at": "@next",
+       "pose": "think",
+       "face": "think"
+      }
+     ],
+     "s": 0.7,
+     "in": "@stood"
+    }
+   ]
+  },
+  {
+   "id": "p19",
+   "say": "And then, Jupiter. It's enormous. More than 1,300 Earths could fit inside it. And that red spot? It's a storm bigger than our whole planet, and it's been raging for well over a century.",
+   "bg": "space",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06,
+    "punch": [
+     {
+      "at": "@red",
+      "amt": 0.07
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@Jupiter",
+     "name": "magic",
+     "vol": 0.5
+    },
+    {
+     "at": "@fit",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@red",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@storm",
+     "name": "rumble",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "text",
+     "text": "STOP 4: JUPITER",
+     "font": "title",
+     "size": 54,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 72,
+     "in": 0
+    },
+    {
+     "type": "gasgiant",
+     "kind": "jupiter",
+     "x": 1100,
+     "y": 560,
+     "r": 300,
+     "in": "@Jupiter"
+    },
+    {
+     "type": "globe",
+     "x": 1700,
+     "y": 330,
+     "r": 26,
+     "speed": 8,
+     "in": "@fit"
+    },
+    {
+     "type": "text",
+     "text": "1,300\nEARTHS",
+     "font": "title",
+     "size": 70,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1700,
+     "y": 520,
+     "in": "@fit",
+     "out": "@red"
+    },
+    {
+     "type": "arrow",
+     "x": 1660,
+     "y": 760,
+     "x2": -330,
+     "y2": -110,
+     "bend": 0.15,
+     "in": "@red",
+     "color": "#ffd54a"
+    },
+    {
+     "type": "text",
+     "text": "STORM BIGGER\nTHAN EARTH",
+     "font": "title",
+     "size": 56,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1650,
+     "y": 880,
+     "in": "@storm"
+    },
+    {
+     "type": "guy",
+     "x": 300,
+     "y": 800,
+     "pose": "float",
+     "face": "wow",
+     "acc": [
+      "helmet"
+     ],
+     "shirt": "#eceff1",
+     "keys": [
+      {
+       "at": "@Jupiter",
+       "pose": "float",
+       "face": "wow",
+       "y": 800
+      },
+      {
+       "at": "@storm",
+       "pose": "scared",
+       "face": "worried",
+       "y": 800
+      }
+     ],
+     "s": 0.7
+    }
+   ]
+  },
+  {
+   "id": "p20",
+   "say": "So you get ready to land, and here's the twist. There's nowhere to land. Jupiter has no solid surface. It's a giant ball of gas that just gets thicker and hotter the deeper you go. So your day on Jupiter turns into a fall.",
+   "bg": "jupiter",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@twist",
+     "name": "drumroll",
+     "vol": 0.35
+    },
+    {
+     "at": "@nowhere",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@gas",
+     "name": "whoosh",
+     "vol": 0.35
+    },
+    {
+     "at": "@fall",
+     "name": "whoosh",
+     "vol": 0.5
+    }
+   ],
+   "items": [
+    {
+     "type": "cloud",
+     "x": 350,
+     "y": 0,
+     "w": 380,
+     "color": "#f3e3c4",
+     "to": [
+      {
+       "at": 0,
+       "y": 900
+      },
+      {
+       "at": "end",
+       "y": 0
+      }
+     ]
+    },
+    {
+     "type": "cloud",
+     "x": 1500,
+     "y": 0,
+     "w": 460,
+     "color": "#f3e3c4",
+     "to": [
+      {
+       "at": 0,
+       "y": 1150
+      },
+      {
+       "at": "end",
+       "y": 250
+      }
+     ]
+    },
+    {
+     "type": "cloud",
+     "x": 900,
+     "y": 0,
+     "w": 300,
+     "color": "#f3e3c4",
+     "to": [
+      {
+       "at": 0,
+       "y": 1400
+      },
+      {
+       "at": "end",
+       "y": 500
+      }
+     ]
+    },
+    {
+     "type": "cloud",
+     "x": 1700,
+     "y": 0,
+     "w": 340,
+     "color": "#f3e3c4",
+     "to": [
+      {
+       "at": 0,
+       "y": 700
+      },
+      {
+       "at": "end",
+       "y": -200
+      }
+     ]
+    },
+    {
+     "type": "cloud",
+     "x": 200,
+     "y": 0,
+     "w": 300,
+     "color": "#f3e3c4",
+     "to": [
+      {
+       "at": 0,
+       "y": 1300
+      },
+      {
+       "at": "end",
+       "y": 400
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "NOWHERE\nTO LAND",
+     "font": "title",
+     "size": 100,
+     "color": "#ffffff",
+     "x": 1350,
+     "y": 380,
+     "in": "@nowhere",
+     "box": "#e53935",
+     "out": "@gas"
+    },
+    {
+     "type": "text",
+     "text": "JUST GAS",
+     "font": "title",
+     "size": 110,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 380,
+     "in": "@gas",
+     "out": "@fall"
+    },
+    {
+     "type": "text",
+     "text": "A DAY ON JUPITER\n= A FALL",
+     "font": "title",
+     "size": 80,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 380,
+     "in": "@fall"
+    },
+    {
+     "type": "guy",
+     "x": 600,
+     "y": 650,
+     "pose": "float",
+     "face": "happy",
+     "acc": [
+      "helmet"
+     ],
+     "shirt": "#eceff1",
+     "keys": [
+      {
+       "at": "@twist",
+       "pose": "think",
+       "face": "think",
+       "y": 650
+      },
+      {
+       "at": "@nowhere",
+       "pose": "shock",
+       "face": "wow",
+       "y": 650
+      },
+      {
+       "at": "@fall",
+       "pose": "fall",
+       "face": "scared",
+       "y": 820
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p21",
+   "say": "You drop through layers of colorful clouds, first ammonia ice, then water, with lightning way stronger than on Earth. Gravity here is about two and a half times stronger, so you feel super heavy. And the winds push you around at hundreds of kilometers per hour.",
+   "bg": "jupiter",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@ammonia",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@water",
+     "name": "splash",
+     "vol": 0.35
+    },
+    {
+     "at": "@lightning",
+     "name": "snap",
+     "vol": 0.5
+    },
+    {
+     "at": "@heavy",
+     "name": "thud",
+     "vol": 0.45
+    },
+    {
+     "at": "@winds",
+     "name": "whoosh",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "cloud",
+     "x": 350,
+     "y": 0,
+     "w": 380,
+     "color": "#e9d2ad",
+     "to": [
+      {
+       "at": 0,
+       "y": 900
+      },
+      {
+       "at": "end",
+       "y": 0
+      }
+     ]
+    },
+    {
+     "type": "cloud",
+     "x": 1500,
+     "y": 0,
+     "w": 460,
+     "color": "#e9d2ad",
+     "to": [
+      {
+       "at": 0,
+       "y": 1150
+      },
+      {
+       "at": "end",
+       "y": 250
+      }
+     ]
+    },
+    {
+     "type": "cloud",
+     "x": 900,
+     "y": 0,
+     "w": 300,
+     "color": "#e9d2ad",
+     "to": [
+      {
+       "at": 0,
+       "y": 1400
+      },
+      {
+       "at": "end",
+       "y": 500
+      }
+     ]
+    },
+    {
+     "type": "cloud",
+     "x": 1700,
+     "y": 0,
+     "w": 340,
+     "color": "#e9d2ad",
+     "to": [
+      {
+       "at": 0,
+       "y": 700
+      },
+      {
+       "at": "end",
+       "y": -200
+      }
+     ]
+    },
+    {
+     "type": "cloud",
+     "x": 200,
+     "y": 0,
+     "w": 300,
+     "color": "#e9d2ad",
+     "to": [
+      {
+       "at": 0,
+       "y": 1300
+      },
+      {
+       "at": "end",
+       "y": 400
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "AMMONIA ICE",
+     "font": "title",
+     "size": 70,
+     "color": "#ffffff",
+     "x": 1400,
+     "y": 300,
+     "in": "@ammonia",
+     "box": "#78909c",
+     "out": "@water"
+    },
+    {
+     "type": "text",
+     "text": "WATER CLOUDS",
+     "font": "title",
+     "size": 70,
+     "color": "#ffffff",
+     "x": 1400,
+     "y": 300,
+     "in": "@water",
+     "box": "#039be5",
+     "out": "@lightning"
+    },
+    {
+     "type": "bolt",
+     "x": 1450,
+     "y": 420,
+     "in": "@lightning",
+     "out": "@Gravity"
+    },
+    {
+     "type": "text",
+     "text": "2.5× GRAVITY",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 330,
+     "in": "@Gravity",
+     "out": "@winds"
+    },
+    {
+     "type": "wind",
+     "x": 960,
+     "y": 540,
+     "speed": 1.8,
+     "in": "@winds"
+    },
+    {
+     "type": "text",
+     "text": "WINDS: HUNDREDS\nOF KM/H",
+     "font": "title",
+     "size": 70,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 360,
+     "in": "@winds"
+    },
+    {
+     "type": "guy",
+     "x": 600,
+     "y": 700,
+     "pose": "fall",
+     "face": "scared",
+     "acc": [
+      "helmet"
+     ],
+     "shirt": "#eceff1",
+     "keys": [
+      {
+       "at": "@heavy",
+       "pose": "fall",
+       "face": "tired"
+      },
+      {
+       "at": "@winds",
+       "pose": "fall",
+       "face": "scared",
+       "x": 800
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p22",
+   "say": "The deeper you fall, the darker it gets, and the pressure and heat keep rising. Thousands of kilometers down, the hydrogen around you is squeezed so hard that it starts acting like a liquid metal. Even your magic suit starts to sweat.",
+   "bg": "jupiterdeep",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "sfx": [
+    {
+     "at": "@darker",
+     "name": "rumble",
+     "vol": 0.4
+    },
+    {
+     "at": "@Thousands",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@metal",
+     "name": "chime",
+     "vol": 0.4
+    },
+    {
+     "at": "@sweat",
+     "name": "pop",
+     "vol": 0.35
+    }
+   ],
+   "items": [
+    {
+     "type": "cloud",
+     "x": 350,
+     "y": 0,
+     "w": 380,
+     "color": "#7a5a44",
+     "to": [
+      {
+       "at": 0,
+       "y": 900
+      },
+      {
+       "at": "end",
+       "y": 0
+      }
+     ]
+    },
+    {
+     "type": "cloud",
+     "x": 1500,
+     "y": 0,
+     "w": 460,
+     "color": "#7a5a44",
+     "to": [
+      {
+       "at": 0,
+       "y": 1150
+      },
+      {
+       "at": "end",
+       "y": 250
+      }
+     ]
+    },
+    {
+     "type": "cloud",
+     "x": 900,
+     "y": 0,
+     "w": 300,
+     "color": "#7a5a44",
+     "to": [
+      {
+       "at": 0,
+       "y": 1400
+      },
+      {
+       "at": "end",
+       "y": 500
+      }
+     ]
+    },
+    {
+     "type": "cloud",
+     "x": 1700,
+     "y": 0,
+     "w": 340,
+     "color": "#7a5a44",
+     "to": [
+      {
+       "at": 0,
+       "y": 700
+      },
+      {
+       "at": "end",
+       "y": -200
+      }
+     ]
+    },
+    {
+     "type": "cloud",
+     "x": 200,
+     "y": 0,
+     "w": 300,
+     "color": "#7a5a44",
+     "to": [
+      {
+       "at": 0,
+       "y": 1300
+      },
+      {
+       "at": "end",
+       "y": 400
+      }
+     ]
+    },
+    {
+     "type": "bignum",
+     "x": 1400,
+     "y": 330,
+     "value": 15000,
+     "suffix": " KM",
+     "size": 110,
+     "label": "DEPTH",
+     "labelColor": "#ffffff",
+     "color": "#ffd54a",
+     "in": "@Thousands",
+     "out": "@metal"
+    },
+    {
+     "type": "text",
+     "text": "LIQUID METAL\nHYDROGEN",
+     "font": "title",
+     "size": 90,
+     "color": "#cfd8dc",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 380,
+     "in": "@metal"
+    },
+    {
+     "type": "guy",
+     "x": 600,
+     "y": 700,
+     "pose": "fall",
+     "face": "scared",
+     "acc": [
+      "helmet"
+     ],
+     "shirt": "#eceff1",
+     "keys": [
+      {
+       "at": "@darker",
+       "pose": "fall",
+       "face": "worried"
+      },
+      {
+       "at": "@metal",
+       "pose": "fall",
+       "face": "wow"
+      },
+      {
+       "at": "@sweat",
+       "pose": "tired",
+       "face": "tired"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p23",
+   "say": "Luckily, your magic suit pulls you out, and we fly on to Saturn. Here's a fun fact: Saturn is so light for its size that, on average, it's less dense than water. So if you found a bathtub big enough, Saturn would float.",
+   "bg": "room",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@Saturn",
+     "name": "magic",
+     "vol": 0.45
+    },
+    {
+     "at": "@dense",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@bathtub",
+     "name": "splash",
+     "vol": 0.45
+    },
+    {
+     "at": "@float",
+     "name": "boing",
+     "vol": 0.35
+    }
+   ],
+   "items": [
+    {
+     "type": "text",
+     "text": "STOP 5: SATURN",
+     "font": "title",
+     "size": 54,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 72,
+     "in": 0
+    },
+    {
+     "type": "gasgiant",
+     "kind": "saturn",
+     "x": 1250,
+     "y": 420,
+     "r": 160,
+     "in": "@Saturn",
+     "out": "@bathtub"
+    },
+    {
+     "type": "text",
+     "text": "LESS DENSE\nTHAN WATER",
+     "font": "title",
+     "size": 70,
+     "color": "#2f7fb8",
+     "outline": "#1f1d1a",
+     "x": 1250,
+     "y": 720,
+     "in": "@dense",
+     "out": "@bathtub"
+    },
+    {
+     "type": "tub",
+     "part": "back",
+     "x": 1200,
+     "y": 900,
+     "w": 760,
+     "in": "@bathtub"
+    },
+    {
+     "type": "gasgiant",
+     "kind": "saturn",
+     "x": 1200,
+     "y": 600,
+     "r": 140,
+     "in": "@bathtub",
+     "enter": "drop"
+    },
+    {
+     "type": "tub",
+     "part": "front",
+     "x": 1200,
+     "y": 900,
+     "w": 760,
+     "in": "@bathtub"
+    },
+    {
+     "type": "text",
+     "text": "IT WOULD FLOAT!",
+     "font": "title",
+     "size": 90,
+     "color": "#2f7fb8",
+     "outline": "#1f1d1a",
+     "x": 1200,
+     "y": 220,
+     "in": "@float"
+    },
+    {
+     "type": "guy",
+     "x": 450,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@Saturn",
+       "pose": "point",
+       "face": "happy"
+      },
+      {
+       "at": "@dense",
+       "pose": "think",
+       "face": "think"
+      },
+      {
+       "at": "@float",
+       "pose": "cheer",
+       "face": "grin"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p24",
+   "say": "Like Jupiter, there's no ground. But gravity at the cloud tops is almost the same as on Earth, so you'd feel surprisingly normal, floating through yellow haze, with winds of up to 1,800 kilometers per hour.",
+   "bg": "saturn",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@ground",
+     "name": "wrong",
+     "vol": 0.35
+    },
+    {
+     "at": "@gravity",
+     "name": "ding",
+     "vol": 0.35
+    },
+    {
+     "at": "@normal",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@winds",
+     "name": "whoosh",
+     "vol": 0.5
+    }
+   ],
+   "items": [
+    {
+     "type": "cloud",
+     "x": 350,
+     "y": 0,
+     "w": 380,
+     "color": "#f7ecd0",
+     "to": [
+      {
+       "at": 0,
+       "y": 900
+      },
+      {
+       "at": "end",
+       "y": 0
+      }
+     ]
+    },
+    {
+     "type": "cloud",
+     "x": 1500,
+     "y": 0,
+     "w": 460,
+     "color": "#f7ecd0",
+     "to": [
+      {
+       "at": 0,
+       "y": 1150
+      },
+      {
+       "at": "end",
+       "y": 250
+      }
+     ]
+    },
+    {
+     "type": "cloud",
+     "x": 900,
+     "y": 0,
+     "w": 300,
+     "color": "#f7ecd0",
+     "to": [
+      {
+       "at": 0,
+       "y": 1400
+      },
+      {
+       "at": "end",
+       "y": 500
+      }
+     ]
+    },
+    {
+     "type": "cloud",
+     "x": 1700,
+     "y": 0,
+     "w": 340,
+     "color": "#f7ecd0",
+     "to": [
+      {
+       "at": 0,
+       "y": 700
+      },
+      {
+       "at": "end",
+       "y": -200
+      }
+     ]
+    },
+    {
+     "type": "cloud",
+     "x": 200,
+     "y": 0,
+     "w": 300,
+     "color": "#f7ecd0",
+     "to": [
+      {
+       "at": 0,
+       "y": 1300
+      },
+      {
+       "at": "end",
+       "y": 400
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "NO GROUND",
+     "font": "title",
+     "size": 100,
+     "color": "#ffffff",
+     "x": 1350,
+     "y": 360,
+     "in": "@ground",
+     "box": "#e53935",
+     "out": "@gravity"
+    },
+    {
+     "type": "text",
+     "text": "SAME GRAVITY\nAS EARTH",
+     "font": "title",
+     "size": 90,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 380,
+     "in": "@gravity",
+     "out": "@winds"
+    },
+    {
+     "type": "wind",
+     "x": 960,
+     "y": 540,
+     "speed": 2.4,
+     "n": 24,
+     "in": "@winds"
+    },
+    {
+     "type": "text",
+     "text": "1,800 KM/H\nWINDS",
+     "font": "title",
+     "size": 100,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 380,
+     "in": "@winds"
+    },
+    {
+     "type": "guy",
+     "x": 600,
+     "y": 700,
+     "pose": "float",
+     "face": "happy",
+     "acc": [
+      "helmet"
+     ],
+     "shirt": "#eceff1",
+     "keys": [
+      {
+       "at": "@normal",
+       "pose": "hips",
+       "face": "happy",
+       "y": 700
+      },
+      {
+       "at": "@winds",
+       "pose": "fly",
+       "face": "scared",
+       "y": 650,
+       "x": 820
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p25",
+   "say": "And then, the rings. They stretch about 280,000 kilometers across, but in most places, they're only around 10 meters thick. They're made of countless chunks of ice, from tiny grains to pieces as big as a house.",
+   "bg": "space",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "sfx": [
+    {
+     "at": "@rings",
+     "name": "sparkle",
+     "vol": 0.45
+    },
+    {
+     "at": "@stretch",
+     "name": "whoosh",
+     "vol": 0.35
+    },
+    {
+     "at": "@10",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@chunks",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@house",
+     "name": "thud",
+     "vol": 0.35
+    }
+   ],
+   "items": [
+    {
+     "type": "gasgiant",
+     "kind": "saturn",
+     "x": 960,
+     "y": 540,
+     "r": 210,
+     "out": "@chunks"
+    },
+    {
+     "type": "text",
+     "text": "280,000 KM WIDE",
+     "font": "title",
+     "size": 70,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 130,
+     "in": "@stretch",
+     "out": "@10"
+    },
+    {
+     "type": "text",
+     "text": "BUT ONLY ~10 M THICK",
+     "font": "title",
+     "size": 70,
+     "color": "#ffffff",
+     "x": 960,
+     "y": 130,
+     "in": "@10",
+     "box": "#e53935",
+     "out": "@chunks"
+    },
+    {
+     "type": "rock",
+     "x": 300,
+     "y": 300,
+     "w": 64.0,
+     "h": 40,
+     "color": "#e3f2fd",
+     "in": "@chunks"
+    },
+    {
+     "type": "rock",
+     "x": 520,
+     "y": 640,
+     "w": 144.0,
+     "h": 90,
+     "color": "#e3f2fd",
+     "in": "@chunks"
+    },
+    {
+     "type": "rock",
+     "x": 760,
+     "y": 260,
+     "w": 38.400000000000006,
+     "h": 24,
+     "color": "#e3f2fd",
+     "in": "@chunks"
+    },
+    {
+     "type": "rock",
+     "x": 1000,
+     "y": 720,
+     "w": 96.0,
+     "h": 60,
+     "color": "#e3f2fd",
+     "in": "@chunks"
+    },
+    {
+     "type": "rock",
+     "x": 1200,
+     "y": 330,
+     "w": 176.0,
+     "h": 110,
+     "color": "#e3f2fd",
+     "in": "@chunks"
+    },
+    {
+     "type": "rock",
+     "x": 1450,
+     "y": 650,
+     "w": 80.0,
+     "h": 50,
+     "color": "#e3f2fd",
+     "in": "@chunks"
+    },
+    {
+     "type": "rock",
+     "x": 1700,
+     "y": 300,
+     "w": 48.0,
+     "h": 30,
+     "color": "#e3f2fd",
+     "in": "@chunks"
+    },
+    {
+     "type": "rock",
+     "x": 1650,
+     "y": 820,
+     "w": 112.0,
+     "h": 70,
+     "color": "#e3f2fd",
+     "in": "@chunks"
+    },
+    {
+     "type": "rock",
+     "x": 380,
+     "y": 860,
+     "w": 48.0,
+     "h": 30,
+     "color": "#e3f2fd",
+     "in": "@chunks"
+    },
+    {
+     "type": "house",
+     "x": 960,
+     "y": 560,
+     "s": 0.6,
+     "in": "@house"
+    },
+    {
+     "type": "text",
+     "text": "AS BIG AS\nA HOUSE",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 180,
+     "in": "@house"
+    }
+   ]
+  },
+  {
+   "id": "p26",
+   "say": "But the rings might not last forever. Scientists think they're slowly raining down onto Saturn. In a few hundred million years, they could be gone. So we're lucky to be around at just the right time to see them.",
+   "bg": "space",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@forever",
+     "name": "tick",
+     "vol": 0.35
+    },
+    {
+     "at": "@raining",
+     "name": "swish",
+     "vol": 0.4
+    },
+    {
+     "at": "@gone",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@lucky",
+     "name": "sparkle",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "gasgiant",
+     "kind": "saturn",
+     "x": 1250,
+     "y": 480,
+     "r": 190,
+     "out": "@gone"
+    },
+    {
+     "type": "rain",
+     "x": 1250,
+     "y": 480,
+     "w": 420,
+     "n": 22,
+     "color": "#e3f2fd",
+     "in": "@raining",
+     "out": "@gone"
+    },
+    {
+     "type": "gasgiant",
+     "kind": "saturn",
+     "x": 1250,
+     "y": 480,
+     "r": 190,
+     "ring": false,
+     "in": "@gone",
+     "enter": "none"
+    },
+    {
+     "type": "text",
+     "text": "RING RAIN",
+     "font": "title",
+     "size": 80,
+     "color": "#90caf9",
+     "outline": "#1f1d1a",
+     "x": 560,
+     "y": 240,
+     "in": "@raining"
+    },
+    {
+     "type": "text",
+     "text": "GONE IN A FEW\nHUNDRED MILLION\nYEARS",
+     "font": "title",
+     "size": 56,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 560,
+     "y": 420,
+     "in": "@hundred"
+    },
+    {
+     "type": "guy",
+     "x": 560,
+     "y": 860,
+     "pose": "float",
+     "face": "think",
+     "acc": [
+      "helmet"
+     ],
+     "shirt": "#eceff1",
+     "keys": [
+      {
+       "at": "@lucky",
+       "pose": "cheer",
+       "face": "love",
+       "y": 860
+      }
+     ],
+     "s": 0.7
+    }
+   ]
+  },
+  {
+   "id": "p27",
+   "say": "Next up, Uranus, the planet that rolls around the Sun on its side. Something huge probably knocked it over long ago. Because of that, each pole gets about 42 years of nonstop sunlight, followed by 42 years of darkness.",
+   "bg": "space",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@Uranus",
+     "name": "magic",
+     "vol": 0.45
+    },
+    {
+     "at": "@side",
+     "name": "boing",
+     "vol": 0.35
+    },
+    {
+     "at": "@knocked",
+     "name": "thud",
+     "vol": 0.5
+    },
+    {
+     "at": "@42",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@darkness",
+     "name": "whoosh",
+     "vol": 0.35
+    }
+   ],
+   "items": [
+    {
+     "type": "text",
+     "text": "STOP 6: URANUS",
+     "font": "title",
+     "size": 54,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 72,
+     "in": 0
+    },
+    {
+     "type": "sun",
+     "x": 170,
+     "y": 560,
+     "r": 120
+    },
+    {
+     "type": "gasgiant",
+     "kind": "uranus",
+     "x": 860,
+     "y": 580,
+     "r": 190,
+     "in": "@Uranus"
+    },
+    {
+     "type": "rock",
+     "x": 1800,
+     "y": 120,
+     "w": 120,
+     "h": 70,
+     "color": "#8d8579",
+     "in": "@huge",
+     "out": "@knocked+0.6",
+     "to": [
+      {
+       "at": "@huge",
+       "x": 1800,
+       "y": 120
+      },
+      {
+       "at": "@knocked",
+       "x": 1010,
+       "y": 470
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "ON ITS SIDE",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1500,
+     "y": 330,
+     "in": "@side",
+     "out": "@42"
+    },
+    {
+     "type": "text",
+     "text": "42 YEARS\nOF DAY",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1500,
+     "y": 330,
+     "in": "@42",
+     "out": "@darkness"
+    },
+    {
+     "type": "text",
+     "text": "42 YEARS\nOF NIGHT",
+     "font": "title",
+     "size": 90,
+     "color": "#90caf9",
+     "outline": "#1f1d1a",
+     "x": 1500,
+     "y": 330,
+     "in": "@darkness"
+    },
+    {
+     "type": "guy",
+     "x": 1550,
+     "y": 860,
+     "pose": "float",
+     "face": "wow",
+     "acc": [
+      "helmet"
+     ],
+     "shirt": "#eceff1",
+     "keys": [
+      {
+       "at": "@knocked",
+       "pose": "shock",
+       "face": "scared",
+       "y": 860
+      },
+      {
+       "at": "@darkness",
+       "pose": "tired",
+       "face": "sleepy",
+       "y": 860
+      }
+     ],
+     "s": 0.6,
+     "dir": -1
+    }
+   ]
+  },
+  {
+   "id": "p28",
+   "say": "It's also the coldest planet of all. Its upper clouds have dropped to around minus 224 degrees Celsius. And here's the worst part. Scientists found hydrogen sulfide in those clouds, the gas that makes rotten eggs smell. So Uranus probably stinks.",
+   "bg": "uranus",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@coldest",
+     "name": "freeze",
+     "vol": 0.45
+    },
+    {
+     "at": "@minus",
+     "name": "ding",
+     "vol": 0.35
+    },
+    {
+     "at": "@worst",
+     "name": "drumroll",
+     "vol": 0.3
+    },
+    {
+     "at": "@rotten",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@stinks",
+     "name": "pop",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "cloud",
+     "x": 350,
+     "y": 0,
+     "w": 380,
+     "color": "#e0f7fa",
+     "to": [
+      {
+       "at": 0,
+       "y": 900
+      },
+      {
+       "at": "end",
+       "y": 0
+      }
+     ]
+    },
+    {
+     "type": "cloud",
+     "x": 1500,
+     "y": 0,
+     "w": 460,
+     "color": "#e0f7fa",
+     "to": [
+      {
+       "at": 0,
+       "y": 1150
+      },
+      {
+       "at": "end",
+       "y": 250
+      }
+     ]
+    },
+    {
+     "type": "cloud",
+     "x": 900,
+     "y": 0,
+     "w": 300,
+     "color": "#e0f7fa",
+     "to": [
+      {
+       "at": 0,
+       "y": 1400
+      },
+      {
+       "at": "end",
+       "y": 500
+      }
+     ]
+    },
+    {
+     "type": "cloud",
+     "x": 1700,
+     "y": 0,
+     "w": 340,
+     "color": "#e0f7fa",
+     "to": [
+      {
+       "at": 0,
+       "y": 700
+      },
+      {
+       "at": "end",
+       "y": -200
+      }
+     ]
+    },
+    {
+     "type": "cloud",
+     "x": 200,
+     "y": 0,
+     "w": 300,
+     "color": "#e0f7fa",
+     "to": [
+      {
+       "at": 0,
+       "y": 1300
+      },
+      {
+       "at": "end",
+       "y": 400
+      }
+     ]
+    },
+    {
+     "type": "thermo",
+     "x": 1050,
+     "y": 650,
+     "from": 0.4,
+     "to": 0.02,
+     "dur": 1.5,
+     "in": "@minus",
+     "out": "@worst"
+    },
+    {
+     "type": "text",
+     "text": "COLDEST\nPLANET",
+     "font": "title",
+     "size": 90,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 380,
+     "in": "@coldest",
+     "out": "@minus"
+    },
+    {
+     "type": "text",
+     "text": "−224°C",
+     "font": "title",
+     "size": 120,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 400,
+     "in": "@minus",
+     "out": "@worst"
+    },
+    {
+     "type": "text",
+     "text": "SMELLS LIKE\nROTTEN EGGS",
+     "font": "title",
+     "size": 90,
+     "color": "#ffffff",
+     "x": 1400,
+     "y": 380,
+     "in": "@rotten",
+     "box": "#7cb342"
+    },
+    {
+     "type": "wind",
+     "x": 600,
+     "y": 480,
+     "w": 420,
+     "h": 300,
+     "n": 8,
+     "speed": 0.6,
+     "color": "#9ccc65",
+     "in": "@stinks"
+    },
+    {
+     "type": "guy",
+     "x": 600,
+     "y": 720,
+     "pose": "float",
+     "face": "neutral",
+     "acc": [
+      "helmet"
+     ],
+     "shirt": "#eceff1",
+     "keys": [
+      {
+       "at": "@coldest",
+       "pose": "scared",
+       "face": "scared",
+       "y": 720
+      },
+      {
+       "at": "@rotten",
+       "pose": "facepalm",
+       "face": "dizzy",
+       "y": 720
+      },
+      {
+       "at": "@stinks",
+       "pose": "facepalm",
+       "face": "dizzy",
+       "y": 720
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p29",
+   "say": "Our last planet is Neptune, four and a half billion kilometers from the Sun. It's deep blue, it's freezing, and it has the fastest winds in the solar system: more than 2,000 kilometers per hour. That's faster than the speed of sound on Earth.",
+   "bg": "neptune",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@Neptune",
+     "name": "magic",
+     "vol": 0.45
+    },
+    {
+     "at": "@billion",
+     "name": "whoosh",
+     "vol": 0.35
+    },
+    {
+     "at": "@fastest",
+     "name": "whoosh",
+     "vol": 0.5
+    },
+    {
+     "at": "@sound",
+     "name": "snap",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "text",
+     "text": "STOP 7: NEPTUNE",
+     "font": "title",
+     "size": 54,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 72,
+     "in": 0
+    },
+    {
+     "type": "gasgiant",
+     "kind": "neptune",
+     "x": 1250,
+     "y": 500,
+     "r": 220,
+     "in": "@Neptune",
+     "out": "@fastest"
+    },
+    {
+     "type": "text",
+     "text": "4.5 BILLION KM\nFROM THE SUN",
+     "font": "title",
+     "size": 70,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 560,
+     "y": 380,
+     "in": "@billion",
+     "out": "@fastest"
+    },
+    {
+     "type": "wind",
+     "x": 960,
+     "y": 540,
+     "speed": 3.2,
+     "n": 28,
+     "in": "@fastest"
+    },
+    {
+     "type": "text",
+     "text": "FASTEST WINDS",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 330,
+     "in": "@fastest",
+     "out": "@sound"
+    },
+    {
+     "type": "text",
+     "text": "FASTER THAN\nSOUND",
+     "font": "title",
+     "size": 100,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 380,
+     "in": "@sound"
+    },
+    {
+     "type": "guy",
+     "x": 300,
+     "y": 700,
+     "pose": "fly",
+     "face": "scared",
+     "acc": [
+      "helmet"
+     ],
+     "shirt": "#eceff1",
+     "keys": [
+      {
+       "at": "@sound",
+       "pose": "fly",
+       "face": "dizzy",
+       "x": 750
+      }
+     ],
+     "in": "@fastest"
+    }
+   ]
+  },
+  {
+   "id": "p30",
+   "say": "One year on Neptune lasts 165 Earth years. It was discovered in 1846, and it only completed its first full orbit since then in 2011. So if you were born on Neptune, you'd never make it to your first birthday.",
+   "bg": "space",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@165",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@discovered",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@2011",
+     "name": "chime",
+     "vol": 0.4
+    },
+    {
+     "at": "@birthday",
+     "name": "wrong",
+     "vol": 0.35
+    }
+   ],
+   "items": [
+    {
+     "type": "gasgiant",
+     "kind": "neptune",
+     "x": 1550,
+     "y": 300,
+     "r": 120
+    },
+    {
+     "type": "text",
+     "text": "1 YEAR =\n165 EARTH YEARS",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 900,
+     "y": 330,
+     "in": "@165",
+     "out": "@born"
+    },
+    {
+     "type": "text",
+     "text": "1846 TO 2011",
+     "font": "title",
+     "size": 80,
+     "color": "#ffffff",
+     "x": 900,
+     "y": 560,
+     "in": "@discovered",
+     "box": "#3f6fd1",
+     "out": "@born"
+    },
+    {
+     "type": "text",
+     "text": "NO FIRST\nBIRTHDAY",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1050,
+     "y": 380,
+     "in": "@birthday"
+    },
+    {
+     "type": "guy",
+     "x": 450,
+     "y": 820,
+     "pose": "float",
+     "face": "happy",
+     "acc": [
+      "helmet"
+     ],
+     "shirt": "#eceff1",
+     "keys": [
+      {
+       "at": "@165",
+       "pose": "shock",
+       "face": "wow",
+       "y": 820
+      },
+      {
+       "at": "@born",
+       "pose": "sad",
+       "face": "sad",
+       "y": 820,
+       "hold": "balloon"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p31",
+   "say": "And deep inside Neptune and Uranus, scientists think the crushing pressure might squeeze carbon into diamonds, which then sink like rain toward the core. Experiments on Earth have even created tiny versions of this diamond rain in the lab.",
+   "bg": "neptune",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06,
+    "punch": [
+     {
+      "at": "@diamonds",
+      "amt": 0.06
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@pressure",
+     "name": "rumble",
+     "vol": 0.4
+    },
+    {
+     "at": "@diamonds",
+     "name": "sparkle",
+     "vol": 0.5
+    },
+    {
+     "at": "@sink",
+     "name": "swish",
+     "vol": 0.35
+    },
+    {
+     "at": "@lab",
+     "name": "chime",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "diamonds",
+     "x": 960,
+     "y": 520,
+     "w": 1700,
+     "h": 1000,
+     "n": 34,
+     "in": "@diamonds"
+    },
+    {
+     "type": "text",
+     "text": "DIAMOND RAIN",
+     "font": "title",
+     "size": 110,
+     "color": "#e0f7fa",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 300,
+     "in": "@diamonds"
+    },
+    {
+     "type": "text",
+     "text": "(EVEN MADE IN A LAB)",
+     "font": "title",
+     "size": 56,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 450,
+     "in": "@lab"
+    },
+    {
+     "type": "guy",
+     "x": 550,
+     "y": 760,
+     "pose": "float",
+     "face": "think",
+     "acc": [
+      "helmet"
+     ],
+     "shirt": "#eceff1",
+     "keys": [
+      {
+       "at": "@diamonds",
+       "pose": "catch",
+       "face": "love",
+       "y": 760
+      },
+      {
+       "at": "@lab",
+       "pose": "cheer",
+       "face": "excited",
+       "y": 760
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p32",
+   "say": "Bonus stop: Pluto. It's not officially a planet anymore. In 2006, it was reclassified as a dwarf planet. But look at it. There's a giant glacier shaped like a heart, made of frozen nitrogen.",
+   "bg": "space",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06,
+    "punch": [
+     {
+      "at": "@heart",
+      "amt": 0.06
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@Pluto",
+     "name": "magic",
+     "vol": 0.45
+    },
+    {
+     "at": "@dwarf",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@heart",
+     "name": "sparkle",
+     "vol": 0.45
+    },
+    {
+     "at": "@nitrogen",
+     "name": "freeze",
+     "vol": 0.35
+    }
+   ],
+   "items": [
+    {
+     "type": "text",
+     "text": "BONUS: PLUTO",
+     "font": "title",
+     "size": 54,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 72,
+     "in": 0
+    },
+    {
+     "type": "pluto",
+     "x": 1250,
+     "y": 470,
+     "r": 220,
+     "in": "@Pluto"
+    },
+    {
+     "type": "text",
+     "text": "DWARF PLANET",
+     "font": "title",
+     "size": 70,
+     "color": "#ffffff",
+     "x": 1250,
+     "y": 820,
+     "in": "@dwarf",
+     "box": "#7e57c2",
+     "out": "@heart"
+    },
+    {
+     "type": "text",
+     "text": "A HEART OF\nNITROGEN ICE",
+     "font": "title",
+     "size": 64,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1250,
+     "y": 820,
+     "in": "@heart"
+    },
+    {
+     "type": "guy",
+     "x": 450,
+     "y": 760,
+     "pose": "float",
+     "face": "happy",
+     "acc": [
+      "helmet"
+     ],
+     "shirt": "#eceff1",
+     "keys": [
+      {
+       "at": "@dwarf",
+       "pose": "shrug",
+       "face": "sad",
+       "y": 760
+      },
+      {
+       "at": "@heart",
+       "pose": "cheer",
+       "face": "love",
+       "y": 760
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p33",
+   "say": "Gravity here is so weak that you could jump about as high as a house. But it's around minus 230 degrees, and from here, the Sun is just a very bright star. Its light takes about five and a half hours to reach you.",
+   "bg": "pluto",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@jump",
+     "name": "boing",
+     "vol": 0.45
+    },
+    {
+     "at": "@minus",
+     "name": "freeze",
+     "vol": 0.4
+    },
+    {
+     "at": "@star",
+     "name": "sparkle",
+     "vol": 0.4
+    },
+    {
+     "at": "@five",
+     "name": "tick",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "house",
+     "x": 1000,
+     "y": 900
+    },
+    {
+     "type": "text",
+     "text": "JUMP AS HIGH\nAS A HOUSE",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1500,
+     "y": 360,
+     "in": "@jump",
+     "out": "@minus"
+    },
+    {
+     "type": "text",
+     "text": "−230°C",
+     "font": "title",
+     "size": 120,
+     "color": "#90caf9",
+     "outline": "#1f1d1a",
+     "x": 1500,
+     "y": 380,
+     "in": "@minus",
+     "out": "@star"
+    },
+    {
+     "type": "sun",
+     "x": 1500,
+     "y": 200,
+     "r": 16,
+     "in": "@star"
+    },
+    {
+     "type": "text",
+     "text": "SUNLIGHT TAKES\n5.5 HOURS",
+     "font": "title",
+     "size": 70,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1500,
+     "y": 420,
+     "in": "@five"
+    },
+    {
+     "type": "guy",
+     "x": 600,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "acc": [
+      "helmet"
+     ],
+     "shirt": "#eceff1",
+     "keys": [
+      {
+       "at": "@jump",
+       "pose": "jump",
+       "face": "excited",
+       "y": 520
+      },
+      {
+       "at": "@house",
+       "pose": "float",
+       "face": "grin",
+       "y": 560
+      },
+      {
+       "at": "@minus",
+       "pose": "scared",
+       "face": "scared",
+       "y": 900
+      },
+      {
+       "at": "@star",
+       "pose": "pointUp",
+       "face": "wow",
+       "y": 900
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p34",
+   "say": "Home has never felt so far away, so let's head back. After all that, you finally land on Earth, and you realize something. Of all eight planets, this is the only one where you can take off your helmet.",
+   "bg": "sky",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05,
+    "punch": [
+     {
+      "at": "@helmet",
+      "amt": 0.06
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@back",
+     "name": "whooshup",
+     "vol": 0.4
+    },
+    {
+     "at": "@land",
+     "name": "thud",
+     "vol": 0.45
+    },
+    {
+     "at": "@realize",
+     "name": "chime",
+     "vol": 0.4
+    },
+    {
+     "at": "@helmet",
+     "name": "pop",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "text",
+     "text": "BACK HOME: EARTH",
+     "font": "title",
+     "size": 54,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 72,
+     "in": 0
+    },
+    {
+     "type": "tree",
+     "x": 1750,
+     "y": 900
+    },
+    {
+     "type": "house",
+     "x": 1450,
+     "y": 900,
+     "s": 0.8
+    },
+    {
+     "type": "rocket",
+     "x": 1150,
+     "y": -200,
+     "s": 0.8,
+     "in": "@back",
+     "to": [
+      {
+       "at": "@back",
+       "y": -200
+      },
+      {
+       "at": "@land",
+       "y": 760
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "ONLY 1 OF 8",
+     "font": "title",
+     "size": 100,
+     "color": "#2f7fb8",
+     "outline": "#1f1d1a",
+     "x": 900,
+     "y": 330,
+     "in": "@eight"
+    },
+    {
+     "type": "guy",
+     "x": 550,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "acc": [
+      "helmet"
+     ],
+     "shirt": "#eceff1",
+     "keys": [
+      {
+       "at": "@land",
+       "pose": "hips",
+       "face": "happy"
+      },
+      {
+       "at": "@realize",
+       "pose": "think",
+       "face": "think"
+      }
+     ],
+     "out": "@helmet"
+    },
+    {
+     "type": "guy",
+     "x": 550,
+     "y": 900,
+     "pose": "cheer",
+     "face": "grin",
+     "in": "@helmet",
+     "enter": "none"
+    }
+   ]
+  },
+  {
+   "id": "p35",
+   "say": "It's the only planet with air you can breathe and liquid water on the surface. Everywhere else, you'd last seconds, or fall forever. Mercury burns and freezes. Venus crushes. Mars boils your spit. And the giants have no ground at all.",
+   "bg": "space",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.04
+   },
+   "sfx": [
+    {
+     "at": "@breathe",
+     "name": "chime",
+     "vol": 0.4
+    },
+    {
+     "at": "@Everywhere",
+     "name": "whoosh",
+     "vol": 0.35
+    },
+    {
+     "at": "@Mercury",
+     "name": "wrong",
+     "vol": 0.35
+    },
+    {
+     "at": "@Venus",
+     "name": "wrong",
+     "vol": 0.35
+    },
+    {
+     "at": "@Mars",
+     "name": "wrong",
+     "vol": 0.35
+    },
+    {
+     "at": "@giants",
+     "name": "wrong",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "globe",
+     "x": 960,
+     "y": 400,
+     "r": 150,
+     "speed": 8,
+     "out": "@Everywhere"
+    },
+    {
+     "type": "text",
+     "text": "AIR + WATER",
+     "font": "title",
+     "size": 80,
+     "color": "#81d4fa",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 650,
+     "in": "@breathe",
+     "out": "@Everywhere"
+    },
+    {
+     "type": "globe",
+     "x": 300,
+     "y": 560,
+     "r": 70,
+     "speed": 4,
+     "sea": "#a39e95",
+     "land": "#857f76",
+     "craters": true,
+     "in": "@Everywhere"
+    },
+    {
+     "type": "globe",
+     "x": 580,
+     "y": 560,
+     "r": 90,
+     "speed": 3,
+     "sea": "#e8c27e",
+     "land": "#cf9c52",
+     "in": "@Everywhere"
+    },
+    {
+     "type": "globe",
+     "x": 860,
+     "y": 560,
+     "r": 80,
+     "speed": 6,
+     "sea": "#d36c3c",
+     "land": "#a84a25",
+     "in": "@Everywhere"
+    },
+    {
+     "type": "gasgiant",
+     "kind": "jupiter",
+     "x": 1220,
+     "y": 560,
+     "r": 130,
+     "in": "@Everywhere"
+    },
+    {
+     "type": "gasgiant",
+     "kind": "saturn",
+     "x": 1620,
+     "y": 560,
+     "r": 95,
+     "in": "@Everywhere"
+    },
+    {
+     "type": "mark",
+     "kind": "x",
+     "x": 300,
+     "y": 560,
+     "in": "@Mercury"
+    },
+    {
+     "type": "mark",
+     "kind": "x",
+     "x": 580,
+     "y": 560,
+     "in": "@Venus"
+    },
+    {
+     "type": "mark",
+     "kind": "x",
+     "x": 860,
+     "y": 560,
+     "in": "@Mars"
+    },
+    {
+     "type": "mark",
+     "kind": "x",
+     "x": 1220,
+     "y": 560,
+     "in": "@giants"
+    },
+    {
+     "type": "mark",
+     "kind": "x",
+     "x": 1620,
+     "y": 560,
+     "in": "@giants"
+    }
+   ]
+  },
+  {
+   "id": "p36",
+   "say": "In 1990, the Voyager 1 probe turned around and took a photo of Earth from about six billion kilometers away. We're a tiny pale blue dot, smaller than a single pixel. And that little dot is the only home we've ever known.",
+   "bg": "space",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.08
+   },
+   "sfx": [
+    {
+     "at": "@Voyager",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@photo",
+     "name": "snap",
+     "vol": 0.4
+    },
+    {
+     "at": "@dot",
+     "name": "sparkle",
+     "vol": 0.45
+    },
+    {
+     "at": "@home",
+     "name": "chime",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "satellite",
+     "x": 330,
+     "y": 420,
+     "s": 0.8,
+     "in": "@Voyager"
+    },
+    {
+     "type": "text",
+     "text": "6 BILLION KM",
+     "font": "title",
+     "size": 70,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@six"
+    },
+    {
+     "type": "ball",
+     "x": 1500,
+     "y": 600,
+     "d": 9,
+     "color": "#64b5f6",
+     "in": "@dot"
+    },
+    {
+     "type": "arrow",
+     "x": 1250,
+     "y": 420,
+     "x2": 220,
+     "y2": 160,
+     "bend": 0.15,
+     "in": "@dot",
+     "color": "#ffd54a"
+    },
+    {
+     "type": "text",
+     "text": "THAT'S US",
+     "font": "title",
+     "size": 60,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1180,
+     "y": 360,
+     "in": "@dot"
+    },
+    {
+     "type": "text",
+     "text": "PALE BLUE DOT",
+     "font": "title",
+     "size": 80,
+     "color": "#90caf9",
+     "outline": "#1f1d1a",
+     "x": 1500,
+     "y": 780,
+     "in": "@pixel"
+    }
+   ]
+  },
+  {
+   "id": "p37",
+   "say": "So, which planet would you visit first? And which one would you never go anywhere near? Tell me in the comments. And if you want more trips like this one, you know what to do.",
+   "bg": "space",
+   "hold": 0.8,
+   "cam": {
+    "z0": 1.06,
+    "z1": 1.0
+   },
+   "sfx": [
+    {
+     "at": "@first",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@never",
+     "name": "boing",
+     "vol": 0.35
+    },
+    {
+     "at": "@comments",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@trips",
+     "name": "whooshup",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "gasgiant",
+     "kind": "jupiter",
+     "x": 1600,
+     "y": 280,
+     "r": 110
+    },
+    {
+     "type": "gasgiant",
+     "kind": "saturn",
+     "x": 1560,
+     "y": 760,
+     "r": 80
+    },
+    {
+     "type": "globe",
+     "x": 320,
+     "y": 260,
+     "r": 55,
+     "speed": 6,
+     "sea": "#d36c3c",
+     "land": "#a84a25"
+    },
+    {
+     "type": "gasgiant",
+     "kind": "neptune",
+     "x": 300,
+     "y": 760,
+     "r": 65
+    },
+    {
+     "type": "text",
+     "text": "WHICH ONE\nFIRST?",
+     "font": "title",
+     "size": 110,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 330,
+     "in": "@first"
+    },
+    {
+     "type": "guy",
+     "x": 960,
+     "y": 880,
+     "pose": "float",
+     "face": "happy",
+     "acc": [
+      "helmet"
+     ],
+     "shirt": "#eceff1",
+     "keys": [
+      {
+       "at": "@first",
+       "pose": "point",
+       "face": "excited",
+       "y": 880
+      },
+      {
+       "at": "@never",
+       "pose": "shrug",
+       "face": "smirk",
+       "y": 880
+      },
+      {
+       "at": "@comments",
+       "pose": "pointUp",
+       "face": "happy",
+       "y": 880
+      },
+      {
+       "at": "@trips",
+       "pose": "wave",
+       "face": "grin",
+       "y": 880
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "short": {
+  "header": "What if you landed on Venus?",
+  "scenes": [
+   {
+    "id": "vx1",
+    "say": "Venus is called Earth's twin. It's actually a nightmare.",
+    "bg": "space",
+    "cam": {
+     "z0": 1.06,
+     "z1": 1.0
+    },
+    "sfx": [
+     {
+      "at": "@twin",
+      "name": "chime",
+      "vol": 0.4
+     },
+     {
+      "at": "@nightmare",
+      "name": "wrong",
+      "vol": 0.45
+     }
+    ],
+    "items": [
+     {
+      "type": "globe",
+      "x": 1250,
+      "y": 420,
+      "r": 200,
+      "speed": 3,
+      "sea": "#e8c27e",
+      "land": "#cf9c52"
+     },
+     {
+      "type": "text",
+      "text": "A NIGHTMARE",
+      "font": "title",
+      "size": 80,
+      "color": "#ffffff",
+      "x": 1250,
+      "y": 760,
+      "in": "@nightmare",
+      "box": "#e53935"
+     },
+     {
+      "type": "guy",
+      "x": 550,
+      "y": 760,
+      "pose": "float",
+      "face": "happy",
+      "acc": [
+       "helmet"
+      ],
+      "shirt": "#eceff1",
+      "keys": [
+       {
+        "at": "@nightmare",
+        "pose": "scared",
+        "face": "scared",
+        "y": 760
+       }
+      ]
+     }
+    ]
+   },
+   "p10",
+   "p11",
+   "p13",
+   {
+    "id": "vo1",
+    "say": "And that's just one planet. Full video on the channel.",
+    "bg": "blue",
+    "ground": 900,
+    "hold": 0.6,
+    "items": [
+     {
+      "type": "guy",
+      "x": 600,
+      "y": 900,
+      "pose": "shrug",
+      "face": "smirk",
+      "acc": [
+       "helmet"
+      ],
+      "shirt": "#eceff1",
+      "keys": [
+       {
+        "at": "@full",
+        "pose": "pointUp",
+        "face": "excited"
+       }
+      ]
+     },
+     {
+      "type": "text",
+      "text": "FULL VIDEO\nON THE CHANNEL",
+      "font": "title",
+      "size": 96,
+      "color": "#2f7fb8",
+      "outline": "#1f1d1a",
+      "x": 1250,
+      "y": 450,
+      "in": "@full"
+     }
+    ]
+   }
+  ]
+ },
+ "extra_shorts": [
+  {
+   "header": "The weirdest facts about our planets",
+   "title": "The solar system is WEIRD 🪐 #whatif #space",
+   "description": "A day longer than two years, a year of 165 years and rain made of diamonds. Full video on the channel! #whatif #space #planets #animation",
+   "scenes": [
+    "p06",
+    "p30",
+    "p31",
+    {
+     "id": "sx2",
+     "say": "Which one is the weirdest? Full video on the channel.",
+     "bg": "blue",
+     "ground": 900,
+     "hold": 0.6,
+     "items": [
+      {
+       "type": "guy",
+       "x": 600,
+       "y": 900,
+       "pose": "shrug",
+       "face": "smirk",
+       "acc": [
+        "helmet"
+       ],
+       "shirt": "#eceff1",
+       "keys": [
+        {
+         "at": "@full",
+         "pose": "pointUp",
+         "face": "excited"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "text": "FULL VIDEO\nON THE CHANNEL",
+       "font": "title",
+       "size": 96,
+       "color": "#2f7fb8",
+       "outline": "#1f1d1a",
+       "x": 1250,
+       "y": 450,
+       "in": "@full"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "thumb": {
+  "bg": "space",
+  "items": [
+   {
+    "type": "gasgiant",
+    "kind": "saturn",
+    "x": 1500,
+    "y": 300,
+    "r": 170
+   },
+   {
+    "type": "gasgiant",
+    "kind": "jupiter",
+    "x": 1700,
+    "y": 820,
+    "r": 180
+   },
+   {
+    "type": "globe",
+    "x": 230,
+    "y": 230,
+    "r": 110,
+    "speed": 8,
+    "sea": "#e8c27e",
+    "land": "#cf9c52"
+   },
+   {
+    "type": "globe",
+    "x": 1180,
+    "y": 860,
+    "r": 90,
+    "speed": 6,
+    "sea": "#d36c3c",
+    "land": "#a84a25"
+   },
+   {
+    "type": "guy",
+    "x": 560,
+    "y": 900,
+    "s": 1.25,
+    "pose": "float",
+    "face": "excited",
+    "acc": [
+     "helmet"
+    ],
+    "shirt": "#eceff1"
+   },
+   {
+    "type": "text",
+    "text": "A DAY ON\nEVERY PLANET",
+    "font": "title",
+    "size": 150,
+    "color": "#ffd54a",
+    "outline": "#1f1d1a",
+    "x": 1080,
+    "y": 560
+   }
+  ]
+ },
+ "meta": {
+  "titles": [
+   "What If You Spent a Day on Every Planet?",
+   "I Spent 24 Hours on Every Planet. Only One Let Me Live",
+   "Surviving One Day on Every Planet in the Solar System"
+  ],
+  "description": "What if you spent one day on every planet in the solar system?\n\nIn this animated what-if, we start at Mercury, where one day lasts two whole years, and travel all the way out to Neptune and Pluto. We look at Venus, where a probe survived just two hours, Mars, where your spit would boil, Jupiter, where there's no ground to land on, Saturn, which would float in a big enough bathtub, Uranus, which rolls on its side and probably stinks, and Neptune, with winds faster than sound and rain made of diamonds.\n\nChapters\n0:00 The challenge\nNumbers are rounded estimates.\n\nWhich planet would you visit first? Tell me in the comments!\n\n#whatif #space #planets #solarsystem #animation #science",
+  "tags": [
+   "what if",
+   "what if you spent a day on every planet",
+   "planets",
+   "solar system",
+   "space",
+   "mercury",
+   "venus",
+   "mars",
+   "jupiter",
+   "saturn",
+   "uranus",
+   "neptune",
+   "pluto",
+   "space animation",
+   "stick figure animation",
+   "science",
+   "astronomy",
+   "hypothetical",
+   "animated story"
+  ],
+  "short_title": "What if you landed on Venus? 🔥 #whatif #space",
+  "short_description": "465°C, 90 times Earth's pressure and acid clouds. Full video on the channel! #whatif #venus #space #animation",
+  "pinned_comment": "Which planet would you visit first, and which one would you NEVER go near? 🪐👇"
+ }
+}

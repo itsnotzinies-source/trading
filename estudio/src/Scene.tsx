@@ -67,9 +67,12 @@ export const BG: Record<string, {top: string; bottom?: string; floor?: string; s
   uranus: {top: '#b9ecef', bottom: '#6fb7c4'},
   neptune: {top: '#2d56bd', bottom: '#11286a'},
   pluto: {top: '#0a0d1a', bottom: '#191e33', floor: '#e6d8c4', stars: true},
+  mantle: {top: '#5a1f12', bottom: '#a8401c', floor: '#3b150c'},
+  outercore: {top: '#b8560f', bottom: '#f09a2e'},
+  innercore: {top: '#ffe7a0', bottom: '#ffc94d'},
 };
 
-const DARK = new Set(['night', 'space', 'underground', 'tdark', 'bluesunset', 'deep', 'abyss', 'moon', 'mercury', 'jupiterdeep', 'neptune', 'pluto']);
+const DARK = new Set(['night', 'space', 'underground', 'tdark', 'bluesunset', 'deep', 'abyss', 'moon', 'mercury', 'jupiterdeep', 'neptune', 'pluto', 'mantle', 'outercore']);
 
 function hash(s: string) {
   let h = 7;
