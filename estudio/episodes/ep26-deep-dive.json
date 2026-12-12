@@ -206,22 +206,22 @@
      "type": "text",
      "text": "~11 KM",
      "font": "title",
-     "size": 80,
+     "size": 70,
      "color": "#2f7fb8",
      "outline": "#1f1d1a",
-     "x": 1300,
-     "y": 70,
+     "x": 1660,
+     "y": 150,
      "in": "@eleven"
     },
     {
      "type": "text",
      "text": "+2 KM OF WATER\nABOVE THE PEAK",
      "font": "title",
-     "size": 54,
-     "color": "#ffffff",
+     "size": 50,
+     "color": "#2f7fb8",
      "outline": "#1f1d1a",
-     "x": 1300,
-     "y": 220,
+     "x": 1680,
+     "y": 340,
      "in": "@two"
     },
     {
@@ -1526,7 +1526,7 @@
      "color": "#ffd54a",
      "outline": "#1f1d1a",
      "x": 1150,
-     "y": 900,
+     "y": 780,
      "in": "@hundred"
     }
    ]
@@ -3032,7 +3032,7 @@
     {
      "type": "arrow",
      "x": 600,
-     "y": 760,
+     "y": 680,
      "x2": 900,
      "y2": 0,
      "in": "@eight",
@@ -3046,7 +3046,7 @@
      "color": "#e57373",
      "outline": "#1f1d1a",
      "x": 1100,
-     "y": 860,
+     "y": 790,
      "in": "@eight"
     },
     {
@@ -3613,7 +3613,7 @@
       },
       {
        "at": "@sunlight",
-       "y": 320
+       "y": 420
       }
      ]
     },
@@ -3646,11 +3646,11 @@
      "type": "text",
      "text": "SUNLIGHT!",
      "font": "title",
-     "size": 100,
+     "size": 90,
      "color": "#ffffff",
      "outline": "#1f1d1a",
      "x": 1150,
-     "y": 160,
+     "y": 150,
      "in": "@sunlight"
     }
    ]
@@ -3705,10 +3705,10 @@
      "text": "11 KM DOWN",
      "font": "title",
      "size": 70,
-     "color": "#2f7fb8",
+     "color": "#ffffff",
      "outline": "#1f1d1a",
      "x": 600,
-     "y": 930,
+     "y": 840,
      "in": "@eleven"
     },
     {

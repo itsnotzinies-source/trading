@@ -116,7 +116,7 @@
      "color": "#ff8a65",
      "outline": "#1f1d1a",
      "x": 1300,
-     "y": 830,
+     "y": 760,
      "in": "@energy"
     }
    ]
@@ -2229,8 +2229,8 @@
      "size": 64,
      "color": "#2f7fb8",
      "outline": "#1f1d1a",
-     "x": 520,
-     "y": 680,
+     "x": 880,
+     "y": 760,
      "in": "@Mexico"
     },
     {
@@ -3376,7 +3376,7 @@
     },
     {
      "type": "guy",
-     "x": 960,
+     "x": 1500,
      "y": 900,
      "pose": "stand",
      "face": "neutral",
@@ -3636,7 +3636,7 @@
      "color": "#69f0ae",
      "outline": "#1f1d1a",
      "x": 960,
-     "y": 920,
+     "y": 780,
      "in": "@pushing"
     }
    ]

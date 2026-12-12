@@ -617,7 +617,7 @@
      "x": 1550,
      "y": 300,
      "in": "@missing",
-     "out": "@orbit"
+     "out": "@what"
     },
     {
      "type": "text",
@@ -1422,7 +1422,7 @@
      "color": "#c62828",
      "outline": "#1f1d1a",
      "x": 1350,
-     "y": 640,
+     "y": 560,
      "in": "@one"
     },
     {
@@ -1433,7 +1433,7 @@
      "color": "#2f7fb8",
      "outline": "#1f1d1a",
      "x": 1350,
-     "y": 880,
+     "y": 790,
      "in": "@elderly"
     },
     {
@@ -1564,7 +1564,7 @@
      "outline": "#1f1d1a",
      "x": 1450,
      "y": 300,
-     "in": "@nothing"
+     "in": "@dumbbell"
     }
    ]
   },
@@ -2547,7 +2547,7 @@
      "size": 90,
      "color": "#ffffff",
      "x": 960,
-     "y": 900,
+     "y": 780,
      "in": "@dangers",
      "box": "#e53935"
     }
@@ -2753,11 +2753,11 @@
      "type": "text",
      "text": "6–7 HOURS OUTSIDE",
      "font": "title",
-     "size": 80,
+     "size": 70,
      "color": "#ffd54a",
      "outline": "#1f1d1a",
-     "x": 1400,
-     "y": 900,
+     "x": 1500,
+     "y": 150,
      "in": "@six",
      "out": "@tethers"
     },
@@ -2765,11 +2765,11 @@
      "type": "text",
      "text": "ALWAYS CLIPPED ON",
      "font": "title",
-     "size": 80,
+     "size": 70,
      "color": "#ffd54a",
      "outline": "#1f1d1a",
-     "x": 1400,
-     "y": 900,
+     "x": 1500,
+     "y": 150,
      "in": "@tethers"
     }
    ]
@@ -3439,7 +3439,7 @@
      "color": "#2f7fb8",
      "outline": "#1f1d1a",
      "x": 700,
-     "y": 300,
+     "y": 340,
      "in": "@year"
     },
     {
@@ -3465,18 +3465,18 @@
      "color": "#2e7d32",
      "outline": "#1f1d1a",
      "x": 1250,
-     "y": 300,
+     "y": 340,
      "in": "@twin"
     },
     {
      "type": "text",
      "text": "MOSTLY BACK\nTO NORMAL",
      "font": "title",
-     "size": 80,
+     "size": 70,
      "color": "#2e7d32",
      "outline": "#1f1d1a",
      "x": 960,
-     "y": 140,
+     "y": 130,
      "in": "@good"
     }
    ]
@@ -3748,7 +3748,7 @@
      "color": "#ffffff",
      "x": 1350,
      "y": 260,
-     "in": "@don't",
+     "in": "@They",
      "box": "#e53935"
     },
     {

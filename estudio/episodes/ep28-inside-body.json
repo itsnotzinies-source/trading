@@ -1098,7 +1098,7 @@
       },
       {
        "at": "end",
-       "y": 680
+       "y": 520
       }
      ]
     },
@@ -1115,7 +1115,7 @@
       },
       {
        "at": "end",
-       "y": 740
+       "y": 570
       }
      ]
     },
@@ -1132,7 +1132,7 @@
       },
       {
        "at": "end",
-       "y": 680
+       "y": 520
       }
      ]
     },
@@ -1149,7 +1149,7 @@
       },
       {
        "at": "end",
-       "y": 740
+       "y": 570
       }
      ]
     },
@@ -1166,14 +1166,14 @@
       },
       {
        "at": "end",
-       "y": 680
+       "y": 520
       }
      ]
     },
     {
      "type": "bignum",
      "x": 960,
-     "y": 860,
+     "y": 720,
      "value": 2,
      "suffix": " MILLION",
      "size": 110,
@@ -1612,20 +1612,20 @@
     {
      "type": "globe",
      "x": 960,
-     "y": 560,
-     "r": 200,
+     "y": 520,
+     "r": 190,
      "speed": 8,
      "in": "@lined"
     },
     {
      "type": "redcell",
      "x": 960,
-     "y": 560,
+     "y": 520,
      "r": 22,
      "in": "@twice",
      "orbit": {
       "cx": 960,
-      "cy": 560,
+      "cy": 520,
       "rx": 270,
       "ry": 270,
       "speed": 400
@@ -1644,13 +1644,13 @@
     },
     {
      "type": "text",
-     "text": "2.5× AROUND EARTH",
+     "text": "2.5× AROUND\nEARTH",
      "font": "title",
-     "size": 80,
+     "size": 70,
      "color": "#e53935",
      "outline": "#1f1d1a",
-     "x": 960,
-     "y": 880,
+     "x": 1560,
+     "y": 520,
      "in": "@twice"
     }
    ]
@@ -2299,7 +2299,7 @@
      "color": "#e53935",
      "outline": "#1f1d1a",
      "x": 1250,
-     "y": 860,
+     "y": 790,
      "in": "@fist",
      "out": "@hundred"
     },
@@ -2311,7 +2311,7 @@
      "color": "#e53935",
      "outline": "#1f1d1a",
      "x": 1250,
-     "y": 860,
+     "y": 760,
      "in": "@hundred"
     },
     {
@@ -2534,14 +2534,14 @@
     {
      "type": "heart",
      "x": 960,
-     "y": 420,
+     "y": 360,
      "bpm": 90,
-     "s": 0.8
+     "s": 0.7
     },
     {
      "type": "bignum",
      "x": 960,
-     "y": 820,
+     "y": 720,
      "value": 3,
      "suffix": " BILLION",
      "size": 130,
@@ -2847,19 +2847,19 @@
      "size": 90,
      "color": "#ffffff",
      "outline": "#1f1d1a",
-     "x": 450,
+     "x": 330,
      "y": 300,
      "in": "@one"
     },
     {
      "type": "text",
-     "text": "2% OF YOUR WEIGHT",
+     "text": "2% OF YOUR\nWEIGHT",
      "font": "title",
-     "size": 64,
+     "size": 56,
      "color": "#e1bee7",
      "outline": "#1f1d1a",
-     "x": 450,
-     "y": 450,
+     "x": 300,
+     "y": 440,
      "in": "@two"
     },
     {
@@ -2931,7 +2931,7 @@
     {
      "type": "bignum",
      "x": 960,
-     "y": 880,
+     "y": 740,
      "value": 86,
      "suffix": " BILLION",
      "size": 100,
@@ -2949,7 +2949,7 @@
      "color": "#ffd54a",
      "outline": "#1f1d1a",
      "x": 960,
-     "y": 860,
+     "y": 760,
      "in": "@trillions"
     }
    ]
@@ -3632,7 +3632,7 @@
      "x": 960,
      "y": 300,
      "in": "@slime",
-     "out": "@days"
+     "out": "@replacing"
     },
     {
      "type": "text",
@@ -3642,8 +3642,8 @@
      "color": "#2f7fb8",
      "outline": "#1f1d1a",
      "x": 960,
-     "y": 300,
-     "in": "@days"
+     "y": 330,
+     "in": "@replacing+0.3"
     }
    ]
   },
@@ -3752,7 +3752,7 @@
      "x": 960,
      "y": 220,
      "in": "@six",
-     "out": "@villi"
+     "out": "@walls"
     },
     {
      "type": "villi",
@@ -3769,7 +3769,7 @@
      "outline": "#1f1d1a",
      "x": 960,
      "y": 220,
-     "in": "@villi"
+     "in": "@called"
     },
     {
      "type": "guy",
@@ -4057,7 +4057,7 @@
     {
      "type": "bacteria",
      "x": 200,
-     "y": 250,
+     "y": 500,
      "w": 110,
      "color": "#9ccc65",
      "in": "@microbes"
@@ -4065,7 +4065,7 @@
     {
      "type": "bacteria",
      "x": 531,
-     "y": 447,
+     "y": 697,
      "w": 140,
      "color": "#4dd0e1",
      "in": "@microbes"
@@ -4073,7 +4073,7 @@
     {
      "type": "bacteria",
      "x": 862,
-     "y": 644,
+     "y": 894,
      "w": 170,
      "color": "#ffb74d",
      "in": "@microbes"
@@ -4081,7 +4081,7 @@
     {
      "type": "bacteria",
      "x": 1193,
-     "y": 841,
+     "y": 671,
      "w": 110,
      "color": "#ba68c8",
      "in": "@microbes"
@@ -4089,7 +4089,7 @@
     {
      "type": "bacteria",
      "x": 1524,
-     "y": 388,
+     "y": 868,
      "w": 140,
      "color": "#9ccc65",
      "in": "@microbes"
@@ -4097,7 +4097,7 @@
     {
      "type": "bacteria",
      "x": 305,
-     "y": 585,
+     "y": 645,
      "w": 170,
      "color": "#4dd0e1",
      "in": "@microbes"
@@ -4105,7 +4105,7 @@
     {
      "type": "bacteria",
      "x": 636,
-     "y": 782,
+     "y": 842,
      "w": 110,
      "color": "#ffb74d",
      "in": "@microbes"
@@ -4113,7 +4113,7 @@
     {
      "type": "bacteria",
      "x": 967,
-     "y": 329,
+     "y": 619,
      "w": 140,
      "color": "#ba68c8",
      "in": "@microbes"
@@ -4121,7 +4121,7 @@
     {
      "type": "bacteria",
      "x": 1298,
-     "y": 526,
+     "y": 816,
      "w": 170,
      "color": "#9ccc65",
      "in": "@microbes"
@@ -4129,7 +4129,7 @@
     {
      "type": "bacteria",
      "x": 1629,
-     "y": 723,
+     "y": 593,
      "w": 110,
      "color": "#4dd0e1",
      "in": "@microbes"
@@ -4137,7 +4137,7 @@
     {
      "type": "bacteria",
      "x": 410,
-     "y": 270,
+     "y": 790,
      "w": 140,
      "color": "#ffb74d",
      "in": "@microbes"
@@ -4145,7 +4145,7 @@
     {
      "type": "bacteria",
      "x": 741,
-     "y": 467,
+     "y": 567,
      "w": 170,
      "color": "#ba68c8",
      "in": "@microbes"
@@ -4153,7 +4153,7 @@
     {
      "type": "bacteria",
      "x": 1072,
-     "y": 664,
+     "y": 764,
      "w": 110,
      "color": "#9ccc65",
      "in": "@microbes"
@@ -4161,7 +4161,7 @@
     {
      "type": "bacteria",
      "x": 1403,
-     "y": 861,
+     "y": 541,
      "w": 140,
      "color": "#4dd0e1",
      "in": "@microbes"
@@ -4169,7 +4169,7 @@
     {
      "type": "bignum",
      "x": 960,
-     "y": 520,
+     "y": 260,
      "value": 38,
      "suffix": " TRILLION",
      "size": 120,
