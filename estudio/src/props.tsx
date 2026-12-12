@@ -5,6 +5,7 @@ import React from 'react';
 import {INK, PAPER, InkText, RArc, RCircle, RCurve, REllipse, RLine, RLinear, RPath, RPoly, RRect} from './rough';
 import type {Item} from './types';
 import {Crater, Dome, Dust} from './moonprops';
+import {DiamondRain, GasGiant, Pluto, Tub, Wind} from './planetprops';
 
 export type PropFC = React.FC<{it: Item; t: number; lt: number; k: number; accent: string; dark?: boolean}>;
 
@@ -2201,6 +2202,11 @@ export const PROPS: Record<string, PropFC> = {
   fruit: Fruit,
   dino: Dino,
   ringglobe: RingedGlobe,
+  gasgiant: GasGiant,
+  pluto: Pluto,
+  tub: Tub,
+  diamonds: DiamondRain,
+  wind: Wind,
   crater: Crater,
   dome: Dome,
   dust: Dust,

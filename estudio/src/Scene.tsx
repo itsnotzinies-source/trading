@@ -59,9 +59,17 @@ export const BG: Record<string, {top: string; bottom?: string; floor?: string; s
   tteal: {top: '#5fd0c4', bottom: '#2f9e94', floor: '#237a72'},
   torange: {top: '#ffb562', bottom: '#f08a24', floor: '#c46a14'},
   moon: {top: '#141a30', bottom: '#262d4a', floor: '#b9b9c2', stars: true},
+  mercury: {top: '#0c0f1e', bottom: '#1c2136', floor: '#8f877b', stars: true},
+  venus: {top: '#b8742e', bottom: '#e8bf72', floor: '#5e4128'},
+  jupiter: {top: '#e7c9a0', bottom: '#9a6a44'},
+  jupiterdeep: {top: '#6b4630', bottom: '#24160f'},
+  saturn: {top: '#f3e3b6', bottom: '#cfae6e'},
+  uranus: {top: '#b9ecef', bottom: '#6fb7c4'},
+  neptune: {top: '#2d56bd', bottom: '#11286a'},
+  pluto: {top: '#0a0d1a', bottom: '#191e33', floor: '#e6d8c4', stars: true},
 };
 
-const DARK = new Set(['night', 'space', 'underground', 'tdark', 'bluesunset', 'deep', 'abyss', 'moon']);
+const DARK = new Set(['night', 'space', 'underground', 'tdark', 'bluesunset', 'deep', 'abyss', 'moon', 'mercury', 'jupiterdeep', 'neptune', 'pluto']);
 
 function hash(s: string) {
   let h = 7;

@@ -12,7 +12,7 @@ MARGIN = 30
 
 # meia largura aproximada (a escala s=1) dos adereços mais comuns
 PROP_HALF = {
-    'crater': 130, 'dome': 210, 'ball': 50, 'scale': 120, 'eye': 135, 'shirt': 110, 'frog': 150, 'penguin': 70, 'hourglass': 80, 'chart': 280, 'tree': 160, 'house': 180, 'car': 150, 'rocket': 80, 'phone': 90, 'calendar': 150, 'window': 150,
+    'tub': 280, 'crater': 130, 'dome': 210, 'ball': 50, 'scale': 120, 'eye': 135, 'shirt': 110, 'frog': 150, 'penguin': 70, 'hourglass': 80, 'chart': 280, 'tree': 160, 'house': 180, 'car': 150, 'rocket': 80, 'phone': 90, 'calendar': 150, 'window': 150,
     'dog': 100, 'ant': 70, 'shoe': 250, 'whale': 350, 'fish': 80, 'angler': 220, 'jelly': 70, 'turtle': 120,
     'sub': 220, 'crowd': 250, 'tv': 150, 'desk': 200, 'bed': 220, 'flag': 60, 'owl': 60, 'deer': 120,
     'coral': 100, 'powerplant': 200, 'streetlight': 40, 'satellite': 120, 'laptop': 120, 'fridge': 100,
@@ -25,7 +25,7 @@ PROP_HALF = {
     'bee': 80, 'flower': 70, 'fruit': 75, 'dino': 340,
 }
 # elementos de cenário que podem (e devem) sair das margens
-DECOR = {'shade', 'confetti', 'stars', 'rain', 'sea', 'wave', 'road', 'skyline', 'zzz', 'burst', 'bubbles',
+DECOR = {'diamonds', 'wind', 'shade', 'confetti', 'stars', 'rain', 'sea', 'wave', 'road', 'skyline', 'zzz', 'burst', 'bubbles',
          'vines', 'tunnel', 'crack', 'axis', 'cable', 'frame', 'hill', 'arrow', 'grass', 'skyring', 'meteors', 'dust'}
 
 
@@ -58,9 +58,10 @@ def item_half(it):
     if t == 'blackhole':
         r = float(it.get('r', 110))
         return None if r > 300 else r * 2.4
-    if t in ('fullmoon', 'planet', 'globe', 'moon', 'ringglobe'):
+    if t in ('fullmoon', 'planet', 'globe', 'moon', 'ringglobe', 'gasgiant', 'pluto'):
         r = float(it.get('r', 100))
-        return None if r > 300 else r * (1.8 if it.get('ring') or t == 'ringglobe' else 1.15)
+        ringed = it.get('ring') or t == 'ringglobe' or (t == 'gasgiant' and it.get('kind') in ('saturn', 'uranus') and it.get('ring') is not False)
+        return None if r > 300 else r * (2.2 if ringed else 1.15)
     if 'w' in it:
         try:
             return float(it['w']) * s / 2
