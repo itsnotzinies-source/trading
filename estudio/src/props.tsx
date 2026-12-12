@@ -1918,6 +1918,31 @@ const Frog: PropFC = ({it, t, k}) => {
   );
 };
 
+// pinguim; (0,0) no chão ao centro. wave: abana as asas
+const Penguin: PropFC = ({it, t, k}) => {
+  const flap = it.wave ? Math.sin(t * 8) * 18 : Math.sin(t * 2 + k) * 4;
+  const bob = Math.abs(Math.sin(t * 3 + k)) * (it.walk ? 8 : 0);
+  return (
+    <g transform={`translate(0 ${-bob})`}>
+      <RPath d="M 0 -200 Q 62 -196 66 -100 Q 70 -10 0 -4 Q -70 -10 -66 -100 Q -62 -196 0 -200 Z" o={SOLID('#2b2b33', {strokeWidth: 5})} k={k} />
+      <RPath d="M 0 -150 Q 40 -146 42 -80 Q 44 -16 0 -12 Q -44 -16 -42 -80 Q -40 -146 0 -150 Z" o={SOLID('#fafafa', {strokeWidth: 3})} k={k + 1} />
+      <g transform={`rotate(${-flap} -60 -120)`}>
+        <RPath d="M -60 -130 Q -96 -90 -90 -40 Q -70 -70 -58 -100 Z" o={SOLID('#2b2b33', {strokeWidth: 4})} k={k + 2} />
+      </g>
+      <g transform={`rotate(${flap} 60 -120)`}>
+        <RPath d="M 60 -130 Q 96 -90 90 -40 Q 70 -70 58 -100 Z" o={SOLID('#2b2b33', {strokeWidth: 4})} k={k + 3} />
+      </g>
+      <circle cx={-18} cy={-168} r={9} fill="#ffffff" />
+      <circle cx={18} cy={-168} r={9} fill="#ffffff" />
+      <circle cx={-16} cy={-168} r={4.5} fill={INK} />
+      <circle cx={20} cy={-168} r={4.5} fill={INK} />
+      <RPath d="M -12 -150 L 12 -150 L 0 -134 Z" o={SOLID('#f6a623', {strokeWidth: 3})} k={k + 4} />
+      <RPath d="M -34 -4 L -10 -4 L -22 6 Z" o={SOLID('#f6a623', {strokeWidth: 3})} k={k + 5} />
+      <RPath d="M 10 -4 L 34 -4 L 22 6 Z" o={SOLID('#f6a623', {strokeWidth: 3})} k={k + 6} />
+    </g>
+  );
+};
+
 export const PROPS: Record<string, PropFC> = {
   fish: Fish,
   whale: Whale,
@@ -2026,7 +2051,7 @@ export const PROPS: Record<string, PropFC> = {
   bee: Bee,
   flower: Flower,
   fruit: Fruit,
-  dino: Dino, ball: Ball, scale: Scale, eye: Eye, shirt: Shirt, frog: Frog,
+  dino: Dino, ball: Ball, scale: Scale, eye: Eye, shirt: Shirt, frog: Frog, penguin: Penguin,
   cable: Cable,
   frame: Frame,
 };

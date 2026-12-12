@@ -12,7 +12,7 @@ MARGIN = 30
 
 # meia largura aproximada (a escala s=1) dos adereços mais comuns
 PROP_HALF = {
-    'ball': 50, 'scale': 120, 'eye': 135, 'shirt': 110, 'frog': 150, 'tree': 160, 'house': 180, 'car': 150, 'rocket': 80, 'phone': 90, 'calendar': 150, 'window': 150,
+    'ball': 50, 'scale': 120, 'eye': 135, 'shirt': 110, 'frog': 150, 'penguin': 70, 'hourglass': 80, 'chart': 280, 'tree': 160, 'house': 180, 'car': 150, 'rocket': 80, 'phone': 90, 'calendar': 150, 'window': 150,
     'dog': 100, 'ant': 70, 'shoe': 250, 'whale': 350, 'fish': 80, 'angler': 220, 'jelly': 70, 'turtle': 120,
     'sub': 220, 'crowd': 250, 'tv': 150, 'desk': 200, 'bed': 220, 'flag': 60, 'owl': 60, 'deer': 120,
     'coral': 100, 'powerplant': 200, 'streetlight': 40, 'satellite': 120, 'laptop': 120, 'fridge': 100,

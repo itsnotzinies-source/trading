@@ -1,0 +1,1189 @@
+{
+  "id": "ep17-antarctica",
+  "title": "What If All of Antarctica's Ice Melted?",
+  "voice": "am_michael",
+  "speed": 1.05,
+  "accent": "#f2a541",
+  "captions": "long",
+  "music": {
+    "mood": "wonder",
+    "seed": 141,
+    "vol": 0.08
+  },
+  "scenes": [
+    {
+      "id": "n01",
+      "say": "Antarctica is covered by a giant sheet of ice that's about two kilometers thick on average. So, what would happen if all of that ice melted?",
+      "bg": "sky",
+      "ground": 900,
+      "cam": {
+        "z0": 1.0,
+        "z1": 1.05
+      },
+      "sfx": [
+        {
+          "at": "@melted",
+          "name": "bubble",
+          "vol": 0.5
+        }
+      ],
+      "items": [
+        {
+          "type": "mountain",
+          "x": 1250,
+          "y": 900,
+          "w": 1500,
+          "h": 420,
+          "color": "#eaf4fb",
+          "snow": false
+        },
+        {
+          "type": "penguin",
+          "x": 1150,
+          "y": 560,
+          "s": 0.6
+        },
+        {
+          "type": "penguin",
+          "x": 1260,
+          "y": 545,
+          "s": 0.55,
+          "wave": true
+        },
+        {
+          "type": "text",
+          "text": "ABOUT 2 KM\nOF ICE",
+          "font": "title",
+          "size": 90,
+          "color": "#4f9fe0",
+          "outline": "#1f1d1a",
+          "x": 1250,
+          "y": 220,
+          "in": "@two",
+          "out": "@melted"
+        },
+        {
+          "type": "text",
+          "text": "WHAT IF IT\nALL MELTED?",
+          "font": "title",
+          "size": 100,
+          "color": "#ffffff",
+          "outline": "#1f1d1a",
+          "x": 1250,
+          "y": 220,
+          "in": "@melted",
+          "enter": "zoom"
+        },
+        {
+          "type": "guy",
+          "x": 400,
+          "y": 900,
+          "pose": "present",
+          "face": "happy",
+          "keys": [
+            {
+              "at": "@two",
+              "pose": "point",
+              "face": "wow"
+            },
+            {
+              "at": "@melted",
+              "pose": "shock",
+              "face": "shock"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n02",
+      "say": "First of all, this wouldn't happen overnight. Even in a much warmer world, melting that much ice would take thousands of years.",
+      "bg": "lavender",
+      "ground": 900,
+      "cam": {
+        "z0": 1.0,
+        "z1": 1.05
+      },
+      "sfx": [
+        {
+          "at": "@overnight",
+          "name": "tick",
+          "vol": 0.4
+        },
+        {
+          "at": "@thousands",
+          "name": "chime",
+          "vol": 0.4
+        }
+      ],
+      "items": [
+        {
+          "type": "hourglass",
+          "x": 1250,
+          "y": 380,
+          "s": 1.3,
+          "dur": 6,
+          "in": "@overnight"
+        },
+        {
+          "type": "text",
+          "text": "THOUSANDS\nOF YEARS",
+          "font": "title",
+          "size": 90,
+          "color": "#ffffff",
+          "box": "#5b6abf",
+          "x": 1250,
+          "y": 720,
+          "in": "@thousands",
+          "rot": -3
+        },
+        {
+          "type": "guy",
+          "x": 600,
+          "y": 900,
+          "pose": "hips",
+          "face": "neutral",
+          "keys": [
+            {
+              "at": "@overnight",
+              "pose": "point",
+              "face": "smirk"
+            },
+            {
+              "at": "@warmer",
+              "pose": "think",
+              "face": "think"
+            },
+            {
+              "at": "@thousands",
+              "pose": "shrug",
+              "face": "happy"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n03",
+      "say": "But once it's gone, all that water ends up in the oceans. Global sea levels would rise by about 58 meters, roughly the height of a 20-story building.",
+      "bg": "sky",
+      "ground": 900,
+      "cam": {
+        "z0": 1.0,
+        "z1": 1.04
+      },
+      "sfx": [
+        {
+          "at": "@oceans",
+          "name": "splash",
+          "vol": 0.5
+        },
+        {
+          "at": "@58",
+          "name": "rumble",
+          "vol": 0.35
+        }
+      ],
+      "items": [
+        {
+          "type": "skyline",
+          "x": 1150,
+          "y": 900,
+          "w": 1500,
+          "n": 8,
+          "seed": 5
+        },
+        {
+          "type": "sea",
+          "x": 960,
+          "y": 990,
+          "to": [
+            {
+              "at": "@oceans",
+              "y": 990
+            },
+            {
+              "at": "@building",
+              "y": 560
+            }
+          ]
+        },
+        {
+          "type": "bignum",
+          "value": 58,
+          "suffix": " M",
+          "label": "OF SEA LEVEL RISE",
+          "size": 160,
+          "x": 1350,
+          "y": 190,
+          "in": "@58",
+          "out": "@roughly",
+          "count": false
+        },
+        {
+          "type": "text",
+          "text": "AS TALL AS A\n20-STORY BUILDING",
+          "font": "title",
+          "size": 70,
+          "color": "#ffffff",
+          "outline": "#1f1d1a",
+          "x": 1350,
+          "y": 190,
+          "in": "@roughly"
+        },
+        {
+          "type": "guy",
+          "x": 280,
+          "y": 900,
+          "pose": "stand",
+          "face": "neutral",
+          "keys": [
+            {
+              "at": "@oceans",
+              "pose": "scared",
+              "face": "worried"
+            },
+            {
+              "at": "@rise",
+              "pose": "float",
+              "face": "shock"
+            }
+          ],
+          "to": [
+            {
+              "at": "@rise",
+              "y": 900
+            },
+            {
+              "at": "@building",
+              "y": 600
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n04",
+      "say": "Many coastal cities would be lost. Places like Venice, Amsterdam, and much of Florida would sink beneath the waves, along with the homes of hundreds of millions of people.",
+      "bg": "sky",
+      "ground": 900,
+      "cam": {
+        "z0": 1.0,
+        "z1": 1.05
+      },
+      "sfx": [
+        {
+          "at": "@venice",
+          "name": "pop",
+          "vol": 0.4
+        },
+        {
+          "at": "@amsterdam",
+          "name": "pop",
+          "vol": 0.4
+        },
+        {
+          "at": "@florida",
+          "name": "pop",
+          "vol": 0.4
+        },
+        {
+          "at": "@sink",
+          "name": "splash",
+          "vol": 0.5
+        }
+      ],
+      "items": [
+        {
+          "type": "sign",
+          "x": 480,
+          "y": 900,
+          "s": 1.0,
+          "text": "VENICE",
+          "in": "@venice"
+        },
+        {
+          "type": "sign",
+          "x": 960,
+          "y": 900,
+          "s": 1.0,
+          "text": "AMSTERDAM",
+          "size": 46,
+          "in": "@amsterdam"
+        },
+        {
+          "type": "sign",
+          "x": 1440,
+          "y": 900,
+          "s": 1.0,
+          "text": "FLORIDA",
+          "in": "@florida"
+        },
+        {
+          "type": "sea",
+          "x": 960,
+          "y": 750
+        },
+        {
+          "type": "text",
+          "text": "HUNDREDS OF\nMILLIONS OF HOMES",
+          "font": "title",
+          "size": 80,
+          "color": "#ffffff",
+          "box": "#e53935",
+          "x": 960,
+          "y": 250,
+          "in": "@hundreds",
+          "rot": -2
+        }
+      ]
+    },
+    {
+      "id": "n05",
+      "say": "The world map would change too. Coastlines would move inland, and some low-lying countries could almost vanish.",
+      "bg": "blue",
+      "ground": 900,
+      "cam": {
+        "z0": 1.0,
+        "z1": 1.05
+      },
+      "sfx": [
+        {
+          "at": "@vanish",
+          "name": "whoosh",
+          "vol": 0.4
+        }
+      ],
+      "items": [
+        {
+          "type": "globe",
+          "x": 1000,
+          "y": 450,
+          "r": 230,
+          "speed": 20
+        },
+        {
+          "type": "text",
+          "text": "NEW\nCOASTLINES",
+          "font": "title",
+          "size": 80,
+          "color": "#ffffff",
+          "outline": "#1f1d1a",
+          "x": 1550,
+          "y": 300,
+          "in": "@coastlines"
+        },
+        {
+          "type": "text",
+          "text": "SOME COUNTRIES:\nALMOST GONE",
+          "font": "title",
+          "size": 64,
+          "color": "#ffffff",
+          "box": "#e53935",
+          "x": 1550,
+          "y": 640,
+          "in": "@vanish",
+          "rot": -3
+        },
+        {
+          "type": "guy",
+          "x": 420,
+          "y": 900,
+          "pose": "present",
+          "face": "neutral",
+          "keys": [
+            {
+              "at": "@coastlines",
+              "pose": "point",
+              "face": "think"
+            },
+            {
+              "at": "@vanish",
+              "pose": "facepalm",
+              "face": "sad"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n06",
+      "say": "Antarctica itself would look very different. A lot of the rock under West Antarctica sits below sea level, so without the ice, it would become a chain of islands.",
+      "bg": "sky",
+      "ground": 900,
+      "cam": {
+        "z0": 1.0,
+        "z1": 1.05
+      },
+      "sfx": [
+        {
+          "at": "@without",
+          "name": "magic",
+          "vol": 0.4
+        }
+      ],
+      "items": [
+        {
+          "type": "sea",
+          "x": 960,
+          "y": 760
+        },
+        {
+          "type": "hill",
+          "x": 520,
+          "y": 790,
+          "w": 340,
+          "h": 80,
+          "color": "#8d8a7a",
+          "in": "@chain",
+          "enter": "slideU"
+        },
+        {
+          "type": "hill",
+          "x": 900,
+          "y": 790,
+          "w": 260,
+          "h": 60,
+          "color": "#8d8a7a",
+          "in": "@chain",
+          "enter": "slideU"
+        },
+        {
+          "type": "hill",
+          "x": 1250,
+          "y": 790,
+          "w": 380,
+          "h": 100,
+          "color": "#8d8a7a",
+          "in": "@islands",
+          "enter": "slideU"
+        },
+        {
+          "type": "hill",
+          "x": 1620,
+          "y": 790,
+          "w": 300,
+          "h": 70,
+          "color": "#8d8a7a",
+          "in": "@islands",
+          "enter": "slideU"
+        },
+        {
+          "type": "mountain",
+          "x": 1080,
+          "y": 900,
+          "w": 1600,
+          "h": 420,
+          "color": "#eaf4fb",
+          "snow": false,
+          "out": "@without",
+          "exit": "fade"
+        },
+        {
+          "type": "penguin",
+          "x": 1250,
+          "y": 700,
+          "s": 0.5,
+          "in": "@islands"
+        },
+        {
+          "type": "text",
+          "text": "ROCK BELOW\nSEA LEVEL",
+          "font": "title",
+          "size": 80,
+          "color": "#ffffff",
+          "outline": "#1f1d1a",
+          "x": 1080,
+          "y": 250,
+          "in": "@rock",
+          "out": "@without"
+        },
+        {
+          "type": "text",
+          "text": "A CHAIN OF\nISLANDS",
+          "font": "title",
+          "size": 90,
+          "color": "#f2a541",
+          "outline": "#1f1d1a",
+          "x": 1080,
+          "y": 250,
+          "in": "@chain"
+        }
+      ]
+    },
+    {
+      "id": "n07",
+      "say": "Without all that weight pressing down, the land would slowly rise. Over thousands of years, parts of Antarctica could lift by hundreds of meters.",
+      "bg": "sky",
+      "ground": 900,
+      "cam": {
+        "z0": 1.0,
+        "z1": 1.05
+      },
+      "sfx": [
+        {
+          "at": "@rise",
+          "name": "whooshup",
+          "vol": 0.4
+        }
+      ],
+      "items": [
+        {
+          "type": "mountain",
+          "x": 1250,
+          "y": 1000,
+          "w": 1100,
+          "h": 260,
+          "color": "#8d8a7a",
+          "snow": false,
+          "to": [
+            {
+              "at": "@rise",
+              "y": 1000
+            },
+            {
+              "at": "@hundreds",
+              "y": 880
+            }
+          ]
+        },
+        {
+          "type": "arrow",
+          "x": 1000,
+          "y": 700,
+          "x2": 0,
+          "y2": -180,
+          "bend": 0.02,
+          "in": "@rise"
+        },
+        {
+          "type": "arrow",
+          "x": 1500,
+          "y": 700,
+          "x2": 0,
+          "y2": -180,
+          "bend": 0.02,
+          "in": "@rise"
+        },
+        {
+          "type": "text",
+          "text": "HUNDREDS OF\nMETERS UP",
+          "font": "title",
+          "size": 90,
+          "color": "#ffffff",
+          "outline": "#1f1d1a",
+          "x": 1250,
+          "y": 260,
+          "in": "@hundreds"
+        },
+        {
+          "type": "guy",
+          "x": 450,
+          "y": 900,
+          "pose": "stand",
+          "face": "neutral",
+          "keys": [
+            {
+              "at": "@weight",
+              "pose": "push",
+              "face": "determined"
+            },
+            {
+              "at": "@rise",
+              "pose": "pointUp",
+              "face": "wow"
+            },
+            {
+              "at": "@hundreds",
+              "pose": "cheer",
+              "face": "excited"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n08",
+      "say": "Losing the ice would also speed up warming. Bright white ice reflects sunlight back into space, while dark water and rock soak it up.",
+      "bg": "sky",
+      "ground": 900,
+      "cam": {
+        "z0": 1.0,
+        "z1": 1.04
+      },
+      "sfx": [
+        {
+          "at": "@reflects",
+          "name": "sparkle",
+          "vol": 0.4
+        },
+        {
+          "at": "@soak",
+          "name": "bubble",
+          "vol": 0.4
+        }
+      ],
+      "items": [
+        {
+          "type": "sun",
+          "x": 260,
+          "y": 200,
+          "r": 80
+        },
+        {
+          "type": "mountain",
+          "x": 720,
+          "y": 900,
+          "w": 620,
+          "h": 200,
+          "color": "#eaf4fb",
+          "snow": false
+        },
+        {
+          "type": "sea",
+          "x": 1500,
+          "y": 780,
+          "w": 900,
+          "color": "#1e5a8c"
+        },
+        {
+          "type": "arrow",
+          "x": 340,
+          "y": 270,
+          "x2": 330,
+          "y2": 420,
+          "bend": 0.02,
+          "color": "#f2a541",
+          "in": "@reflects"
+        },
+        {
+          "type": "arrow",
+          "x": 720,
+          "y": 680,
+          "x2": 280,
+          "y2": -440,
+          "bend": 0.02,
+          "color": "#f2a541",
+          "in": "@reflects+0.4"
+        },
+        {
+          "type": "text",
+          "text": "BOUNCES\nBACK",
+          "font": "title",
+          "size": 60,
+          "color": "#ffffff",
+          "outline": "#1f1d1a",
+          "x": 1180,
+          "y": 220,
+          "in": "@reflects+0.4"
+        },
+        {
+          "type": "arrow",
+          "x": 360,
+          "y": 240,
+          "x2": 1060,
+          "y2": 520,
+          "bend": -0.05,
+          "color": "#f2a541",
+          "in": "@soak"
+        },
+        {
+          "type": "text",
+          "text": "SOAKED UP",
+          "font": "title",
+          "size": 64,
+          "color": "#ffffff",
+          "box": "#1e5a8c",
+          "x": 1550,
+          "y": 620,
+          "in": "@soak"
+        },
+        {
+          "type": "thermo",
+          "x": 1780,
+          "y": 520,
+          "from": 0.4,
+          "to": 0.85,
+          "dur": 2,
+          "in": "@warming"
+        }
+      ]
+    },
+    {
+      "id": "n09",
+      "say": "And parts of Antarctica could turn green again. Today, only two kinds of flowering plants grow there. But millions of years ago, it was covered in forests.",
+      "bg": "grassland",
+      "ground": 900,
+      "cam": {
+        "z0": 1.0,
+        "z1": 1.05
+      },
+      "sfx": [
+        {
+          "at": "@green",
+          "name": "sparkle",
+          "vol": 0.4
+        },
+        {
+          "at": "@forests",
+          "name": "chime",
+          "vol": 0.45
+        }
+      ],
+      "items": [
+        {
+          "type": "flower",
+          "x": 1050,
+          "y": 900,
+          "h": 140,
+          "color": "#fff176",
+          "in": "@two"
+        },
+        {
+          "type": "flower",
+          "x": 1170,
+          "y": 900,
+          "h": 110,
+          "color": "#ffffff",
+          "in": "@two"
+        },
+        {
+          "type": "text",
+          "text": "ONLY 2 KINDS OF\nFLOWERING PLANTS",
+          "font": "title",
+          "size": 64,
+          "color": "#ffffff",
+          "outline": "#1f1d1a",
+          "x": 1300,
+          "y": 300,
+          "in": "@two",
+          "out": "@millions"
+        },
+        {
+          "type": "tree",
+          "x": 1400,
+          "y": 900,
+          "in": "@forests",
+          "enter": "grow"
+        },
+        {
+          "type": "tree",
+          "x": 1650,
+          "y": 900,
+          "size": 1.2,
+          "in": "@forests",
+          "enter": "grow"
+        },
+        {
+          "type": "tree",
+          "x": 850,
+          "y": 900,
+          "size": 0.9,
+          "in": "@forests",
+          "enter": "grow"
+        },
+        {
+          "type": "text",
+          "text": "ANCIENT FORESTS",
+          "font": "title",
+          "size": 80,
+          "color": "#ffffff",
+          "box": "#43a047",
+          "x": 1300,
+          "y": 260,
+          "in": "@forests",
+          "rot": -3
+        },
+        {
+          "type": "guy",
+          "x": 480,
+          "y": 900,
+          "pose": "present",
+          "face": "happy",
+          "keys": [
+            {
+              "at": "@two",
+              "pose": "point",
+              "face": "think"
+            },
+            {
+              "at": "@forests",
+              "pose": "cheer",
+              "face": "wow"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n10",
+      "say": "The good news? Nobody alive today will see Antarctica melt completely. But its ice is melting faster than it used to, which is why scientists watch it so closely.",
+      "bg": "mint",
+      "ground": 900,
+      "cam": {
+        "z0": 1.0,
+        "z1": 1.05
+      },
+      "sfx": [
+        {
+          "at": "@good",
+          "name": "chime",
+          "vol": 0.45
+        },
+        {
+          "at": "@faster",
+          "name": "ding",
+          "vol": 0.4
+        }
+      ],
+      "items": [
+        {
+          "type": "satellite",
+          "x": 1550,
+          "y": 200,
+          "s": 0.8,
+          "in": "@scientists",
+          "float": 8
+        },
+        {
+          "type": "chart",
+          "x": 1250,
+          "y": 800,
+          "bars": [
+            2,
+            4,
+            9
+          ],
+          "labels": [
+            "1990s",
+            "2000s",
+            "2010s"
+          ],
+          "colors": [
+            "#90caf9",
+            "#64b5f6",
+            "#1e88e5"
+          ],
+          "w": 520,
+          "h": 300,
+          "in": "@faster"
+        },
+        {
+          "type": "text",
+          "text": "ICE LOST PER YEAR",
+          "font": "title",
+          "size": 56,
+          "color": "#ffffff",
+          "outline": "#1f1d1a",
+          "x": 1250,
+          "y": 410,
+          "in": "@faster"
+        },
+        {
+          "type": "guy",
+          "x": 550,
+          "y": 900,
+          "pose": "hips",
+          "face": "happy",
+          "keys": [
+            {
+              "at": "@good",
+              "pose": "celebrate",
+              "face": "grin"
+            },
+            {
+              "at": "@faster",
+              "pose": "point",
+              "face": "worried"
+            },
+            {
+              "at": "@scientists",
+              "pose": "think",
+              "face": "think"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n11",
+      "say": "So, would you visit a green, ice-free Antarctica? Tell me in the comments, and subscribe for more what-ifs.",
+      "bg": "yellow",
+      "ground": 900,
+      "hold": 0.8,
+      "cam": {
+        "z0": 1.0,
+        "z1": 1.05
+      },
+      "items": [
+        {
+          "type": "penguin",
+          "x": 1150,
+          "y": 900,
+          "s": 0.9,
+          "wave": true
+        },
+        {
+          "type": "tree",
+          "x": 1500,
+          "y": 900,
+          "size": 1.1
+        },
+        {
+          "type": "text",
+          "text": "WOULD YOU GO?",
+          "font": "title",
+          "size": 90,
+          "color": "#f2a541",
+          "outline": "#1f1d1a",
+          "x": 1300,
+          "y": 260,
+          "in": "@visit"
+        },
+        {
+          "type": "text",
+          "text": "SUBSCRIBE",
+          "font": "title",
+          "size": 80,
+          "color": "#ffffff",
+          "box": "#e53935",
+          "x": 1300,
+          "y": 430,
+          "in": "@subscribe"
+        },
+        {
+          "type": "guy",
+          "x": 550,
+          "y": 900,
+          "pose": "think",
+          "face": "think",
+          "keys": [
+            {
+              "at": "@comments",
+              "pose": "point",
+              "face": "happy"
+            },
+            {
+              "at": "@subscribe",
+              "pose": "wave",
+              "face": "grin"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "short": {
+    "header": "What if Antarctica's ice melted?",
+    "scenes": [
+      "n01",
+      "n03",
+      "n04",
+      {
+        "id": "no1",
+        "say": "And that's not even the strangest part. Full video on the channel.",
+        "bg": "blue",
+        "ground": 900,
+        "hold": 0.6,
+        "items": [
+          {
+            "type": "guy",
+            "x": 600,
+            "y": 900,
+            "pose": "shrug",
+            "face": "smirk",
+            "keys": [
+              {
+                "at": "@full",
+                "pose": "pointUp",
+                "face": "excited"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "FULL VIDEO\nON THE CHANNEL",
+            "font": "title",
+            "size": 96,
+            "color": "#f2a541",
+            "outline": "#1f1d1a",
+            "x": 1250,
+            "y": 450,
+            "in": "@full"
+          }
+        ]
+      }
+    ]
+  },
+  "extra_shorts": [
+    {
+      "header": "What's hiding under Antarctica?",
+      "title": "What's hiding under Antarctica's ice? 🧊 #whatif",
+      "description": "Islands, rising land and ancient forests. Full video on the channel! #whatif #antarctica #animation",
+      "scenes": [
+        {
+          "id": "nx1",
+          "say": "What's actually hiding under all of Antarctica's ice?",
+          "bg": "sky",
+          "ground": 900,
+          "cam": {
+            "z0": 1.06,
+            "z1": 1.0
+          },
+          "sfx": [
+            {
+              "at": "@hiding",
+              "name": "magic",
+              "vol": 0.45
+            }
+          ],
+          "items": [
+            {
+              "type": "mountain",
+              "x": 1250,
+              "y": 900,
+              "w": 1400,
+              "h": 400,
+              "color": "#eaf4fb",
+              "snow": false
+            },
+            {
+              "type": "text",
+              "text": "?",
+              "font": "title",
+              "size": 200,
+              "color": "#4f9fe0",
+              "outline": "#1f1d1a",
+              "x": 1250,
+              "y": 720,
+              "in": "@hiding"
+            },
+            {
+              "type": "guy",
+              "x": 450,
+              "y": 900,
+              "pose": "think",
+              "face": "think",
+              "keys": [
+                {
+                  "at": "@hiding",
+                  "pose": "point",
+                  "face": "wow"
+                }
+              ]
+            }
+          ]
+        },
+        "n06",
+        "n07",
+        "n09",
+        {
+          "id": "nx2",
+          "say": "Would you visit an ice-free Antarctica? Full video on the channel.",
+          "bg": "blue",
+          "ground": 900,
+          "hold": 0.6,
+          "items": [
+            {
+              "type": "guy",
+              "x": 600,
+              "y": 900,
+              "pose": "shrug",
+              "face": "smirk",
+              "keys": [
+                {
+                  "at": "@full",
+                  "pose": "pointUp",
+                  "face": "excited"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "FULL VIDEO\nON THE CHANNEL",
+              "font": "title",
+              "size": 96,
+              "color": "#f2a541",
+              "outline": "#1f1d1a",
+              "x": 1250,
+              "y": 450,
+              "in": "@full"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "thumb": {
+    "bg": "tblue",
+    "ground": 1000,
+    "items": [
+      {
+        "type": "skyline",
+        "x": 1250,
+        "y": 1000,
+        "w": 1300,
+        "n": 7,
+        "seed": 5
+      },
+      {
+        "type": "sea",
+        "x": 960,
+        "y": 700
+      },
+      {
+        "type": "penguin",
+        "x": 400,
+        "y": 760,
+        "s": 1.6,
+        "wave": true
+      },
+      {
+        "type": "text",
+        "text": "ANTARCTICA\nMELTS?!",
+        "font": "title",
+        "size": 140,
+        "color": "#ffd54a",
+        "outline": "#1f1d1a",
+        "x": 1180,
+        "y": 230
+      },
+      {
+        "type": "text",
+        "text": "+58 M",
+        "font": "title",
+        "size": 110,
+        "color": "#ffffff",
+        "box": "#e53935",
+        "x": 1500,
+        "y": 560,
+        "rot": -5
+      }
+    ]
+  },
+  "meta": {
+    "titles": [
+      "What If All of Antarctica's Ice Melted?",
+      "What If Antarctica Melted Completely?",
+      "What's Hiding Under Antarctica's Ice?"
+    ],
+    "description": "What would happen if all the ice covering Antarctica melted?\n\nIn this animated what-if, we look at how long it would take, how much sea levels would rise (about 58 meters), which coastal places would be lost, what Antarctica would look like without its ice, why the land itself would rise, how losing bright ice speeds up warming, and why the continent could turn green again.\n\nNumbers are rounded estimates; a full melt would take thousands of years.\n\nWould you visit an ice-free Antarctica? Tell me in the comments!\n\n#whatif #animation #antarctica #climate #science #hypothetical",
+    "tags": [
+      "what if",
+      "what if antarctica melted",
+      "antarctica",
+      "ice melting",
+      "sea level rise",
+      "climate",
+      "science",
+      "geography",
+      "animation",
+      "stick figure animation",
+      "what if scenario",
+      "hypothetical"
+    ],
+    "short_title": "What if all of Antarctica's ice melted? 🧊 #whatif #animation",
+    "short_description": "Sea levels would rise about 58 meters. Full video on the channel! #whatif #antarctica #animation",
+    "pinned_comment": "Would you visit an ice-free Antarctica? 🐧"
+  }
+}
