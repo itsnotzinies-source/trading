@@ -71,7 +71,12 @@ def content_extent(sc):
         if h is None or h > 750:
             continue
         xs = [it.get('x', 960)]
-        for k in (it.get('to') or []) + (it.get('keys') or []):
+        ob = it.get('orbit')
+        if isinstance(ob, dict):
+            xs = [ob.get('cx', 960) - ob.get('rx', 400), ob.get('cx', 960) + ob.get('rx', 400)]
+        tos = it.get('to') if isinstance(it.get('to'), list) else []  # no thermo, 'to' é o nível
+        kys = it.get('keys') if isinstance(it.get('keys'), list) else []
+        for k in tos + kys:
             if isinstance(k, dict) and 'x' in k:
                 xs.append(k['x'])
         for x in xs:

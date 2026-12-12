@@ -73,6 +73,12 @@ function track(it: Item, t: number) {
   let y = it.y ?? 540;
   let s = it.s ?? 1;
   let rot = it.rot ?? 0;
+  // órbita: {cx, cy, rx, ry, a0 (graus), speed (graus/s)}; sobrepõe-se a x/y
+  const ob = it.orbit as {cx?: number; cy?: number; rx?: number; ry?: number; a0?: number; speed?: number} | undefined;
+  if (ob) {
+    const a = (((ob.a0 ?? 0) + (ob.speed ?? 30) * Math.max(0, t - (it.in ?? 0))) * Math.PI) / 180;
+    return {x: (ob.cx ?? 960) + (ob.rx ?? 400) * Math.cos(a), y: (ob.cy ?? 540) - (ob.ry ?? 300) * Math.sin(a), s, rot};
+  }
   const keys = it.to ?? [];
   if (keys.length) {
     const pts = [{at: it.in ?? 0, x, y, s, rot}, ...keys.map((k) => ({at: k.at, x: k.x, y: k.y, s: k.s, rot: k.rot}))];

@@ -1,0 +1,1101 @@
+{
+ "id": "ep11-no-spin",
+ "title": "What If Earth Stopped Spinning?",
+ "voice": "am_michael",
+ "speed": 1.05,
+ "accent": "#f2a541",
+ "captions": "long",
+ "music": {
+  "mood": "curious",
+  "seed": 83,
+  "vol": 0.085
+ },
+ "scenes": [
+  {
+   "id": "e01",
+   "say": "Right now, you're spinning. Earth turns once a day, and at the equator, the ground moves at about 1,670 kilometers per hour. So what if it suddenly stopped?",
+   "bg": "sky",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06,
+    "punch": [
+     {
+      "at": "@stopped",
+      "amt": 0.12
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@stopped",
+     "name": "scratch",
+     "vol": 0.55
+    }
+   ],
+   "items": [
+    {
+     "type": "globe",
+     "x": 1350,
+     "y": 430,
+     "r": 190,
+     "speed": 60
+    },
+    {
+     "type": "bignum",
+     "value": 1670,
+     "suffix": " KM/H",
+     "label": "AT THE EQUATOR",
+     "size": 110,
+     "x": 1350,
+     "y": 790,
+     "in": "@moves",
+     "count": false
+    },
+    {
+     "type": "text",
+     "text": "STOP!",
+     "font": "title",
+     "size": 140,
+     "color": "#ffffff",
+     "box": "#e53935",
+     "x": 1350,
+     "y": 430,
+     "in": "@stopped",
+     "enter": "zoom",
+     "rot": -4
+    },
+    {
+     "type": "guy",
+     "x": 550,
+     "y": 900,
+     "pose": "hips",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@spinning",
+       "pose": "shock",
+       "face": "dizzy"
+      },
+      {
+       "at": "@turns",
+       "pose": "present",
+       "face": "happy"
+      },
+      {
+       "at": "@stopped",
+       "pose": "scared",
+       "face": "shock"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e02",
+   "say": "If Earth stopped all at once, you wouldn't stop with it. Everything that isn't bolted down, including you, the air and the oceans, would keep moving east, at up to 1,670 kilometers per hour.",
+   "bg": "sky",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.04,
+    "shake": [
+     {
+      "at": "@moving",
+      "dur": 1.2,
+      "amt": 10
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@moving",
+     "name": "whoosh",
+     "vol": 0.55
+    }
+   ],
+   "items": [
+    {
+     "type": "cloud",
+     "x": 400,
+     "y": 200,
+     "s": 0.8,
+     "to": [
+      {
+       "at": "@moving",
+       "x": 400
+      },
+      {
+       "at": "end",
+       "x": 2300
+      }
+     ]
+    },
+    {
+     "type": "house",
+     "x": 1500,
+     "y": 900
+    },
+    {
+     "type": "car",
+     "x": 900,
+     "y": 900,
+     "s": 0.8,
+     "to": [
+      {
+       "at": "@moving",
+       "x": 900
+      },
+      {
+       "at": "end",
+       "x": 2400
+      }
+     ]
+    },
+    {
+     "type": "arrow",
+     "x": 700,
+     "y": 330,
+     "x2": 600,
+     "y2": 0,
+     "bend": 0.05,
+     "in": "@east"
+    },
+    {
+     "type": "text",
+     "text": "EAST",
+     "font": "title",
+     "size": 90,
+     "color": "#f2a541",
+     "outline": "#1f1d1a",
+     "x": 1000,
+     "y": 230,
+     "in": "@east"
+    },
+    {
+     "type": "guy",
+     "x": 450,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@all",
+       "pose": "shock",
+       "face": "wow"
+      },
+      {
+       "at": "@including",
+       "pose": "point",
+       "face": "worried"
+      },
+      {
+       "at": "@moving",
+       "pose": "fly",
+       "face": "scared"
+      }
+     ],
+     "to": [
+      {
+       "at": "@moving",
+       "x": 450,
+       "y": 900
+      },
+      {
+       "at": "end",
+       "x": 2200,
+       "y": 560
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e03",
+   "say": "The winds alone would be faster than any tornado ever recorded, and giant waves would sweep over the land. So, let's not do it that way.",
+   "bg": "sky",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05,
+    "shake": [
+     {
+      "at": "@winds",
+      "dur": 2.5,
+      "amt": 8
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@winds",
+     "name": "rumble",
+     "vol": 0.45
+    },
+    {
+     "at": "@waves",
+     "name": "splash",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "storm",
+     "x": 1250,
+     "y": 220,
+     "rain": false
+    },
+    {
+     "type": "tree",
+     "x": 1500,
+     "y": 900,
+     "rot": 12
+    },
+    {
+     "type": "wave",
+     "x": 960,
+     "y": 860,
+     "amp": 60,
+     "period": 2,
+     "color": "#4f9fe0",
+     "in": "@waves",
+     "enter": "slideU"
+    },
+    {
+     "type": "text",
+     "text": "FASTER THAN\nANY TORNADO",
+     "font": "title",
+     "size": 90,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1250,
+     "y": 500,
+     "in": "@tornado",
+     "out": "@let"
+    },
+    {
+     "type": "text",
+     "text": "PLAN B, PLEASE",
+     "font": "title",
+     "size": 90,
+     "color": "#ffffff",
+     "box": "#43a047",
+     "x": 1150,
+     "y": 500,
+     "in": "@let",
+     "rot": -3
+    },
+    {
+     "type": "guy",
+     "x": 500,
+     "y": 900,
+     "pose": "scared",
+     "face": "scared",
+     "keys": [
+      {
+       "at": "@waves",
+       "pose": "shock",
+       "face": "shock"
+      },
+      {
+       "at": "@let",
+       "pose": "shrug",
+       "face": "smirk"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e04",
+   "say": "Instead, imagine Earth slows down very gently, over many years, until it stops turning. You'd live through that. But one day would now last an entire year.",
+   "bg": "lavender",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "items": [
+    {
+     "type": "globe",
+     "x": 1350,
+     "y": 420,
+     "r": 170,
+     "speed": 6
+    },
+    {
+     "type": "text",
+     "text": "SLOWLY...",
+     "font": "title",
+     "size": 80,
+     "x": 1350,
+     "y": 150,
+     "in": "@gently"
+    },
+    {
+     "type": "calendar",
+     "x": 1350,
+     "y": 780,
+     "s": 0.8,
+     "top": "1 DAY",
+     "text": "365",
+     "size": 90,
+     "in": "@year"
+    },
+    {
+     "type": "guy",
+     "x": 550,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@gently",
+       "pose": "present",
+       "face": "happy"
+      },
+      {
+       "at": "@live",
+       "pose": "hips",
+       "face": "proud"
+      },
+      {
+       "at": "@year",
+       "pose": "shock",
+       "face": "wow"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e05",
+   "say": "Earth would still travel around the Sun. So each place would get about six months of daylight, followed by six months of night.",
+   "bg": "sky",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "items": [
+    {
+     "type": "sun",
+     "x": 1400,
+     "y": 250,
+     "r": 100,
+     "out": "@night",
+     "exit": "fade"
+    },
+    {
+     "type": "shade",
+     "in": "@night",
+     "opacity": 0.85,
+     "color": "#0b1030",
+     "fadeDur": 0.8,
+     "enter": "none"
+    },
+    {
+     "type": "stars",
+     "x": 960,
+     "y": 320,
+     "w": 1920,
+     "h": 600,
+     "n": 50,
+     "in": "@night",
+     "enter": "fade"
+    },
+    {
+     "type": "fullmoon",
+     "x": 1400,
+     "y": 250,
+     "r": 80,
+     "in": "@night+0.4",
+     "enter": "fade"
+    },
+    {
+     "type": "text",
+     "text": "6 MONTHS OF DAY",
+     "font": "title",
+     "size": 80,
+     "color": "#f2a541",
+     "outline": "#1f1d1a",
+     "x": 1200,
+     "y": 520,
+     "in": "@daylight",
+     "out": "@night"
+    },
+    {
+     "type": "text",
+     "text": "6 MONTHS OF NIGHT",
+     "font": "title",
+     "size": 80,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1200,
+     "y": 520,
+     "in": "@night"
+    },
+    {
+     "type": "guy",
+     "x": 550,
+     "y": 900,
+     "pose": "stand",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@daylight",
+       "pose": "celebrate",
+       "face": "grin"
+      },
+      {
+       "at": "@night",
+       "pose": "tired",
+       "face": "sleepy"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e06",
+   "say": "The day side would bake for months, while the night side would freeze. That huge difference would drive strong winds, blowing from the hot side toward the cold side.",
+   "bg": "peach",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@winds",
+     "name": "whoosh",
+     "vol": 0.5
+    }
+   ],
+   "items": [
+    {
+     "type": "sun",
+     "x": 450,
+     "y": 220,
+     "r": 80
+    },
+    {
+     "type": "thermo",
+     "x": 450,
+     "y": 820,
+     "from": 0.35,
+     "to": 0.95,
+     "dur": 2,
+     "in": "@bake"
+    },
+    {
+     "type": "text",
+     "text": "BAKING",
+     "font": "title",
+     "size": 80,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 450,
+     "y": 430,
+     "in": "@bake"
+    },
+    {
+     "type": "fullmoon",
+     "x": 1470,
+     "y": 220,
+     "r": 70,
+     "glow": false
+    },
+    {
+     "type": "thermo",
+     "x": 1470,
+     "y": 820,
+     "from": 0.6,
+     "to": 0.08,
+     "dur": 2,
+     "in": "@freeze"
+    },
+    {
+     "type": "text",
+     "text": "FREEZING",
+     "font": "title",
+     "size": 80,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 1470,
+     "y": 430,
+     "in": "@freeze"
+    },
+    {
+     "type": "arrow",
+     "x": 640,
+     "y": 570,
+     "x2": 640,
+     "y2": 0,
+     "bend": 0.08,
+     "in": "@winds"
+    },
+    {
+     "type": "text",
+     "text": "WIND",
+     "font": "title",
+     "size": 90,
+     "x": 960,
+     "y": 480,
+     "in": "@winds",
+     "enter": "zoom"
+    },
+    {
+     "type": "guy",
+     "x": 960,
+     "y": 900,
+     "s": 0.8,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@bake",
+       "pose": "point",
+       "face": "worried"
+      },
+      {
+       "at": "@freeze",
+       "pose": "shiver",
+       "face": "scared"
+      },
+      {
+       "at": "@winds",
+       "pose": "scared",
+       "face": "wow"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e07",
+   "say": "Hurricanes would change too. They get their swirl from Earth's spin. Without it, you wouldn't get hurricanes as we know them.",
+   "bg": "blue",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "items": [
+    {
+     "type": "storm",
+     "x": 1300,
+     "y": 320,
+     "rain": true
+    },
+    {
+     "type": "text",
+     "text": "SWIRL = SPIN",
+     "font": "title",
+     "size": 80,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 620,
+     "in": "@swirl"
+    },
+    {
+     "type": "mark",
+     "kind": "x",
+     "x": 1300,
+     "y": 320,
+     "s": 1.4,
+     "in": "@without"
+    },
+    {
+     "type": "guy",
+     "x": 550,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@hurricanes",
+       "pose": "pointUp",
+       "face": "wow"
+      },
+      {
+       "at": "@spin",
+       "pose": "think",
+       "face": "think"
+      },
+      {
+       "at": "@without",
+       "pose": "shrug",
+       "face": "smirk"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e08",
+   "say": "Then there's the shape of the planet. Earth's spin makes it bulge around the middle. The equator sits about 21 kilometers farther from the center than the poles do.",
+   "bg": "space",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "items": [
+    {
+     "type": "globe",
+     "x": 760,
+     "y": 540,
+     "r": 260,
+     "speed": 30
+    },
+    {
+     "type": "arrow",
+     "x": 760,
+     "y": 540,
+     "x2": 340,
+     "y2": 0,
+     "bend": 0,
+     "color": "#ffd54a",
+     "in": "@bulge"
+    },
+    {
+     "type": "text",
+     "text": "BULGE",
+     "font": "title",
+     "size": 70,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 760,
+     "y": 200,
+     "in": "@bulge"
+    },
+    {
+     "type": "bignum",
+     "value": 21,
+     "suffix": " KM",
+     "label": "EXTRA AT THE EQUATOR",
+     "size": 150,
+     "x": 1450,
+     "y": 470,
+     "in": "@21",
+     "count": false
+    }
+   ]
+  },
+  {
+   "id": "e09",
+   "say": "Stop the spin, and the oceans would slowly flow toward the poles. One computer model shows two huge polar oceans, and a single giant continent wrapped around the middle of the planet.",
+   "bg": "space",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@continent",
+     "name": "magic",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "rock",
+     "x": 960,
+     "y": 390,
+     "w": 1100,
+     "h": 180,
+     "color": "#4f9fe0",
+     "in": "@polar"
+    },
+    {
+     "type": "text",
+     "text": "NORTH OCEAN",
+     "font": "title",
+     "size": 64,
+     "x": 960,
+     "y": 300,
+     "in": "@polar"
+    },
+    {
+     "type": "rock",
+     "x": 960,
+     "y": 650,
+     "w": 1400,
+     "h": 220,
+     "color": "#8bc34a",
+     "in": "@continent"
+    },
+    {
+     "type": "text",
+     "text": "ONE GIANT CONTINENT",
+     "font": "title",
+     "size": 72,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 540,
+     "in": "@continent"
+    },
+    {
+     "type": "rock",
+     "x": 960,
+     "y": 870,
+     "w": 1100,
+     "h": 180,
+     "color": "#4f9fe0",
+     "in": "@polar"
+    },
+    {
+     "type": "text",
+     "text": "SOUTH OCEAN",
+     "font": "title",
+     "size": 64,
+     "x": 960,
+     "y": 780,
+     "in": "@polar"
+    },
+    {
+     "type": "text",
+     "text": "COMPUTER MODEL",
+     "font": "title",
+     "size": 50,
+     "color": "#ffd54a",
+     "x": 960,
+     "y": 120,
+     "in": "@model"
+    }
+   ]
+  },
+  {
+   "id": "e10",
+   "say": "The good news? This isn't going to happen. Earth's spin is slowing down, but only a tiny bit. Days are getting longer by about two milliseconds per century.",
+   "bg": "mint",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@good",
+     "name": "chime",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "globe",
+     "x": 1400,
+     "y": 300,
+     "r": 120,
+     "speed": 40
+    },
+    {
+     "type": "bignum",
+     "value": 2,
+     "suffix": " MS",
+     "label": "LONGER DAYS PER CENTURY",
+     "size": 150,
+     "x": 1300,
+     "y": 650,
+     "in": "@two",
+     "count": false
+    },
+    {
+     "type": "guy",
+     "x": 550,
+     "y": 900,
+     "pose": "hips",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@good",
+       "pose": "celebrate",
+       "face": "grin"
+      },
+      {
+       "at": "@slowing",
+       "pose": "think",
+       "face": "think"
+      },
+      {
+       "at": "@tiny",
+       "pose": "present",
+       "face": "smirk"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e11",
+   "say": "So, would you rather live through six months of daylight, or six months of night? Tell me in the comments. And subscribe for more what-ifs.",
+   "bg": "yellow",
+   "ground": 900,
+   "hold": 0.8,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "items": [
+    {
+     "type": "sun",
+     "x": 1150,
+     "y": 330,
+     "r": 90
+    },
+    {
+     "type": "fullmoon",
+     "x": 1550,
+     "y": 330,
+     "r": 80,
+     "glow": false
+    },
+    {
+     "type": "text",
+     "text": "OR",
+     "font": "title",
+     "size": 90,
+     "x": 1350,
+     "y": 330,
+     "in": "@night"
+    },
+    {
+     "type": "text",
+     "text": "SUBSCRIBE",
+     "font": "title",
+     "size": 80,
+     "color": "#ffffff",
+     "box": "#e53935",
+     "x": 1350,
+     "y": 650,
+     "in": "@subscribe"
+    },
+    {
+     "type": "guy",
+     "x": 600,
+     "y": 900,
+     "pose": "think",
+     "face": "think",
+     "keys": [
+      {
+       "at": "@comments",
+       "pose": "point",
+       "face": "happy"
+      },
+      {
+       "at": "@subscribe",
+       "pose": "wave",
+       "face": "grin"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "short": {
+  "header": "What if Earth stopped spinning?",
+  "scenes": [
+   "e01",
+   "e02",
+   "e03",
+   {
+    "id": "eo1",
+    "say": "But there's a stranger way it could happen. Full video on the channel.",
+    "bg": "sky",
+    "ground": 900,
+    "hold": 0.6,
+    "items": [
+     {
+      "type": "guy",
+      "x": 600,
+      "y": 900,
+      "pose": "shrug",
+      "face": "smirk",
+      "keys": [
+       {
+        "at": "@full",
+        "pose": "pointUp",
+        "face": "excited"
+       }
+      ]
+     },
+     {
+      "type": "text",
+      "text": "FULL VIDEO\nON THE CHANNEL",
+      "font": "title",
+      "size": 96,
+      "color": "#f2a541",
+      "outline": "#1f1d1a",
+      "x": 1250,
+      "y": 450,
+      "in": "@full"
+     }
+    ]
+   }
+  ]
+ },
+ "extra_shorts": [
+  {
+   "header": "What if one day lasted a whole year?",
+   "title": "What if one day lasted a whole year? 🌍 #whatif",
+   "description": "Six months of daylight, six months of night. Full video on the channel! #whatif #earth #animation",
+   "scenes": [
+    {
+     "id": "ex1",
+     "say": "What if one single day on Earth lasted a whole year?",
+     "bg": "sky",
+     "ground": 900,
+     "cam": {
+      "z0": 1.08,
+      "z1": 1.0,
+      "punch": [
+       {
+        "at": "@year",
+        "amt": 0.1
+       }
+      ]
+     },
+     "items": [
+      {
+       "type": "guy",
+       "x": 560,
+       "y": 900,
+       "pose": "stand",
+       "face": "neutral",
+       "keys": [
+        {
+         "at": "@day",
+         "pose": "think",
+         "face": "think"
+        },
+        {
+         "at": "@year",
+         "pose": "shock",
+         "face": "wow"
+        }
+       ]
+      },
+      {
+       "type": "calendar",
+       "x": 1250,
+       "y": 480,
+       "s": 0.9,
+       "top": "1 DAY",
+       "text": "365",
+       "size": 90,
+       "in": "@year",
+       "enter": "zoom"
+      }
+     ]
+    },
+    "e05",
+    "e06",
+    "e07",
+    "e09",
+    {
+     "id": "ex2",
+     "say": "Day or night, which would you pick? Full video on the channel.",
+     "bg": "blue",
+     "ground": 900,
+     "hold": 0.6,
+     "items": [
+      {
+       "type": "guy",
+       "x": 600,
+       "y": 900,
+       "pose": "shrug",
+       "face": "smirk",
+       "keys": [
+        {
+         "at": "@full",
+         "pose": "pointUp",
+         "face": "excited"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "text": "FULL VIDEO\nON THE CHANNEL",
+       "font": "title",
+       "size": 96,
+       "color": "#f2a541",
+       "outline": "#1f1d1a",
+       "x": 1250,
+       "y": 450,
+       "in": "@full"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "thumb": {
+  "bg": "torange",
+  "ground": 1000,
+  "items": [
+   {
+    "type": "globe",
+    "x": 1350,
+    "y": 520,
+    "r": 300,
+    "speed": 0
+   },
+   {
+    "type": "text",
+    "text": "STOP!",
+    "font": "title",
+    "size": 150,
+    "color": "#ffffff",
+    "box": "#e53935",
+    "x": 1350,
+    "y": 520,
+    "rot": -6
+   },
+   {
+    "type": "guy",
+    "x": 420,
+    "y": 760,
+    "s": 1.1,
+    "pose": "fly",
+    "face": "scared"
+   },
+   {
+    "type": "text",
+    "text": "EARTH\nSTOPS?!",
+    "font": "title",
+    "size": 150,
+    "color": "#ffd54a",
+    "outline": "#1f1d1a",
+    "x": 560,
+    "y": 280
+   }
+  ]
+ },
+ "meta": {
+  "titles": [
+   "What If Earth Stopped Spinning?",
+   "What If the Earth Suddenly Stopped Spinning?",
+   "Earth Stops Spinning. Here's What Happens"
+  ],
+  "description": "What if Earth stopped spinning?\n\nIn this animated what-if, we look at two versions: the sudden stop (where everything keeps flying east at up to 1,670 km/h) and the slow, gentle stop, where one day lasts a whole year. We cover six months of daylight and six months of night, the winds between the hot side and the cold side, why hurricanes would change, and how the oceans could rearrange themselves into two polar oceans and one giant continent.\n\nThe numbers are rounded, and the ocean map comes from a computer model, not a prediction.\n\nDay or night: which six months would you pick? Tell me in the comments!\n\n#whatif #animation #earth #science #hypothetical",
+  "tags": [
+   "what if",
+   "what if earth stopped spinning",
+   "earth",
+   "rotation",
+   "science",
+   "animation",
+   "stick figure animation",
+   "what if scenario",
+   "hypothetical",
+   "geography",
+   "physics",
+   "planet"
+  ],
+  "short_title": "What if Earth stopped spinning? 🌍 #whatif #animation",
+  "short_description": "You'd keep moving east at 1,670 km/h. Full video on the channel! #whatif #earth #animation",
+  "pinned_comment": "Six months of day or six months of night: which would you pick? 🌍"
+ }
+}

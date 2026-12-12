@@ -1,0 +1,1277 @@
+{
+ "id": "ep10-no-sun",
+ "title": "What If the Sun Disappeared?",
+ "voice": "am_michael",
+ "speed": 1.05,
+ "accent": "#f2a541",
+ "captions": "long",
+ "music": {
+  "mood": "space",
+  "seed": 71,
+  "vol": 0.085
+ },
+ "scenes": [
+  {
+   "id": "u01",
+   "say": "Imagine a bright, sunny afternoon. Then, in an instant, the Sun simply vanishes. No explosion. It's just gone.",
+   "bg": "sky",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06,
+    "punch": [
+     {
+      "at": "@vanishes",
+      "amt": 0.12
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@vanishes",
+     "name": "magic",
+     "vol": 0.55
+    }
+   ],
+   "items": [
+    {
+     "type": "cloud",
+     "x": 330,
+     "y": 200,
+     "s": 0.8
+    },
+    {
+     "type": "cloud",
+     "x": 820,
+     "y": 140,
+     "s": 0.6
+    },
+    {
+     "type": "sun",
+     "x": 1350,
+     "y": 270,
+     "r": 110,
+     "out": "@vanishes",
+     "exit": "none"
+    },
+    {
+     "type": "burst",
+     "x": 1350,
+     "y": 270,
+     "r": 200,
+     "color": "#fff59d",
+     "in": "@vanishes",
+     "out": "@vanishes+0.6",
+     "sfx": false
+    },
+    {
+     "type": "text",
+     "text": "POOF!",
+     "font": "title",
+     "size": 130,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 270,
+     "in": "@vanishes",
+     "enter": "zoom",
+     "out": "@gone"
+    },
+    {
+     "type": "text",
+     "text": "GONE.",
+     "font": "title",
+     "size": 130,
+     "color": "#f2a541",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 270,
+     "in": "@gone",
+     "enter": "zoom"
+    },
+    {
+     "type": "guy",
+     "x": 600,
+     "y": 900,
+     "pose": "hips",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@sunny",
+       "pose": "pointUp",
+       "face": "grin"
+      },
+      {
+       "at": "@vanishes",
+       "pose": "shock",
+       "face": "shock"
+      },
+      {
+       "at": "@gone",
+       "pose": "scared",
+       "face": "scared"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u02",
+   "say": "But here's the strange part. For about eight minutes, nobody on Earth would notice. Sunlight takes about eight minutes and twenty seconds to reach us, so the light that's already on its way keeps arriving.",
+   "bg": "space",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@sunlight",
+     "name": "whoosh",
+     "vol": 0.35
+    }
+   ],
+   "items": [
+    {
+     "type": "text",
+     "text": "?",
+     "font": "title",
+     "size": 160,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 330,
+     "y": 540
+    },
+    {
+     "type": "text",
+     "text": "NO SUN",
+     "font": "title",
+     "size": 60,
+     "x": 330,
+     "y": 380,
+     "in": "@strange"
+    },
+    {
+     "type": "globe",
+     "x": 1600,
+     "y": 560,
+     "r": 130,
+     "speed": 20
+    },
+    {
+     "type": "text",
+     "text": "NOBODY\nNOTICES",
+     "font": "title",
+     "size": 70,
+     "color": "#ffffff",
+     "box": "#43a047",
+     "x": 1600,
+     "y": 280,
+     "in": "@notice",
+     "rot": 3
+    },
+    {
+     "type": "arrow",
+     "x": 480,
+     "y": 560,
+     "x2": 900,
+     "y2": 0,
+     "bend": 0.04,
+     "color": "#ffd54a",
+     "in": "@sunlight"
+    },
+    {
+     "type": "text",
+     "text": "8 MIN 20 SEC",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 930,
+     "y": 780,
+     "in": "@twenty",
+     "enter": "zoom"
+    },
+    {
+     "type": "text",
+     "text": "LIGHT STILL\nON ITS WAY",
+     "font": "title",
+     "size": 64,
+     "x": 930,
+     "y": 400,
+     "in": "@way"
+    }
+   ]
+  },
+  {
+   "id": "u03",
+   "say": "Gravity works the same way. Changes in gravity also travel at the speed of light. So for those eight minutes, Earth keeps circling an empty spot in space.",
+   "bg": "space",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.04
+   },
+   "items": [
+    {
+     "type": "text",
+     "text": "?",
+     "font": "title",
+     "size": 130,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 560
+    },
+    {
+     "type": "text",
+     "text": "EMPTY SPOT",
+     "font": "title",
+     "size": 56,
+     "x": 960,
+     "y": 690,
+     "in": "@empty"
+    },
+    {
+     "type": "globe",
+     "x": 1380,
+     "y": 560,
+     "r": 80,
+     "speed": 30,
+     "orbit": {
+      "cx": 960,
+      "cy": 560,
+      "rx": 430,
+      "ry": 300,
+      "a0": 0,
+      "speed": 28
+     }
+    },
+    {
+     "type": "text",
+     "text": "GRAVITY ALSO MOVES\nAT LIGHT SPEED",
+     "font": "title",
+     "size": 64,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 130,
+     "in": "@speed"
+    }
+   ]
+  },
+  {
+   "id": "u04",
+   "say": "Then the lights go out. The sky turns black. And the Moon goes dark too, because moonlight is just sunlight bouncing off the Moon.",
+   "bg": "sky",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06,
+    "punch": [
+     {
+      "at": "@out",
+      "amt": 0.1
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@out",
+     "name": "snap",
+     "vol": 0.6
+    }
+   ],
+   "items": [
+    {
+     "type": "cloud",
+     "x": 380,
+     "y": 200,
+     "s": 0.8
+    },
+    {
+     "type": "fullmoon",
+     "x": 1500,
+     "y": 230,
+     "r": 70,
+     "glow": false,
+     "out": "@dark",
+     "exit": "fade"
+    },
+    {
+     "type": "tree",
+     "x": 1250,
+     "y": 900
+    },
+    {
+     "type": "shade",
+     "in": "@out",
+     "opacity": 0.88,
+     "color": "#0b1030",
+     "fadeDur": 0.5,
+     "enter": "none"
+    },
+    {
+     "type": "stars",
+     "x": 960,
+     "y": 330,
+     "w": 1920,
+     "h": 620,
+     "n": 60,
+     "in": "@black",
+     "enter": "fade"
+    },
+    {
+     "type": "guy",
+     "x": 600,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@out",
+       "pose": "scared",
+       "face": "scared"
+      },
+      {
+       "at": "@moonlight",
+       "pose": "think",
+       "face": "think"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "LIGHTS OUT",
+     "font": "title",
+     "size": 110,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1200,
+     "y": 430,
+     "in": "@out",
+     "enter": "zoom",
+     "out": "@moonlight"
+    },
+    {
+     "type": "text",
+     "text": "MOONLIGHT =\nSUNLIGHT",
+     "font": "title",
+     "size": 90,
+     "color": "#fff59d",
+     "outline": "#1f1d1a",
+     "x": 1200,
+     "y": 430,
+     "in": "@moonlight"
+    }
+   ]
+  },
+  {
+   "id": "u05",
+   "say": "But a few planets would keep shining for a while. Jupiter would stay visible for more than an hour, still lit by sunlight that was already out there on its way.",
+   "bg": "night",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06,
+    "x1": 1050,
+    "y1": 480
+   },
+   "items": [
+    {
+     "type": "planet",
+     "x": 1300,
+     "y": 330,
+     "r": 85,
+     "color": "#d9a066",
+     "in": "@jupiter"
+    },
+    {
+     "type": "text",
+     "text": "JUPITER",
+     "font": "title",
+     "size": 60,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 490,
+     "in": "@jupiter"
+    },
+    {
+     "type": "planet",
+     "x": 1620,
+     "y": 180,
+     "r": 38,
+     "color": "#e8c27a",
+     "ring": true,
+     "in": "@planets"
+    },
+    {
+     "type": "text",
+     "text": "1+ HOUR",
+     "font": "title",
+     "size": 100,
+     "color": "#ffffff",
+     "box": "#3f6fd1",
+     "x": 1350,
+     "y": 690,
+     "in": "@hour",
+     "rot": -3
+    },
+    {
+     "type": "guy",
+     "x": 600,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@planets",
+       "pose": "pointUp",
+       "face": "wow"
+      },
+      {
+       "at": "@hour",
+       "pose": "celebrate",
+       "face": "excited"
+      },
+      {
+       "at": "@sunlight",
+       "pose": "think",
+       "face": "think"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u06",
+   "say": "At the same time, Earth stops curving. With nothing left to orbit, we'd fly off in a straight line at about 30 kilometers every second, out into the dark.",
+   "bg": "space",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@fly",
+     "name": "whooshup",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "arrow",
+     "x": 560,
+     "y": 670,
+     "x2": 880,
+     "y2": -300,
+     "bend": 0.03,
+     "color": "#ffd54a",
+     "in": "@straight"
+    },
+    {
+     "type": "globe",
+     "x": 480,
+     "y": 720,
+     "r": 90,
+     "speed": 30,
+     "to": [
+      {
+       "at": "@fly",
+       "x": 480,
+       "y": 720
+      },
+      {
+       "at": "end",
+       "x": 1480,
+       "y": 330
+      }
+     ]
+    },
+    {
+     "type": "bignum",
+     "value": 30,
+     "suffix": " KM/S",
+     "label": "ABOUT 30 KILOMETERS EVERY SECOND",
+     "size": 130,
+     "x": 1250,
+     "y": 640,
+     "in": "@30",
+     "count": false
+    },
+    {
+     "type": "text",
+     "text": "INTO THE DARK",
+     "font": "title",
+     "size": 80,
+     "x": 600,
+     "y": 230,
+     "in": "@dark"
+    }
+   ]
+  },
+  {
+   "id": "u07",
+   "say": "Then the cold sets in. Within about a week, the average temperature on Earth's surface would drop below minus 18 degrees Celsius. After a year, it could be close to minus 73.",
+   "bg": "night",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "items": [
+    {
+     "type": "house",
+     "x": 1650,
+     "y": 900,
+     "lit": true
+    },
+    {
+     "type": "thermo",
+     "x": 1250,
+     "y": 820,
+     "from": 0.6,
+     "to": 0.12,
+     "dur": 3,
+     "in": "@cold"
+    },
+    {
+     "type": "bignum",
+     "value": 18,
+     "prefix": "-",
+     "suffix": "°C",
+     "label": "IN ABOUT A WEEK",
+     "size": 130,
+     "x": 950,
+     "y": 260,
+     "in": "@week",
+     "count": false,
+     "color": "#4fc3f7"
+    },
+    {
+     "type": "bignum",
+     "value": 73,
+     "prefix": "-",
+     "suffix": "°C",
+     "label": "AFTER A YEAR",
+     "size": 130,
+     "x": 1500,
+     "y": 260,
+     "in": "@year",
+     "count": false,
+     "color": "#81d4fa"
+    },
+    {
+     "type": "guy",
+     "x": 550,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@cold",
+       "pose": "shiver",
+       "face": "scared"
+      },
+      {
+       "at": "@year",
+       "pose": "shiver",
+       "face": "cry"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u08",
+   "say": "Plants would be in trouble right away. No sunlight means no photosynthesis. Most plants would die within weeks. But some big trees could hang on for years, maybe even decades, living off the sugar they've stored.",
+   "bg": "night",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "items": [
+    {
+     "type": "grass",
+     "x": 480,
+     "y": 900,
+     "w": 380,
+     "n": 7,
+     "h": 190,
+     "color": "#7cb342"
+    },
+    {
+     "type": "tree",
+     "x": 1400,
+     "y": 900,
+     "size": 1.3,
+     "in": "@trees"
+    },
+    {
+     "type": "text",
+     "text": "NO PHOTOSYNTHESIS",
+     "font": "title",
+     "size": 70,
+     "x": 960,
+     "y": 150,
+     "in": "@photosynthesis"
+    },
+    {
+     "type": "text",
+     "text": "WEEKS",
+     "font": "title",
+     "size": 80,
+     "color": "#ef5350",
+     "outline": "#1f1d1a",
+     "x": 480,
+     "y": 600,
+     "in": "@weeks"
+    },
+    {
+     "type": "text",
+     "text": "DECADES?",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 330,
+     "in": "@decades"
+    },
+    {
+     "type": "guy",
+     "x": 900,
+     "y": 900,
+     "pose": "stand",
+     "face": "worried",
+     "keys": [
+      {
+       "at": "@trouble",
+       "pose": "scared",
+       "face": "worried"
+      },
+      {
+       "at": "@trees",
+       "pose": "point",
+       "face": "think"
+      },
+      {
+       "at": "@sugar",
+       "pose": "hips",
+       "face": "happy"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u09",
+   "say": "The oceans would freeze over at the surface. But that ice would work like a blanket, and the water underneath could stay liquid for a very long time.",
+   "bg": "deep",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06,
+    "y1": 560
+   },
+   "sfx": [
+    {
+     "at": "@freeze",
+     "name": "freeze",
+     "vol": 0.5
+    }
+   ],
+   "items": [
+    {
+     "type": "bubbles",
+     "x": 960,
+     "y": 700,
+     "w": 1300,
+     "h": 600,
+     "n": 12
+    },
+    {
+     "type": "fish",
+     "x": 650,
+     "y": 560,
+     "color": "#ffb74d",
+     "to": [
+      {
+       "at": "end",
+       "x": 1150
+      }
+     ]
+    },
+    {
+     "type": "fish",
+     "x": 1350,
+     "y": 720,
+     "color": "#90caf9",
+     "flip": true,
+     "to": [
+      {
+       "at": "end",
+       "x": 950
+      }
+     ]
+    },
+    {
+     "type": "rock",
+     "x": 960,
+     "y": 110,
+     "w": 2200,
+     "h": 170,
+     "color": "#e1f5fe",
+     "in": "@freeze",
+     "enter": "drop",
+     "sfx": false
+    },
+    {
+     "type": "text",
+     "text": "ICE",
+     "font": "title",
+     "size": 80,
+     "color": "#5b8def",
+     "x": 960,
+     "y": 110,
+     "in": "@freeze+0.3"
+    },
+    {
+     "type": "text",
+     "text": "ICE = BLANKET",
+     "font": "title",
+     "size": 90,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 380,
+     "in": "@blanket",
+     "enter": "zoom"
+    },
+    {
+     "type": "text",
+     "text": "STILL LIQUID",
+     "font": "title",
+     "size": 70,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 860,
+     "in": "@liquid"
+    }
+   ]
+  },
+  {
+   "id": "u10",
+   "say": "And deep down, some life wouldn't even notice. Around hot vents on the ocean floor, whole communities live on chemicals and heat from inside the Earth, not sunlight.",
+   "bg": "abyss",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06,
+    "y1": 600
+   },
+   "sfx": [
+    {
+     "at": "@vents",
+     "name": "bubble",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "rock",
+     "x": 900,
+     "y": 1010,
+     "w": 320,
+     "h": 280,
+     "color": "#4e342e"
+    },
+    {
+     "type": "fire",
+     "x": 900,
+     "y": 880,
+     "s": 0.6,
+     "in": "@hot"
+    },
+    {
+     "type": "bubbles",
+     "x": 900,
+     "y": 560,
+     "w": 140,
+     "h": 620,
+     "n": 14,
+     "in": "@vents"
+    },
+    {
+     "type": "jelly",
+     "x": 1400,
+     "y": 380,
+     "glow": true,
+     "color": "#80deea",
+     "in": "@communities"
+    },
+    {
+     "type": "fish",
+     "x": 1350,
+     "y": 700,
+     "color": "#ce93d8",
+     "flip": true,
+     "in": "@communities"
+    },
+    {
+     "type": "text",
+     "text": "HOT VENTS",
+     "font": "title",
+     "size": 90,
+     "color": "#ffab40",
+     "outline": "#1f1d1a",
+     "x": 900,
+     "y": 140,
+     "in": "@vents"
+    },
+    {
+     "type": "text",
+     "text": "NO SUN NEEDED",
+     "font": "title",
+     "size": 70,
+     "color": "#ffffff",
+     "box": "#43a047",
+     "x": 1350,
+     "y": 900,
+     "in": "@sunlight",
+     "rot": -3
+    },
+    {
+     "type": "guy",
+     "x": 450,
+     "y": 780,
+     "pose": "float",
+     "face": "wow",
+     "acc": [
+      "helmet"
+     ],
+     "shirt": "#eceff1",
+     "keys": [
+      {
+       "at": "@notice",
+       "pose": "shrug",
+       "face": "smirk"
+      },
+      {
+       "at": "@vents",
+       "pose": "point",
+       "face": "wow"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u11",
+   "say": "And people? Some of us could survive, using heat from the planet itself. In Iceland, about nine out of ten homes are already heated with geothermal energy.",
+   "bg": "night",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "items": [
+    {
+     "type": "house",
+     "x": 1300,
+     "y": 900,
+     "lit": true
+    },
+    {
+     "type": "flag",
+     "x": 1650,
+     "y": 900,
+     "s": 0.8,
+     "color": "#02529c",
+     "cross": "#dc1e35",
+     "in": "@iceland"
+    },
+    {
+     "type": "text",
+     "text": "GEOTHERMAL",
+     "font": "title",
+     "size": 80,
+     "color": "#ffab40",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 360,
+     "in": "@geothermal"
+    },
+    {
+     "type": "text",
+     "text": "ICELAND: 9 IN 10 HOMES",
+     "font": "title",
+     "size": 70,
+     "x": 960,
+     "y": 150,
+     "in": "@nine"
+    },
+    {
+     "type": "guy",
+     "x": 600,
+     "y": 900,
+     "pose": "stand",
+     "face": "think",
+     "hold": "mug",
+     "keys": [
+      {
+       "at": "@survive",
+       "pose": "hips",
+       "face": "determined"
+      },
+      {
+       "at": "@iceland",
+       "pose": "present",
+       "face": "happy"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u12",
+   "say": "The good news? This can't actually happen. The Sun can't just vanish, and it has about five billion years of fuel left.",
+   "bg": "sky",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@good",
+     "name": "chime",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "sun",
+     "x": 1350,
+     "y": 260,
+     "r": 110,
+     "enter": "zoom"
+    },
+    {
+     "type": "mark",
+     "kind": "check",
+     "x": 1700,
+     "y": 480,
+     "s": 0.9,
+     "in": "@happen"
+    },
+    {
+     "type": "bignum",
+     "value": 5,
+     "suffix": " BILLION YEARS",
+     "label": "OF FUEL LEFT",
+     "size": 100,
+     "x": 1230,
+     "y": 640,
+     "in": "@five",
+     "count": false
+    },
+    {
+     "type": "guy",
+     "x": 560,
+     "y": 900,
+     "pose": "hips",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@good",
+       "pose": "celebrate",
+       "face": "grin"
+      },
+      {
+       "at": "@vanish",
+       "pose": "shrug",
+       "face": "smirk"
+      },
+      {
+       "at": "@fuel",
+       "pose": "point",
+       "face": "proud"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u13",
+   "say": "So if you knew you had just eight minutes of sunlight left, what would you do with them? Tell me in the comments. And subscribe for more what-ifs.",
+   "bg": "yellow",
+   "ground": 900,
+   "hold": 0.8,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "items": [
+    {
+     "type": "clock",
+     "x": 1300,
+     "y": 380,
+     "r": 130,
+     "h": 12,
+     "m": 40,
+     "spin": true
+    },
+    {
+     "type": "text",
+     "text": "8 MINUTES\nLEFT",
+     "font": "title",
+     "size": 80,
+     "color": "#f2a541",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 690,
+     "in": "@eight",
+     "out": "@subscribe"
+    },
+    {
+     "type": "text",
+     "text": "SUBSCRIBE",
+     "font": "title",
+     "size": 80,
+     "color": "#ffffff",
+     "box": "#e53935",
+     "x": 1300,
+     "y": 700,
+     "in": "@subscribe"
+    },
+    {
+     "type": "guy",
+     "x": 600,
+     "y": 900,
+     "pose": "think",
+     "face": "think",
+     "keys": [
+      {
+       "at": "@comments",
+       "pose": "point",
+       "face": "happy"
+      },
+      {
+       "at": "@subscribe",
+       "pose": "wave",
+       "face": "grin"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "short": {
+  "header": "What if the Sun disappeared?",
+  "scenes": [
+   "u01",
+   "u02",
+   "u04",
+   "u06",
+   {
+    "id": "uo1",
+    "say": "And then the cold kicks in. Full video on the channel.",
+    "bg": "night",
+    "ground": 900,
+    "hold": 0.6,
+    "items": [
+     {
+      "type": "guy",
+      "x": 600,
+      "y": 900,
+      "pose": "shiver",
+      "face": "scared",
+      "keys": [
+       {
+        "at": "@full",
+        "pose": "pointUp",
+        "face": "excited"
+       }
+      ]
+     },
+     {
+      "type": "text",
+      "text": "FULL VIDEO\nON THE CHANNEL",
+      "font": "title",
+      "size": 96,
+      "color": "#f2a541",
+      "outline": "#1f1d1a",
+      "x": 1250,
+      "y": 450,
+      "in": "@full"
+     }
+    ]
+   }
+  ]
+ },
+ "extra_shorts": [
+  {
+   "header": "How cold would Earth get without the Sun?",
+   "title": "How cold would Earth get without the Sun? 🥶 #whatif",
+   "description": "Below -18°C in about a week, by common estimates. Full video on the channel! #whatif #space #animation",
+   "scenes": [
+    {
+     "id": "ux1",
+     "say": "If the Sun went out, how cold would Earth actually get? Colder than you think.",
+     "bg": "night",
+     "ground": 900,
+     "cam": {
+      "z0": 1.08,
+      "z1": 1.0,
+      "punch": [
+       {
+        "at": "@colder",
+        "amt": 0.1
+       }
+      ]
+     },
+     "items": [
+      {
+       "type": "guy",
+       "x": 560,
+       "y": 900,
+       "pose": "stand",
+       "face": "neutral",
+       "keys": [
+        {
+         "at": "@cold",
+         "pose": "think",
+         "face": "think"
+        },
+        {
+         "at": "@colder",
+         "pose": "shiver",
+         "face": "scared"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "text": "HOW COLD?",
+       "font": "title",
+       "size": 120,
+       "color": "#4fc3f7",
+       "outline": "#1f1d1a",
+       "x": 1250,
+       "y": 420,
+       "in": "@cold",
+       "enter": "zoom"
+      }
+     ]
+    },
+    "u07",
+    "u09",
+    "u10",
+    "u11",
+    {
+     "id": "ux2",
+     "say": "Would you survive? Full video on the channel.",
+     "bg": "blue",
+     "ground": 900,
+     "hold": 0.6,
+     "items": [
+      {
+       "type": "guy",
+       "x": 600,
+       "y": 900,
+       "pose": "shrug",
+       "face": "smirk",
+       "keys": [
+        {
+         "at": "@full",
+         "pose": "pointUp",
+         "face": "excited"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "text": "FULL VIDEO\nON THE CHANNEL",
+       "font": "title",
+       "size": 96,
+       "color": "#f2a541",
+       "outline": "#1f1d1a",
+       "x": 1250,
+       "y": 450,
+       "in": "@full"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "thumb": {
+  "bg": "tdark",
+  "ground": 1000,
+  "items": [
+   {
+    "type": "stars",
+    "x": 960,
+    "y": 400,
+    "w": 1920,
+    "h": 800,
+    "n": 70
+   },
+   {
+    "type": "sun",
+    "x": 1450,
+    "y": 330,
+    "r": 170
+   },
+   {
+    "type": "mark",
+    "kind": "x",
+    "x": 1450,
+    "y": 330,
+    "s": 2.4
+   },
+   {
+    "type": "globe",
+    "x": 380,
+    "y": 760,
+    "r": 170,
+    "speed": 0
+   },
+   {
+    "type": "text",
+    "text": "SUN\nGONE?!",
+    "font": "title",
+    "size": 170,
+    "color": "#ffd54a",
+    "outline": "#1f1d1a",
+    "x": 820,
+    "y": 330
+   }
+  ]
+ },
+ "meta": {
+  "titles": [
+   "What If the Sun Disappeared?",
+   "What If the Sun Suddenly Vanished?",
+   "The Sun Disappears. Here's What Happens Next"
+  ],
+  "description": "What if the Sun just vanished, in an instant?\n\nIn this animated what-if, we follow what would really happen: why nobody would notice for about 8 minutes, why Earth would keep orbiting an empty spot (gravity travels at the speed of light too), why the Moon would go dark but Jupiter would keep shining for more than an hour, how fast Earth would fly off into space, how cold it would get, and the life that wouldn't even notice.\n\nThe temperatures are rough estimates that scientists often quote, not exact predictions.\n\nWhat would you do with the last 8 minutes of sunlight? Tell me in the comments!\n\n#whatif #animation #space #sun #science #hypothetical",
+  "tags": [
+   "what if",
+   "what if the sun disappeared",
+   "sun",
+   "space",
+   "science",
+   "animation",
+   "stick figure animation",
+   "what if scenario",
+   "hypothetical",
+   "solar system",
+   "astronomy",
+   "physics"
+  ],
+  "short_title": "What if the Sun disappeared? ☀️ #whatif #animation",
+  "short_description": "You wouldn't notice for 8 minutes. Full video on the channel! #whatif #space #animation",
+  "pinned_comment": "What would you do with the last 8 minutes of sunlight? ☀️"
+ }
+}
