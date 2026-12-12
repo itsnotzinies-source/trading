@@ -317,7 +317,7 @@
      "color": "#ffd54a",
      "outline": "#1f1d1a",
      "x": 1350,
-     "y": 880,
+     "y": 830,
      "in": "@seven"
     },
     {
@@ -1074,7 +1074,7 @@
      "vol": 0.45
     },
     {
-     "at": "@light",
+     "at": "@Only",
      "name": "sparkle",
      "vol": 0.4
     }
@@ -1125,7 +1125,7 @@
      "x": 1350,
      "y": 380,
      "in": "@infinite",
-     "out": "@light"
+     "out": "@Only"
     },
     {
      "type": "text",
@@ -1136,7 +1136,7 @@
      "outline": "#1f1d1a",
      "x": 1350,
      "y": 380,
-     "in": "@light"
+     "in": "@Only"
     },
     {
      "type": "guy",
@@ -1162,7 +1162,7 @@
        "y": 760
       },
       {
-       "at": "@light",
+       "at": "@Only",
        "pose": "shrug",
        "face": "smirk",
        "y": 760
@@ -1707,10 +1707,17 @@
     },
     {
      "type": "phone",
-     "x": 960,
-     "y": 420,
-     "s": 0.9,
-     "in": "@10"
+     "x": 700,
+     "y": 900,
+     "s": 0.7,
+     "in": "@10",
+     "msgs": [
+      {
+       "text": "WRONG CITY?!",
+       "side": "l",
+       "at": 0
+      }
+     ]
     },
     {
      "type": "text",
@@ -1719,7 +1726,7 @@
      "size": 100,
      "color": "#ffffff",
      "x": 1350,
-     "y": 330,
+     "y": 440,
      "in": "@10",
      "box": "#e53935"
     }
@@ -2076,11 +2083,11 @@
      "type": "text",
      "text": "STARS CROWD\nIN FRONT",
      "font": "title",
-     "size": 70,
+     "size": 80,
      "color": "#ffd54a",
      "outline": "#1f1d1a",
      "x": 960,
-     "y": 900,
+     "y": 200,
      "in": "@crowd"
     }
    ]
@@ -2150,11 +2157,11 @@
      "type": "text",
      "text": "BEHIND: RED",
      "font": "title",
-     "size": 70,
+     "size": 80,
      "color": "#ff8a80",
      "outline": "#1f1d1a",
      "x": 960,
-     "y": 900,
+     "y": 470,
      "in": "@red"
     }
    ]
@@ -2657,8 +2664,8 @@
       },
       {
        "at": "end",
-       "x": 1700,
-       "y": 120
+       "x": 1650,
+       "y": 200
       }
      ]
     },
@@ -2693,9 +2700,9 @@
      "size": 70,
      "color": "#ffd54a",
      "outline": "#1f1d1a",
-     "x": 1200,
-     "y": 560,
-     "in": "@20"
+     "x": 1150,
+     "y": 700,
+     "in": "@20+0.3"
     }
    ]
   },
