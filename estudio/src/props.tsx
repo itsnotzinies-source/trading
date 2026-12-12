@@ -4,6 +4,7 @@
 import React from 'react';
 import {INK, PAPER, InkText, RArc, RCircle, RCurve, REllipse, RLine, RLinear, RPath, RPoly, RRect} from './rough';
 import type {Item} from './types';
+import {Crater, Dome, Dust} from './moonprops';
 
 export type PropFC = React.FC<{it: Item; t: number; lt: number; k: number; accent: string; dark?: boolean}>;
 
@@ -735,6 +736,11 @@ const Globe: PropFC = ({it, t, k}) => {
           })
         : null}
       {it.equator ? <line x1={-r} y1={0} x2={r} y2={0} stroke="#e53935" strokeWidth={5} strokeDasharray="16 12" /> : null}
+      {typeof it.phase === 'number' && it.phase > 0 ? (
+        <g clipPath={`url(#${id})`}>
+          <circle cx={r * 2 * (1 - (it.phase as number))} cy={0} r={r * 1.02} fill="#0b1a33" opacity={0.6} />
+        </g>
+      ) : null}
       {it.ringShadow || it.shadowAt !== undefined ? (
         <g clipPath={`url(#${id})`}>
           <rect x={-r} y={r * 0.18} width={r * 2} height={r * 0.32} fill="#1f1d1a" opacity={0.36 * (it.shadowAt === undefined ? 1 : clamp((t - num(it.shadowAt, 0)) / 1.2))} />
@@ -1181,7 +1187,7 @@ const Box: PropFC = ({it, k, accent}) => {
   return (
     <g>
       <RRect x={-w / 2} y={-h} w={w} h={h} o={HACH(str(it.color, '#d7a86e'), {strokeWidth: 5})} k={k} />
-      {it.text ? <InkText x={0} y={-h / 2} text={str(it.text, '')} size={num(it.size, 40)} font="Luckiest Guy" weight={400} fill={accent} stroke={INK} sw={4} /> : null}
+      {it.text ? <InkText x={0} y={-h / 2} text={str(it.text, '')} size={num(it.size, 40)} font="Luckiest Guy" weight={400} fill={str(it.textColor, accent)} stroke={INK} sw={4} /> : null}
     </g>
   );
 };
@@ -2195,6 +2201,9 @@ export const PROPS: Record<string, PropFC> = {
   fruit: Fruit,
   dino: Dino,
   ringglobe: RingedGlobe,
+  crater: Crater,
+  dome: Dome,
+  dust: Dust,
   skyring: SkyRing,
   meteors: Meteors, ball: Ball, scale: Scale, eye: Eye, shirt: Shirt, frog: Frog, penguin: Penguin,
   cable: Cable,

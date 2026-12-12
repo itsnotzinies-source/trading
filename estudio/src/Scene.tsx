@@ -58,9 +58,10 @@ export const BG: Record<string, {top: string; bottom?: string; floor?: string; s
   tpurple: {top: '#a58cf0', bottom: '#7356d1', floor: '#5640a8'},
   tteal: {top: '#5fd0c4', bottom: '#2f9e94', floor: '#237a72'},
   torange: {top: '#ffb562', bottom: '#f08a24', floor: '#c46a14'},
+  moon: {top: '#141a30', bottom: '#262d4a', floor: '#b9b9c2', stars: true},
 };
 
-const DARK = new Set(['night', 'space', 'underground', 'tdark', 'bluesunset', 'deep', 'abyss']);
+const DARK = new Set(['night', 'space', 'underground', 'tdark', 'bluesunset', 'deep', 'abyss', 'moon']);
 
 function hash(s: string) {
   let h = 7;

@@ -1,0 +1,1582 @@
+{
+ "id": "ep20-moon-life",
+ "title": "What If You Lived on the Moon?",
+ "voice": "am_michael",
+ "speed": 1.05,
+ "accent": "#90caf9",
+ "captions": "long",
+ "music": {
+  "mood": "space",
+  "seed": 157,
+  "vol": 0.08
+ },
+ "scenes": [
+  {
+   "id": "m01",
+   "say": "You step outside, bend your knees, and jump. And you just keep going up, way higher than you ever could at home. Welcome to your new home: the Moon. So what would it actually be like to live up here?",
+   "bg": "moon",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06,
+    "punch": [
+     {
+      "at": "@moon",
+      "amt": 0.07
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@jump",
+     "name": "whooshup",
+     "vol": 0.45
+    },
+    {
+     "at": "@going",
+     "name": "boing",
+     "vol": 0.3
+    },
+    {
+     "at": "@moon",
+     "name": "magic",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "globe",
+     "x": 1580,
+     "y": 190,
+     "r": 85,
+     "speed": 8
+    },
+    {
+     "type": "crater",
+     "x": 1620,
+     "y": 918,
+     "w": 220
+    },
+    {
+     "type": "crater",
+     "x": 300,
+     "y": 918,
+     "w": 160
+    },
+    {
+     "type": "text",
+     "text": "LIVING ON\nTHE MOON?",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1250,
+     "y": 470,
+     "in": "@moon"
+    },
+    {
+     "type": "guy",
+     "x": 700,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "acc": [
+      "helmet"
+     ],
+     "shirt": "#eceff1",
+     "keys": [
+      {
+       "at": "@bend",
+       "pose": "kneel",
+       "face": "determined"
+      },
+      {
+       "at": "@jump",
+       "pose": "jump",
+       "face": "excited",
+       "y": 720
+      },
+      {
+       "at": "@going",
+       "pose": "float",
+       "face": "wow",
+       "y": 520
+      },
+      {
+       "at": "@welcome",
+       "pose": "wave",
+       "face": "grin",
+       "y": 900
+      },
+      {
+       "at": "@actually",
+       "pose": "think",
+       "face": "think"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m02",
+   "say": "Gravity here is only about one sixth of Earth's. If you weigh 60 kilos at home, on the Moon you'd feel like you weigh just 10. You could jump about six times higher, and carry heavy stuff like it was nothing.",
+   "bg": "moon",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@sixth",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@10",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@jump",
+     "name": "whooshup",
+     "vol": 0.4
+    },
+    {
+     "at": "@carry",
+     "name": "boing",
+     "vol": 0.35
+    }
+   ],
+   "items": [
+    {
+     "type": "globe",
+     "x": 1580,
+     "y": 190,
+     "r": 85,
+     "speed": 8
+    },
+    {
+     "type": "scale",
+     "x": 650,
+     "y": 900,
+     "text": "60 KG",
+     "out": "@10",
+     "exit": "none",
+     "in": "@60"
+    },
+    {
+     "type": "scale",
+     "x": 650,
+     "y": 900,
+     "text": "10 KG",
+     "in": "@10",
+     "enter": "none",
+     "out": "@jump"
+    },
+    {
+     "type": "text",
+     "text": "1/6\nGRAVITY",
+     "font": "title",
+     "size": 120,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 420,
+     "in": "@sixth",
+     "out": "@carry"
+    },
+    {
+     "type": "box",
+     "x": 650,
+     "y": 528,
+     "w": 240,
+     "h": 120,
+     "text": "300 KG",
+     "size": 56,
+     "textColor": "#ffffff",
+     "in": "@carry",
+     "enter": "drop"
+    },
+    {
+     "type": "text",
+     "text": "FEELS LIKE 50 KG",
+     "font": "title",
+     "size": 70,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 420,
+     "in": "@carry"
+    },
+    {
+     "type": "guy",
+     "x": 650,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "acc": [
+      "helmet"
+     ],
+     "shirt": "#eceff1",
+     "keys": [
+      {
+       "at": "@60",
+       "pose": "stand",
+       "face": "neutral",
+       "y": 854
+      },
+      {
+       "at": "@10",
+       "pose": "celebrate",
+       "face": "excited",
+       "y": 854
+      },
+      {
+       "at": "@jump",
+       "pose": "jump",
+       "face": "excited",
+       "y": 640
+      },
+      {
+       "at": "@higher",
+       "pose": "float",
+       "face": "wow",
+       "y": 600
+      },
+      {
+       "at": "@carry",
+       "pose": "holdUp",
+       "face": "proud",
+       "y": 900
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m03",
+   "say": "But don't even think about taking off your helmet. There's no air on the Moon. And no air also means no sound. You could shout as loud as you want, and the person standing right next to you wouldn't hear a thing.",
+   "bg": "moon",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@helmet",
+     "name": "wrong",
+     "vol": 0.35
+    },
+    {
+     "at": "@sound",
+     "name": "tick",
+     "vol": 0.3
+    }
+   ],
+   "items": [
+    {
+     "type": "globe",
+     "x": 1550,
+     "y": 190,
+     "r": 85,
+     "speed": 8
+    },
+    {
+     "type": "text",
+     "text": "NO AIR",
+     "font": "title",
+     "size": 110,
+     "color": "#ffffff",
+     "x": 960,
+     "y": 250,
+     "in": "@air",
+     "box": "#e53935",
+     "rot": -3,
+     "out": "@shout"
+    },
+    {
+     "type": "bubble",
+     "x": 700,
+     "y": 330,
+     "text": "HELLOOO!!",
+     "size": 54,
+     "in": "@shout",
+     "tail": "left"
+    },
+    {
+     "type": "bubble",
+     "x": 1300,
+     "y": 330,
+     "text": "...?",
+     "size": 54,
+     "in": "@hear",
+     "tail": "right"
+    },
+    {
+     "type": "text",
+     "text": "NO SOUND",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 120,
+     "in": "@sound"
+    },
+    {
+     "type": "guy",
+     "x": 600,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "acc": [
+      "helmet"
+     ],
+     "shirt": "#eceff1",
+     "keys": [
+      {
+       "at": "@helmet",
+       "pose": "shock",
+       "face": "scared"
+      },
+      {
+       "at": "@shout",
+       "pose": "mic",
+       "face": "excited"
+      }
+     ]
+    },
+    {
+     "type": "guy",
+     "x": 1150,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "acc": [
+      "helmet"
+     ],
+     "shirt": "#ffe0b2",
+     "keys": [
+      {
+       "at": "@hear",
+       "pose": "shrug",
+       "face": "blank"
+      }
+     ],
+     "dir": -1
+    }
+   ]
+  },
+  {
+   "id": "m04",
+   "say": "Look up, and the sky is black, even in the middle of the day. With no air to scatter the sunlight, there's no blue sky. So you could see the Sun and the stars at the same time.",
+   "bg": "moon",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@black",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@stars",
+     "name": "sparkle",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "sun",
+     "x": 1450,
+     "y": 230,
+     "r": 85,
+     "in": "@sun"
+    },
+    {
+     "type": "stars",
+     "x": 960,
+     "y": 320,
+     "w": 1900,
+     "h": 560,
+     "n": 60,
+     "in": "@stars"
+    },
+    {
+     "type": "text",
+     "text": "BLACK SKY\nAT NOON",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 450,
+     "in": "@black"
+    },
+    {
+     "type": "crater",
+     "x": 1650,
+     "y": 918,
+     "w": 200
+    },
+    {
+     "type": "guy",
+     "x": 550,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "acc": [
+      "helmet"
+     ],
+     "shirt": "#eceff1",
+     "keys": [
+      {
+       "at": "@look",
+       "pose": "pointUp",
+       "face": "wow"
+      },
+      {
+       "at": "@stars",
+       "pose": "cheer",
+       "face": "excited"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m05",
+   "say": "And a single day here lasts about a month. You'd get roughly two weeks of nonstop sunlight, followed by two weeks of darkness. Good luck with your sleep schedule.",
+   "bg": "moon",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@month",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@darkness",
+     "name": "whoosh",
+     "vol": 0.35
+    },
+    {
+     "at": "@luck",
+     "name": "snore",
+     "vol": 0.35
+    }
+   ],
+   "items": [
+    {
+     "type": "sun",
+     "x": 300,
+     "y": 250,
+     "r": 80,
+     "to": [
+      {
+       "at": 0,
+       "x": 300,
+       "y": 250
+      },
+      {
+       "at": "@followed",
+       "x": 1650,
+       "y": 260
+      }
+     ],
+     "out": "@darkness"
+    },
+    {
+     "type": "shade",
+     "x": 960,
+     "y": 540,
+     "color": "#05070f",
+     "opacity": 0.75,
+     "in": "@darkness"
+    },
+    {
+     "type": "text",
+     "text": "1 DAY ≈ 1 MONTH",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1160,
+     "y": 470,
+     "in": "@month",
+     "out": "@darkness"
+    },
+    {
+     "type": "text",
+     "text": "2 WEEKS OF\nDARKNESS",
+     "font": "title",
+     "size": 80,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 420,
+     "in": "@darkness"
+    },
+    {
+     "type": "guy",
+     "x": 600,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "acc": [
+      "helmet"
+     ],
+     "shirt": "#eceff1",
+     "keys": [
+      {
+       "at": "@month",
+       "pose": "shock",
+       "face": "wow"
+      },
+      {
+       "at": "@sunlight",
+       "pose": "hips",
+       "face": "happy"
+      },
+      {
+       "at": "@darkness",
+       "pose": "scared",
+       "face": "worried"
+      },
+      {
+       "at": "@luck",
+       "pose": "tired",
+       "face": "sleepy"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m06",
+   "say": "The temperatures are wild, too. Near the equator, the ground can hit about 120 degrees Celsius in the day, hotter than boiling water. Then at night, it drops to around minus 130.",
+   "bg": "moon",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@120",
+     "name": "alarm",
+     "vol": 0.3
+    },
+    {
+     "at": "@boiling",
+     "name": "bubble",
+     "vol": 0.4
+    },
+    {
+     "at": "@night",
+     "name": "freeze",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "sun",
+     "x": 300,
+     "y": 230,
+     "r": 80,
+     "out": "@night"
+    },
+    {
+     "type": "shade",
+     "x": 960,
+     "y": 540,
+     "color": "#05070f",
+     "opacity": 0.6,
+     "in": "@night"
+    },
+    {
+     "type": "thermo",
+     "x": 1050,
+     "y": 650,
+     "from": 0.4,
+     "to": 0.95,
+     "dur": 1.5,
+     "in": "@120",
+     "out": "@night"
+    },
+    {
+     "type": "thermo",
+     "x": 1050,
+     "y": 650,
+     "from": 0.95,
+     "to": 0.05,
+     "dur": 1.5,
+     "in": "@night"
+    },
+    {
+     "type": "text",
+     "text": "+120°C",
+     "font": "title",
+     "size": 120,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1420,
+     "y": 400,
+     "in": "@120",
+     "out": "@night"
+    },
+    {
+     "type": "text",
+     "text": "−130°C",
+     "font": "title",
+     "size": 120,
+     "color": "#64b5f6",
+     "outline": "#1f1d1a",
+     "x": 1420,
+     "y": 400,
+     "in": "@minus"
+    },
+    {
+     "type": "guy",
+     "x": 600,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "acc": [
+      "helmet"
+     ],
+     "shirt": "#eceff1",
+     "keys": [
+      {
+       "at": "@temperatures",
+       "pose": "shock",
+       "face": "wow"
+      },
+      {
+       "at": "@120",
+       "pose": "tired",
+       "face": "tired"
+      },
+      {
+       "at": "@night",
+       "pose": "shiver",
+       "face": "scared"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m07",
+   "say": "So where would you live? Probably underground, or under thick layers of moon dirt, to stay safe from radiation, tiny meteorites and those crazy temperatures. Scientists have even found evidence of caves, old lava tubes, that could shelter a future base.",
+   "bg": "moon",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@underground",
+     "name": "thud",
+     "vol": 0.4
+    },
+    {
+     "at": "@radiation",
+     "name": "glitch",
+     "vol": 0.3
+    },
+    {
+     "at": "@caves",
+     "name": "magic",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "globe",
+     "x": 1580,
+     "y": 190,
+     "r": 85,
+     "speed": 8
+    },
+    {
+     "type": "dome",
+     "x": 1150,
+     "y": 900,
+     "w": 440,
+     "in": "@underground",
+     "out": "@caves"
+    },
+    {
+     "type": "hill",
+     "x": 1150,
+     "y": 900,
+     "w": 700,
+     "h": 120,
+     "color": "#a5a5ae",
+     "in": "@layers",
+     "out": "@caves"
+    },
+    {
+     "type": "text",
+     "text": "RADIATION",
+     "font": "title",
+     "size": 64,
+     "color": "#ffffff",
+     "x": 1500,
+     "y": 420,
+     "in": "@radiation",
+     "box": "#e53935",
+     "rot": -3,
+     "out": "@caves"
+    },
+    {
+     "type": "text",
+     "text": "METEORITES",
+     "font": "title",
+     "size": 64,
+     "color": "#ffffff",
+     "x": 1500,
+     "y": 545,
+     "in": "@meteorites",
+     "box": "#e53935",
+     "rot": 3,
+     "out": "@caves"
+    },
+    {
+     "type": "tunnel",
+     "x": 1150,
+     "y": 900,
+     "in": "@caves",
+     "s": 0.8
+    },
+    {
+     "type": "text",
+     "text": "LAVA TUBES",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1150,
+     "y": 260,
+     "in": "@lava"
+    },
+    {
+     "type": "guy",
+     "x": 500,
+     "y": 900,
+     "pose": "think",
+     "face": "think",
+     "acc": [
+      "helmet"
+     ],
+     "shirt": "#eceff1",
+     "keys": [
+      {
+       "at": "@underground",
+       "pose": "point",
+       "face": "happy"
+      },
+      {
+       "at": "@radiation",
+       "pose": "scared",
+       "face": "worried"
+      },
+      {
+       "at": "@caves",
+       "pose": "present",
+       "face": "excited"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m08",
+   "say": "Then there's the dust. Moon dust is sharp, a bit like tiny pieces of broken glass, because there's no wind or water to smooth it out. It sticks to everything. And Apollo astronauts said it smelled like burnt gunpowder.",
+   "bg": "moon",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@dust",
+     "name": "swish",
+     "vol": 0.4
+    },
+    {
+     "at": "@sharp",
+     "name": "scratch",
+     "vol": 0.35
+    },
+    {
+     "at": "@sticks",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@gunpowder",
+     "name": "thud",
+     "vol": 0.35
+    }
+   ],
+   "items": [
+    {
+     "type": "globe",
+     "x": 1580,
+     "y": 190,
+     "r": 85,
+     "speed": 8
+    },
+    {
+     "type": "dust",
+     "x": 650,
+     "y": 760,
+     "w": 360,
+     "n": 26,
+     "in": "@dust"
+    },
+    {
+     "type": "text",
+     "text": "SHARP AS\nGLASS",
+     "font": "title",
+     "size": 100,
+     "color": "#ffffff",
+     "x": 1250,
+     "y": 450,
+     "in": "@sharp",
+     "box": "#e53935",
+     "rot": -3,
+     "out": "@sticks"
+    },
+    {
+     "type": "text",
+     "text": "STICKS TO\nEVERYTHING",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1250,
+     "y": 450,
+     "in": "@sticks",
+     "out": "@apollo"
+    },
+    {
+     "type": "bubble",
+     "x": 1150,
+     "y": 420,
+     "text": "SMELLS LIKE\nGUNPOWDER!",
+     "size": 54,
+     "in": "@smelled",
+     "tail": "left"
+    },
+    {
+     "type": "guy",
+     "x": 650,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "acc": [
+      "helmet"
+     ],
+     "shirt": "#eceff1",
+     "keys": [
+      {
+       "at": "@dust",
+       "pose": "shock",
+       "face": "worried"
+      },
+      {
+       "at": "@sticks",
+       "pose": "sweep",
+       "face": "tired",
+       "hold": "broom"
+      },
+      {
+       "at": "@smelled",
+       "pose": "facepalm",
+       "face": "dizzy"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m09",
+   "say": "But the view would be incredible. From the near side of the Moon, Earth just hangs in the sky, almost in the same spot. It never rises or sets. It just slowly changes shape, going through phases, like a giant blue moon.",
+   "bg": "moon",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06,
+    "punch": [
+     {
+      "at": "@giant",
+      "amt": 0.07
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@incredible",
+     "name": "sparkle",
+     "vol": 0.45
+    },
+    {
+     "at": "@phases",
+     "name": "chime",
+     "vol": 0.4
+    },
+    {
+     "at": "@giant",
+     "name": "magic",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "stars",
+     "x": 960,
+     "y": 320,
+     "w": 1900,
+     "h": 560,
+     "n": 40
+    },
+    {
+     "type": "globe",
+     "x": 1250,
+     "y": 360,
+     "r": 180,
+     "speed": 8,
+     "in": "@view"
+    },
+    {
+     "type": "crater",
+     "x": 1700,
+     "y": 918,
+     "w": 180
+    },
+    {
+     "type": "globe",
+     "x": 1250,
+     "y": 360,
+     "r": 180,
+     "speed": 8,
+     "phase": 0.45,
+     "in": "@phases",
+     "enter": "none"
+    },
+    {
+     "type": "text",
+     "text": "IT NEVER SETS",
+     "font": "title",
+     "size": 70,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1250,
+     "y": 680,
+     "in": "@never"
+    },
+    {
+     "type": "guy",
+     "x": 500,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "acc": [
+      "helmet"
+     ],
+     "shirt": "#eceff1",
+     "keys": [
+      {
+       "at": "@view",
+       "pose": "pointUp",
+       "face": "wow"
+      },
+      {
+       "at": "@never",
+       "pose": "present",
+       "face": "happy"
+      },
+      {
+       "at": "@giant",
+       "pose": "cheer",
+       "face": "love"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m10",
+   "say": "You'd also have to bring almost everything with you: food, water, even air. But there's a twist. Dark craters near the Moon's poles hide water ice, which could one day be turned into drinking water, air to breathe, and even rocket fuel.",
+   "bg": "moon",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@food",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@water",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@air",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@twist",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@ice",
+     "name": "sparkle",
+     "vol": 0.45
+    },
+    {
+     "at": "@rocket",
+     "name": "whooshup",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "globe",
+     "x": 1580,
+     "y": 190,
+     "r": 85,
+     "speed": 8
+    },
+    {
+     "type": "box",
+     "x": 1050,
+     "y": 900,
+     "w": 170,
+     "h": 110,
+     "text": "FOOD",
+     "textColor": "#ffffff",
+     "in": "@food",
+     "enter": "drop",
+     "out": "@twist"
+    },
+    {
+     "type": "box",
+     "x": 1250,
+     "y": 900,
+     "w": 170,
+     "h": 110,
+     "text": "WATER",
+     "textColor": "#ffffff",
+     "in": "@water",
+     "enter": "drop",
+     "out": "@twist"
+    },
+    {
+     "type": "box",
+     "x": 1450,
+     "y": 900,
+     "w": 170,
+     "h": 110,
+     "text": "AIR",
+     "textColor": "#ffffff",
+     "in": "@air",
+     "enter": "drop",
+     "out": "@twist"
+    },
+    {
+     "type": "crater",
+     "x": 1460,
+     "y": 918,
+     "w": 320,
+     "ice": true,
+     "in": "@craters"
+    },
+    {
+     "type": "text",
+     "text": "WATER ICE!",
+     "font": "title",
+     "size": 90,
+     "color": "#81d4fa",
+     "outline": "#1f1d1a",
+     "x": 1460,
+     "y": 640,
+     "in": "@ice"
+    },
+    {
+     "type": "rocket",
+     "x": 1080,
+     "y": 720,
+     "s": 0.8,
+     "in": "@rocket"
+    },
+    {
+     "type": "guy",
+     "x": 550,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "acc": [
+      "helmet"
+     ],
+     "shirt": "#eceff1",
+     "keys": [
+      {
+       "at": "@bring",
+       "pose": "present",
+       "face": "worried"
+      },
+      {
+       "at": "@twist",
+       "pose": "think",
+       "face": "think"
+      },
+      {
+       "at": "@ice",
+       "pose": "cheer",
+       "face": "excited"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m11",
+   "say": "And if you stayed long enough, your body would change. With less gravity to fight, your muscles and bones would probably get weaker. So coming back to Earth might feel like carrying a heavy backpack all day long.",
+   "bg": "moon",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@weaker",
+     "name": "wrong",
+     "vol": 0.35
+    },
+    {
+     "at": "@earth",
+     "name": "whoosh",
+     "vol": 0.35
+    },
+    {
+     "at": "@heavy",
+     "name": "thud",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "globe",
+     "x": 1580,
+     "y": 190,
+     "r": 85,
+     "speed": 8
+    },
+    {
+     "type": "text",
+     "text": "WEAKER MUSCLES\n& BONES",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 420,
+     "in": "@muscles",
+     "out": "@earth"
+    },
+    {
+     "type": "box",
+     "x": 650,
+     "y": 430,
+     "w": 360,
+     "h": 110,
+     "text": "EARTH GRAVITY",
+     "size": 44,
+     "textColor": "#ffffff",
+     "in": "@heavy",
+     "enter": "drop"
+    },
+    {
+     "type": "guy",
+     "x": 650,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "acc": [
+      "helmet"
+     ],
+     "shirt": "#eceff1",
+     "keys": [
+      {
+       "at": "@body",
+       "pose": "shock",
+       "face": "wow"
+      },
+      {
+       "at": "@weaker",
+       "pose": "sad",
+       "face": "worried"
+      },
+      {
+       "at": "@heavy",
+       "pose": "tired",
+       "face": "tired"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m12",
+   "say": "So, would you move to the Moon? Super jumps and the best view around... but no air, sharp dust, and two-week-long nights. Space agencies are planning to send people back to the Moon in the coming years. Would you sign up? Tell me in the comments.",
+   "bg": "moon",
+   "ground": 900,
+   "hold": 0.8,
+   "cam": {
+    "z0": 1.06,
+    "z1": 1.0
+   },
+   "sfx": [
+    {
+     "at": "@move",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@super",
+     "name": "boing",
+     "vol": 0.35
+    },
+    {
+     "at": "@planning",
+     "name": "whooshup",
+     "vol": 0.4
+    },
+    {
+     "at": "@sign",
+     "name": "ding",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "globe",
+     "x": 1500,
+     "y": 230,
+     "r": 100,
+     "speed": 8
+    },
+    {
+     "type": "dome",
+     "x": 1300,
+     "y": 900,
+     "w": 380
+    },
+    {
+     "type": "text",
+     "text": "WOULD YOU\nMOVE HERE?",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 900,
+     "y": 420,
+     "in": "@move"
+    },
+    {
+     "type": "rocket",
+     "x": 1650,
+     "y": 760,
+     "s": 0.8,
+     "in": "@planning",
+     "to": [
+      {
+       "at": "@planning",
+       "y": 760
+      },
+      {
+       "at": "end",
+       "y": 380
+      }
+     ]
+    },
+    {
+     "type": "guy",
+     "x": 500,
+     "y": 900,
+     "pose": "shrug",
+     "face": "smirk",
+     "acc": [
+      "helmet"
+     ],
+     "shirt": "#eceff1",
+     "keys": [
+      {
+       "at": "@super",
+       "pose": "jump",
+       "face": "excited",
+       "y": 780
+      },
+      {
+       "at": "@air",
+       "pose": "stand",
+       "face": "worried",
+       "y": 900
+      },
+      {
+       "at": "@planning",
+       "pose": "pointUp",
+       "face": "happy"
+      },
+      {
+       "at": "@sign",
+       "pose": "point",
+       "face": "grin"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "short": {
+  "header": "What if you lived on the Moon?",
+  "scenes": [
+   "m01",
+   "m02",
+   "m03",
+   "m05",
+   {
+    "id": "mo1",
+    "say": "And it gets way weirder. Full video on the channel.",
+    "bg": "blue",
+    "ground": 900,
+    "hold": 0.6,
+    "items": [
+     {
+      "type": "guy",
+      "x": 600,
+      "y": 900,
+      "pose": "shrug",
+      "face": "smirk",
+      "keys": [
+       {
+        "at": "@full",
+        "pose": "pointUp",
+        "face": "excited"
+       }
+      ]
+     },
+     {
+      "type": "text",
+      "text": "FULL VIDEO\nON THE CHANNEL",
+      "font": "title",
+      "size": 96,
+      "color": "#2f7fb8",
+      "outline": "#1f1d1a",
+      "x": 1250,
+      "y": 450,
+      "in": "@full"
+     }
+    ]
+   }
+  ]
+ },
+ "extra_shorts": [
+  {
+   "header": "Strange facts about the Moon",
+   "title": "The Moon is weirder than you think 🌙 #whatif #space",
+   "description": "A black sky at noon, 120°C days, -130°C nights and dust that smells like gunpowder. Full video on the channel! #whatif #moon #space #animation",
+   "scenes": [
+    {
+     "id": "mx1",
+     "say": "The Moon is way weirder than it looks from here.",
+     "bg": "moon",
+     "ground": 900,
+     "cam": {
+      "z0": 1.06,
+      "z1": 1.0
+     },
+     "sfx": [
+      {
+       "at": "@weirder",
+       "name": "magic",
+       "vol": 0.45
+      }
+     ],
+     "items": [
+      {
+       "type": "globe",
+       "x": 1250,
+       "y": 300,
+       "r": 120,
+       "speed": 8
+      },
+      {
+       "type": "text",
+       "text": "WEIRDER THAN\nYOU THINK",
+       "font": "title",
+       "size": 80,
+       "color": "#ffd54a",
+       "outline": "#1f1d1a",
+       "x": 1250,
+       "y": 600,
+       "in": "@weirder"
+      },
+      {
+       "type": "guy",
+       "x": 550,
+       "y": 900,
+       "pose": "stand",
+       "face": "neutral",
+       "acc": [
+        "helmet"
+       ],
+       "shirt": "#eceff1",
+       "keys": [
+        {
+         "at": "@weirder",
+         "pose": "shock",
+         "face": "wow"
+        }
+       ]
+      }
+     ]
+    },
+    "m04",
+    "m06",
+    "m08",
+    {
+     "id": "mx2",
+     "say": "So, would you live there? Full video on the channel.",
+     "bg": "blue",
+     "ground": 900,
+     "hold": 0.6,
+     "items": [
+      {
+       "type": "guy",
+       "x": 600,
+       "y": 900,
+       "pose": "shrug",
+       "face": "smirk",
+       "keys": [
+        {
+         "at": "@full",
+         "pose": "pointUp",
+         "face": "excited"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "text": "FULL VIDEO\nON THE CHANNEL",
+       "font": "title",
+       "size": 96,
+       "color": "#2f7fb8",
+       "outline": "#1f1d1a",
+       "x": 1250,
+       "y": 450,
+       "in": "@full"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "thumb": {
+  "bg": "moon",
+  "ground": 1000,
+  "items": [
+   {
+    "type": "stars",
+    "x": 960,
+    "y": 400,
+    "w": 1900,
+    "h": 800,
+    "n": 50
+   },
+   {
+    "type": "globe",
+    "x": 1450,
+    "y": 330,
+    "r": 200,
+    "speed": 8
+   },
+   {
+    "type": "dome",
+    "x": 1450,
+    "y": 1000,
+    "w": 480
+   },
+   {
+    "type": "guy",
+    "x": 520,
+    "y": 760,
+    "s": 1.2,
+    "pose": "float",
+    "face": "excited",
+    "acc": [
+     "helmet"
+    ],
+    "shirt": "#eceff1"
+   },
+   {
+    "type": "text",
+    "text": "MOON\nLIFE?",
+    "font": "title",
+    "size": 170,
+    "color": "#ffd54a",
+    "outline": "#1f1d1a",
+    "x": 900,
+    "y": 300
+   }
+  ]
+ },
+ "meta": {
+  "titles": [
+   "What If You Lived on the Moon?",
+   "What Would Living on the Moon Really Be Like?",
+   "Could You Actually Live on the Moon?"
+  ],
+  "description": "What would it really be like to live on the Moon?\n\nIn this animated what-if, we look at low gravity and super jumps, why there's no sound, a black sky at noon, days that last about a month, temperatures from about 120°C to around -130°C, where a Moon base could go (including old lava tubes), sharp Moon dust that Apollo astronauts said smelled like gunpowder, the view of Earth, water ice at the poles and what low gravity does to your body.\n\nNumbers are rounded.\n\nWould you move to the Moon? Tell me in the comments!\n\n#whatif #animation #moon #space #science #hypothetical",
+  "tags": [
+   "what if",
+   "what if you lived on the moon",
+   "living on the moon",
+   "moon base",
+   "moon",
+   "space",
+   "moon dust",
+   "lava tubes",
+   "artemis",
+   "science",
+   "animation",
+   "stick figure animation",
+   "hypothetical"
+  ],
+  "short_title": "What if you lived on the Moon? 🌙 #whatif #animation",
+  "short_description": "Super jumps, no sound and month-long days. Full video on the channel! #whatif #moon #space #animation",
+  "pinned_comment": "Moon base: would you sign up? 🚀"
+ }
+}
