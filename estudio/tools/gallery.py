@@ -56,7 +56,7 @@ def video(src, dst, w, h, budget, clip=None):
     if not (newer(src, dst) or stamps.get(name) != q):
         return
     cut = ['-t', str(clip)] if clip else []
-    vf = f'hqdn3d=3:2:5:4,scale={w}:{h}:flags=lanczos'
+    vf = f'scale={w}:{h}:flags=lanczos,hqdn3d=3:2:5:4'
     common = ['-i', src] + cut + ['-vf', vf, '-c:v', 'libx264', '-preset', 'medium', '-tune', 'animation', '-b:v', f'{kv}k',
                                   '-passlogfile', PASSLOG]
     ff(common + ['-pass', '1', '-an', '-f', 'null', '/dev/null'])
