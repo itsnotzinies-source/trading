@@ -292,6 +292,30 @@ const Accessory: React.FC<{kind: string; color: string; k: number}> = ({kind, co
           <RRect x={-46} y={56} w={100} h={22} o={{fill: '#eceff1', fillStyle: 'solid', strokeWidth: 4, roughness: 0.6}} k={k + 1} />
         </g>
       );
+    case 'goggles':
+      return (
+        <g>
+          <path d="M -50 -10 Q -20 -18 -8 -14" stroke={INK} strokeWidth={9} fill="none" strokeLinecap="round" />
+          <RRect x={-8} y={-24} w={58} h={30} o={{fill: '#ffb300', fillStyle: 'solid', strokeWidth: 4, roughness: 0.6}} k={k + 1} />
+          <path d="M 0 -14 L 16 -14 M 28 -14 L 40 -14" stroke="#fff8e1" strokeWidth={4} strokeLinecap="round" opacity={0.8} />
+        </g>
+      );
+    case 'mask':
+      return (
+        <g>
+          <RPath d="M 4 6 Q 22 0 44 8 Q 50 30 30 42 Q 10 44 4 26 Z" o={{fill: '#90a4ae', fillStyle: 'solid', strokeWidth: 4, roughness: 0.6}} k={k + 1} />
+          <path d="M -40 2 Q -10 6 6 14" stroke={INK} strokeWidth={4} fill="none" />
+          <path d="M 18 40 Q 8 80 -30 96" stroke="#546e7a" strokeWidth={8} fill="none" strokeLinecap="round" />
+        </g>
+      );
+    case 'headlamp':
+      return (
+        <g>
+          <path d="M -50 -26 Q 0 -44 50 -26" stroke={INK} strokeWidth={8} fill="none" strokeLinecap="round" />
+          <RRect x={30} y={-46} w={26} h={22} o={{fill: '#eceff1', fillStyle: 'solid', strokeWidth: 3.5, roughness: 0.5}} k={k + 1} />
+          <path d="M 56 -42 L 330 -120 L 330 70 L 56 -28 Z" fill="#fff59d" opacity={0.35} />
+        </g>
+      );
     case 'crown':
       return <RPath d="M -34 -40 L -40 -84 L -18 -62 L 0 -92 L 18 -62 L 40 -84 L 34 -40 Z" o={{fill: '#f6c945', fillStyle: 'solid', strokeWidth: 4, roughness: 0.7}} k={k + 1} />;
     case 'tophat':
@@ -445,6 +469,14 @@ const Held: React.FC<{kind: string; color: string; k: number; text?: string}> = 
           <line x1={0} y1={-205} x2={0} y2={-240} stroke="#90a4ae" strokeWidth={6} strokeLinecap="round" />
         </g>
       );
+    case 'iceaxe':
+      return (
+        <g>
+          <line x1={0} y1={60} x2={0} y2={-120} stroke="#5d4037" strokeWidth={9} strokeLinecap="round" />
+          <path d="M 0 70 L 0 92" stroke="#90a4ae" strokeWidth={6} strokeLinecap="round" />
+          <RPath d="M -34 -112 L 0 -128 L 58 -118 Q 70 -110 76 -94 Q 56 -106 0 -108 L -30 -100 Z" o={{fill: '#b0bec5', fillStyle: 'solid', strokeWidth: 4, roughness: 0.5}} k={k} />
+        </g>
+      );
     case 'torch':
       return (
         <g>
@@ -526,6 +558,12 @@ export const Guy: React.FC<{it: Item; t: number; seed: number}> = ({it, t, seed}
           <RLine x1={kneeL[0]} y1={kneeL[1]} x2={footL[0]} y2={footL[1]} o={limb} k={k + 14} />
           {footLine(kneeL, footL, k + 15)}
         </g>
+        {it.pack ? (
+          <g transform={`translate(${(hip[0] + shoulder[0]) / 2 - 34 * dir} ${(hip[1] + shoulder[1]) / 2 - 10}) rotate(${Math.atan2(shoulder[0] - hip[0], hip[1] - shoulder[1]) * 57.3})`}>
+            <RRect x={-28} y={-62} w={56} h={118} o={{fill: it.pack as string, fillStyle: 'solid', strokeWidth: 4.5, roughness: 0.6}} k={k + 9} />
+            <line x1={-16} y1={-30} x2={16} y2={-30} stroke={INK} strokeWidth={3.5} />
+          </g>
+        ) : null}
         {/* tronco e perna da frente */}
         {shirt ? (
           <g>

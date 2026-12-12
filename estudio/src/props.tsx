@@ -13,6 +13,7 @@ import {Bathy, DepthChart, Gauge, MarineSnow, PlasticBag, Shrimp, Squid, Vent} f
 import {Asteroid, Fallen, Fireball, Shock, Telescope, Tsunami} from './impactprops';
 import {Acid, Alveoli, Bacteria, Capillary, Eyeball, Heart, Kidney, Liver, Mite, Neuron, Platelet, RedCell, Villi, Virus, WhiteCell} from './bodyprops';
 import {Fulgurite, Lichtenberg, Lightning, Streamer, Tower} from './stormprops';
+import {Crevasse, Everest, Fossil, O2Tank, Pot, PrayerFlags, Ridge, Serac, Snowfall, Tent} from './mountainprops';
 
 export type PropFC = React.FC<{it: Item; t: number; lt: number; k: number; accent: string; dark?: boolean}>;
 
@@ -2251,6 +2252,7 @@ export const PROPS: Record<string, PropFC> = {
   heart: Heart,
   acid: Acid,
   mite: Mite, capillary: Capillary, platelet: Platelet, kidney: Kidney, liver: Liver, eyeball: Eyeball, lightning: Lightning, streamer: Streamer, lichtenberg: Lichtenberg, fulgurite: Fulgurite, tower: Tower,
+  everest: Everest, tent: Tent, crevasse: Crevasse, serac: Serac, o2tank: O2Tank, prayerflags: PrayerFlags, pot: Pot, fossil: Fossil, snowfall: Snowfall, ridge: Ridge,
   gasgiant: GasGiant,
   pluto: Pluto,
   tub: Tub,
