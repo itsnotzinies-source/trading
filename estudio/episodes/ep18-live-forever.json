@@ -1,0 +1,1091 @@
+{
+  "id": "ep18-live-forever",
+  "title": "What If You Could Live Forever?",
+  "voice": "am_michael",
+  "speed": 1.05,
+  "accent": "#f2a541",
+  "captions": "long",
+  "music": {
+    "mood": "wonder",
+    "seed": 149,
+    "vol": 0.08
+  },
+  "scenes": [
+    {
+      "id": "f01",
+      "say": "Imagine you stopped aging today. No wrinkles, no gray hair, no getting old. You'd stay exactly as you are, forever. So, what would that actually be like?",
+      "bg": "peach",
+      "ground": 900,
+      "cam": {
+        "z0": 1.0,
+        "z1": 1.05,
+        "punch": [
+          {
+            "at": "@forever",
+            "amt": 0.08
+          }
+        ]
+      },
+      "sfx": [
+        {
+          "at": "@stopped",
+          "name": "freeze",
+          "vol": 0.45
+        },
+        {
+          "at": "@forever",
+          "name": "magic",
+          "vol": 0.45
+        }
+      ],
+      "items": [
+        {
+          "type": "hourglass",
+          "x": 1300,
+          "y": 400,
+          "s": 1.2,
+          "dur": 30,
+          "in": "@stopped"
+        },
+        {
+          "type": "mark",
+          "kind": "x",
+          "x": 1300,
+          "y": 400,
+          "s": 1.6,
+          "in": "@stopped+0.6",
+          "out": "@forever"
+        },
+        {
+          "type": "text",
+          "text": "FOREVER?",
+          "font": "title",
+          "size": 140,
+          "color": "#ffffff",
+          "box": "#e53935",
+          "x": 1300,
+          "y": 400,
+          "in": "@forever",
+          "rot": -4
+        },
+        {
+          "type": "guy",
+          "x": 600,
+          "y": 900,
+          "pose": "stand",
+          "face": "neutral",
+          "keys": [
+            {
+              "at": "@stopped",
+              "pose": "shock",
+              "face": "wow"
+            },
+            {
+              "at": "@wrinkles",
+              "pose": "hips",
+              "face": "smirk"
+            },
+            {
+              "at": "@forever",
+              "pose": "celebrate",
+              "face": "excited"
+            },
+            {
+              "at": "@actually",
+              "pose": "think",
+              "face": "think"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f02",
+      "say": "The oldest person ever recorded lived to be 122 years old. If you couldn't age, you'd blow past that record and just keep going.",
+      "bg": "yellow",
+      "ground": 900,
+      "cam": {
+        "z0": 1.0,
+        "z1": 1.05
+      },
+      "sfx": [
+        {
+          "at": "@122",
+          "name": "ding",
+          "vol": 0.45
+        },
+        {
+          "at": "@blow",
+          "name": "whoosh",
+          "vol": 0.45
+        }
+      ],
+      "items": [
+        {
+          "type": "bignum",
+          "value": 122,
+          "label": "OLDEST RECORDED AGE",
+          "size": 230,
+          "x": 1300,
+          "y": 380,
+          "in": "@122",
+          "out": "@blow",
+          "count": false
+        },
+        {
+          "type": "trophy",
+          "x": 1300,
+          "y": 420,
+          "s": 1.3,
+          "in": "@blow"
+        },
+        {
+          "type": "text",
+          "text": "NEW RECORD:\nINFINITY",
+          "font": "title",
+          "size": 80,
+          "color": "#ffffff",
+          "outline": "#1f1d1a",
+          "x": 1300,
+          "y": 720,
+          "in": "@keep"
+        },
+        {
+          "type": "guy",
+          "x": 550,
+          "y": 900,
+          "pose": "present",
+          "face": "happy",
+          "keys": [
+            {
+              "at": "@122",
+              "pose": "point",
+              "face": "wow"
+            },
+            {
+              "at": "@blow",
+              "pose": "run",
+              "face": "excited"
+            },
+            {
+              "at": "@keep",
+              "pose": "cheer",
+              "face": "grin"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f03",
+      "say": "At first, it would be amazing. You could learn every language, read every book you ever wanted, and try a hundred different careers.",
+      "bg": "room",
+      "ground": 900,
+      "cam": {
+        "z0": 1.0,
+        "z1": 1.05
+      },
+      "sfx": [
+        {
+          "at": "@language",
+          "name": "pop",
+          "vol": 0.4
+        },
+        {
+          "at": "@book",
+          "name": "pop",
+          "vol": 0.4
+        },
+        {
+          "at": "@careers",
+          "name": "chime",
+          "vol": 0.45
+        }
+      ],
+      "items": [
+        {
+          "type": "bubble",
+          "text": "Hola! Ciao!\nBonjour!",
+          "x": 1000,
+          "y": 330,
+          "in": "@language",
+          "tail": "bl",
+          "out": "@book"
+        },
+        {
+          "type": "books",
+          "x": 1450,
+          "y": 900,
+          "n": 5,
+          "in": "@book"
+        },
+        {
+          "type": "text",
+          "text": "100 CAREERS",
+          "font": "title",
+          "size": 90,
+          "color": "#ffffff",
+          "box": "#43a047",
+          "x": 1350,
+          "y": 330,
+          "in": "@careers",
+          "rot": -3
+        },
+        {
+          "type": "guy",
+          "x": 600,
+          "y": 900,
+          "pose": "stand",
+          "face": "happy",
+          "keys": [
+            {
+              "at": "@amazing",
+              "pose": "celebrate",
+              "face": "grin"
+            },
+            {
+              "at": "@language",
+              "pose": "wave",
+              "face": "happy"
+            },
+            {
+              "at": "@book",
+              "pose": "read",
+              "face": "think",
+              "hold": "book"
+            },
+            {
+              "at": "@careers",
+              "pose": "cheer",
+              "face": "excited",
+              "hold": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f04",
+      "say": "You could watch history happen live: amazing new inventions, new countries, maybe even the first cities on Mars.",
+      "bg": "space",
+      "ground": 900,
+      "cam": {
+        "z0": 1.0,
+        "z1": 1.05
+      },
+      "sfx": [
+        {
+          "at": "@inventions",
+          "name": "sparkle",
+          "vol": 0.4
+        },
+        {
+          "at": "@mars",
+          "name": "whooshup",
+          "vol": 0.45
+        }
+      ],
+      "items": [
+        {
+          "type": "bulb",
+          "x": 900,
+          "y": 300,
+          "s": 1.0,
+          "in": "@inventions",
+          "on": true
+        },
+        {
+          "type": "planet",
+          "x": 1450,
+          "y": 330,
+          "r": 130,
+          "color": "#d9653b",
+          "in": "@mars"
+        },
+        {
+          "type": "rocket",
+          "x": 1100,
+          "y": 640,
+          "s": 0.9,
+          "in": "@mars",
+          "to": [
+            {
+              "at": "@mars",
+              "x": 1100,
+              "y": 640
+            },
+            {
+              "at": "end",
+              "x": 1250,
+              "y": 470
+            }
+          ],
+          "rot": 30
+        },
+        {
+          "type": "text",
+          "text": "CITIES ON MARS?",
+          "font": "title",
+          "size": 70,
+          "color": "#ffffff",
+          "outline": "#1f1d1a",
+          "x": 1600,
+          "y": 650,
+          "in": "@first"
+        },
+        {
+          "type": "guy",
+          "x": 450,
+          "y": 900,
+          "pose": "pointUp",
+          "face": "wow",
+          "keys": [
+            {
+              "at": "@inventions",
+              "pose": "point",
+              "face": "excited"
+            },
+            {
+              "at": "@mars",
+              "pose": "cheer",
+              "face": "grin"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f05",
+      "say": "But there would be hard parts too. Your friends and family would still grow old, and you'd have to say goodbye, again and again.",
+      "bg": "lavender",
+      "ground": 900,
+      "cam": {
+        "z0": 1.04,
+        "z1": 1.0
+      },
+      "sfx": [
+        {
+          "at": "@old",
+          "name": "tick",
+          "vol": 0.35
+        }
+      ],
+      "items": [
+        {
+          "type": "guy",
+          "x": 1050,
+          "y": 900,
+          "pose": "wave",
+          "face": "happy",
+          "acc": [
+            "cap"
+          ],
+          "shirt": "#43a047",
+          "out": "@old"
+        },
+        {
+          "type": "guy",
+          "x": 1350,
+          "y": 900,
+          "pose": "stand",
+          "face": "happy",
+          "acc": [
+            "bow"
+          ],
+          "shirt": "#e57373",
+          "out": "@old"
+        },
+        {
+          "type": "guy",
+          "x": 1050,
+          "y": 900,
+          "pose": "cane",
+          "face": "tired",
+          "acc": [
+            "oldhair"
+          ],
+          "hold": "cane",
+          "shirt": "#43a047",
+          "in": "@old",
+          "enter": "fade"
+        },
+        {
+          "type": "guy",
+          "x": 1350,
+          "y": 900,
+          "pose": "cane",
+          "face": "tired",
+          "acc": [
+            "oldhair"
+          ],
+          "hold": "cane",
+          "shirt": "#e57373",
+          "in": "@old",
+          "enter": "fade",
+          "keys": [
+            {
+              "at": "@goodbye",
+              "pose": "wave",
+              "face": "sad"
+            }
+          ]
+        },
+        {
+          "type": "guy",
+          "x": 550,
+          "y": 900,
+          "pose": "stand",
+          "face": "happy",
+          "keys": [
+            {
+              "at": "@hard",
+              "pose": "think",
+              "face": "worried"
+            },
+            {
+              "at": "@old",
+              "pose": "sad",
+              "face": "sad"
+            },
+            {
+              "at": "@goodbye",
+              "pose": "wave",
+              "face": "cry"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f06",
+      "say": "And forever is a really long time. In about a billion years, the slowly brightening Sun will make Earth far too hot for oceans. You'd need a new home.",
+      "bg": "dusk",
+      "ground": 900,
+      "cam": {
+        "z0": 1.0,
+        "z1": 1.06
+      },
+      "sfx": [
+        {
+          "at": "@billion",
+          "name": "rumble",
+          "vol": 0.4
+        },
+        {
+          "at": "@home",
+          "name": "whooshup",
+          "vol": 0.45
+        }
+      ],
+      "items": [
+        {
+          "type": "sun",
+          "x": 1350,
+          "y": 330,
+          "r": 110,
+          "to": [
+            {
+              "at": "@brightening",
+              "s": 1
+            },
+            {
+              "at": "@oceans",
+              "s": 1.6
+            }
+          ]
+        },
+        {
+          "type": "bignum",
+          "value": 1,
+          "suffix": " BILLION",
+          "label": "YEARS FROM NOW",
+          "size": 130,
+          "x": 650,
+          "y": 250,
+          "in": "@billion",
+          "count": false
+        },
+        {
+          "type": "thermo",
+          "x": 1750,
+          "y": 750,
+          "from": 0.4,
+          "to": 0.95,
+          "dur": 2.5,
+          "in": "@hot"
+        },
+        {
+          "type": "rocket",
+          "x": 900,
+          "y": 740,
+          "s": 0.9,
+          "in": "@home",
+          "enter": "slideU"
+        },
+        {
+          "type": "guy",
+          "x": 450,
+          "y": 900,
+          "pose": "stand",
+          "face": "neutral",
+          "keys": [
+            {
+              "at": "@billion",
+              "pose": "shock",
+              "face": "wow"
+            },
+            {
+              "at": "@hot",
+              "pose": "tired",
+              "face": "worried"
+            },
+            {
+              "at": "@home",
+              "pose": "point",
+              "face": "determined"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f07",
+      "say": "Nature already has a few champions. Some bristlecone pine trees are over 4,800 years old, and Greenland sharks may live for around 400 years.",
+      "bg": "grassland",
+      "ground": 900,
+      "cam": {
+        "z0": 1.0,
+        "z1": 1.05
+      },
+      "sfx": [
+        {
+          "at": "@bristlecone",
+          "name": "pop",
+          "vol": 0.4
+        },
+        {
+          "at": "@sharks",
+          "name": "bubble",
+          "vol": 0.45
+        }
+      ],
+      "items": [
+        {
+          "type": "tree",
+          "x": 850,
+          "y": 900,
+          "size": 1.3,
+          "in": "@bristlecone",
+          "enter": "grow"
+        },
+        {
+          "type": "text",
+          "text": "4,800+ YEARS",
+          "font": "title",
+          "size": 70,
+          "color": "#ffffff",
+          "box": "#43a047",
+          "x": 850,
+          "y": 300,
+          "in": "@4"
+        },
+        {
+          "type": "fish",
+          "x": 1450,
+          "y": 560,
+          "s": 2.0,
+          "color": "#90a4ae",
+          "in": "@sharks",
+          "enter": "slideR",
+          "float": 8
+        },
+        {
+          "type": "text",
+          "text": "~400 YEARS",
+          "font": "title",
+          "size": 70,
+          "color": "#ffffff",
+          "box": "#4f9fe0",
+          "x": 1450,
+          "y": 330,
+          "in": "@400"
+        },
+        {
+          "type": "guy",
+          "x": 400,
+          "y": 900,
+          "pose": "present",
+          "face": "happy",
+          "keys": [
+            {
+              "at": "@bristlecone",
+              "pose": "point",
+              "face": "wow"
+            },
+            {
+              "at": "@sharks",
+              "pose": "shock",
+              "face": "shock"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f08",
+      "say": "And one tiny jellyfish has a real trick. When it's hurt or stressed, the so-called immortal jellyfish can turn itself back into a younger stage and start its life over.",
+      "bg": "ocean",
+      "ground": 900,
+      "cam": {
+        "z0": 1.0,
+        "z1": 1.06
+      },
+      "sfx": [
+        {
+          "at": "@trick",
+          "name": "magic",
+          "vol": 0.45
+        },
+        {
+          "at": "@younger",
+          "name": "sparkle",
+          "vol": 0.45
+        }
+      ],
+      "items": [
+        {
+          "type": "jelly",
+          "x": 1250,
+          "y": 400,
+          "s": 1.2,
+          "color": "#f48fb1",
+          "glow": true,
+          "in": "@jellyfish",
+          "out": "@younger",
+          "exit": "pop"
+        },
+        {
+          "type": "jelly",
+          "x": 1250,
+          "y": 480,
+          "s": 0.55,
+          "color": "#f48fb1",
+          "glow": true,
+          "in": "@younger+0.3"
+        },
+        {
+          "type": "text",
+          "text": "\"IMMORTAL\"\nJELLYFISH",
+          "font": "title",
+          "size": 80,
+          "color": "#ffffff",
+          "outline": "#1f1d1a",
+          "x": 1250,
+          "y": 150,
+          "in": "@immortal"
+        },
+        {
+          "type": "text",
+          "text": "RESTART!",
+          "font": "title",
+          "size": 90,
+          "color": "#ffffff",
+          "box": "#e91e63",
+          "x": 1250,
+          "y": 720,
+          "in": "@start",
+          "rot": -4
+        },
+        {
+          "type": "bubbles",
+          "x": 1500,
+          "y": 500,
+          "w": 80,
+          "h": 400,
+          "n": 8
+        },
+        {
+          "type": "guy",
+          "x": 500,
+          "y": 800,
+          "pose": "float",
+          "face": "happy",
+          "acc": [
+            "helmet"
+          ],
+          "keys": [
+            {
+              "at": "@trick",
+              "pose": "point",
+              "face": "wow"
+            },
+            {
+              "at": "@younger",
+              "pose": "shock",
+              "face": "shock"
+            },
+            {
+              "at": "@start",
+              "pose": "cheer",
+              "face": "grin"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f09",
+      "say": "Scientists study animals like these to understand aging. Living forever is still science fiction, but living healthier for longer might not be.",
+      "bg": "office",
+      "ground": 900,
+      "cam": {
+        "z0": 1.0,
+        "z1": 1.05
+      },
+      "sfx": [
+        {
+          "at": "@fiction",
+          "name": "wrong",
+          "vol": 0.35
+        },
+        {
+          "at": "@healthier",
+          "name": "chime",
+          "vol": 0.45
+        }
+      ],
+      "items": [
+        {
+          "type": "desk",
+          "x": 1350,
+          "y": 900
+        },
+        {
+          "type": "laptop",
+          "x": 1350,
+          "y": 690,
+          "in": "@scientists"
+        },
+        {
+          "type": "text",
+          "text": "FOREVER? NO.",
+          "font": "title",
+          "size": 80,
+          "color": "#ffffff",
+          "box": "#e53935",
+          "x": 1350,
+          "y": 250,
+          "in": "@fiction",
+          "rot": -3
+        },
+        {
+          "type": "text",
+          "text": "HEALTHIER\nFOR LONGER? MAYBE.",
+          "font": "title",
+          "size": 70,
+          "color": "#ffffff",
+          "box": "#43a047",
+          "x": 1350,
+          "y": 430,
+          "in": "@healthier",
+          "rot": 2
+        },
+        {
+          "type": "guy",
+          "x": 600,
+          "y": 900,
+          "pose": "present",
+          "face": "neutral",
+          "keys": [
+            {
+              "at": "@scientists",
+              "pose": "point",
+              "face": "think"
+            },
+            {
+              "at": "@fiction",
+              "pose": "shrug",
+              "face": "smirk"
+            },
+            {
+              "at": "@healthier",
+              "pose": "cheer",
+              "face": "happy"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f10",
+      "say": "So, would you want to live forever? Or is one long, normal life enough? Tell me in the comments, and subscribe for more what-ifs.",
+      "bg": "yellow",
+      "ground": 900,
+      "hold": 0.8,
+      "cam": {
+        "z0": 1.0,
+        "z1": 1.05
+      },
+      "items": [
+        {
+          "type": "text",
+          "text": "FOREVER",
+          "font": "title",
+          "size": 70,
+          "color": "#ffffff",
+          "box": "#5b6abf",
+          "x": 1050,
+          "y": 330,
+          "in": "@forever"
+        },
+        {
+          "type": "text",
+          "text": "OR",
+          "font": "title",
+          "size": 70,
+          "x": 1330,
+          "y": 330,
+          "in": "@normal"
+        },
+        {
+          "type": "text",
+          "text": "ONE LIFE",
+          "font": "title",
+          "size": 70,
+          "color": "#ffffff",
+          "box": "#43a047",
+          "x": 1610,
+          "y": 330,
+          "in": "@normal"
+        },
+        {
+          "type": "text",
+          "text": "SUBSCRIBE",
+          "font": "title",
+          "size": 80,
+          "color": "#ffffff",
+          "box": "#e53935",
+          "x": 1350,
+          "y": 650,
+          "in": "@subscribe"
+        },
+        {
+          "type": "guy",
+          "x": 600,
+          "y": 900,
+          "pose": "think",
+          "face": "think",
+          "keys": [
+            {
+              "at": "@comments",
+              "pose": "point",
+              "face": "happy"
+            },
+            {
+              "at": "@subscribe",
+              "pose": "wave",
+              "face": "grin"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "short": {
+    "header": "What if you could live forever?",
+    "scenes": [
+      "f01",
+      "f02",
+      "f03",
+      "f05",
+      {
+        "id": "fo1",
+        "say": "And it gets even stranger. Full video on the channel.",
+        "bg": "blue",
+        "ground": 900,
+        "hold": 0.6,
+        "items": [
+          {
+            "type": "guy",
+            "x": 600,
+            "y": 900,
+            "pose": "shrug",
+            "face": "smirk",
+            "keys": [
+              {
+                "at": "@full",
+                "pose": "pointUp",
+                "face": "excited"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "FULL VIDEO\nON THE CHANNEL",
+            "font": "title",
+            "size": 96,
+            "color": "#f2a541",
+            "outline": "#1f1d1a",
+            "x": 1250,
+            "y": 450,
+            "in": "@full"
+          }
+        ]
+      }
+    ]
+  },
+  "extra_shorts": [
+    {
+      "header": "Animals that almost live forever",
+      "title": "This jellyfish can restart its life 🪼 #whatif",
+      "description": "4,800-year-old trees, 400-year-old sharks and a jellyfish that starts over. Full video on the channel! #whatif #animals #animation",
+      "scenes": [
+        {
+          "id": "fx1",
+          "say": "Some living things come surprisingly close to living forever.",
+          "bg": "grassland",
+          "ground": 900,
+          "cam": {
+            "z0": 1.06,
+            "z1": 1.0
+          },
+          "sfx": [
+            {
+              "at": "@forever",
+              "name": "magic",
+              "vol": 0.45
+            }
+          ],
+          "items": [
+            {
+              "type": "text",
+              "text": "ALMOST\nFOREVER",
+              "font": "title",
+              "size": 110,
+              "color": "#ffffff",
+              "box": "#43a047",
+              "x": 1250,
+              "y": 330,
+              "in": "@close",
+              "rot": -3
+            },
+            {
+              "type": "guy",
+              "x": 600,
+              "y": 900,
+              "pose": "present",
+              "face": "happy",
+              "keys": [
+                {
+                  "at": "@forever",
+                  "pose": "shock",
+                  "face": "wow"
+                }
+              ]
+            }
+          ]
+        },
+        "f07",
+        "f08",
+        "f09",
+        {
+          "id": "fx2",
+          "say": "Would you want to live forever? Full video on the channel.",
+          "bg": "blue",
+          "ground": 900,
+          "hold": 0.6,
+          "items": [
+            {
+              "type": "guy",
+              "x": 600,
+              "y": 900,
+              "pose": "shrug",
+              "face": "smirk",
+              "keys": [
+                {
+                  "at": "@full",
+                  "pose": "pointUp",
+                  "face": "excited"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "FULL VIDEO\nON THE CHANNEL",
+              "font": "title",
+              "size": 96,
+              "color": "#f2a541",
+              "outline": "#1f1d1a",
+              "x": 1250,
+              "y": 450,
+              "in": "@full"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "thumb": {
+    "bg": "tpurple",
+    "ground": 1000,
+    "items": [
+      {
+        "type": "guy",
+        "x": 430,
+        "y": 1000,
+        "s": 1.2,
+        "pose": "celebrate",
+        "face": "excited"
+      },
+      {
+        "type": "hourglass",
+        "x": 1500,
+        "y": 640,
+        "s": 1.5,
+        "dur": 30
+      },
+      {
+        "type": "mark",
+        "kind": "x",
+        "x": 1500,
+        "y": 640,
+        "s": 2.2
+      },
+      {
+        "type": "text",
+        "text": "LIVE\nFOREVER?",
+        "font": "title",
+        "size": 160,
+        "color": "#ffd54a",
+        "outline": "#1f1d1a",
+        "x": 1000,
+        "y": 300
+      }
+    ]
+  },
+  "meta": {
+    "titles": [
+      "What If You Could Live Forever?",
+      "What If You Stopped Aging Today?",
+      "What If Humans Never Got Old?"
+    ],
+    "description": "What if you stopped aging today and could live forever?\n\nIn this animated what-if, we look at the fun parts (every language, every book, a hundred careers, watching history happen), the hard parts (saying goodbye, and a Sun that will one day make Earth too hot), and the real animals that come closest to living forever: bristlecone pines, Greenland sharks and the so-called immortal jellyfish.\n\nThe ages are estimates from scientific studies.\n\nWould you want to live forever? Tell me in the comments!\n\n#whatif #animation #immortality #science #aging #hypothetical",
+    "tags": [
+      "what if",
+      "what if you could live forever",
+      "live forever",
+      "immortality",
+      "aging",
+      "immortal jellyfish",
+      "greenland shark",
+      "bristlecone pine",
+      "science",
+      "animation",
+      "stick figure animation",
+      "hypothetical"
+    ],
+    "short_title": "What if you could live forever? ⏳ #whatif #animation",
+    "short_description": "It sounds amazing, until it doesn't. Full video on the channel! #whatif #immortality #animation",
+    "pinned_comment": "Forever, or one long normal life? ⏳"
+  }
+}
