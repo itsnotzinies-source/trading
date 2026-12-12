@@ -653,13 +653,13 @@
     },
     {
      "type": "text",
-     "text": "TALLEST THING AROUND",
+     "text": "TALLEST\nTHING AROUND",
      "font": "title",
      "size": 70,
      "color": "#ffd54a",
      "outline": "#1f1d1a",
-     "x": 700,
-     "y": 330,
+     "x": 1500,
+     "y": 195,
      "in": "@tallest",
      "out": "@target"
     },
@@ -667,10 +667,10 @@
      "type": "text",
      "text": "PERFECT TARGET",
      "font": "title",
-     "size": 90,
+     "size": 80,
      "color": "#ffffff",
-     "x": 700,
-     "y": 330,
+     "x": 1500,
+     "y": 215,
      "in": "@target",
      "box": "#e53935"
     },
@@ -1804,15 +1804,18 @@
        "at": "@rips",
        "x": 650,
        "y": 890,
-       "rot": 0
+       "rot": 0,
+       "s": 0.16
       },
       {
        "at": "@rips+1.2",
        "x": 300,
-       "y": 250,
-       "rot": -280
+       "y": -150,
+       "rot": -280,
+       "s": 0.16
       }
-     ]
+     ],
+     "s": 0.16
     },
     {
      "type": "shoe",
@@ -1824,15 +1827,18 @@
        "at": "@rips",
        "x": 760,
        "y": 890,
-       "rot": 0
+       "rot": 0,
+       "s": 0.16
       },
       {
        "at": "@rips+1.2",
        "x": 1150,
-       "y": 200,
-       "rot": 320
+       "y": -150,
+       "rot": 320,
+       "s": 0.16
       }
-     ]
+     ],
+     "s": 0.16
     },
     {
      "type": "text",
@@ -2540,14 +2546,14 @@
      "color": "#ffd54a",
      "outline": "#1f1d1a",
      "x": 600,
-     "y": 250,
+     "y": 170,
      "in": "@never"
     },
     {
      "type": "mark",
      "kind": "x",
      "x": 600,
-     "y": 250,
+     "y": 170,
      "in": "@false"
     },
     {
@@ -2579,11 +2585,11 @@
     {
      "type": "bignum",
      "x": 600,
-     "y": 560,
+     "y": 315,
      "value": 20,
      "prefix": "~",
      "suffix": "× A YEAR",
-     "size": 110,
+     "size": 100,
      "color": "#ffd54a",
      "in": "@twenty"
     }
@@ -3236,7 +3242,8 @@
      "outline": "#1f1d1a",
      "x": 960,
      "y": 300,
-     "in": "@fifteen"
+     "in": "@fifteen",
+     "out": "@bolts"
     },
     {
      "type": "lightning",
@@ -3424,8 +3431,8 @@
      "size": 90,
      "color": "#e53935",
      "outline": "#1f1d1a",
-     "x": 1350,
-     "y": 300,
+     "x": 1400,
+     "y": 250,
      "in": "@shower"
     },
     {
@@ -3442,8 +3449,8 @@
      "size": 70,
      "color": "#1f6f8b",
      "outline": "#1f1d1a",
-     "x": 650,
-     "y": 760,
+     "x": 850,
+     "y": 420,
      "in": "@pipes"
     },
     {
