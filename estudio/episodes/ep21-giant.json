@@ -1,0 +1,1380 @@
+{
+ "id": "ep21-giant",
+ "title": "What If You Were 10 Times Bigger?",
+ "voice": "am_michael",
+ "speed": 1.05,
+ "accent": "#e53935",
+ "captions": "long",
+ "music": {
+  "mood": "quirky",
+  "seed": 163,
+  "vol": 0.08
+ },
+ "scenes": [
+  {
+   "id": "b01",
+   "say": "You wake up, stretch, and your head smashes right through the roof. Overnight, you've grown ten times bigger. So, what would life as a giant actually be like?",
+   "bg": "sky",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06,
+    "punch": [
+     {
+      "at": "@ten",
+      "amt": 0.08
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@stretch",
+     "name": "whooshup",
+     "vol": 0.4
+    },
+    {
+     "at": "@smashes",
+     "name": "thud",
+     "vol": 0.55
+    },
+    {
+     "at": "@ten",
+     "name": "boing",
+     "vol": 0.4
+    },
+    {
+     "at": "@giant",
+     "name": "magic",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "cloud",
+     "x": 1450,
+     "y": 160,
+     "w": 240
+    },
+    {
+     "type": "house",
+     "x": 560,
+     "y": 900,
+     "s": 0.75,
+     "out": "@grown"
+    },
+    {
+     "type": "burst",
+     "x": 560,
+     "y": 560,
+     "r": 120,
+     "color": "#ffb74d",
+     "in": "@smashes",
+     "out": "@smashes+0.8"
+    },
+    {
+     "type": "house",
+     "x": 1500,
+     "y": 900,
+     "s": 0.4
+    },
+    {
+     "type": "car",
+     "x": 1250,
+     "y": 900,
+     "s": 0.3
+    },
+    {
+     "type": "tree",
+     "x": 1700,
+     "y": 900,
+     "size": 0.35
+    },
+    {
+     "type": "text",
+     "text": "10X BIGGER",
+     "font": "title",
+     "size": 110,
+     "color": "#ffffff",
+     "x": 1300,
+     "y": 330,
+     "in": "@ten",
+     "box": "#e53935",
+     "rot": -3
+    },
+    {
+     "type": "guy",
+     "x": 560,
+     "y": 900,
+     "pose": "stand",
+     "face": "sleepy",
+     "keys": [
+      {
+       "at": "@stretch",
+       "pose": "stretch",
+       "face": "tired"
+      },
+      {
+       "at": "@smashes",
+       "pose": "shock",
+       "face": "shock",
+       "s": 1.25
+      },
+      {
+       "at": "@grown",
+       "pose": "stand",
+       "face": "wow",
+       "s": 1.85
+      },
+      {
+       "at": "@giant",
+       "pose": "think",
+       "face": "think",
+       "s": 1.85
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b02",
+   "say": "If you were about 175 centimeters tall, you're now around 17 and a half meters. That's about as tall as a five-story building. Cars look like toys, and houses look like dollhouses.",
+   "bg": "sky",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@17",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@building",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@toys",
+     "name": "honk",
+     "vol": 0.35
+    },
+    {
+     "at": "@dollhouses",
+     "name": "pop",
+     "vol": 0.35
+    }
+   ],
+   "items": [
+    {
+     "type": "cloud",
+     "x": 1500,
+     "y": 150,
+     "w": 220
+    },
+    {
+     "type": "text",
+     "text": "17.5 M",
+     "font": "title",
+     "size": 140,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 300,
+     "in": "@17"
+    },
+    {
+     "type": "skyline",
+     "x": 1350,
+     "y": 900,
+     "w": 520,
+     "n": 3,
+     "in": "@building",
+     "s": 0.9
+    },
+    {
+     "type": "car",
+     "x": 1050,
+     "y": 900,
+     "s": 0.3,
+     "in": "@toys",
+     "moving": true
+    },
+    {
+     "type": "house",
+     "x": 1650,
+     "y": 900,
+     "s": 0.4,
+     "in": "@dollhouses"
+    },
+    {
+     "type": "guy",
+     "x": 560,
+     "y": 900,
+     "pose": "hips",
+     "face": "proud",
+     "keys": [
+      {
+       "at": "@building",
+       "pose": "point",
+       "face": "happy"
+      },
+      {
+       "at": "@toys",
+       "pose": "present",
+       "face": "grin"
+      }
+     ],
+     "s": 1.85
+    }
+   ]
+  },
+  {
+   "id": "b03",
+   "say": "But here's the problem. Your height went up ten times, but your weight goes up a thousand times, because you grew in every direction: taller, wider and thicker. Instead of 70 kilos, you'd weigh about 70 tonnes. That's heavier than ten elephants.",
+   "bg": "yellow",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05,
+    "punch": [
+     {
+      "at": "@thousand",
+      "amt": 0.07
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@problem",
+     "name": "wrong",
+     "vol": 0.35
+    },
+    {
+     "at": "@thousand",
+     "name": "boing",
+     "vol": 0.4
+    },
+    {
+     "at": "@tonnes",
+     "name": "thud",
+     "vol": 0.55
+    },
+    {
+     "at": "@elephants",
+     "name": "pop",
+     "vol": 0.35
+    }
+   ],
+   "items": [
+    {
+     "type": "bignum",
+     "x": 1300,
+     "y": 380,
+     "prefix": "x",
+     "value": 10,
+     "label": "HEIGHT",
+     "size": 200,
+     "in": "@height",
+     "out": "@thousand"
+    },
+    {
+     "type": "bignum",
+     "x": 1300,
+     "y": 380,
+     "prefix": "x",
+     "value": 1000,
+     "label": "WEIGHT",
+     "size": 200,
+     "in": "@thousand",
+     "out": "@instead"
+    },
+    {
+     "type": "scale",
+     "x": 1300,
+     "y": 900,
+     "w": 420,
+     "text": "70 KG",
+     "in": "@instead",
+     "out": "@tonnes",
+     "exit": "none"
+    },
+    {
+     "type": "scale",
+     "x": 1300,
+     "y": 900,
+     "w": 420,
+     "text": "70,000 KG",
+     "warn": true,
+     "in": "@tonnes",
+     "enter": "none"
+    },
+    {
+     "type": "text",
+     "text": "70 TONNES",
+     "font": "title",
+     "size": 130,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 560,
+     "in": "@tonnes"
+    },
+    {
+     "type": "text",
+     "text": "> 10 ELEPHANTS",
+     "font": "title",
+     "size": 90,
+     "color": "#ffffff",
+     "x": 1300,
+     "y": 330,
+     "in": "@elephants",
+     "box": "#e53935",
+     "rot": -3
+    },
+    {
+     "type": "guy",
+     "x": 560,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@problem",
+       "pose": "think",
+       "face": "worried"
+      },
+      {
+       "at": "@thousand",
+       "pose": "shock",
+       "face": "shock"
+      },
+      {
+       "at": "@tonnes",
+       "pose": "facepalm",
+       "face": "dizzy"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b04",
+   "say": "And your bones? Their strength depends on how thick they are, and that only goes up a hundred times. So every bone has to carry ten times more stress than before. Galileo figured this out almost 400 years ago: make an animal much bigger without changing its shape, and its bones can't hold it up.",
+   "bg": "paper",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@bones",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@hundred",
+     "name": "ding",
+     "vol": 0.35
+    },
+    {
+     "at": "@stress",
+     "name": "scratch",
+     "vol": 0.35
+    },
+    {
+     "at": "@galileo",
+     "name": "chime",
+     "vol": 0.4
+    },
+    {
+     "at": "@hold",
+     "name": "thud",
+     "vol": 0.5
+    }
+   ],
+   "items": [
+    {
+     "type": "chart",
+     "x": 1250,
+     "y": 760,
+     "w": 760,
+     "h": 520,
+     "bars": [
+      10,
+      100,
+      1000
+     ],
+     "labels": [
+      "HEIGHT x10",
+      "BONES x100",
+      "WEIGHT x1000"
+     ],
+     "colors": [
+      "#64b5f6",
+      "#81c784",
+      "#e57373"
+     ],
+     "in": "@strength",
+     "out": "@galileo"
+    },
+    {
+     "type": "text",
+     "text": "10X MORE STRESS",
+     "font": "title",
+     "size": 80,
+     "color": "#ffffff",
+     "x": 1250,
+     "y": 140,
+     "in": "@stress",
+     "box": "#e53935",
+     "rot": -2,
+     "out": "@galileo"
+    },
+    {
+     "type": "books",
+     "x": 1250,
+     "y": 900,
+     "in": "@galileo"
+    },
+    {
+     "type": "text",
+     "text": "GALILEO, 1638",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1250,
+     "y": 420,
+     "in": "@galileo"
+    },
+    {
+     "type": "crack",
+     "x": 500,
+     "y": 905,
+     "w": 260,
+     "in": "@hold"
+    },
+    {
+     "type": "guy",
+     "x": 500,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@bones",
+       "pose": "think",
+       "face": "worried"
+      },
+      {
+       "at": "@stress",
+       "pose": "scared",
+       "face": "scared"
+      },
+      {
+       "at": "@galileo",
+       "pose": "present",
+       "face": "think"
+      },
+      {
+       "at": "@hold",
+       "pose": "kneel",
+       "face": "dizzy"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b05",
+   "say": "That's why real giants are built differently. The biggest dinosaurs had thick legs, like tree trunks. And the blue whale, the largest animal that has ever lived, lets the water carry its weight.",
+   "bg": "ocean",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@dinosaurs",
+     "name": "thud",
+     "vol": 0.45
+    },
+    {
+     "at": "@whale",
+     "name": "splash",
+     "vol": 0.4
+    },
+    {
+     "at": "@water",
+     "name": "bubble",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "dino",
+     "x": 560,
+     "y": 900,
+     "s": 0.8,
+     "in": "@dinosaurs",
+     "kind": "long",
+     "out": "@whale"
+    },
+    {
+     "type": "text",
+     "text": "LEGS LIKE\nTREE TRUNKS",
+     "font": "title",
+     "size": 64,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 560,
+     "y": 160,
+     "in": "@thick",
+     "out": "@whale"
+    },
+    {
+     "type": "sea",
+     "x": 960,
+     "y": 640,
+     "in": "@whale"
+    },
+    {
+     "type": "whale",
+     "x": 1400,
+     "y": 780,
+     "s": 0.8,
+     "in": "@whale"
+    },
+    {
+     "type": "text",
+     "text": "WATER DOES\nTHE LIFTING",
+     "font": "title",
+     "size": 70,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 330,
+     "in": "@carry"
+    }
+   ]
+  },
+  {
+   "id": "b06",
+   "say": "Then there's food. A body that big would burn hundreds of thousands of calories every day. That's hundreds of burgers, every single day, just to keep going.",
+   "bg": "peach",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@food",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@hundreds",
+     "name": "cash",
+     "vol": 0.35
+    },
+    {
+     "at": "@burgers",
+     "name": "boing",
+     "vol": 0.35
+    },
+    {
+     "at": "@going",
+     "name": "pop",
+     "vol": 0.3
+    }
+   ],
+   "items": [
+    {
+     "type": "fridge",
+     "x": 1350,
+     "y": 900,
+     "w": 260,
+     "h": 420,
+     "text": "EMPTY",
+     "in": "@food"
+    },
+    {
+     "type": "text",
+     "text": "300,000+\nCALORIES/DAY",
+     "font": "title",
+     "size": 80,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 250,
+     "in": "@calories"
+    },
+    {
+     "type": "text",
+     "text": "= HUNDREDS\nOF BURGERS",
+     "font": "title",
+     "size": 80,
+     "color": "#ffffff",
+     "x": 1300,
+     "y": 250,
+     "in": "@burgers",
+     "box": "#43a047",
+     "rot": -3
+    },
+    {
+     "type": "guy",
+     "x": 560,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@food",
+       "pose": "hips",
+       "face": "happy"
+      },
+      {
+       "at": "@calories",
+       "pose": "shock",
+       "face": "wow"
+      },
+      {
+       "at": "@burgers",
+       "pose": "sad",
+       "face": "cry"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b07",
+   "say": "You'd also overheat. Your body makes heat with its whole volume, which went up a thousand times. But it loses heat through your skin, which only went up a hundred. That's one reason elephants have huge, flappy ears: they help them cool down.",
+   "bg": "yellow",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@overheat",
+     "name": "alarm",
+     "vol": 0.3
+    },
+    {
+     "at": "@thousand",
+     "name": "ding",
+     "vol": 0.35
+    },
+    {
+     "at": "@skin",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@ears",
+     "name": "boing",
+     "vol": 0.35
+    }
+   ],
+   "items": [
+    {
+     "type": "sun",
+     "x": 260,
+     "y": 220,
+     "r": 85
+    },
+    {
+     "type": "thermo",
+     "x": 1050,
+     "y": 650,
+     "from": 0.4,
+     "to": 0.95,
+     "dur": 3,
+     "in": "@overheat"
+    },
+    {
+     "type": "text",
+     "text": "HEAT IN: x1000",
+     "font": "title",
+     "size": 70,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 300,
+     "in": "@thousand"
+    },
+    {
+     "type": "text",
+     "text": "HEAT OUT: x100",
+     "font": "title",
+     "size": 70,
+     "color": "#64b5f6",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 420,
+     "in": "@hundred"
+    },
+    {
+     "type": "text",
+     "text": "TOO HOT!",
+     "font": "title",
+     "size": 100,
+     "color": "#ffffff",
+     "x": 1450,
+     "y": 600,
+     "in": "@ears",
+     "box": "#e53935",
+     "rot": 3
+    },
+    {
+     "type": "guy",
+     "x": 620,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@overheat",
+       "pose": "tired",
+       "face": "tired"
+      },
+      {
+       "at": "@skin",
+       "pose": "think",
+       "face": "worried"
+      },
+      {
+       "at": "@ears",
+       "pose": "tired",
+       "face": "dizzy"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b08",
+   "say": "Your heart would struggle too. It would have to push blood more than 15 meters up to your brain. Giraffes already need about twice our blood pressure, just to get blood up a neck two meters long.",
+   "bg": "pink",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@heart",
+     "name": "heartbeat",
+     "vol": 0.5
+    },
+    {
+     "at": "@15",
+     "name": "whooshup",
+     "vol": 0.4
+    },
+    {
+     "at": "@giraffes",
+     "name": "pop",
+     "vol": 0.35
+    }
+   ],
+   "items": [
+    {
+     "type": "arrow",
+     "x": 760,
+     "y": 760,
+     "x2": 0,
+     "y2": -560,
+     "bend": 0,
+     "color": "#e53935",
+     "in": "@push"
+    },
+    {
+     "type": "text",
+     "text": "15+ M UP",
+     "font": "title",
+     "size": 110,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1150,
+     "y": 360,
+     "in": "@15"
+    },
+    {
+     "type": "text",
+     "text": "GIRAFFES:\n2X BLOOD PRESSURE",
+     "font": "title",
+     "size": 64,
+     "color": "#ffffff",
+     "x": 1300,
+     "y": 620,
+     "in": "@giraffes",
+     "box": "#ffb74d",
+     "rot": -2
+    },
+    {
+     "type": "guy",
+     "x": 560,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@heart",
+       "pose": "shock",
+       "face": "worried"
+      },
+      {
+       "at": "@brain",
+       "pose": "tired",
+       "face": "dizzy"
+      }
+     ],
+     "s": 1.85
+    }
+   ]
+  },
+  {
+   "id": "b09",
+   "say": "And never, ever trip. Falling from that high would be extremely dangerous. Meanwhile, an ant can fall from any height and just walk away, because air slows tiny things down so much that they never fall very fast.",
+   "bg": "sky",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@trip",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@dangerous",
+     "name": "thud",
+     "vol": 0.55
+    },
+    {
+     "at": "@ant",
+     "name": "chirp",
+     "vol": 0.35
+    },
+    {
+     "at": "@walk",
+     "name": "pop",
+     "vol": 0.3
+    }
+   ],
+   "items": [
+    {
+     "type": "car",
+     "x": 1300,
+     "y": 900,
+     "s": 0.3
+    },
+    {
+     "type": "tree",
+     "x": 1600,
+     "y": 900,
+     "size": 0.35
+    },
+    {
+     "type": "quake",
+     "x": 700,
+     "y": 900,
+     "in": "@dangerous",
+     "out": "@meanwhile"
+    },
+    {
+     "type": "text",
+     "text": "NEVER TRIP",
+     "font": "title",
+     "size": 90,
+     "color": "#ffffff",
+     "x": 700,
+     "y": 150,
+     "in": "@never",
+     "box": "#e53935",
+     "rot": -3,
+     "out": "@meanwhile"
+    },
+    {
+     "type": "ant",
+     "x": 1350,
+     "y": 300,
+     "s": 1.4,
+     "in": "@ant",
+     "to": [
+      {
+       "at": "@ant",
+       "y": 300
+      },
+      {
+       "at": "@walk",
+       "y": 900
+      },
+      {
+       "at": "end",
+       "x": 1150,
+       "y": 900
+      }
+     ],
+     "walk": true
+    },
+    {
+     "type": "text",
+     "text": "ANTS: TOTALLY FINE",
+     "font": "title",
+     "size": 70,
+     "color": "#43a047",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 160,
+     "in": "@walk"
+    },
+    {
+     "type": "guy",
+     "x": 560,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@trip",
+       "pose": "fall",
+       "face": "scared",
+       "s": 1.85
+      },
+      {
+       "at": "@dangerous",
+       "pose": "lie",
+       "face": "dizzy",
+       "s": 1.85
+      },
+      {
+       "at": "@meanwhile",
+       "pose": "kneel",
+       "face": "sad",
+       "s": 1.85
+      }
+     ],
+     "s": 1.85
+    }
+   ]
+  },
+  {
+   "id": "b10",
+   "say": "On the bright side, the view would be amazing. You could step right over traffic, peek into rooftop pools, and see over every crowd at a concert.",
+   "bg": "sky",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@bright",
+     "name": "sparkle",
+     "vol": 0.4
+    },
+    {
+     "at": "@traffic",
+     "name": "honk",
+     "vol": 0.35
+    },
+    {
+     "at": "@crowd",
+     "name": "chime",
+     "vol": 0.35
+    }
+   ],
+   "items": [
+    {
+     "type": "cloud",
+     "x": 1500,
+     "y": 150,
+     "w": 220
+    },
+    {
+     "type": "car",
+     "x": 950,
+     "y": 900,
+     "s": 0.3,
+     "moving": true,
+     "in": "@traffic"
+    },
+    {
+     "type": "car",
+     "x": 1150,
+     "y": 900,
+     "s": 0.3,
+     "color": "#43a047",
+     "moving": true,
+     "in": "@traffic"
+    },
+    {
+     "type": "guy",
+     "x": 1380,
+     "y": 900,
+     "pose": "cheer",
+     "face": "excited",
+     "s": 0.4,
+     "in": "@crowd",
+     "shirt": "#e57373"
+    },
+    {
+     "type": "guy",
+     "x": 1480,
+     "y": 900,
+     "pose": "cheer",
+     "face": "excited",
+     "s": 0.4,
+     "in": "@crowd",
+     "shirt": "#64b5f6"
+    },
+    {
+     "type": "guy",
+     "x": 1580,
+     "y": 900,
+     "pose": "cheer",
+     "face": "excited",
+     "s": 0.4,
+     "in": "@crowd",
+     "shirt": "#81c784"
+    },
+    {
+     "type": "text",
+     "text": "BEST SEAT\nIN THE HOUSE",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 330,
+     "in": "@concert"
+    },
+    {
+     "type": "guy",
+     "x": 560,
+     "y": 900,
+     "pose": "stand",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@bright",
+       "pose": "cheer",
+       "face": "grin"
+      },
+      {
+       "at": "@traffic",
+       "pose": "walk",
+       "face": "happy"
+      },
+      {
+       "at": "@crowd",
+       "pose": "dance",
+       "face": "excited"
+      }
+     ],
+     "s": 1.85
+    }
+   ]
+  },
+  {
+   "id": "b11",
+   "say": "So, being a giant sounds awesome, until physics shows up. Heavy, hungry, overheating, and terrified of tripping. Maybe our size is actually just right. Would you want to be ten times bigger? Tell me in the comments.",
+   "bg": "blue",
+   "ground": 900,
+   "hold": 0.8,
+   "cam": {
+    "z0": 1.06,
+    "z1": 1.0
+   },
+   "sfx": [
+    {
+     "at": "@awesome",
+     "name": "sparkle",
+     "vol": 0.4
+    },
+    {
+     "at": "@physics",
+     "name": "wrong",
+     "vol": 0.35
+    },
+    {
+     "at": "@right",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@comments",
+     "name": "pop",
+     "vol": 0.35
+    }
+   ],
+   "items": [
+    {
+     "type": "text",
+     "text": "PHYSICS\nSAYS NO",
+     "font": "title",
+     "size": 110,
+     "color": "#ffffff",
+     "x": 1300,
+     "y": 400,
+     "in": "@physics",
+     "box": "#e53935",
+     "rot": -3,
+     "out": "@right"
+    },
+    {
+     "type": "text",
+     "text": "JUST RIGHT",
+     "font": "title",
+     "size": 120,
+     "color": "#43a047",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 400,
+     "in": "@right"
+    },
+    {
+     "type": "guy",
+     "x": 600,
+     "y": 900,
+     "pose": "cheer",
+     "face": "excited",
+     "keys": [
+      {
+       "at": "@physics",
+       "pose": "shrug",
+       "face": "blank",
+       "s": 1.85
+      },
+      {
+       "at": "@maybe",
+       "pose": "stand",
+       "face": "happy",
+       "s": 1
+      },
+      {
+       "at": "@would",
+       "pose": "point",
+       "face": "grin",
+       "s": 1
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "short": {
+  "header": "What if you were 10 times bigger?",
+  "scenes": [
+   "b01",
+   "b03",
+   "b04",
+   {
+    "id": "bo1",
+    "say": "And it gets worse. Full video on the channel.",
+    "bg": "blue",
+    "ground": 900,
+    "hold": 0.6,
+    "items": [
+     {
+      "type": "guy",
+      "x": 600,
+      "y": 900,
+      "pose": "shrug",
+      "face": "smirk",
+      "keys": [
+       {
+        "at": "@full",
+        "pose": "pointUp",
+        "face": "excited"
+       }
+      ]
+     },
+     {
+      "type": "text",
+      "text": "FULL VIDEO\nON THE CHANNEL",
+      "font": "title",
+      "size": 96,
+      "color": "#e53935",
+      "outline": "#1f1d1a",
+      "x": 1250,
+      "y": 450,
+      "in": "@full"
+     }
+    ]
+   }
+  ]
+ },
+ "extra_shorts": [
+  {
+   "header": "Why real giants can't exist",
+   "title": "Why giants can't exist 🦴 #whatif #science",
+   "description": "Galileo worked it out almost 400 years ago: bigger isn't always better. Full video on the channel! #whatif #science #physics #animation",
+   "scenes": [
+    {
+     "id": "bx1",
+     "say": "Why can't giants exist? Blame physics.",
+     "bg": "paper",
+     "ground": 900,
+     "cam": {
+      "z0": 1.06,
+      "z1": 1.0
+     },
+     "sfx": [
+      {
+       "at": "@physics",
+       "name": "wrong",
+       "vol": 0.4
+      }
+     ],
+     "items": [
+      {
+       "type": "text",
+       "text": "BLAME\nPHYSICS",
+       "font": "title",
+       "size": 120,
+       "color": "#ffffff",
+       "x": 1300,
+       "y": 400,
+       "in": "@blame",
+       "box": "#e53935",
+       "rot": -3
+      },
+      {
+       "type": "guy",
+       "x": 560,
+       "y": 900,
+       "pose": "shrug",
+       "face": "smirk",
+       "keys": [
+        {
+         "at": "@physics",
+         "pose": "facepalm",
+         "face": "blank",
+         "s": 1.85
+        }
+       ],
+       "s": 1.85
+      }
+     ]
+    },
+    "b04",
+    "b05",
+    "b09",
+    {
+     "id": "bx2",
+     "say": "So, would you still want to be a giant? Full video on the channel.",
+     "bg": "blue",
+     "ground": 900,
+     "hold": 0.6,
+     "items": [
+      {
+       "type": "guy",
+       "x": 600,
+       "y": 900,
+       "pose": "shrug",
+       "face": "smirk",
+       "keys": [
+        {
+         "at": "@full",
+         "pose": "pointUp",
+         "face": "excited"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "text": "FULL VIDEO\nON THE CHANNEL",
+       "font": "title",
+       "size": 96,
+       "color": "#e53935",
+       "outline": "#1f1d1a",
+       "x": 1250,
+       "y": 450,
+       "in": "@full"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "thumb": {
+  "bg": "tred",
+  "ground": 1000,
+  "items": [
+   {
+    "type": "house",
+    "x": 1250,
+    "y": 1000,
+    "s": 0.45
+   },
+   {
+    "type": "car",
+    "x": 1520,
+    "y": 1000,
+    "s": 0.35
+   },
+   {
+    "type": "tree",
+    "x": 1750,
+    "y": 1000,
+    "size": 0.4
+   },
+   {
+    "type": "guy",
+    "x": 620,
+    "y": 1000,
+    "s": 2.25,
+    "pose": "shock",
+    "face": "wow"
+   },
+   {
+    "type": "text",
+    "text": "10X\nBIGGER?",
+    "font": "title",
+    "size": 170,
+    "color": "#ffd54a",
+    "outline": "#1f1d1a",
+    "x": 1400,
+    "y": 330
+   }
+  ]
+ },
+ "meta": {
+  "titles": [
+   "What If You Were 10 Times Bigger?",
+   "What If You Grew 10 Times Taller Overnight?",
+   "Why Real Giants Can't Exist"
+  ],
+  "description": "What if you woke up ten times bigger?\n\nIn this animated what-if, we look at what happens to your weight (a thousand times more), your bones (only a hundred times stronger), your food, your body heat, your heart and the very real danger of tripping. It's the square-cube law, which Galileo described almost 400 years ago, and it's why real giants like dinosaurs and blue whales are built the way they are.\n\nNumbers are rounded estimates.\n\nWould you want to be a giant? Tell me in the comments!\n\n#whatif #animation #science #physics #giant #hypothetical",
+  "tags": [
+   "what if",
+   "what if you were 10 times bigger",
+   "giant",
+   "square cube law",
+   "galileo",
+   "physics",
+   "biology",
+   "blue whale",
+   "dinosaurs",
+   "science",
+   "animation",
+   "stick figure animation",
+   "hypothetical"
+  ],
+  "short_title": "What if you were 10 times bigger? 🦶 #whatif #animation",
+  "short_description": "Being a giant sounds great, until physics shows up. Full video on the channel! #whatif #science #animation",
+  "pinned_comment": "Giant for a day: yes or no? 🦶"
+ }
+}
