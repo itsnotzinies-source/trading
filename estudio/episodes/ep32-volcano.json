@@ -1,0 +1,3301 @@
+{
+ "id": "ep32-volcano",
+ "title": "What If You Fell Into a Volcano?",
+ "voice": "am_michael",
+ "speed": 1.05,
+ "accent": "#ff7043",
+ "captions": "long",
+ "music": {
+  "mood": "tense",
+  "seed": 321,
+  "vol": 0.07
+ },
+ "scenes": [
+  {
+   "id": "v01",
+   "say": "You're standing on the rim of an active volcano. Hundreds of meters below you, a lake of glowing lava bubbles and churns. The air smells like rotten eggs, and the heat hits your face like an open oven. Then the ground crumbles under your feet. What would really happen if you fell into a volcano?",
+   "bg": "storm",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.07,
+    "shake": [
+     {
+      "at": "@crumbles",
+      "dur": 0.8,
+      "amt": 12
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@rim",
+     "name": "whoosh",
+     "vol": 0.35
+    },
+    {
+     "at": "@glowing",
+     "name": "bubble",
+     "vol": 0.45
+    },
+    {
+     "at": "@rotten",
+     "name": "wrong",
+     "vol": 0.35
+    },
+    {
+     "at": "@heat",
+     "name": "fire",
+     "vol": 0.4
+    },
+    {
+     "at": "@crumbles",
+     "name": "rumble",
+     "vol": 0.55
+    },
+    {
+     "at": "@fell",
+     "name": "drumroll",
+     "vol": 0.35
+    }
+   ],
+   "items": [
+    {
+     "type": "volcano",
+     "x": 1350,
+     "y": 900,
+     "w": 1300,
+     "h": 600,
+     "glow": true,
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 560,
+     "y": 900,
+     "pose": "stand",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@rotten",
+       "pose": "stand",
+       "face": "disgust"
+      },
+      {
+       "at": "@heat",
+       "pose": "scared",
+       "face": "scared"
+      },
+      {
+       "at": "@crumbles",
+       "pose": "shock",
+       "face": "shock"
+      },
+      {
+       "at": "@fell",
+       "pose": "shrug",
+       "face": "worried"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "ROTTEN EGGS",
+     "font": "title",
+     "size": 70,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 600,
+     "y": 300,
+     "in": "@rotten",
+     "out": "@heat"
+    },
+    {
+     "type": "text",
+     "text": "LIKE AN OVEN",
+     "font": "title",
+     "size": 80,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 600,
+     "y": 300,
+     "in": "@heat",
+     "out": "@crumbles"
+    },
+    {
+     "type": "text",
+     "text": "FALLING INTO\nA VOLCANO?",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 600,
+     "y": 270,
+     "in": "@fell"
+    }
+   ]
+  },
+  {
+   "id": "v02",
+   "say": "In the movies, people sink slowly into the lava with a dramatic scream. But real lava doesn't work like that at all. To find out what does happen, we first need to know what's actually down there.",
+   "bg": "tdark",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@movies",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@sink",
+     "name": "bubble",
+     "vol": 0.45
+    },
+    {
+     "at": "@scream",
+     "name": "boing",
+     "vol": 0.4
+    },
+    {
+     "at": "@real",
+     "name": "wrong",
+     "vol": 0.45
+    },
+    {
+     "at": "@down",
+     "name": "whoosh",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "tv",
+     "x": 700,
+     "y": 620,
+     "text": "AAAAH!",
+     "in": "@movies"
+    },
+    {
+     "type": "text",
+     "text": "IN THE MOVIES...",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 700,
+     "y": 220,
+     "in": "@movies"
+    },
+    {
+     "type": "text",
+     "text": "NOPE",
+     "font": "title",
+     "size": 140,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 450,
+     "in": "@real"
+    },
+    {
+     "type": "guy",
+     "x": 1450,
+     "y": 900,
+     "pose": "shrug",
+     "face": "smirk",
+     "keys": [
+      {
+       "at": "@down",
+       "pose": "point",
+       "face": "think"
+      }
+     ],
+     "s": 0.9,
+     "in": "@real"
+    }
+   ]
+  },
+  {
+   "id": "v03",
+   "say": "Deep underground, rock gets so hot that some of it melts into a thick, glowing liquid called magma. Because it's lighter than the solid rock around it, magma slowly rises, collecting in chambers a few kilometers below the surface.",
+   "bg": "mantle",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@melts",
+     "name": "bubble",
+     "vol": 0.45
+    },
+    {
+     "at": "@magma",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@rises",
+     "name": "whooshup",
+     "vol": 0.4
+    },
+    {
+     "at": "@chambers",
+     "name": "pop",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "blob",
+     "x": 960,
+     "y": 900,
+     "r": 120,
+     "color": "#ff6d00",
+     "in": "@melts",
+     "to": [
+      {
+       "at": "@rises",
+       "x": 960,
+       "y": 900
+      },
+      {
+       "at": "@chambers",
+       "x": 960,
+       "y": 520
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "MAGMA",
+     "font": "title",
+     "size": 120,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 220,
+     "in": "@magma"
+    },
+    {
+     "type": "text",
+     "text": "LIGHTER THAN ROCK → RISES",
+     "font": "title",
+     "size": 60,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 360,
+     "in": "@lighter",
+     "out": "@chambers"
+    },
+    {
+     "type": "text",
+     "text": "A FEW KM DOWN",
+     "font": "title",
+     "size": 70,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 360,
+     "in": "@chambers"
+    }
+   ]
+  },
+  {
+   "id": "v04",
+   "say": "When that magma finally breaks through to the surface, we call it lava. And it is hot. Most lava is somewhere between seven hundred and twelve hundred degrees Celsius. The hottest lava can melt copper, and it's several times hotter than a pizza oven.",
+   "bg": "storm",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@breaks",
+     "name": "rumble",
+     "vol": 0.5
+    },
+    {
+     "at": "@lava",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@seven",
+     "name": "fire",
+     "vol": 0.45
+    },
+    {
+     "at": "@copper",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@pizza",
+     "name": "boing",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "volcano",
+     "x": 560,
+     "y": 900,
+     "w": 1000,
+     "h": 480,
+     "erupt": true,
+     "flows": 2,
+     "in": "@breaks"
+    },
+    {
+     "type": "text",
+     "text": "LAVA",
+     "font": "title",
+     "size": 110,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 560,
+     "y": 140,
+     "in": "@lava",
+     "out": "@seven"
+    },
+    {
+     "type": "text",
+     "text": "700–1,200 °C",
+     "font": "title",
+     "size": 100,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 230,
+     "in": "@seven"
+    },
+    {
+     "type": "thermo",
+     "x": 1400,
+     "y": 760,
+     "in": "@seven",
+     "from": 0.2,
+     "to": 0.98
+    },
+    {
+     "type": "text",
+     "text": "MELTS COPPER",
+     "font": "title",
+     "size": 60,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 380,
+     "in": "@copper",
+     "out": "@pizza"
+    },
+    {
+     "type": "text",
+     "text": "PIZZA OVEN × SEVERAL",
+     "font": "title",
+     "size": 60,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 380,
+     "in": "@pizza"
+    }
+   ]
+  },
+  {
+   "id": "v05",
+   "say": "But most volcanoes don't have an open pool of lava you could fall into. Permanent lava lakes are incredibly rare. Only a handful exist on Earth, like Erta Ale in Ethiopia, Nyiragongo in Congo, and Mount Erebus in Antarctica.",
+   "bg": "blue",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@rare",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@handful",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@Erta",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@Nyiragongo",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@Erebus",
+     "name": "pop",
+     "vol": 0.35
+    }
+   ],
+   "items": [
+    {
+     "type": "globe",
+     "x": 620,
+     "y": 540,
+     "r": 300,
+     "in": 0,
+     "speed": 10
+    },
+    {
+     "type": "text",
+     "text": "LAVA LAKES:\nVERY RARE",
+     "font": "title",
+     "size": 90,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 260,
+     "in": "@rare"
+    },
+    {
+     "type": "checklist",
+     "x": 1400,
+     "y": 560,
+     "w": 560,
+     "items": [
+      "Erta Ale, Ethiopia",
+      "Nyiragongo, Congo",
+      "Erebus, Antarctica"
+     ],
+     "step": 1.2,
+     "in": "@Erta"
+    }
+   ]
+  },
+  {
+   "id": "v06",
+   "say": "Getting to the rim isn't easy. The ground can be hot enough to melt the soles of your shoes, and the air is full of volcanic gases. Sulfur dioxide stings your eyes and throat, and hydrogen sulfide gives off that famous rotten egg smell.",
+   "bg": "storm",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@hot",
+     "name": "fire",
+     "vol": 0.4
+    },
+    {
+     "at": "@soles",
+     "name": "boing",
+     "vol": 0.4
+    },
+    {
+     "at": "@gases",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@stings",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@rotten",
+     "name": "wrong",
+     "vol": 0.35
+    }
+   ],
+   "items": [
+    {
+     "type": "mountain",
+     "x": 1300,
+     "y": 900,
+     "w": 1300,
+     "h": 600,
+     "color": "#5d4037",
+     "snow": false,
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 560,
+     "y": 900,
+     "pose": "walk",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@soles",
+       "pose": "scared",
+       "face": "scared"
+      },
+      {
+       "at": "@stings",
+       "pose": "stand",
+       "face": "disgust"
+      },
+      {
+       "at": "@rotten",
+       "pose": "stand",
+       "face": "disgust"
+      }
+     ]
+    },
+    {
+     "type": "shoe",
+     "x": 520,
+     "y": 900,
+     "s": 0.14,
+     "in": "@soles",
+     "out": "@gases"
+    },
+    {
+     "type": "text",
+     "text": "MELTING SOLES",
+     "font": "title",
+     "size": 70,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 560,
+     "y": 300,
+     "in": "@soles",
+     "out": "@gases"
+    },
+    {
+     "type": "text",
+     "text": "SO₂: STINGS",
+     "font": "title",
+     "size": 70,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 560,
+     "y": 250,
+     "in": "@stings"
+    },
+    {
+     "type": "text",
+     "text": "H₂S: ROTTEN EGGS",
+     "font": "title",
+     "size": 70,
+     "color": "#c5e1a5",
+     "outline": "#1f1d1a",
+     "x": 560,
+     "y": 360,
+     "in": "@hydrogen"
+    }
+   ]
+  },
+  {
+   "id": "v07",
+   "say": "The sneakiest gas is carbon dioxide. It has no smell and it's heavier than air, so it can pool in low spots like an invisible lake. Walk into one, and you could pass out without ever knowing why. That's why volcanologists carry gas detectors and masks.",
+   "bg": "storm",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@sneakiest",
+     "name": "think",
+     "vol": 0.4
+    },
+    {
+     "at": "@smell",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@pool",
+     "name": "bubble",
+     "vol": 0.4
+    },
+    {
+     "at": "@pass",
+     "name": "thud",
+     "vol": 0.45
+    },
+    {
+     "at": "@detectors",
+     "name": "alarm",
+     "vol": 0.35
+    }
+   ],
+   "items": [
+    {
+     "type": "shade",
+     "color": "#b3e5fc",
+     "opacity": 0.0,
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "CO₂",
+     "font": "title",
+     "size": 130,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@carbon"
+    },
+    {
+     "type": "text",
+     "text": "NO SMELL · HEAVIER THAN AIR",
+     "font": "title",
+     "size": 60,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 340,
+     "in": "@smell",
+     "out": "@pass"
+    },
+    {
+     "type": "sea",
+     "x": 700,
+     "y": 870,
+     "w": 700,
+     "color": "#e1f5fe",
+     "in": "@pool"
+    },
+    {
+     "type": "guy",
+     "x": 700,
+     "y": 900,
+     "pose": "walk",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@pass",
+       "pose": "stand",
+       "face": "dizzy"
+      }
+     ],
+     "in": "@Walk"
+    },
+    {
+     "type": "guy",
+     "x": 1350,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@detectors",
+       "pose": "point",
+       "face": "happy"
+      }
+     ],
+     "acc": [
+      "helmet",
+      "mask"
+     ],
+     "in": "@volcanologists"
+    },
+    {
+     "type": "text",
+     "text": "GAS DETECTOR + MASK",
+     "font": "title",
+     "size": 60,
+     "color": "#66bb6a",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 340,
+     "in": "@detectors"
+    }
+   ]
+  },
+  {
+   "id": "v08",
+   "say": "Then there's the heat. Even from the rim, a lava lake gives off so much infrared radiation that bare skin could start to burn within minutes. Scientists who get really close wear shiny silver suits that reflect most of that heat back.",
+   "bg": "storm",
+   "ground": 700,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@heat",
+     "name": "fire",
+     "vol": 0.45
+    },
+    {
+     "at": "@infrared",
+     "name": "whooshup",
+     "vol": 0.4
+    },
+    {
+     "at": "@burn",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@silver",
+     "name": "sparkle",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "lavalake",
+     "x": 960,
+     "y": 1000,
+     "w": 2300,
+     "in": 0
+    },
+    {
+     "type": "shade",
+     "color": "#ff6d00",
+     "opacity": 0.18,
+     "in": "@infrared"
+    },
+    {
+     "type": "guy",
+     "x": 600,
+     "y": 700,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@burn",
+       "pose": "scared",
+       "face": "scared"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "INFRARED HEAT",
+     "font": "title",
+     "size": 80,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 600,
+     "y": 250,
+     "in": "@infrared",
+     "out": "@silver"
+    },
+    {
+     "type": "guy",
+     "x": 1350,
+     "y": 700,
+     "pose": "stand",
+     "face": "grin",
+     "keys": [
+      {
+       "at": "@reflect",
+       "pose": "wave",
+       "face": "happy"
+      }
+     ],
+     "shirt": "#cfd8dc",
+     "acc": [
+      "helmet",
+      "goggles"
+     ],
+     "in": "@silver"
+    },
+    {
+     "type": "text",
+     "text": "SILVER SUIT",
+     "font": "title",
+     "size": 80,
+     "color": "#eceff1",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 250,
+     "in": "@silver"
+    }
+   ]
+  },
+  {
+   "id": "v09",
+   "say": "Okay, so you slip. Here's the first surprise. You wouldn't actually sink. Lava is about three times denser than water, and much denser than your body. So instead of disappearing beneath the surface, you'd land on top of it, a bit like falling onto very thick, very hot mud.",
+   "bg": "storm",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06,
+    "punch": [
+     {
+      "at": "@land",
+      "amt": 0.06
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@slip",
+     "name": "whoosh",
+     "vol": 0.45
+    },
+    {
+     "at": "@surprise",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@sink",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@three",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@land",
+     "name": "thud",
+     "vol": 0.5
+    },
+    {
+     "at": "@mud",
+     "name": "bubble",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "lavalake",
+     "x": 960,
+     "y": 860,
+     "w": 2300,
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 960,
+     "y": 860,
+     "pose": "shock",
+     "face": "shock",
+     "keys": [
+      {
+       "at": "@land",
+       "pose": "scared",
+       "face": "scared"
+      }
+     ],
+     "in": "@slip",
+     "to": [
+      {
+       "at": "@slip",
+       "x": 960,
+       "y": 300
+      },
+      {
+       "at": "@land",
+       "x": 960,
+       "y": 860
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "YOU WOULDN'T SINK",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 160,
+     "in": "@sink",
+     "out": "@three"
+    },
+    {
+     "type": "text",
+     "text": "LAVA ≈ 3× DENSER\nTHAN WATER",
+     "font": "title",
+     "size": 80,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 190,
+     "in": "@three",
+     "out": "@mud"
+    },
+    {
+     "type": "text",
+     "text": "LIKE HOT, THICK MUD",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 190,
+     "in": "@mud"
+    }
+   ]
+  },
+  {
+   "id": "v10",
+   "say": "In a famous video from Erta Ale, someone threw a big bag of garbage into the lava lake. It didn't sink either. It landed on top, burst into flames, and the trapped gas made the lava erupt in a violent splash.",
+   "bg": "storm",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05,
+    "shake": [
+     {
+      "at": "@splash",
+      "dur": 0.6,
+      "amt": 10
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@threw",
+     "name": "whoosh",
+     "vol": 0.45
+    },
+    {
+     "at": "@sink",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@landed",
+     "name": "thud",
+     "vol": 0.45
+    },
+    {
+     "at": "@flames",
+     "name": "fire",
+     "vol": 0.5
+    },
+    {
+     "at": "@splash",
+     "name": "splash",
+     "vol": 0.55
+    }
+   ],
+   "items": [
+    {
+     "type": "lavalake",
+     "x": 960,
+     "y": 860,
+     "w": 2300,
+     "in": 0
+    },
+    {
+     "type": "box",
+     "x": 960,
+     "y": 840,
+     "w": 170,
+     "h": 130,
+     "color": "#6d4c41",
+     "text": "TRASH",
+     "size": 34,
+     "in": "@threw",
+     "to": [
+      {
+       "at": "@threw",
+       "x": 400,
+       "y": 200,
+       "rot": 0
+      },
+      {
+       "at": "@landed",
+       "x": 960,
+       "y": 840,
+       "rot": 200
+      }
+     ]
+    },
+    {
+     "type": "fire",
+     "x": 960,
+     "y": 840,
+     "in": "@flames",
+     "s": 0.9
+    },
+    {
+     "type": "burst",
+     "x": 960,
+     "y": 700,
+     "r": 260,
+     "color": "#ff6d00",
+     "in": "@splash"
+    },
+    {
+     "type": "text",
+     "text": "IT DIDN'T SINK",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 170,
+     "in": "@sink",
+     "out": "@splash"
+    },
+    {
+     "type": "text",
+     "text": "SPLASH!",
+     "font": "title",
+     "size": 120,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 170,
+     "in": "@splash"
+    }
+   ]
+  },
+  {
+   "id": "v11",
+   "say": "For a person, the heat would be the real problem. Clothes would catch fire almost instantly, and the scorching air would be impossible to breathe. It would all be over very quickly. So let's rewind, and keep you safely up on the rim.",
+   "bg": "storm",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.04
+   },
+   "sfx": [
+    {
+     "at": "@heat",
+     "name": "fire",
+     "vol": 0.45
+    },
+    {
+     "at": "@impossible",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@rewind",
+     "name": "scratch",
+     "vol": 0.55
+    },
+    {
+     "at": "@safely",
+     "name": "chime",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "text",
+     "text": "THE HEAT IS\nTHE PROBLEM",
+     "font": "title",
+     "size": 100,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 300,
+     "in": "@heat",
+     "out": "@rewind"
+    },
+    {
+     "type": "shade",
+     "color": "#1f1d1a",
+     "opacity": 0.5,
+     "in": "@over",
+     "out": "@rewind"
+    },
+    {
+     "type": "text",
+     "text": "⏪ REWIND",
+     "font": "title",
+     "size": 120,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 240,
+     "in": "@rewind"
+    },
+    {
+     "type": "guy",
+     "x": 960,
+     "y": 900,
+     "pose": "wave",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@safely",
+       "pose": "stand",
+       "face": "grin"
+      }
+     ],
+     "in": "@safely"
+    }
+   ]
+  },
+  {
+   "id": "v12",
+   "say": "Because falling in is actually one of the least likely ways a volcano could hurt you. Lava is slow. Most lava flows creep along at walking pace or slower, so you can usually just walk away. The really dangerous stuff moves much faster.",
+   "bg": "storm",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@least",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@slow",
+     "name": "snore",
+     "vol": 0.35
+    },
+    {
+     "at": "@walk",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@faster",
+     "name": "alarm",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "volcano",
+     "x": 400,
+     "y": 900,
+     "w": 900,
+     "h": 450,
+     "flows": 1,
+     "glow": true,
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 1100,
+     "y": 900,
+     "pose": "stand",
+     "face": "smirk",
+     "keys": [
+      {
+       "at": "@walk#2",
+       "pose": "walk",
+       "face": "happy"
+      },
+      {
+       "at": "@faster",
+       "pose": "scared",
+       "face": "scared"
+      }
+     ],
+     "to": [
+      {
+       "at": "@walk#2",
+       "x": 1100
+      },
+      {
+       "at": "@faster",
+       "x": 1450
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "LAVA IS SLOW",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 220,
+     "in": "@slow",
+     "out": "@faster"
+    },
+    {
+     "type": "text",
+     "text": "~WALKING PACE",
+     "font": "title",
+     "size": 70,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 350,
+     "in": "@walking",
+     "out": "@faster"
+    },
+    {
+     "type": "text",
+     "text": "THE FAST STUFF...",
+     "font": "title",
+     "size": 100,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 260,
+     "in": "@faster"
+    }
+   ]
+  },
+  {
+   "id": "v13",
+   "say": "Meet the pyroclastic flow. When a volcano explodes, a scorching avalanche of gas, ash, and rock can come racing down its slopes at hundreds of kilometers per hour. It can be hotter than five hundred degrees, and you can't outrun it, even in a car.",
+   "bg": "storm",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06,
+    "shake": [
+     {
+      "at": "@explodes",
+      "dur": 0.8,
+      "amt": 12
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@pyroclastic",
+     "name": "drumroll",
+     "vol": 0.4
+    },
+    {
+     "at": "@explodes",
+     "name": "rumble",
+     "vol": 0.6
+    },
+    {
+     "at": "@racing",
+     "name": "whoosh",
+     "vol": 0.5
+    },
+    {
+     "at": "@hundreds",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@car",
+     "name": "honk",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "volcano",
+     "x": 300,
+     "y": 900,
+     "w": 800,
+     "h": 560,
+     "erupt": true,
+     "in": 0
+    },
+    {
+     "type": "pyroflow",
+     "x": 300,
+     "y": 900,
+     "w": 700,
+     "h": 380,
+     "in": "@racing",
+     "to": [
+      {
+       "at": "@racing",
+       "x": 300
+      },
+      {
+       "at": "@car+1.2",
+       "x": 2300
+      }
+     ]
+    },
+    {
+     "type": "car",
+     "x": 1300,
+     "y": 900,
+     "moving": true,
+     "in": "@car",
+     "to": [
+      {
+       "at": "@car",
+       "x": 1300
+      },
+      {
+       "at": "@car+1.4",
+       "x": 2200
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "PYROCLASTIC FLOW",
+     "font": "title",
+     "size": 90,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1250,
+     "y": 180,
+     "in": "@pyroclastic"
+    },
+    {
+     "type": "text",
+     "text": "100s OF KM/H",
+     "font": "title",
+     "size": 80,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1250,
+     "y": 320,
+     "in": "@hundreds",
+     "out": "@car"
+    },
+    {
+     "type": "text",
+     "text": "500 °C+",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1250,
+     "y": 320,
+     "in": "@five"
+    }
+   ]
+  },
+  {
+   "id": "v14",
+   "say": "That's what happened to Pompeii almost two thousand years ago, when Mount Vesuvius erupted. And in 1902, a pyroclastic flow from Mount Pelée in the Caribbean destroyed the town of Saint-Pierre in minutes. One of the very few survivors was a prisoner, protected by the thick stone walls of his cell.",
+   "bg": "tdark",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@Pompeii",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@Vesuvius",
+     "name": "rumble",
+     "vol": 0.45
+    },
+    {
+     "at": "@1902",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@destroyed",
+     "name": "whoosh",
+     "vol": 0.45
+    },
+    {
+     "at": "@prisoner",
+     "name": "knock",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "text",
+     "text": "POMPEII · 79 AD",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 180,
+     "in": "@Pompeii",
+     "out": "@1902"
+    },
+    {
+     "type": "castle",
+     "x": 960,
+     "y": 820,
+     "s": 0.9,
+     "in": "@Pompeii",
+     "out": "@1902"
+    },
+    {
+     "type": "text",
+     "text": "SAINT-PIERRE · 1902",
+     "font": "title",
+     "size": 90,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 180,
+     "in": "@1902"
+    },
+    {
+     "type": "skyline",
+     "x": 960,
+     "y": 900,
+     "w": 1400,
+     "n": 7,
+     "in": "@1902",
+     "out": "@prisoner"
+    },
+    {
+     "type": "pyroflow",
+     "x": 0,
+     "y": 900,
+     "w": 900,
+     "h": 420,
+     "in": "@destroyed",
+     "out": "@prisoner",
+     "to": [
+      {
+       "at": "@destroyed",
+       "x": 0
+      },
+      {
+       "at": "@destroyed+1.5",
+       "x": 2600
+      }
+     ]
+    },
+    {
+     "type": "door",
+     "x": 760,
+     "y": 900,
+     "in": "@prisoner"
+    },
+    {
+     "type": "guy",
+     "x": 1150,
+     "y": 900,
+     "pose": "stand",
+     "face": "shock",
+     "keys": [
+      {
+       "at": "@protected",
+       "pose": "shrug",
+       "face": "happy"
+      }
+     ],
+     "in": "@prisoner"
+    },
+    {
+     "type": "text",
+     "text": "SURVIVED IN\nA STONE CELL",
+     "font": "title",
+     "size": 70,
+     "color": "#66bb6a",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 420,
+     "in": "@protected"
+    }
+   ]
+  },
+  {
+   "id": "v15",
+   "say": "Then there's volcanic ash. It sounds soft, like ash from a fireplace, but it's actually made of tiny, sharp bits of rock and glass. It scratches your eyes, irritates your lungs, and when it gets wet, it turns heavy enough to collapse roofs.",
+   "bg": "tdark",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@ash",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@soft",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@sharp",
+     "name": "glitch",
+     "vol": 0.4
+    },
+    {
+     "at": "@scratches",
+     "name": "scratch",
+     "vol": 0.4
+    },
+    {
+     "at": "@collapse",
+     "name": "thud",
+     "vol": 0.55
+    }
+   ],
+   "items": [
+    {
+     "type": "snowfall",
+     "x": 960,
+     "y": 540,
+     "n": 45,
+     "wind": 40,
+     "speed": 70,
+     "in": "@ash",
+     "color": "#9e9e9e"
+    },
+    {
+     "type": "text",
+     "text": "SOFT?",
+     "font": "title",
+     "size": 100,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 600,
+     "y": 250,
+     "in": "@soft",
+     "out": "@sharp"
+    },
+    {
+     "type": "text",
+     "text": "TINY ROCK + GLASS",
+     "font": "title",
+     "size": 80,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 600,
+     "y": 250,
+     "in": "@sharp"
+    },
+    {
+     "type": "guy",
+     "x": 600,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@scratches",
+       "pose": "scared",
+       "face": "disgust"
+      }
+     ],
+     "acc": [
+      "beanie",
+      "mask"
+     ]
+    },
+    {
+     "type": "house",
+     "x": 1400,
+     "y": 900,
+     "s": 1.0,
+     "in": 0,
+     "to": [
+      {
+       "at": "@collapse",
+       "y": 900,
+       "rot": 0
+      },
+      {
+       "at": "@collapse+0.4",
+       "y": 960,
+       "rot": 6
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "WET ASH = HEAVY",
+     "font": "title",
+     "size": 70,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 380,
+     "in": "@wet"
+    }
+   ]
+  },
+  {
+   "id": "v16",
+   "say": "Ash is a nightmare for planes too. In 1982, a passenger jet flew through an ash cloud over Indonesia, and all four engines stopped. The plane glided for about fifteen minutes before the engines restarted, and it landed safely.",
+   "bg": "night",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@nightmare",
+     "name": "alarm",
+     "vol": 0.35
+    },
+    {
+     "at": "@ash",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@four",
+     "name": "glitch",
+     "vol": 0.45
+    },
+    {
+     "at": "@glided",
+     "name": "whoosh",
+     "vol": 0.35
+    },
+    {
+     "at": "@restarted",
+     "name": "ding",
+     "vol": 0.5
+    },
+    {
+     "at": "@safely",
+     "name": "cheer",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "ashplume",
+     "x": 1500,
+     "y": 1100,
+     "h": 900,
+     "w": 700,
+     "in": 0
+    },
+    {
+     "type": "plane",
+     "x": 400,
+     "y": 400,
+     "s": 0.9,
+     "in": "@flew",
+     "to": [
+      {
+       "at": "@flew",
+       "x": 300,
+       "y": 300
+      },
+      {
+       "at": "@four",
+       "x": 900,
+       "y": 380
+      },
+      {
+       "at": "@restarted",
+       "x": 1300,
+       "y": 650
+      },
+      {
+       "at": "@safely+1.0",
+       "x": 2300,
+       "y": 300
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "ALL 4 ENGINES OFF",
+     "font": "title",
+     "size": 80,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 700,
+     "y": 170,
+     "in": "@four",
+     "out": "@restarted"
+    },
+    {
+     "type": "text",
+     "text": "~15 MIN GLIDE",
+     "font": "title",
+     "size": 70,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 700,
+     "y": 290,
+     "in": "@glided",
+     "out": "@restarted"
+    },
+    {
+     "type": "text",
+     "text": "LANDED SAFELY",
+     "font": "title",
+     "size": 90,
+     "color": "#66bb6a",
+     "outline": "#1f1d1a",
+     "x": 700,
+     "y": 200,
+     "in": "@safely"
+    }
+   ]
+  },
+  {
+   "id": "v17",
+   "say": "And when a volcano erupts, it can throw out lava bombs, blobs of molten rock that cool in the air as they fly. Some are bigger than a car. In 2018 in Hawaii, a lava bomb crashed through the roof of a tour boat watching an eruption, injuring twenty three people.",
+   "bg": "storm",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@bombs",
+     "name": "whoosh",
+     "vol": 0.45
+    },
+    {
+     "at": "@cool",
+     "name": "freeze",
+     "vol": 0.35
+    },
+    {
+     "at": "@car",
+     "name": "thud",
+     "vol": 0.5
+    },
+    {
+     "at": "@2018",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@crashed",
+     "name": "thud",
+     "vol": 0.55
+    }
+   ],
+   "items": [
+    {
+     "type": "volcano",
+     "x": 400,
+     "y": 900,
+     "w": 900,
+     "h": 500,
+     "erupt": true,
+     "in": 0
+    },
+    {
+     "type": "lavabomb",
+     "x": 500,
+     "y": 200,
+     "r": 55,
+     "in": "@bombs",
+     "to": [
+      {
+       "at": "@bombs",
+       "x": 500,
+       "y": 200
+      },
+      {
+       "at": "@bombs+1.4",
+       "x": 1300,
+       "y": 860
+      }
+     ]
+    },
+    {
+     "type": "car",
+     "x": 1550,
+     "y": 900,
+     "in": "@car"
+    },
+    {
+     "type": "lavabomb",
+     "x": 1300,
+     "y": 820,
+     "r": 110,
+     "in": "@car",
+     "enter": "none"
+    },
+    {
+     "type": "text",
+     "text": "LAVA BOMBS",
+     "font": "title",
+     "size": 100,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 200,
+     "in": "@bombs"
+    },
+    {
+     "type": "text",
+     "text": "SOME BIGGER\nTHAN A CAR",
+     "font": "title",
+     "size": 70,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 380,
+     "in": "@bigger",
+     "out": "@2018"
+    },
+    {
+     "type": "text",
+     "text": "HAWAII 2018:\n23 INJURED",
+     "font": "title",
+     "size": 70,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 380,
+     "in": "@2018"
+    }
+   ]
+  },
+  {
+   "id": "v18",
+   "say": "There's even something called a lahar, a fast river of mud made when volcanic ash mixes with melted snow or heavy rain. In 1985, a lahar from Nevado del Ruiz in Colombia swept through the town of Armero, dozens of kilometers away.",
+   "bg": "storm",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@lahar",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@mud",
+     "name": "bubble",
+     "vol": 0.5
+    },
+    {
+     "at": "@snow",
+     "name": "freeze",
+     "vol": 0.35
+    },
+    {
+     "at": "@rain",
+     "name": "splash",
+     "vol": 0.35
+    },
+    {
+     "at": "@swept",
+     "name": "whoosh",
+     "vol": 0.5
+    }
+   ],
+   "items": [
+    {
+     "type": "mountain",
+     "x": 420,
+     "y": 900,
+     "w": 900,
+     "h": 620,
+     "snow": true,
+     "color": "#6d4c41",
+     "in": 0
+    },
+    {
+     "type": "sea",
+     "x": -400,
+     "y": 870,
+     "w": 1300,
+     "color": "#795548",
+     "in": "@mud",
+     "to": [
+      {
+       "at": "@mud",
+       "x": -400
+      },
+      {
+       "at": "@swept+1.5",
+       "x": 1900
+      }
+     ]
+    },
+    {
+     "type": "skyline",
+     "x": 1500,
+     "y": 900,
+     "w": 700,
+     "n": 4,
+     "in": "@1985"
+    },
+    {
+     "type": "text",
+     "text": "LAHAR",
+     "font": "title",
+     "size": 120,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1250,
+     "y": 200,
+     "in": "@lahar"
+    },
+    {
+     "type": "text",
+     "text": "ASH + WATER = MUD RIVER",
+     "font": "title",
+     "size": 64,
+     "color": "#d7ccc8",
+     "outline": "#1f1d1a",
+     "x": 1250,
+     "y": 340,
+     "in": "@mixes",
+     "out": "@1985"
+    },
+    {
+     "type": "text",
+     "text": "ARMERO, 1985",
+     "font": "title",
+     "size": 70,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1250,
+     "y": 340,
+     "in": "@1985"
+    }
+   ]
+  },
+  {
+   "id": "v19",
+   "say": "Some eruptions change the whole planet. In 1815, Mount Tambora in Indonesia blew so much ash and gas into the sky that it cooled the Earth. The next year was called the Year Without a Summer, with snow in June and failed harvests across Europe and North America.",
+   "bg": "blue",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@change",
+     "name": "magic",
+     "vol": 0.4
+    },
+    {
+     "at": "@Tambora",
+     "name": "rumble",
+     "vol": 0.5
+    },
+    {
+     "at": "@cooled",
+     "name": "freeze",
+     "vol": 0.45
+    },
+    {
+     "at": "@Without",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@June",
+     "name": "chirp",
+     "vol": 0.35
+    },
+    {
+     "at": "@failed",
+     "name": "wrong",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "globe",
+     "x": 620,
+     "y": 560,
+     "r": 290,
+     "in": 0,
+     "speed": 10
+    },
+    {
+     "type": "shade",
+     "color": "#757575",
+     "opacity": 0.35,
+     "in": "@ash"
+    },
+    {
+     "type": "text",
+     "text": "TAMBORA · 1815",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 200,
+     "in": "@Tambora"
+    },
+    {
+     "type": "text",
+     "text": "THE YEAR WITHOUT\nA SUMMER",
+     "font": "title",
+     "size": 80,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 360,
+     "in": "@Without"
+    },
+    {
+     "type": "calendar",
+     "x": 1400,
+     "y": 700,
+     "in": "@June",
+     "text": "JUNE"
+    },
+    {
+     "type": "snowfall",
+     "x": 1400,
+     "y": 650,
+     "w": 500,
+     "h": 400,
+     "n": 14,
+     "in": "@snow"
+    }
+   ]
+  },
+  {
+   "id": "v20",
+   "say": "And in 1883, the eruption of Krakatoa made what may be the loudest sound in recorded history. People heard it nearly five thousand kilometers away, and its pressure wave traveled around the whole Earth several times.",
+   "bg": "blue",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05,
+    "shake": [
+     {
+      "at": "@loudest",
+      "dur": 0.7,
+      "amt": 12
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@Krakatoa",
+     "name": "rumble",
+     "vol": 0.55
+    },
+    {
+     "at": "@loudest",
+     "name": "thud",
+     "vol": 0.6
+    },
+    {
+     "at": "@heard",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@pressure",
+     "name": "whoosh",
+     "vol": 0.5
+    }
+   ],
+   "items": [
+    {
+     "type": "globe",
+     "x": 960,
+     "y": 600,
+     "r": 280,
+     "in": 0,
+     "speed": 14
+    },
+    {
+     "type": "shock",
+     "x": 1060,
+     "y": 640,
+     "in": "@loudest"
+    },
+    {
+     "type": "text",
+     "text": "KRAKATOA · 1883",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 150,
+     "in": "@Krakatoa"
+    },
+    {
+     "type": "text",
+     "text": "HEARD ~4,800 KM AWAY",
+     "font": "title",
+     "size": 70,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 270,
+     "in": "@heard",
+     "out": "@pressure"
+    },
+    {
+     "type": "text",
+     "text": "AROUND THE WORLD, SEVERAL TIMES",
+     "font": "title",
+     "size": 64,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 270,
+     "in": "@pressure"
+    }
+   ]
+  },
+  {
+   "id": "v21",
+   "say": "Then there are supervolcanoes, like Yellowstone in the United States. A super eruption could bury a huge part of a continent in ash. The good news? The last one there was more than six hundred thousand years ago, and the chance of another in any given year is tiny.",
+   "bg": "grassland",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@supervolcanoes",
+     "name": "drumroll",
+     "vol": 0.4
+    },
+    {
+     "at": "@Yellowstone",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@bury",
+     "name": "rumble",
+     "vol": 0.5
+    },
+    {
+     "at": "@good",
+     "name": "chime",
+     "vol": 0.45
+    },
+    {
+     "at": "@tiny",
+     "name": "ding",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "tree",
+     "x": 300,
+     "y": 900,
+     "in": 0
+    },
+    {
+     "type": "deer",
+     "x": 620,
+     "y": 900,
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "SUPERVOLCANO",
+     "font": "title",
+     "size": 100,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 200,
+     "in": "@supervolcanoes"
+    },
+    {
+     "type": "text",
+     "text": "YELLOWSTONE",
+     "font": "title",
+     "size": 70,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 330,
+     "in": "@Yellowstone",
+     "out": "@good"
+    },
+    {
+     "type": "shade",
+     "color": "#616161",
+     "opacity": 0.45,
+     "in": "@bury",
+     "out": "@good"
+    },
+    {
+     "type": "text",
+     "text": "LAST ONE: 600,000+ YEARS AGO",
+     "font": "title",
+     "size": 60,
+     "color": "#66bb6a",
+     "outline": "#1f1d1a",
+     "x": 1250,
+     "y": 330,
+     "in": "@last"
+    },
+    {
+     "type": "text",
+     "text": "CHANCE PER YEAR: TINY",
+     "font": "title",
+     "size": 60,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1250,
+     "y": 440,
+     "in": "@tiny"
+    },
+    {
+     "type": "guy",
+     "x": 950,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@bury",
+       "pose": "scared",
+       "face": "scared"
+      },
+      {
+       "at": "@good",
+       "pose": "stand",
+       "face": "happy"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v22",
+   "say": "So how many volcanoes are out there? There are around one thousand three hundred fifty potentially active volcanoes on land, and dozens of them erupt every year. Most sit around the Pacific Ocean, in a giant horseshoe called the Ring of Fire.",
+   "bg": "blue",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@many",
+     "name": "think",
+     "vol": 0.4
+    },
+    {
+     "at": "@thousand",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@dozens",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@Ring",
+     "name": "fire",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "bignum",
+     "x": 620,
+     "y": 360,
+     "value": 1350,
+     "prefix": "~",
+     "size": 140,
+     "color": "#ff7043",
+     "in": "@thousand"
+    },
+    {
+     "type": "text",
+     "text": "ACTIVE ON LAND",
+     "font": "title",
+     "size": 60,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 620,
+     "y": 500,
+     "in": "@potentially"
+    },
+    {
+     "type": "text",
+     "text": "DOZENS ERUPT\nEVERY YEAR",
+     "font": "title",
+     "size": 70,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 620,
+     "y": 680,
+     "in": "@dozens"
+    },
+    {
+     "type": "globe",
+     "x": 1420,
+     "y": 560,
+     "r": 280,
+     "in": "@Pacific",
+     "speed": 6
+    },
+    {
+     "type": "text",
+     "text": "RING OF FIRE",
+     "font": "title",
+     "size": 90,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1420,
+     "y": 170,
+     "in": "@Ring"
+    }
+   ]
+  },
+  {
+   "id": "v23",
+   "say": "And that's just on land. Most of Earth's volcanic activity actually happens underwater, along the ocean floor, where new crust is being made all the time. There may be more than a million volcanoes hidden beneath the waves.",
+   "bg": "deep",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@underwater",
+     "name": "bubble",
+     "vol": 0.5
+    },
+    {
+     "at": "@crust",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@million",
+     "name": "ding",
+     "vol": 0.5
+    }
+   ],
+   "items": [
+    {
+     "type": "vent",
+     "x": 600,
+     "y": 950,
+     "in": "@underwater"
+    },
+    {
+     "type": "vent",
+     "x": 1350,
+     "y": 980,
+     "s": 0.8,
+     "in": "@underwater+0.4"
+    },
+    {
+     "type": "bubbles",
+     "x": 600,
+     "y": 700,
+     "in": "@underwater"
+    },
+    {
+     "type": "fish",
+     "x": 1500,
+     "y": 400,
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "MOSTLY UNDERWATER",
+     "font": "title",
+     "size": 90,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@underwater",
+     "out": "@million"
+    },
+    {
+     "type": "text",
+     "text": "1,000,000+ VOLCANOES?",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@million"
+    }
+   ]
+  },
+  {
+   "id": "v24",
+   "say": "Surprisingly, around eight hundred million people live within a hundred kilometers of an active volcano. Why? Volcanic soil is incredibly fertile, which makes it great for farming. Some of the world's best coffee grows on volcanic slopes.",
+   "bg": "grassland",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@eight",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@Why",
+     "name": "think",
+     "vol": 0.4
+    },
+    {
+     "at": "@fertile",
+     "name": "sparkle",
+     "vol": 0.45
+    },
+    {
+     "at": "@coffee",
+     "name": "pop",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "volcano",
+     "x": 1550,
+     "y": 900,
+     "w": 900,
+     "h": 420,
+     "in": 0
+    },
+    {
+     "type": "crowd",
+     "x": 620,
+     "y": 900,
+     "in": "@eight"
+    },
+    {
+     "type": "text",
+     "text": "~800 MILLION PEOPLE",
+     "font": "title",
+     "size": 80,
+     "color": "#2f7fb8",
+     "outline": "#1f1d1a",
+     "x": 700,
+     "y": 200,
+     "in": "@eight"
+    },
+    {
+     "type": "text",
+     "text": "FERTILE SOIL",
+     "font": "title",
+     "size": 80,
+     "color": "#66bb6a",
+     "outline": "#1f1d1a",
+     "x": 700,
+     "y": 330,
+     "in": "@fertile"
+    },
+    {
+     "type": "mug",
+     "x": 1100,
+     "y": 860,
+     "in": "@coffee"
+    },
+    {
+     "type": "text",
+     "text": "☕",
+     "font": "title",
+     "size": 90,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1100,
+     "y": 650,
+     "in": "@coffee"
+    }
+   ]
+  },
+  {
+   "id": "v25",
+   "say": "Volcanoes have built entire islands, like Hawaii and Iceland. In Iceland, heat from underground warms around nine out of ten homes. And over billions of years, gases from volcanoes helped create our atmosphere and oceans. Life as we know it might never have started without them.",
+   "bg": "ocean",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@islands",
+     "name": "whooshup",
+     "vol": 0.45
+    },
+    {
+     "at": "@Iceland",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@nine",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@atmosphere",
+     "name": "magic",
+     "vol": 0.45
+    },
+    {
+     "at": "@Life",
+     "name": "chime",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "volcano",
+     "x": 560,
+     "y": 900,
+     "w": 900,
+     "h": 380,
+     "smoke": true,
+     "in": "@islands"
+    },
+    {
+     "type": "house",
+     "x": 1400,
+     "y": 880,
+     "lit": true,
+     "in": "@homes"
+    },
+    {
+     "type": "text",
+     "text": "NEW ISLANDS",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 560,
+     "y": 220,
+     "in": "@islands",
+     "out": "@Iceland"
+    },
+    {
+     "type": "text",
+     "text": "ICELAND: 9 IN 10 HOMES\nHEATED FROM BELOW",
+     "font": "title",
+     "size": 64,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1250,
+     "y": 300,
+     "in": "@nine",
+     "out": "@atmosphere"
+    },
+    {
+     "type": "text",
+     "text": "AIR + OCEANS",
+     "font": "title",
+     "size": 90,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 1250,
+     "y": 260,
+     "in": "@atmosphere"
+    },
+    {
+     "type": "text",
+     "text": "LIFE!",
+     "font": "title",
+     "size": 110,
+     "color": "#66bb6a",
+     "outline": "#1f1d1a",
+     "x": 1250,
+     "y": 400,
+     "in": "@Life"
+    }
+   ]
+  },
+  {
+   "id": "v26",
+   "say": "Today, scientists watch volcanoes closely. They measure tiny earthquakes, track gases, and use satellites to spot the ground swelling as magma rises. They can't predict eruptions perfectly yet, but warnings have already saved thousands of lives.",
+   "bg": "blue",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@watch",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@earthquakes",
+     "name": "rumble",
+     "vol": 0.4
+    },
+    {
+     "at": "@gases",
+     "name": "whoosh",
+     "vol": 0.35
+    },
+    {
+     "at": "@satellites",
+     "name": "zip",
+     "vol": 0.4
+    },
+    {
+     "at": "@saved",
+     "name": "cheer",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "chart",
+     "x": 600,
+     "y": 760,
+     "w": 560,
+     "h": 380,
+     "bars": [
+      0.15,
+      0.25,
+      0.45,
+      0.9
+     ],
+     "labels": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU"
+     ],
+     "in": "@earthquakes"
+    },
+    {
+     "type": "satellite",
+     "x": 1400,
+     "y": 300,
+     "in": "@satellites"
+    },
+    {
+     "type": "guy",
+     "x": 1400,
+     "y": 900,
+     "pose": "point",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@saved",
+       "pose": "wave",
+       "face": "grin"
+      }
+     ],
+     "acc": [
+      "helmet",
+      "mask"
+     ],
+     "in": "@watch"
+    },
+    {
+     "type": "text",
+     "text": "QUAKES · GAS · SWELLING",
+     "font": "title",
+     "size": 70,
+     "color": "#2f7fb8",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 160,
+     "in": "@earthquakes"
+    },
+    {
+     "type": "text",
+     "text": "WARNINGS SAVE LIVES",
+     "font": "title",
+     "size": 80,
+     "color": "#66bb6a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 160,
+     "in": "@saved"
+    }
+   ]
+  },
+  {
+   "id": "v27",
+   "say": "So if you ever visit an active volcano, follow the rules. Stay on marked trails, listen to local warnings, keep away from low spots where gas can collect, and if officials say leave, leave. Lava is slow, but ash, gas, and pyroclastic flows are not.",
+   "bg": "storm",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@rules",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@trails",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@warnings",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@low",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@leave",
+     "name": "alarm",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "volcano",
+     "x": 1500,
+     "y": 900,
+     "w": 900,
+     "h": 460,
+     "in": 0
+    },
+    {
+     "type": "checklist",
+     "x": 700,
+     "y": 420,
+     "w": 620,
+     "items": [
+      "Stay on marked trails",
+      "Listen to warnings",
+      "Avoid low spots (gas)",
+      "Told to leave? LEAVE"
+     ],
+     "step": 1.6,
+     "in": "@trails"
+    },
+    {
+     "type": "guy",
+     "x": 1100,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@leave",
+       "pose": "point",
+       "face": "grin"
+      }
+     ],
+     "acc": [
+      "helmet",
+      "mask"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v28",
+   "say": "And volcanoes aren't just on Earth. Olympus Mons on Mars is the biggest volcano in the solar system, about two and a half times taller than Everest. And Jupiter's moon Io has hundreds of active volcanoes, some shooting plumes hundreds of kilometers into space.",
+   "bg": "space",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@Olympus",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@two",
+     "name": "whooshup",
+     "vol": 0.4
+    },
+    {
+     "at": "@Io",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@plumes",
+     "name": "whooshup",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "planet",
+     "x": 520,
+     "y": 600,
+     "r": 230,
+     "color": "#d84315",
+     "in": "@Olympus",
+     "out": "@Io"
+    },
+    {
+     "type": "text",
+     "text": "OLYMPUS MONS",
+     "font": "title",
+     "size": 80,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 520,
+     "y": 230,
+     "in": "@Olympus",
+     "out": "@Io"
+    },
+    {
+     "type": "text",
+     "text": "~2.5× EVEREST",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 400,
+     "in": "@two",
+     "out": "@Io"
+    },
+    {
+     "type": "planet",
+     "x": 700,
+     "y": 620,
+     "r": 210,
+     "color": "#fdd835",
+     "in": "@Io"
+    },
+    {
+     "type": "text",
+     "text": "IO",
+     "font": "title",
+     "size": 110,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 700,
+     "y": 300,
+     "in": "@Io"
+    },
+    {
+     "type": "text",
+     "text": "100s OF VOLCANOES",
+     "font": "title",
+     "size": 80,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 420,
+     "in": "@hundreds"
+    }
+   ]
+  },
+  {
+   "id": "v29",
+   "say": "So, if you fell into a volcano, you wouldn't sink like in the movies. You'd land on a crust of rock hotter than a furnace, surrounded by toxic gas. But the scariest thing about volcanoes isn't the lava at all. It's the ash, the gas, and those racing clouds of fire.",
+   "bg": "storm",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@sink",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@furnace",
+     "name": "fire",
+     "vol": 0.4
+    },
+    {
+     "at": "@toxic",
+     "name": "whoosh",
+     "vol": 0.35
+    },
+    {
+     "at": "@scariest",
+     "name": "drumroll",
+     "vol": 0.35
+    },
+    {
+     "at": "@clouds",
+     "name": "rumble",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "volcano",
+     "x": 1450,
+     "y": 900,
+     "w": 1000,
+     "h": 520,
+     "erupt": true,
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 500,
+     "y": 900,
+     "pose": "stand",
+     "face": "think",
+     "keys": [
+      {
+       "at": "@scariest",
+       "pose": "scared",
+       "face": "scared"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "NO SINKING",
+     "font": "title",
+     "size": 70,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 600,
+     "y": 200,
+     "in": "@sink"
+    },
+    {
+     "type": "text",
+     "text": "FURNACE-HOT CRUST",
+     "font": "title",
+     "size": 70,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 600,
+     "y": 300,
+     "in": "@furnace"
+    },
+    {
+     "type": "text",
+     "text": "TOXIC GAS",
+     "font": "title",
+     "size": 70,
+     "color": "#c5e1a5",
+     "outline": "#1f1d1a",
+     "x": 600,
+     "y": 400,
+     "in": "@toxic"
+    },
+    {
+     "type": "text",
+     "text": "ASH · GAS · CLOUDS OF FIRE",
+     "font": "title",
+     "size": 70,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 560,
+     "in": "@ash"
+    }
+   ]
+  },
+  {
+   "id": "v30",
+   "say": "Would you hike to the edge of a lava lake if you had the chance? Tell me in the comments. And if you like what-ifs like this, subscribe, so you don't miss the next one.",
+   "bg": "storm",
+   "ground": 900,
+   "hold": 0.6,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.04
+   },
+   "sfx": [
+    {
+     "at": "@hike",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@comments",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@subscribe",
+     "name": "sparkle",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "volcano",
+     "x": 1450,
+     "y": 900,
+     "w": 900,
+     "h": 440,
+     "glow": true,
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 560,
+     "y": 900,
+     "pose": "wave",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@comments",
+       "pose": "point",
+       "face": "grin"
+      }
+     ],
+     "acc": [
+      "helmet",
+      "mask"
+     ]
+    },
+    {
+     "type": "text",
+     "text": "WOULD YOU GO?",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1000,
+     "y": 230,
+     "in": "@hike"
+    },
+    {
+     "type": "text",
+     "text": "TELL ME IN THE COMMENTS",
+     "font": "title",
+     "size": 60,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1000,
+     "y": 360,
+     "in": "@comments"
+    }
+   ]
+  }
+ ],
+ "chapters": [
+  [
+   "v01",
+   "The fall"
+  ],
+  [
+   "v03",
+   "What's down there"
+  ],
+  [
+   "v06",
+   "Climbing to the rim"
+  ],
+  [
+   "v09",
+   "Would you sink?"
+  ],
+  [
+   "v12",
+   "The real dangers"
+  ],
+  [
+   "v19",
+   "Eruptions that changed the world"
+  ],
+  [
+   "v22",
+   "How many volcanoes are there?"
+  ],
+  [
+   "v24",
+   "The good side"
+  ],
+  [
+   "v26",
+   "Staying safe"
+  ],
+  [
+   "v28",
+   "Volcanoes in space"
+  ],
+  [
+   "v29",
+   "So what would happen?"
+  ]
+ ],
+ "short": {
+  "header": "What if you fell into a volcano?",
+  "scenes": [
+   {
+    "id": "vx1",
+    "say": "If you fell into a lava lake, you wouldn't sink like in the movies. Here's why.",
+    "bg": "storm",
+    "cam": {
+     "z0": 1.06,
+     "z1": 1.0
+    },
+    "sfx": [
+     {
+      "at": "@lava",
+      "name": "bubble",
+      "vol": 0.45
+     },
+     {
+      "at": "@sink",
+      "name": "wrong",
+      "vol": 0.45
+     }
+    ],
+    "items": [
+     {
+      "type": "lavalake",
+      "x": 960,
+      "y": 860,
+      "w": 2300,
+      "in": 0
+     },
+     {
+      "type": "text",
+      "text": "YOU WOULDN'T\nSINK?!",
+      "font": "title",
+      "size": 110,
+      "color": "#ffd54a",
+      "outline": "#1f1d1a",
+      "x": 960,
+      "y": 280,
+      "in": "@sink"
+     }
+    ]
+   },
+   "v09",
+   "v10",
+   {
+    "id": "vo1",
+    "say": "Full video on the channel.",
+    "bg": "blue",
+    "ground": 900,
+    "hold": 0.6,
+    "items": [
+     {
+      "type": "guy",
+      "x": 960,
+      "y": 900,
+      "pose": "wave",
+      "face": "happy"
+     },
+     {
+      "type": "text",
+      "text": "FOLLOW FOR MORE\nWHAT-IFS",
+      "font": "title",
+      "size": 90,
+      "color": "#ffd54a",
+      "outline": "#1f1d1a",
+      "x": 960,
+      "y": 300,
+      "in": 0
+     }
+    ]
+   }
+  ]
+ },
+ "extra_shorts": [
+  {
+   "header": "Faster than a car 😱",
+   "title": "The volcano danger that is faster than a car 😱 #whatif #volcano",
+   "description": "Lava is slow. Pyroclastic flows are not. Plus the prisoner who survived one in his cell. Full video on the channel! #whatif #volcano #science #animation",
+   "scenes": [
+    "v13",
+    "v14",
+    {
+     "id": "vo2",
+     "say": "Full video on the channel.",
+     "bg": "blue",
+     "ground": 900,
+     "hold": 0.6,
+     "items": [
+      {
+       "type": "guy",
+       "x": 960,
+       "y": 900,
+       "pose": "wave",
+       "face": "happy"
+      },
+      {
+       "type": "text",
+       "text": "FOLLOW FOR MORE\nWHAT-IFS",
+       "font": "title",
+       "size": 90,
+       "color": "#ffd54a",
+       "outline": "#1f1d1a",
+       "x": 960,
+       "y": 300,
+       "in": 0
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "thumb": {
+  "bg": "storm",
+  "ground": 900,
+  "items": [
+   {
+    "type": "volcano",
+    "x": 1350,
+    "y": 900,
+    "w": 1300,
+    "h": 640,
+    "erupt": true,
+    "flows": 2
+   },
+   {
+    "type": "guy",
+    "x": 520,
+    "y": 900,
+    "s": 1.05,
+    "pose": "scared",
+    "face": "scared"
+   },
+   {
+    "type": "text",
+    "text": "1,200°C",
+    "font": "title",
+    "size": 170,
+    "color": "#ff7043",
+    "outline": "#1f1d1a",
+    "x": 560,
+    "y": 260
+   },
+   {
+    "type": "text",
+    "text": "WOULD YOU SINK?",
+    "font": "title",
+    "size": 70,
+    "color": "#ffffff",
+    "outline": "#1f1d1a",
+    "x": 560,
+    "y": 430
+   }
+  ]
+ },
+ "meta": {
+  "titles": [
+   "What If You Fell Into a Volcano?",
+   "What Really Happens If You Fall Into Lava? (Animated)",
+   "You Wouldn't Sink: What Falling Into a Volcano Is Really Like"
+  ],
+  "description": "What would really happen if you fell into a volcano?\n\nIn this animated what-if, we climb to the rim of a lava lake and find out why you wouldn't sink like in the movies, then look at the dangers that are far worse than lava: toxic gas, pyroclastic flows, ash, lava bombs and lahars. Plus the eruptions that changed the world, a million hidden volcanoes, the good side of volcanoes and the biggest volcanoes in the solar system.\n\nChapters\n0:00 The fall\nNumbers are rounded estimates. Never go near an active volcano without local guides and official permission.\n\nWould you hike to the edge of a lava lake? Tell me in the comments!\n\n#whatif #volcano #lava #science #animation",
+  "tags": [
+   "what if",
+   "volcano",
+   "lava",
+   "what if you fell into a volcano",
+   "falling into lava",
+   "lava lake",
+   "pyroclastic flow",
+   "pompeii",
+   "krakatoa",
+   "yellowstone",
+   "supervolcano",
+   "ring of fire",
+   "science",
+   "stick figure animation",
+   "hypothetical"
+  ],
+  "short_title": "You wouldn't sink in lava 🌋 #whatif #volcano",
+  "short_description": "If you fell into a lava lake, you wouldn't sink like in the movies. Here's why. Full video on the channel! #whatif #volcano #science #animation",
+  "pinned_comment": "Fun fact: lava is about three times denser than water, so even a bag of garbage just sits on top of it. Would you hike to a lava lake? 🌋👇"
+ }
+}

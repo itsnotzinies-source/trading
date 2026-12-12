@@ -291,7 +291,7 @@ export const Snowfall: PropFC = ({it, lt, k}) => {
         const s = 4 + r() * 6;
         const y = (y0 + lt * sp * (0.7 + s / 10)) % h;
         const x = (((x0 + lt * wind + Math.sin(lt * 2 + i) * 20) % w) + w) % w;
-        return <circle key={i} cx={x - w / 2} cy={y - h / 2} r={s} fill="#ffffff" opacity={0.9} />;
+        return <circle key={i} cx={x - w / 2} cy={y - h / 2} r={s} fill={str(it.color, '#ffffff')} opacity={0.9} />;
       })}
     </g>
   );
