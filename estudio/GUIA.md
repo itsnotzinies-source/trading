@@ -93,7 +93,7 @@ Os vídeos não vão para o git, porque são grandes. Estão na galeria (ver o r
 - O mesmo ficheiro vertical, com a descrição do Short e 3 a 5 hashtags.
 - O TikTok pede que se marque conteúdo gerado por IA que seja realista. Estes vídeos são desenhos animados, mas a voz é sintética, por isso recomendo ligar a etiqueta "Conteúdo gerado por IA" para não haver problemas.
 
-## 4. Calendário de publicação (13/12/2026 a 23/01/2027)
+## 4. Calendário de publicação (12/12/2026 a 22/01/2027)
 
 Um vídeo longo a cada dois dias e um Short por dia, durante 42 dias. Cada Short vai para o YouTube Shorts, o TikTok e o Instagram (Reels). Horas de Portugal: os longos às 18:00 (13:00 em Nova Iorque) e os Shorts às 20:00 (15:00 em Nova Iorque), depois do longo, porque dizem "full video on the channel".
 
@@ -109,48 +109,48 @@ A folha `out/calendario/Beanie_Ponders_calendario.xlsx` tem cada publicação nu
 
 | Dia | Data | 18:00 YouTube (longo) | 20:00 Short (YouTube, TikTok, Instagram) |
 |---|---|---|---|
-| 1 | 13/12/2026 (dom) | You Never Had to Sleep Again | Short 1 de "You Never Had to Sleep Again" |
-| 2 | 14/12/2026 (seg) | — | Short 2 de "You Never Had to Sleep Again" |
-| 3 | 15/12/2026 (ter) | You Could Stop Time | Short 1 de "You Could Stop Time" |
-| 4 | 16/12/2026 (qua) | — | Short 2 de "You Could Stop Time" |
-| 5 | 17/12/2026 (qui) | The Internet Disappeared for a Week | Short 1 de "The Internet Disappeared for a Week" |
-| 6 | 18/12/2026 (sex) | — | Short 2 de "The Internet Disappeared for a Week" |
-| 7 | 19/12/2026 (sáb) | You Won the Lottery Tomorrow | Short 1 de "You Won the Lottery Tomorrow" |
-| 8 | 20/12/2026 (dom) | — | Short 2 de "You Won the Lottery Tomorrow" |
-| 9 | 21/12/2026 (seg) | The Moon Disappeared | Short 1 de "The Moon Disappeared" |
-| 10 | 22/12/2026 (ter) | — | Short 2 de "The Moon Disappeared" |
-| 11 | 23/12/2026 (qua) | You Lived on Mars | Short 1 de "You Lived on Mars" |
-| 12 | 24/12/2026 (qui) | — | Short 2 de "You Lived on Mars" |
-| 13 | 25/12/2026 (sex) | You Could Breathe Underwater | Short 1 de "You Could Breathe Underwater" |
-| 14 | 26/12/2026 (sáb) | — | Short 2 de "You Could Breathe Underwater" |
-| 15 | 27/12/2026 (dom) | You Were the Size of an Ant | Short 1 de "You Were the Size of an Ant" |
-| 16 | 28/12/2026 (seg) | — | Short 2 de "You Were the Size of an Ant" |
-| 17 | 29/12/2026 (ter) | The Sun Disappeared | Short 1 de "The Sun Disappeared" |
-| 18 | 30/12/2026 (qua) | — | Short 2 de "The Sun Disappeared" |
-| 19 | 31/12/2026 (qui) | Earth Stopped Spinning | Short 1 de "Earth Stopped Spinning" |
-| 20 | 01/01/2027 (sex) | — | Short 2 de "Earth Stopped Spinning" |
-| 21 | 02/01/2027 (sáb) | You Fell Into a Black Hole | Short 1 de "You Fell Into a Black Hole" |
-| 22 | 03/01/2027 (dom) | — | Short 2 de "You Fell Into a Black Hole" |
-| 23 | 04/01/2027 (seg) | All the Bees Disappeared | Short 1 de "All the Bees Disappeared" |
-| 24 | 05/01/2027 (ter) | — | Short 2 de "All the Bees Disappeared" |
-| 25 | 06/01/2027 (qua) | Dinosaurs Never Went Extinct | Short 1 de "Dinosaurs Never Went Extinct" |
-| 26 | 07/01/2027 (qui) | — | Short 2 de "Dinosaurs Never Went Extinct" |
-| 27 | 08/01/2027 (sex) | Gravity Suddenly Doubled | Short 1 de "Gravity Suddenly Doubled" |
-| 28 | 09/01/2027 (sáb) | — | Short 2 de "Gravity Suddenly Doubled" |
-| 29 | 10/01/2027 (dom) | You Became Invisible | Short 1 de "You Became Invisible" |
-| 30 | 11/01/2027 (seg) | — | Short 2 de "You Became Invisible" |
-| 31 | 12/01/2027 (ter) | All of Antarctica's Ice Melted | Short 1 de "All of Antarctica's Ice Melted" |
-| 32 | 13/01/2027 (qua) | — | Short 2 de "All of Antarctica's Ice Melted" |
-| 33 | 14/01/2027 (qui) | You Could Live Forever | Short 1 de "You Could Live Forever" |
-| 34 | 15/01/2027 (sex) | — | Short 2 de "You Could Live Forever" |
-| 35 | 16/01/2027 (sáb) | Earth Had Rings | Short 1 de "Earth Had Rings" |
-| 36 | 17/01/2027 (dom) | — | Short 2 de "Earth Had Rings" |
-| 37 | 18/01/2027 (seg) | You Lived on the Moon | Short 1 de "You Lived on the Moon" |
-| 38 | 19/01/2027 (ter) | — | Short 2 de "You Lived on the Moon" |
-| 39 | 20/01/2027 (qua) | You Were 10 Times Bigger | Short 1 de "You Were 10 Times Bigger" |
-| 40 | 21/01/2027 (qui) | — | Short 2 de "You Were 10 Times Bigger" |
-| 41 | 22/01/2027 (sex) | You Were the Last Person on Earth | Short 1 de "You Were the Last Person on Earth" |
-| 42 | 23/01/2027 (sáb) | — | Short 2 de "You Were the Last Person on Earth" |
+| 1 | 12/12/2026 (sáb) | You Never Had to Sleep Again | Short 1 de "You Never Had to Sleep Again" |
+| 2 | 13/12/2026 (dom) | — | Short 2 de "You Never Had to Sleep Again" |
+| 3 | 14/12/2026 (seg) | You Could Stop Time | Short 1 de "You Could Stop Time" |
+| 4 | 15/12/2026 (ter) | — | Short 2 de "You Could Stop Time" |
+| 5 | 16/12/2026 (qua) | The Internet Disappeared for a Week | Short 1 de "The Internet Disappeared for a Week" |
+| 6 | 17/12/2026 (qui) | — | Short 2 de "The Internet Disappeared for a Week" |
+| 7 | 18/12/2026 (sex) | You Won the Lottery Tomorrow | Short 1 de "You Won the Lottery Tomorrow" |
+| 8 | 19/12/2026 (sáb) | — | Short 2 de "You Won the Lottery Tomorrow" |
+| 9 | 20/12/2026 (dom) | The Moon Disappeared | Short 1 de "The Moon Disappeared" |
+| 10 | 21/12/2026 (seg) | — | Short 2 de "The Moon Disappeared" |
+| 11 | 22/12/2026 (ter) | You Lived on Mars | Short 1 de "You Lived on Mars" |
+| 12 | 23/12/2026 (qua) | — | Short 2 de "You Lived on Mars" |
+| 13 | 24/12/2026 (qui) | You Could Breathe Underwater | Short 1 de "You Could Breathe Underwater" |
+| 14 | 25/12/2026 (sex) | — | Short 2 de "You Could Breathe Underwater" |
+| 15 | 26/12/2026 (sáb) | You Were the Size of an Ant | Short 1 de "You Were the Size of an Ant" |
+| 16 | 27/12/2026 (dom) | — | Short 2 de "You Were the Size of an Ant" |
+| 17 | 28/12/2026 (seg) | The Sun Disappeared | Short 1 de "The Sun Disappeared" |
+| 18 | 29/12/2026 (ter) | — | Short 2 de "The Sun Disappeared" |
+| 19 | 30/12/2026 (qua) | Earth Stopped Spinning | Short 1 de "Earth Stopped Spinning" |
+| 20 | 31/12/2026 (qui) | — | Short 2 de "Earth Stopped Spinning" |
+| 21 | 01/01/2027 (sex) | You Fell Into a Black Hole | Short 1 de "You Fell Into a Black Hole" |
+| 22 | 02/01/2027 (sáb) | — | Short 2 de "You Fell Into a Black Hole" |
+| 23 | 03/01/2027 (dom) | All the Bees Disappeared | Short 1 de "All the Bees Disappeared" |
+| 24 | 04/01/2027 (seg) | — | Short 2 de "All the Bees Disappeared" |
+| 25 | 05/01/2027 (ter) | Dinosaurs Never Went Extinct | Short 1 de "Dinosaurs Never Went Extinct" |
+| 26 | 06/01/2027 (qua) | — | Short 2 de "Dinosaurs Never Went Extinct" |
+| 27 | 07/01/2027 (qui) | Gravity Suddenly Doubled | Short 1 de "Gravity Suddenly Doubled" |
+| 28 | 08/01/2027 (sex) | — | Short 2 de "Gravity Suddenly Doubled" |
+| 29 | 09/01/2027 (sáb) | You Became Invisible | Short 1 de "You Became Invisible" |
+| 30 | 10/01/2027 (dom) | — | Short 2 de "You Became Invisible" |
+| 31 | 11/01/2027 (seg) | All of Antarctica's Ice Melted | Short 1 de "All of Antarctica's Ice Melted" |
+| 32 | 12/01/2027 (ter) | — | Short 2 de "All of Antarctica's Ice Melted" |
+| 33 | 13/01/2027 (qua) | You Could Live Forever | Short 1 de "You Could Live Forever" |
+| 34 | 14/01/2027 (qui) | — | Short 2 de "You Could Live Forever" |
+| 35 | 15/01/2027 (sex) | Earth Had Rings | Short 1 de "Earth Had Rings" |
+| 36 | 16/01/2027 (sáb) | — | Short 2 de "Earth Had Rings" |
+| 37 | 17/01/2027 (dom) | You Lived on the Moon | Short 1 de "You Lived on the Moon" |
+| 38 | 18/01/2027 (seg) | — | Short 2 de "You Lived on the Moon" |
+| 39 | 19/01/2027 (ter) | You Were 10 Times Bigger | Short 1 de "You Were 10 Times Bigger" |
+| 40 | 20/01/2027 (qua) | — | Short 2 de "You Were 10 Times Bigger" |
+| 41 | 21/01/2027 (qui) | You Were the Last Person on Earth | Short 1 de "You Were the Last Person on Earth" |
+| 42 | 22/01/2027 (sex) | — | Short 2 de "You Were the Last Person on Earth" |
 
 Publicar sempre à mesma hora ajuda. Ao fim de duas semanas, o YouTube Studio (separador "Público") mostra a que horas os teus espectadores estão online, e passas a usar essa hora.
 

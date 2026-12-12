@@ -21,7 +21,7 @@ from openpyxl.utils import get_column_letter
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, 'out', 'calendario')
 CHANNEL = 'Beanie Ponders'
-START = dt.date.fromisoformat(sys.argv[1]) if len(sys.argv) > 1 else dt.date(2026, 12, 13)
+START = dt.date.fromisoformat(sys.argv[1]) if len(sys.argv) > 1 else dt.date(2026, 12, 12)
 LONG_TIME = '18:00'   # hora de Portugal; 13:00 em Nova Iorque
 SHORT_TIME = '20:00'  # 15:00 em Nova Iorque; depois do longo
 LAST = ['ep05-last-person']  # tema parecido com um texto conhecido: fica para o fim
