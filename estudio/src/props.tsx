@@ -15,6 +15,7 @@ import {Acid, Alveoli, Bacteria, Capillary, Eyeball, Heart, Kidney, Liver, Mite,
 import {Fulgurite, Lichtenberg, Lightning, Streamer, Tower} from './stormprops';
 import {Crevasse, Everest, Fossil, O2Tank, Pot, PrayerFlags, Ridge, Serac, Snowfall, Tent} from './mountainprops';
 import {Greenhouse, IceCore, IceSheet, PolarBase, Sauna, SouthPole} from './polarprops';
+import {AshPlume, LavaBomb, LavaLake, PyroFlow, Volcano} from './volcanoprops';
 
 export type PropFC = React.FC<{it: Item; t: number; lt: number; k: number; accent: string; dark?: boolean}>;
 
@@ -2255,6 +2256,7 @@ export const PROPS: Record<string, PropFC> = {
   mite: Mite, capillary: Capillary, platelet: Platelet, kidney: Kidney, liver: Liver, eyeball: Eyeball, lightning: Lightning, streamer: Streamer, lichtenberg: Lichtenberg, fulgurite: Fulgurite, tower: Tower,
   everest: Everest, tent: Tent, crevasse: Crevasse, serac: Serac, o2tank: O2Tank, prayerflags: PrayerFlags, pot: Pot, fossil: Fossil, snowfall: Snowfall, ridge: Ridge,
   polarbase: PolarBase, southpole: SouthPole, icecore: IceCore, icesheet: IceSheet, greenhouse: Greenhouse, sauna: Sauna,
+  volcano: Volcano, lavalake: LavaLake, ashplume: AshPlume, pyroflow: PyroFlow, lavabomb: LavaBomb,
   gasgiant: GasGiant,
   pluto: Pluto,
   tub: Tub,
