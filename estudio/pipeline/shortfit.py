@@ -22,7 +22,7 @@ PROP_HALF = {
     'ticket': 90, 'quake': 200, 'glass': 40, 'card': 70, 'letter': 70, 'papermap': 120, 'lamp': 60,
     'nightstand': 60, 'clock': 120, 'digital': 160, 'chair': 70, 'books': 80, 'shelf': 140, 'can': 50,
     'bolt': 60, 'trash': 60, 'leaf': 60, 'cube': 120, 'drop': 60, 'fire': 70, 'blanket': 200,
-    'bee': 80, 'flower': 70, 'fruit': 75,
+    'bee': 80, 'flower': 70, 'fruit': 75, 'dino': 340,
 }
 # elementos de cenário que podem (e devem) sair das margens
 DECOR = {'shade', 'confetti', 'stars', 'rain', 'sea', 'wave', 'road', 'skyline', 'zzz', 'burst', 'bubbles',
@@ -41,8 +41,11 @@ def item_half(it):
         return float(it.get('size', 60)) * f * n / 2 + (25 if it.get('box') or it.get('marker') else 0)
     if t == 'bignum':
         txt = f"{it.get('prefix', '')}{it.get('value', '')}{it.get('suffix', '')}"
-        w1 = float(it.get('size', 160)) * 0.58 * len(txt) / 2
-        w2 = float(it.get('labelSize', 44)) * 0.52 * len(str(it.get('label', ''))) / 2
+        size = float(it.get('size', 230))
+        label = str(it.get('label', ''))
+        ls = float(it.get('labelSize', min(size * 0.3, 1500 / max(8, len(label) or 1))))
+        w1 = size * 0.58 * len(txt) / 2
+        w2 = ls * 0.62 * len(label) / 2  # Kalam em maiúsculas é largo
         return max(w1, w2)
     if t == 'guy':
         return 75 * s

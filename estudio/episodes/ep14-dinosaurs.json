@@ -1,0 +1,1056 @@
+{
+ "id": "ep14-dinosaurs",
+ "title": "What If Dinosaurs Never Went Extinct?",
+ "voice": "am_michael",
+ "speed": 1.05,
+ "accent": "#f2a541",
+ "captions": "long",
+ "music": {
+  "mood": "upbeat",
+  "seed": 127,
+  "vol": 0.08
+ },
+ "scenes": [
+  {
+   "id": "d01",
+   "say": "About 66 million years ago, a space rock roughly 10 kilometers wide slammed into Earth. But what if it had missed?",
+   "bg": "dusk",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06,
+    "shake": [
+     {
+      "at": "@slammed",
+      "dur": 1.0,
+      "amt": 14
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@space",
+     "name": "whoosh",
+     "vol": 0.5
+    },
+    {
+     "at": "@slammed",
+     "name": "rumble",
+     "vol": 0.6
+    }
+   ],
+   "items": [
+    {
+     "type": "dino",
+     "x": 600,
+     "y": 900,
+     "kind": "long",
+     "s": 0.7
+    },
+    {
+     "type": "dino",
+     "x": 1250,
+     "y": 900,
+     "kind": "trex",
+     "s": 0.8
+    },
+    {
+     "type": "rock",
+     "x": 1850,
+     "y": 80,
+     "w": 120,
+     "h": 90,
+     "color": "#8d6e63",
+     "in": "@space",
+     "to": [
+      {
+       "at": "@slammed",
+       "x": 1760,
+       "y": 860
+      }
+     ],
+     "out": "@slammed+0.05",
+     "exit": "none"
+    },
+    {
+     "type": "fire",
+     "x": 1900,
+     "y": 60,
+     "s": 0.6,
+     "in": "@space",
+     "to": [
+      {
+       "at": "@slammed",
+       "x": 1800,
+       "y": 820
+      }
+     ],
+     "out": "@slammed",
+     "exit": "none"
+    },
+    {
+     "type": "burst",
+     "x": 1760,
+     "y": 850,
+     "r": 320,
+     "color": "#ffcc80",
+     "in": "@slammed",
+     "out": "@slammed+0.8",
+     "sfx": false
+    },
+    {
+     "type": "text",
+     "text": "66 MILLION\nYEARS AGO",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 600,
+     "y": 200,
+     "in": "@66",
+     "out": "@missed"
+    },
+    {
+     "type": "text",
+     "text": "WHAT IF IT\nMISSED?",
+     "font": "title",
+     "size": 100,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 700,
+     "y": 230,
+     "in": "@missed",
+     "enter": "zoom"
+    }
+   ]
+  },
+  {
+   "id": "d02",
+   "say": "That impact wiped out about three quarters of all species on Earth, including every one of the giant dinosaurs.",
+   "bg": "peach",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "items": [
+    {
+     "type": "chart",
+     "x": 1250,
+     "y": 820,
+     "bars": [
+      3,
+      1
+     ],
+     "labels": [
+      "gone",
+      "survived"
+     ],
+     "colors": [
+      "#ef5350",
+      "#66bb6a"
+     ],
+     "in": "@three",
+     "w": 420,
+     "h": 320
+    },
+    {
+     "type": "text",
+     "text": "~75% OF SPECIES",
+     "font": "title",
+     "size": 80,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1250,
+     "y": 260,
+     "in": "@quarters"
+    },
+    {
+     "type": "dino",
+     "x": 480,
+     "y": 900,
+     "kind": "trex",
+     "s": 0.7,
+     "out": "@giant",
+     "exit": "fade"
+    },
+    {
+     "type": "mark",
+     "kind": "x",
+     "x": 480,
+     "y": 700,
+     "s": 1.3,
+     "in": "@giant"
+    }
+   ]
+  },
+  {
+   "id": "d03",
+   "say": "But here's a twist. Dinosaurs never completely disappeared. Birds are dinosaurs. The pigeon on your street is a distant cousin of T. rex.",
+   "bg": "street",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "sfx": [
+    {
+     "at": "@pigeon",
+     "name": "chirp",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "bird",
+     "x": 1250,
+     "y": 860,
+     "s": 1.6,
+     "in": "@birds"
+    },
+    {
+     "type": "text",
+     "text": "BIRDS = DINOSAURS",
+     "font": "title",
+     "size": 80,
+     "color": "#ffffff",
+     "box": "#43a047",
+     "x": 1150,
+     "y": 230,
+     "in": "@dinosaurs#2",
+     "rot": -2
+    },
+    {
+     "type": "dino",
+     "x": 1600,
+     "y": 900,
+     "kind": "trex",
+     "s": 0.45,
+     "flip": true,
+     "in": "@cousin"
+    },
+    {
+     "type": "text",
+     "text": "COUSINS",
+     "font": "title",
+     "size": 70,
+     "color": "#f2a541",
+     "outline": "#1f1d1a",
+     "x": 1420,
+     "y": 520,
+     "in": "@cousin"
+    },
+    {
+     "type": "guy",
+     "x": 550,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@twist",
+       "pose": "pointUp",
+       "face": "smirk"
+      },
+      {
+       "at": "@pigeon",
+       "pose": "point",
+       "face": "happy"
+      },
+      {
+       "at": "@cousin",
+       "pose": "shock",
+       "face": "wow"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d04",
+   "say": "If the asteroid had missed, the big dinosaurs would probably have kept ruling the land. And mammals, our ancestors, might have stayed small, hiding in the shadows.",
+   "bg": "grassland",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "items": [
+    {
+     "type": "dino",
+     "x": 650,
+     "y": 900,
+     "kind": "long",
+     "s": 0.9,
+     "walk": true,
+     "to": [
+      {
+       "at": "end",
+       "x": 750
+      }
+     ]
+    },
+    {
+     "type": "dino",
+     "x": 1180,
+     "y": 900,
+     "kind": "trex",
+     "s": 0.9,
+     "flip": true
+    },
+    {
+     "type": "text",
+     "text": "STILL IN CHARGE",
+     "font": "title",
+     "size": 80,
+     "color": "#ffffff",
+     "box": "#e53935",
+     "x": 1000,
+     "y": 160,
+     "in": "@ruling",
+     "rot": -2
+    },
+    {
+     "type": "rock",
+     "x": 1730,
+     "y": 900,
+     "w": 200,
+     "h": 110,
+     "in": "@hiding"
+    },
+    {
+     "type": "text",
+     "text": "TINY MAMMALS",
+     "font": "title",
+     "size": 50,
+     "x": 1700,
+     "y": 690,
+     "in": "@mammals"
+    },
+    {
+     "type": "text",
+     "text": "?",
+     "font": "title",
+     "size": 70,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1730,
+     "y": 830,
+     "in": "@shadows"
+    }
+   ]
+  },
+  {
+   "id": "d05",
+   "say": "Which means humans might never have shown up at all. No cities, no pizza, and nobody to ask what-if questions.",
+   "bg": "lavender",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "items": [
+    {
+     "type": "guy",
+     "x": 600,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@never",
+       "pose": "shock",
+       "face": "shock"
+      },
+      {
+       "at": "@pizza",
+       "pose": "sad",
+       "face": "cry"
+      }
+     ],
+     "fade": {
+      "at": "@never",
+      "dur": 3
+     }
+    },
+    {
+     "type": "skyline",
+     "x": 1300,
+     "y": 900,
+     "in": "@cities",
+     "out": "@pizza"
+    },
+    {
+     "type": "mark",
+     "kind": "x",
+     "x": 1300,
+     "y": 650,
+     "s": 1.4,
+     "in": "@cities+0.3",
+     "out": "@pizza"
+    },
+    {
+     "type": "text",
+     "text": "NO HUMANS?",
+     "font": "title",
+     "size": 110,
+     "color": "#f2a541",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 260,
+     "in": "@humans",
+     "enter": "zoom"
+    },
+    {
+     "type": "text",
+     "text": "NO PIZZA",
+     "font": "title",
+     "size": 80,
+     "color": "#ffffff",
+     "box": "#e53935",
+     "x": 1300,
+     "y": 620,
+     "in": "@pizza",
+     "rot": -3
+    }
+   ]
+  },
+  {
+   "id": "d06",
+   "say": "But let's say we made it anyway. Picture sharing the planet with a T. rex. About 12 meters long, heavier than an elephant, with one of the strongest bites of any land animal ever.",
+   "bg": "grassland",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06,
+    "punch": [
+     {
+      "at": "@bites",
+      "amt": 0.1
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@bites",
+     "name": "thud",
+     "vol": 0.5
+    }
+   ],
+   "items": [
+    {
+     "type": "dino",
+     "x": 1150,
+     "y": 900,
+     "kind": "trex",
+     "s": 1.45,
+     "flip": true,
+     "in": "@picture",
+     "out": "@bites",
+     "exit": "none"
+    },
+    {
+     "type": "dino",
+     "x": 1150,
+     "y": 900,
+     "kind": "trex",
+     "s": 1.45,
+     "flip": true,
+     "roar": true,
+     "in": "@bites",
+     "enter": "none"
+    },
+    {
+     "type": "text",
+     "text": "12 METERS",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1250,
+     "y": 150,
+     "in": "@12"
+    },
+    {
+     "type": "text",
+     "text": "> 1 ELEPHANT",
+     "font": "title",
+     "size": 64,
+     "x": 1250,
+     "y": 260,
+     "in": "@elephant"
+    },
+    {
+     "type": "text",
+     "text": "MEGA BITE",
+     "font": "title",
+     "size": 90,
+     "color": "#ffffff",
+     "box": "#e53935",
+     "x": 600,
+     "y": 300,
+     "in": "@bites",
+     "rot": -4
+    },
+    {
+     "type": "guy",
+     "x": 450,
+     "y": 900,
+     "s": 0.6,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@picture",
+       "pose": "shock",
+       "face": "wow"
+      },
+      {
+       "at": "@bites",
+       "pose": "scared",
+       "face": "scared"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d07",
+   "say": "Farming would be tricky. A herd of giant plant-eaters could flatten a field in an afternoon. Some of the biggest dinosaurs weighed as much as ten elephants.",
+   "bg": "sky",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@flatten",
+     "name": "thud",
+     "vol": 0.5
+    }
+   ],
+   "items": [
+    {
+     "type": "grass",
+     "x": 1200,
+     "y": 900,
+     "w": 800,
+     "n": 14,
+     "h": 200,
+     "color": "#d4a72c",
+     "out": "@flatten",
+     "exit": "fade"
+    },
+    {
+     "type": "dino",
+     "x": 2300,
+     "y": 900,
+     "kind": "long",
+     "s": 0.8,
+     "walk": true,
+     "in": "@herd",
+     "to": [
+      {
+       "at": "@herd",
+       "x": 2300
+      },
+      {
+       "at": "end",
+       "x": 1300
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "= 10 ELEPHANTS",
+     "font": "title",
+     "size": 80,
+     "color": "#f2a541",
+     "outline": "#1f1d1a",
+     "x": 1200,
+     "y": 200,
+     "in": "@ten"
+    },
+    {
+     "type": "guy",
+     "x": 450,
+     "y": 900,
+     "pose": "stand",
+     "face": "happy",
+     "hold": "broom",
+     "keys": [
+      {
+       "at": "@tricky",
+       "pose": "think",
+       "face": "worried"
+      },
+      {
+       "at": "@flatten",
+       "pose": "facepalm",
+       "face": "sad"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d08",
+   "say": "Cities would need dinosaur-proof walls. And your morning commute might include waiting for a herd to cross the highway.",
+   "bg": "street",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@waiting",
+     "name": "honk",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "car",
+     "x": 450,
+     "y": 900,
+     "s": 0.9
+    },
+    {
+     "type": "dino",
+     "x": 1250,
+     "y": 900,
+     "kind": "long",
+     "s": 0.75,
+     "walk": true,
+     "in": "@herd",
+     "to": [
+      {
+       "at": "@herd",
+       "x": 1250
+      },
+      {
+       "at": "end",
+       "x": 1450
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "DINO CROSSING",
+     "font": "title",
+     "size": 70,
+     "color": "#1f1d1a",
+     "box": "#ffd54a",
+     "x": 1250,
+     "y": 180,
+     "in": "@commute",
+     "rot": 2
+    },
+    {
+     "type": "text",
+     "text": "DINO-PROOF WALLS",
+     "font": "title",
+     "size": 70,
+     "x": 960,
+     "y": 320,
+     "in": "@walls",
+     "out": "@commute"
+    }
+   ]
+  },
+  {
+   "id": "d09",
+   "say": "Fun fact: T. rex lived closer in time to us than to Stegosaurus. Stegosaurus had already been gone for around 80 million years when T. rex showed up.",
+   "bg": "paper",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "items": [
+    {
+     "type": "arrow",
+     "x": 300,
+     "y": 500,
+     "x2": 1320,
+     "y2": 0,
+     "bend": 0,
+     "in": "@fun"
+    },
+    {
+     "type": "text",
+     "text": "STEGOSAURUS",
+     "font": "title",
+     "size": 50,
+     "x": 330,
+     "y": 420,
+     "in": "@stegosaurus"
+    },
+    {
+     "type": "text",
+     "text": "T. REX",
+     "font": "title",
+     "size": 56,
+     "color": "#43a047",
+     "outline": "#1f1d1a",
+     "x": 1000,
+     "y": 420,
+     "in": "@rex"
+    },
+    {
+     "type": "text",
+     "text": "YOU",
+     "font": "title",
+     "size": 56,
+     "color": "#f2a541",
+     "outline": "#1f1d1a",
+     "x": 1580,
+     "y": 420,
+     "in": "@us"
+    },
+    {
+     "type": "text",
+     "text": "~80 MILLION YEARS",
+     "font": "title",
+     "size": 44,
+     "x": 660,
+     "y": 590,
+     "in": "@80"
+    },
+    {
+     "type": "text",
+     "text": "~66 MILLION YEARS",
+     "font": "title",
+     "size": 44,
+     "x": 1290,
+     "y": 590,
+     "in": "@80+0.6"
+    },
+    {
+     "type": "guy",
+     "x": 1580,
+     "y": 900,
+     "s": 0.6,
+     "pose": "wave",
+     "face": "happy",
+     "in": "@us"
+    },
+    {
+     "type": "dino",
+     "x": 1000,
+     "y": 900,
+     "kind": "trex",
+     "s": 0.45,
+     "in": "@rex"
+    }
+   ]
+  },
+  {
+   "id": "d10",
+   "say": "So in a way, dinosaurs never really left. If you want to see one today, just go and look at a chicken.",
+   "bg": "grassland",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.08,
+    "x1": 1100
+   },
+   "sfx": [
+    {
+     "at": "@chicken",
+     "name": "chirp",
+     "vol": 0.5
+    }
+   ],
+   "items": [
+    {
+     "type": "bird",
+     "x": 1300,
+     "y": 860,
+     "s": 2.2,
+     "in": "@chicken",
+     "enter": "pop"
+    },
+    {
+     "type": "text",
+     "text": "LIVING DINOSAUR",
+     "font": "title",
+     "size": 80,
+     "color": "#ffffff",
+     "box": "#43a047",
+     "x": 1300,
+     "y": 500,
+     "in": "@chicken",
+     "rot": -3
+    },
+    {
+     "type": "guy",
+     "x": 650,
+     "y": 900,
+     "pose": "stand",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@left",
+       "pose": "shrug",
+       "face": "smirk"
+      },
+      {
+       "at": "@chicken",
+       "pose": "point",
+       "face": "grin"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d11",
+   "say": "Would you want to live in a world with dinosaurs? Tell me in the comments. And subscribe for more what-ifs.",
+   "bg": "yellow",
+   "ground": 900,
+   "hold": 0.8,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "items": [
+    {
+     "type": "dino",
+     "x": 1350,
+     "y": 900,
+     "kind": "trex",
+     "s": 0.75,
+     "flip": true
+    },
+    {
+     "type": "text",
+     "text": "SUBSCRIBE",
+     "font": "title",
+     "size": 80,
+     "color": "#ffffff",
+     "box": "#e53935",
+     "x": 1300,
+     "y": 260,
+     "in": "@subscribe"
+    },
+    {
+     "type": "guy",
+     "x": 550,
+     "y": 900,
+     "pose": "think",
+     "face": "think",
+     "keys": [
+      {
+       "at": "@comments",
+       "pose": "point",
+       "face": "happy"
+      },
+      {
+       "at": "@subscribe",
+       "pose": "wave",
+       "face": "grin"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "short": {
+  "header": "What if dinosaurs never went extinct?",
+  "scenes": [
+   "d01",
+   "d03",
+   "d04",
+   "d05",
+   {
+    "id": "do1",
+    "say": "And if we did make it, life would get wild. Full video on the channel.",
+    "bg": "grassland",
+    "ground": 900,
+    "hold": 0.6,
+    "items": [
+     {
+      "type": "guy",
+      "x": 600,
+      "y": 900,
+      "pose": "shrug",
+      "face": "smirk",
+      "keys": [
+       {
+        "at": "@full",
+        "pose": "pointUp",
+        "face": "excited"
+       }
+      ]
+     },
+     {
+      "type": "text",
+      "text": "FULL VIDEO\nON THE CHANNEL",
+      "font": "title",
+      "size": 96,
+      "color": "#f2a541",
+      "outline": "#1f1d1a",
+      "x": 1250,
+      "y": 450,
+      "in": "@full"
+     }
+    ]
+   }
+  ]
+ },
+ "extra_shorts": [
+  {
+   "header": "Living with dinosaurs?",
+   "title": "Imagine your commute with dinosaurs 🦖 #whatif",
+   "description": "T. rex, giant herds, dino-proof walls. Full video on the channel! #whatif #dinosaurs #animation",
+   "scenes": [
+    {
+     "id": "dx1",
+     "say": "Imagine waking up in a world where dinosaurs never went extinct.",
+     "bg": "grassland",
+     "ground": 900,
+     "cam": {
+      "z0": 1.08,
+      "z1": 1.0,
+      "punch": [
+       {
+        "at": "@dinosaurs",
+        "amt": 0.1
+       }
+      ]
+     },
+     "items": [
+      {
+       "type": "guy",
+       "x": 560,
+       "y": 900,
+       "pose": "stand",
+       "face": "sleepy",
+       "keys": [
+        {
+         "at": "@world",
+         "pose": "stretch",
+         "face": "happy"
+        },
+        {
+         "at": "@dinosaurs",
+         "pose": "shock",
+         "face": "shock"
+        }
+       ]
+      },
+      {
+       "type": "dino",
+       "x": 1350,
+       "y": 900,
+       "kind": "trex",
+       "s": 0.9,
+       "flip": true,
+       "in": "@dinosaurs",
+       "enter": "slideR"
+      }
+     ]
+    },
+    "d06",
+    "d07",
+    "d08",
+    "d09",
+    {
+     "id": "dx2",
+     "say": "Would you want to live with dinosaurs? Full video on the channel.",
+     "bg": "blue",
+     "ground": 900,
+     "hold": 0.6,
+     "items": [
+      {
+       "type": "guy",
+       "x": 600,
+       "y": 900,
+       "pose": "shrug",
+       "face": "smirk",
+       "keys": [
+        {
+         "at": "@full",
+         "pose": "pointUp",
+         "face": "excited"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "text": "FULL VIDEO\nON THE CHANNEL",
+       "font": "title",
+       "size": 96,
+       "color": "#f2a541",
+       "outline": "#1f1d1a",
+       "x": 1250,
+       "y": 450,
+       "in": "@full"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "thumb": {
+  "bg": "torange",
+  "ground": 1000,
+  "items": [
+   {
+    "type": "dino",
+    "x": 1300,
+    "y": 1000,
+    "kind": "trex",
+    "s": 2.0,
+    "flip": true,
+    "roar": true
+   },
+   {
+    "type": "guy",
+    "x": 380,
+    "y": 1000,
+    "s": 0.9,
+    "pose": "shock",
+    "face": "shock"
+   },
+   {
+    "type": "text",
+    "text": "DINOS\nNEVER DIED?",
+    "font": "title",
+    "size": 140,
+    "color": "#ffd54a",
+    "outline": "#1f1d1a",
+    "x": 620,
+    "y": 260
+   }
+  ]
+ },
+ "meta": {
+  "titles": [
+   "What If Dinosaurs Never Went Extinct?",
+   "What If the Asteroid Missed the Dinosaurs?",
+   "What If Dinosaurs Were Still Alive Today?"
+  ],
+  "description": "What if the asteroid that hit Earth 66 million years ago had missed?\n\nIn this animated what-if, we look at what that impact did, why birds are actually living dinosaurs, why mammals (and humans) might never have taken over, and what life would be like if we shared the planet with T. rex and giant plant-eaters: farming, cities, and very strange commutes. Plus a fun fact about T. rex and Stegosaurus.\n\nThe sizes are rounded estimates; scientists are still learning about these animals.\n\nWould you want to live with dinosaurs? Tell me in the comments!\n\n#whatif #animation #dinosaurs #trex #science #hypothetical",
+  "tags": [
+   "what if",
+   "what if dinosaurs never went extinct",
+   "dinosaurs",
+   "t rex",
+   "asteroid",
+   "birds are dinosaurs",
+   "science",
+   "animation",
+   "stick figure animation",
+   "what if scenario",
+   "hypothetical",
+   "prehistoric"
+  ],
+  "short_title": "What if dinosaurs never went extinct? 🦖 #whatif #animation",
+  "short_description": "Birds are dinosaurs, by the way. Full video on the channel! #whatif #dinosaurs #animation",
+  "pinned_comment": "Would you want to live in a world with dinosaurs? 🦖"
+ }
+}

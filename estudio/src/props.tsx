@@ -1161,6 +1161,49 @@ const Fruit: PropFC = ({it, k}) => {
     </g>
   );
 };
+const Dino: PropFC = ({it, t, k}) => {
+  const kind = str(it.kind, 'trex');
+  const walk = it.walk ? Math.sin(t * 6 + k) : 0;
+  const bob = it.walk ? Math.abs(Math.cos(t * 6 + k)) * -8 : 0;
+  if (kind === 'long') {
+    const col = str(it.color, '#90a4ae');
+    const leg = (x: number, ph: number, kk: number) => {
+      const sw = walk * ph * 18;
+      return <RPath key={kk} d={`M ${x - 26} -160 L ${x - 26 + sw} 0 L ${x + 26 + sw} 0 L ${x + 26} -160 Z`} o={SOLID(col, {strokeWidth: 5})} k={k + kk} />;
+    };
+    return (
+      <g transform={`translate(0 ${bob})`}>
+        {leg(-140, -1, 1)}
+        {leg(110, 1, 2)}
+        <RPath d="M -180 -240 Q -330 -230 -440 -130 Q -320 -170 -180 -170 Z" o={SOLID(col, {strokeWidth: 5})} k={k + 3} />
+        <RPath d="M 110 -270 Q 220 -320 250 -500 L 300 -500 Q 290 -280 170 -190 Z" o={SOLID(col, {strokeWidth: 5})} k={k + 4} />
+        <REllipse cx={300} cy={-505} w={96} h={52} o={SOLID(col, {strokeWidth: 5})} k={k + 5} />
+        <circle cx={316} cy={-512} r={6} fill={INK} />
+        <path d="M 320 -492 Q 334 -488 344 -496" stroke={INK} strokeWidth={3.5} fill="none" />
+        <REllipse cx={0} cy={-215} w={460} h={220} o={SOLID(col, {strokeWidth: 5})} k={k + 6} />
+        {leg(-60, 1, 7)}
+        {leg(180, -1, 8)}
+      </g>
+    );
+  }
+  const col = str(it.color, '#81c784');
+  const roar = it.roar ? 1 : 0;
+  return (
+    <g transform={`translate(0 ${bob})`}>
+      <RPath d={`M 10 -150 Q ${30 - walk * 20} -70 ${0 - walk * 30} 0 L ${50 - walk * 30} 0 Q ${60 - walk * 20} -70 70 -140 Z`} o={SOLID(col, {strokeWidth: 5})} k={k + 1} />
+      <RPath d="M -300 -190 Q -160 -240 -20 -260 Q 90 -272 120 -225 Q 130 -150 40 -120 Q -60 -100 -150 -145 Q -230 -165 -300 -190 Z" o={SOLID(col, {strokeWidth: 5})} k={k} />
+      <RPath d={`M -60 -150 Q ${-40 + walk * 20} -70 ${-70 + walk * 30} 0 L ${-20 + walk * 30} 0 Q ${-10 + walk * 20} -70 0 -140 Z`} o={SOLID(col, {strokeWidth: 5})} k={k + 2} />
+      <path d="M 95 -175 L 125 -152 M 110 -165 L 130 -172" stroke={INK} strokeWidth={6} strokeLinecap="round" />
+      <g transform={`rotate(${roar * -8} 100 -240)`}>
+        <RPath d="M 70 -235 Q 80 -335 175 -335 Q 262 -335 272 -292 Q 276 -266 240 -262 L 150 -258 Q 115 -225 90 -228 Z" o={SOLID(col, {strokeWidth: 5})} k={k + 3} />
+        <path d="M 160 -259 l 8 12 l 8 -12 l 8 12 l 8 -12 l 8 12 l 8 -12 l 8 12 l 8 -12" stroke={INK} strokeWidth={2.5} fill="#ffffff" />
+        <circle cx={185} cy={-305} r={7} fill={INK} />
+        <path d="M 170 -322 L 200 -316" stroke={INK} strokeWidth={4} />
+      </g>
+      {roar ? <RPath d="M 150 -250 Q 200 -215 255 -238 L 240 -255 Z" o={SOLID(col, {strokeWidth: 4})} k={k + 4} /> : null}
+    </g>
+  );
+};
 const Planet: PropFC = ({it, k}) => {
   const r = num(it.r, 120);
   return (
@@ -1887,6 +1930,7 @@ export const PROPS: Record<string, PropFC> = {
   bee: Bee,
   flower: Flower,
   fruit: Fruit,
+  dino: Dino,
   cable: Cable,
   frame: Frame,
 };
