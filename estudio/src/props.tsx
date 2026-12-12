@@ -1078,6 +1078,89 @@ const BlackHole: PropFC = ({it, t, k}) => {
     </g>
   );
 };
+const Bee: PropFC = ({it, t, k}) => {
+  const flap = Math.abs(Math.sin(t * 38 + k)) * 0.6 + 0.4;
+  const bob = it.still ? 0 : Math.sin(t * 6 + k) * 8;
+  return (
+    <g transform={`translate(0 ${bob})`}>
+      <g opacity={0.85}>
+        <REllipse cx={-8} cy={-40} w={46} h={66 * flap} o={SOLID('#e3f2fd', {strokeWidth: 3.5})} k={k + 1} />
+        <REllipse cx={16} cy={-36} w={40} h={56 * flap} o={SOLID('#e3f2fd', {strokeWidth: 3.5})} k={k + 2} />
+      </g>
+      <REllipse cx={0} cy={0} w={110} h={72} o={SOLID('#ffd54a', {strokeWidth: 5})} k={k} />
+      {[-22, 0, 22].map((x, i) => (
+        <path key={i} d={`M ${x - 7} -33 Q ${x + 4} 0 ${x - 7} 33 L ${x + 5} 33 Q ${x + 16} 0 ${x + 5} -33 Z`} fill={INK} />
+      ))}
+      <RCircle cx={58} cy={-6} d={44} o={SOLID(INK, {strokeWidth: 4})} k={k + 3} />
+      <circle cx={66} cy={-12} r={6} fill="#ffffff" />
+      <circle cx={68} cy={-12} r={3} fill={INK} />
+      <path d="M 62 -26 Q 70 -48 84 -50 M 52 -26 Q 54 -48 66 -56" stroke={INK} strokeWidth={3.5} fill="none" />
+      <path d="M -56 0 L -74 4 L -56 10 Z" fill={INK} />
+    </g>
+  );
+};
+const Flower: PropFC = ({it, lt, k}) => {
+  const h = num(it.h, 220);
+  const col = str(it.color, '#f48fb1');
+  const b = it.bloom ? easeOut(clamp(lt / num(it.bloomDur, 0.8))) : 1;
+  const wilt = num(it.wilt, 0);
+  const n = 6;
+  return (
+    <g>
+      <RPath d={`M 0 0 Q ${-20 + wilt * 60} ${-h * 0.5} ${wilt * 90} ${-h + wilt * 60}`} o={{stroke: '#558b2f', strokeWidth: 6}} k={k} />
+      <RPath d={`M 0 ${-h * 0.35} Q -50 ${-h * 0.45} -60 ${-h * 0.3} Q -30 ${-h * 0.25} 0 ${-h * 0.35} Z`} o={SOLID('#7cb342', {strokeWidth: 3.5})} k={k + 1} />
+      <g transform={`translate(${wilt * 90} ${-h + wilt * 60}) rotate(${wilt * 70}) scale(${b})`}>
+        {Array.from({length: n}).map((_, i) => {
+          const a = (i / n) * Math.PI * 2;
+          return <RCircle key={i} cx={Math.cos(a) * 34} cy={Math.sin(a) * 34} d={46} o={SOLID(col, {strokeWidth: 3.5})} k={k + 2 + i} />;
+        })}
+        <RCircle cx={0} cy={0} d={40} o={SOLID('#ffca28', {strokeWidth: 4})} k={k + 10} />
+      </g>
+    </g>
+  );
+};
+const Fruit: PropFC = ({it, k}) => {
+  const kind = str(it.kind, 'apple');
+  if (kind === 'blueberry') {
+    return (
+      <g>
+        {[[-34, 0], [34, 0], [0, -40], [0, 10]].map(([x, y], i) => (
+          <g key={i}>
+            <RCircle cx={x} cy={y} d={62} o={SOLID('#5c6bc0', {strokeWidth: 4})} k={k + i} />
+            <path d={`M ${x - 7} ${y - 22} l 7 6 l 7 -6`} stroke={INK} strokeWidth={3} fill="none" />
+          </g>
+        ))}
+      </g>
+    );
+  }
+  if (kind === 'almond') {
+    return (
+      <g>
+        {[[-40, 0, -20], [40, 0, 20], [0, -10, 0]].map(([x, y, r], i) => (
+          <g key={i} transform={`translate(${x} ${y}) rotate(${r})`}>
+            <RPath d="M 0 -60 Q 36 -20 26 30 Q 0 50 -26 30 Q -36 -20 0 -60 Z" o={HACH('#a1683a', {strokeWidth: 4})} k={k + i} />
+          </g>
+        ))}
+      </g>
+    );
+  }
+  if (kind === 'avocado') {
+    return (
+      <g>
+        <RPath d="M 0 -90 Q 40 -88 48 -10 Q 56 70 0 74 Q -56 70 -48 -10 Q -40 -88 0 -90 Z" o={SOLID('#9ccc65', {strokeWidth: 5})} k={k} />
+        <RCircle cx={0} cy={18} d={56} o={SOLID('#8d6e63', {strokeWidth: 4})} k={k + 1} />
+      </g>
+    );
+  }
+  // maçã
+  return (
+    <g>
+      <RPath d="M 0 -44 Q 52 -78 66 -10 Q 70 56 18 64 Q 0 56 -18 64 Q -70 56 -66 -10 Q -52 -78 0 -44 Z" o={SOLID(str(it.color, '#e53935'), {strokeWidth: 5})} k={k} />
+      <RLine x1={0} y1={-44} x2={6} y2={-78} o={{strokeWidth: 5}} k={k + 1} />
+      <RPath d="M 6 -66 Q 40 -88 50 -64 Q 26 -52 6 -66 Z" o={SOLID('#7cb342', {strokeWidth: 3.5})} k={k + 2} />
+    </g>
+  );
+};
 const Planet: PropFC = ({it, k}) => {
   const r = num(it.r, 120);
   return (
@@ -1801,6 +1884,9 @@ export const PROPS: Record<string, PropFC> = {
   quake: Earthquake,
   planet: Planet,
   blackhole: BlackHole,
+  bee: Bee,
+  flower: Flower,
+  fruit: Fruit,
   cable: Cable,
   frame: Frame,
 };

@@ -22,6 +22,7 @@ PROP_HALF = {
     'ticket': 90, 'quake': 200, 'glass': 40, 'card': 70, 'letter': 70, 'papermap': 120, 'lamp': 60,
     'nightstand': 60, 'clock': 120, 'digital': 160, 'chair': 70, 'books': 80, 'shelf': 140, 'can': 50,
     'bolt': 60, 'trash': 60, 'leaf': 60, 'cube': 120, 'drop': 60, 'fire': 70, 'blanket': 200,
+    'bee': 80, 'flower': 70, 'fruit': 75,
 }
 # elementos de cenário que podem (e devem) sair das margens
 DECOR = {'shade', 'confetti', 'stars', 'rain', 'sea', 'wave', 'road', 'skyline', 'zzz', 'burst', 'bubbles',

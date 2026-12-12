@@ -1,0 +1,1357 @@
+{
+ "id": "ep13-no-bees",
+ "title": "What If All the Bees Disappeared?",
+ "voice": "am_michael",
+ "speed": 1.05,
+ "accent": "#f2a541",
+ "captions": "long",
+ "music": {
+  "mood": "chill",
+  "seed": 113,
+  "vol": 0.085
+ },
+ "scenes": [
+  {
+   "id": "p01",
+   "say": "Bees are tiny, and most of us just try not to get stung. But what if, one morning, every single bee on Earth was suddenly gone?",
+   "bg": "grassland",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06,
+    "punch": [
+     {
+      "at": "@gone",
+      "amt": 0.12
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@gone",
+     "name": "magic",
+     "vol": 0.5
+    }
+   ],
+   "items": [
+    {
+     "type": "flower",
+     "x": 260,
+     "y": 900,
+     "h": 240
+    },
+    {
+     "type": "flower",
+     "x": 430,
+     "y": 900,
+     "h": 190,
+     "color": "#ce93d8"
+    },
+    {
+     "type": "flower",
+     "x": 1500,
+     "y": 900,
+     "h": 230,
+     "color": "#ffab91"
+    },
+    {
+     "type": "flower",
+     "x": 1680,
+     "y": 900,
+     "h": 200
+    },
+    {
+     "type": "bee",
+     "x": 1050,
+     "y": 380,
+     "s": 1.2,
+     "out": "@gone",
+     "exit": "pop",
+     "to": [
+      {
+       "at": "@stung",
+       "x": 1180,
+       "y": 330
+      },
+      {
+       "at": "@morning",
+       "x": 1000,
+       "y": 420
+      }
+     ]
+    },
+    {
+     "type": "bee",
+     "x": 1400,
+     "y": 260,
+     "s": 0.8,
+     "flip": true,
+     "out": "@gone",
+     "exit": "pop",
+     "to": [
+      {
+       "at": "@stung",
+       "x": 1300,
+       "y": 300
+      },
+      {
+       "at": "@morning",
+       "x": 1450,
+       "y": 240
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "BZZZ",
+     "font": "title",
+     "size": 70,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1200,
+     "y": 160,
+     "in": "@tiny",
+     "out": "@gone"
+    },
+    {
+     "type": "text",
+     "text": "GONE!",
+     "font": "title",
+     "size": 140,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1200,
+     "y": 330,
+     "in": "@gone",
+     "enter": "zoom"
+    },
+    {
+     "type": "guy",
+     "x": 700,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@stung",
+       "pose": "scared",
+       "face": "worried"
+      },
+      {
+       "at": "@morning",
+       "pose": "think",
+       "face": "think"
+      },
+      {
+       "at": "@gone",
+       "pose": "shock",
+       "face": "shock"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p02",
+   "say": "And not just honey bees. There are around 20,000 known species of bees, and most of them don't even make honey.",
+   "bg": "yellow",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "items": [
+    {
+     "type": "bignum",
+     "value": 20000,
+     "label": "KNOWN BEE SPECIES",
+     "size": 150,
+     "x": 1250,
+     "y": 280,
+     "in": "@20"
+    },
+    {
+     "type": "bee",
+     "x": 900,
+     "y": 600,
+     "s": 0.7,
+     "in": "@species"
+    },
+    {
+     "type": "bee",
+     "x": 1100,
+     "y": 640,
+     "s": 0.9,
+     "flip": true,
+     "in": "@species+0.2"
+    },
+    {
+     "type": "bee",
+     "x": 1300,
+     "y": 590,
+     "s": 0.6,
+     "in": "@species+0.4"
+    },
+    {
+     "type": "bee",
+     "x": 1500,
+     "y": 630,
+     "s": 1.0,
+     "flip": true,
+     "in": "@species+0.6"
+    },
+    {
+     "type": "text",
+     "text": "MOST MAKE NO HONEY",
+     "font": "title",
+     "size": 70,
+     "color": "#ffffff",
+     "box": "#e53935",
+     "x": 1200,
+     "y": 800,
+     "in": "@honey#2",
+     "rot": -2
+    },
+    {
+     "type": "guy",
+     "x": 450,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@honey",
+       "pose": "present",
+       "face": "happy"
+      },
+      {
+       "at": "@20",
+       "pose": "shock",
+       "face": "wow"
+      },
+      {
+       "at": "@honey#2",
+       "pose": "shrug",
+       "face": "smirk"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p03",
+   "say": "Bees matter because of pollen. When a bee visits a flower, pollen sticks to its body and gets carried to the next flower. That's how many plants make fruit and seeds.",
+   "bg": "mint",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@carried",
+     "name": "whoosh",
+     "vol": 0.3
+    },
+    {
+     "at": "@fruit",
+     "name": "pop",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "flower",
+     "x": 500,
+     "y": 900,
+     "h": 280
+    },
+    {
+     "type": "flower",
+     "x": 1450,
+     "y": 900,
+     "h": 280,
+     "color": "#ce93d8"
+    },
+    {
+     "type": "bee",
+     "x": 520,
+     "y": 560,
+     "s": 0.8,
+     "in": "@visits",
+     "to": [
+      {
+       "at": "@carried",
+       "x": 520,
+       "y": 560
+      },
+      {
+       "at": "@next",
+       "x": 1430,
+       "y": 560
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "POLLEN",
+     "font": "title",
+     "size": 70,
+     "color": "#ffca28",
+     "outline": "#1f1d1a",
+     "x": 500,
+     "y": 420,
+     "in": "@sticks"
+    },
+    {
+     "type": "arrow",
+     "x": 640,
+     "y": 480,
+     "x2": 680,
+     "y2": 0,
+     "bend": -0.18,
+     "color": "#f2a541",
+     "in": "@carried"
+    },
+    {
+     "type": "fruit",
+     "x": 1450,
+     "y": 420,
+     "kind": "apple",
+     "s": 0.9,
+     "in": "@fruit",
+     "enter": "pop"
+    },
+    {
+     "type": "text",
+     "text": "FRUIT & SEEDS",
+     "font": "title",
+     "size": 80,
+     "color": "#43a047",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 180,
+     "in": "@fruit"
+    },
+    {
+     "type": "guy",
+     "x": 960,
+     "y": 900,
+     "s": 0.75,
+     "pose": "stand",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@pollen",
+       "pose": "present",
+       "face": "happy"
+      },
+      {
+       "at": "@carried",
+       "pose": "point",
+       "face": "excited"
+      },
+      {
+       "at": "@fruit",
+       "pose": "celebrate",
+       "face": "grin"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p04",
+   "say": "Without bees, a lot of flowers would never get pollinated. About three out of every four of the world's main food crops depend, at least partly, on pollinators like bees.",
+   "bg": "peach",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "items": [
+    {
+     "type": "flower",
+     "x": 300,
+     "y": 900,
+     "h": 230,
+     "wilt": 0.7
+    },
+    {
+     "type": "flower",
+     "x": 520,
+     "y": 900,
+     "h": 200,
+     "color": "#ce93d8",
+     "wilt": 0.8
+    },
+    {
+     "type": "flower",
+     "x": 740,
+     "y": 900,
+     "h": 220,
+     "color": "#ffab91",
+     "wilt": 0.6
+    },
+    {
+     "type": "bee",
+     "x": 1350,
+     "y": 260,
+     "s": 0.9
+    },
+    {
+     "type": "mark",
+     "kind": "x",
+     "x": 1350,
+     "y": 260,
+     "s": 1.1,
+     "in": "@without"
+    },
+    {
+     "type": "text",
+     "text": "3 OUT OF 4\nFOOD CROPS",
+     "font": "title",
+     "size": 90,
+     "color": "#f2a541",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 560,
+     "in": "@three"
+    },
+    {
+     "type": "text",
+     "text": "AT LEAST PARTLY",
+     "font": "title",
+     "size": 50,
+     "x": 1350,
+     "y": 750,
+     "in": "@partly"
+    }
+   ]
+  },
+  {
+   "id": "p05",
+   "say": "So, would we all starve? Probably not. The crops that give us most of our calories, like wheat, rice and corn, are pollinated by the wind.",
+   "bg": "sky",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@wind",
+     "name": "whoosh",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "cloud",
+     "x": 300,
+     "y": 180,
+     "s": 0.7
+    },
+    {
+     "type": "grass",
+     "x": 1300,
+     "y": 900,
+     "w": 720,
+     "n": 14,
+     "h": 260,
+     "color": "#d4a72c"
+    },
+    {
+     "type": "text",
+     "text": "WHEAT, RICE, CORN",
+     "font": "title",
+     "size": 70,
+     "x": 1300,
+     "y": 470,
+     "in": "@wheat"
+    },
+    {
+     "type": "arrow",
+     "x": 800,
+     "y": 300,
+     "x2": 760,
+     "y2": 0,
+     "bend": 0.08,
+     "color": "#5b8def",
+     "in": "@wind"
+    },
+    {
+     "type": "text",
+     "text": "WIND POWER",
+     "font": "title",
+     "size": 80,
+     "color": "#ffffff",
+     "box": "#3f6fd1",
+     "x": 1300,
+     "y": 200,
+     "in": "@wind",
+     "rot": -2
+    },
+    {
+     "type": "guy",
+     "x": 450,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@starve",
+       "pose": "scared",
+       "face": "worried"
+      },
+      {
+       "at": "@probably",
+       "pose": "shrug",
+       "face": "smirk"
+      },
+      {
+       "at": "@wheat",
+       "pose": "point",
+       "face": "happy"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p06",
+   "say": "But your plate would look a lot more boring. Apples, blueberries, cherries and avocados would become rare and expensive.",
+   "bg": "paper",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@expensive",
+     "name": "cash",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "fruit",
+     "x": 800,
+     "y": 560,
+     "kind": "apple",
+     "in": "@apples"
+    },
+    {
+     "type": "text",
+     "text": "APPLES",
+     "font": "title",
+     "size": 44,
+     "x": 800,
+     "y": 680,
+     "in": "@apples"
+    },
+    {
+     "type": "fruit",
+     "x": 1050,
+     "y": 570,
+     "kind": "blueberry",
+     "in": "@blueberries"
+    },
+    {
+     "type": "text",
+     "text": "BLUEBERRIES",
+     "font": "title",
+     "size": 44,
+     "x": 1050,
+     "y": 680,
+     "in": "@blueberries"
+    },
+    {
+     "type": "fruit",
+     "x": 1300,
+     "y": 570,
+     "kind": "apple",
+     "s": 0.55,
+     "color": "#b71c1c",
+     "in": "@cherries"
+    },
+    {
+     "type": "fruit",
+     "x": 1360,
+     "y": 590,
+     "kind": "apple",
+     "s": 0.5,
+     "color": "#b71c1c",
+     "in": "@cherries"
+    },
+    {
+     "type": "text",
+     "text": "CHERRIES",
+     "font": "title",
+     "size": 44,
+     "x": 1320,
+     "y": 680,
+     "in": "@cherries"
+    },
+    {
+     "type": "fruit",
+     "x": 1580,
+     "y": 560,
+     "kind": "avocado",
+     "s": 0.9,
+     "in": "@avocados"
+    },
+    {
+     "type": "text",
+     "text": "AVOCADOS",
+     "font": "title",
+     "size": 44,
+     "x": 1580,
+     "y": 680,
+     "in": "@avocados"
+    },
+    {
+     "type": "text",
+     "text": "RARE & PRICEY",
+     "font": "title",
+     "size": 90,
+     "color": "#ffffff",
+     "box": "#e53935",
+     "x": 1190,
+     "y": 270,
+     "in": "@rare",
+     "rot": -3
+    },
+    {
+     "type": "guy",
+     "x": 400,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@boring",
+       "pose": "sad",
+       "face": "sad"
+      },
+      {
+       "at": "@rare",
+       "pose": "shock",
+       "face": "shock"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p07",
+   "say": "Almonds would be hit hard. Every spring, more than a million beehives are trucked into California, just to pollinate almond trees.",
+   "bg": "sky",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "items": [
+    {
+     "type": "fruit",
+     "x": 450,
+     "y": 640,
+     "kind": "almond",
+     "s": 1.4
+    },
+    {
+     "type": "text",
+     "text": "ALMONDS",
+     "font": "title",
+     "size": 70,
+     "color": "#a1683a",
+     "outline": "#1f1d1a",
+     "x": 450,
+     "y": 820,
+     "in": "@almonds"
+    },
+    {
+     "type": "bignum",
+     "value": 1,
+     "suffix": " MILLION+",
+     "label": "BEEHIVES, EVERY SPRING",
+     "size": 120,
+     "x": 1250,
+     "y": 280,
+     "in": "@million",
+     "count": false
+    },
+    {
+     "type": "text",
+     "text": "CALIFORNIA",
+     "font": "title",
+     "size": 70,
+     "color": "#ffffff",
+     "box": "#3f6fd1",
+     "x": 1250,
+     "y": 520,
+     "in": "@california",
+     "rot": 2
+    },
+    {
+     "type": "bee",
+     "x": 1050,
+     "y": 720,
+     "s": 0.6,
+     "in": "@trucked"
+    },
+    {
+     "type": "bee",
+     "x": 1250,
+     "y": 760,
+     "s": 0.7,
+     "flip": true,
+     "in": "@trucked+0.2"
+    },
+    {
+     "type": "bee",
+     "x": 1450,
+     "y": 710,
+     "s": 0.6,
+     "in": "@trucked+0.4"
+    }
+   ]
+  },
+  {
+   "id": "p08",
+   "say": "Some places already know what this looks like. In parts of China, farmers have pollinated pear and apple trees by hand, one flower at a time, using tiny brushes.",
+   "bg": "mint",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06,
+    "x1": 1050
+   },
+   "items": [
+    {
+     "type": "flower",
+     "x": 1250,
+     "y": 900,
+     "h": 330,
+     "color": "#ffffff"
+    },
+    {
+     "type": "flower",
+     "x": 1480,
+     "y": 900,
+     "h": 280,
+     "color": "#ffffff"
+    },
+    {
+     "type": "flower",
+     "x": 1680,
+     "y": 900,
+     "h": 300,
+     "color": "#fce4ec"
+    },
+    {
+     "type": "text",
+     "text": "BY HAND",
+     "font": "title",
+     "size": 100,
+     "color": "#f2a541",
+     "outline": "#1f1d1a",
+     "x": 1250,
+     "y": 200,
+     "in": "@hand"
+    },
+    {
+     "type": "text",
+     "text": "ONE FLOWER AT A TIME",
+     "font": "title",
+     "size": 60,
+     "x": 1250,
+     "y": 330,
+     "in": "@one"
+    },
+    {
+     "type": "guy",
+     "x": 980,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "hold": "pen",
+     "keys": [
+      {
+       "at": "@china",
+       "pose": "present",
+       "face": "think"
+      },
+      {
+       "at": "@hand",
+       "pose": "point",
+       "face": "determined"
+      },
+      {
+       "at": "@brushes",
+       "pose": "holdUp",
+       "face": "proud"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p09",
+   "say": "Even milk and burgers could cost more, because some of the plants cows eat, like alfalfa, are pollinated by bees.",
+   "bg": "grassland",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "items": [
+    {
+     "type": "text",
+     "text": "MILK & BURGERS: $$$",
+     "font": "title",
+     "size": 70,
+     "x": 960,
+     "y": 180,
+     "in": "@cost"
+    },
+    {
+     "type": "flower",
+     "x": 1100,
+     "y": 900,
+     "h": 140,
+     "color": "#b39ddb"
+    },
+    {
+     "type": "flower",
+     "x": 1250,
+     "y": 900,
+     "h": 170,
+     "color": "#9575cd"
+    },
+    {
+     "type": "flower",
+     "x": 1400,
+     "y": 900,
+     "h": 150,
+     "color": "#b39ddb"
+    },
+    {
+     "type": "flower",
+     "x": 1550,
+     "y": 900,
+     "h": 180,
+     "color": "#9575cd"
+    },
+    {
+     "type": "text",
+     "text": "ALFALFA",
+     "font": "title",
+     "size": 80,
+     "color": "#7e57c2",
+     "outline": "#1f1d1a",
+     "x": 1330,
+     "y": 520,
+     "in": "@alfalfa"
+    },
+    {
+     "type": "bee",
+     "x": 1330,
+     "y": 660,
+     "s": 0.7,
+     "in": "@pollinated"
+    },
+    {
+     "type": "guy",
+     "x": 480,
+     "y": 900,
+     "pose": "stand",
+     "face": "happy",
+     "hold": "glass",
+     "keys": [
+      {
+       "at": "@cost",
+       "pose": "shock",
+       "face": "wow"
+      },
+      {
+       "at": "@cows",
+       "pose": "point",
+       "face": "think"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p10",
+   "say": "Nature would feel it too. Butterflies, flies, beetles, birds and bats pollinate flowers as well, but they couldn't fully replace bees. Many wild plants, and the animals that eat them, would struggle.",
+   "bg": "wild",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "items": [
+    {
+     "type": "bird",
+     "x": 600,
+     "y": 260,
+     "s": 1.2,
+     "in": "@birds",
+     "to": [
+      {
+       "at": "end",
+       "x": 900,
+       "y": 230
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "BUTTERFLIES, FLIES, BEETLES,\nBIRDS, BATS",
+     "font": "title",
+     "size": 56,
+     "x": 1100,
+     "y": 420,
+     "in": "@butterflies"
+    },
+    {
+     "type": "text",
+     "text": "NOT ENOUGH",
+     "font": "title",
+     "size": 90,
+     "color": "#ffffff",
+     "box": "#e53935",
+     "x": 1180,
+     "y": 600,
+     "in": "@replace",
+     "rot": -3
+    },
+    {
+     "type": "flower",
+     "x": 350,
+     "y": 900,
+     "h": 200,
+     "wilt": 0.6
+    },
+    {
+     "type": "deer",
+     "x": 1550,
+     "y": 900,
+     "in": "@animals"
+    },
+    {
+     "type": "guy",
+     "x": 650,
+     "y": 900,
+     "s": 0.85,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@butterflies",
+       "pose": "pointUp",
+       "face": "happy"
+      },
+      {
+       "at": "@replace",
+       "pose": "shrug",
+       "face": "worried"
+      },
+      {
+       "at": "@struggle",
+       "pose": "sad",
+       "face": "sad"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p11",
+   "say": "The good news? Bees aren't going to vanish overnight. But many species are in decline, and you can help, by planting flowers and avoiding pesticides.",
+   "bg": "sky",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@good",
+     "name": "chime",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "flower",
+     "x": 1100,
+     "y": 900,
+     "h": 220,
+     "bloom": true,
+     "in": "@planting"
+    },
+    {
+     "type": "flower",
+     "x": 1300,
+     "y": 900,
+     "h": 260,
+     "color": "#ce93d8",
+     "bloom": true,
+     "in": "@planting+0.2"
+    },
+    {
+     "type": "flower",
+     "x": 1500,
+     "y": 900,
+     "h": 230,
+     "color": "#ffab91",
+     "bloom": true,
+     "in": "@planting+0.4"
+    },
+    {
+     "type": "bee",
+     "x": 1300,
+     "y": 520,
+     "s": 0.8,
+     "in": "@help"
+    },
+    {
+     "type": "text",
+     "text": "PLANT FLOWERS",
+     "font": "title",
+     "size": 76,
+     "color": "#ffffff",
+     "box": "#43a047",
+     "x": 1300,
+     "y": 200,
+     "in": "@planting",
+     "rot": -2
+    },
+    {
+     "type": "text",
+     "text": "SKIP PESTICIDES",
+     "font": "title",
+     "size": 64,
+     "color": "#ffffff",
+     "box": "#3f6fd1",
+     "x": 1300,
+     "y": 330,
+     "in": "@avoiding",
+     "rot": 2
+    },
+    {
+     "type": "guy",
+     "x": 550,
+     "y": 900,
+     "pose": "hips",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@good",
+       "pose": "celebrate",
+       "face": "grin"
+      },
+      {
+       "at": "@decline",
+       "pose": "think",
+       "face": "worried"
+      },
+      {
+       "at": "@help",
+       "pose": "point",
+       "face": "proud"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p12",
+   "say": "So, which food would you miss the most if bees disappeared? Tell me in the comments. And subscribe for more what-ifs.",
+   "bg": "yellow",
+   "ground": 900,
+   "hold": 0.8,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "items": [
+    {
+     "type": "fruit",
+     "x": 1100,
+     "y": 420,
+     "kind": "apple"
+    },
+    {
+     "type": "fruit",
+     "x": 1350,
+     "y": 430,
+     "kind": "almond"
+    },
+    {
+     "type": "fruit",
+     "x": 1600,
+     "y": 420,
+     "kind": "avocado",
+     "s": 0.9
+    },
+    {
+     "type": "text",
+     "text": "SUBSCRIBE",
+     "font": "title",
+     "size": 80,
+     "color": "#ffffff",
+     "box": "#e53935",
+     "x": 1350,
+     "y": 720,
+     "in": "@subscribe"
+    },
+    {
+     "type": "guy",
+     "x": 600,
+     "y": 900,
+     "pose": "think",
+     "face": "think",
+     "keys": [
+      {
+       "at": "@comments",
+       "pose": "point",
+       "face": "happy"
+      },
+      {
+       "at": "@subscribe",
+       "pose": "wave",
+       "face": "grin"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "short": {
+  "header": "What if all the bees disappeared?",
+  "scenes": [
+   "p01",
+   "p03",
+   "p04",
+   "p05",
+   {
+    "id": "po1",
+    "say": "But your breakfast would look very different. Full video on the channel.",
+    "bg": "grassland",
+    "ground": 900,
+    "hold": 0.6,
+    "items": [
+     {
+      "type": "guy",
+      "x": 600,
+      "y": 900,
+      "pose": "shrug",
+      "face": "smirk",
+      "keys": [
+       {
+        "at": "@full",
+        "pose": "pointUp",
+        "face": "excited"
+       }
+      ]
+     },
+     {
+      "type": "text",
+      "text": "FULL VIDEO\nON THE CHANNEL",
+      "font": "title",
+      "size": 96,
+      "color": "#f2a541",
+      "outline": "#1f1d1a",
+      "x": 1250,
+      "y": 450,
+      "in": "@full"
+     }
+    ]
+   }
+  ]
+ },
+ "extra_shorts": [
+  {
+   "header": "Which foods need bees?",
+   "title": "These foods would get rare without bees 🐝 #whatif",
+   "description": "Apples, blueberries, almonds... Full video on the channel! #whatif #bees #animation",
+   "scenes": [
+    {
+     "id": "px1",
+     "say": "Without bees, some of your favorite foods would get really rare. Here's which ones.",
+     "bg": "yellow",
+     "ground": 900,
+     "cam": {
+      "z0": 1.08,
+      "z1": 1.0,
+      "punch": [
+       {
+        "at": "@rare",
+        "amt": 0.1
+       }
+      ]
+     },
+     "items": [
+      {
+       "type": "guy",
+       "x": 560,
+       "y": 900,
+       "pose": "stand",
+       "face": "neutral",
+       "keys": [
+        {
+         "at": "@favorite",
+         "pose": "think",
+         "face": "think"
+        },
+        {
+         "at": "@rare",
+         "pose": "shock",
+         "face": "wow"
+        }
+       ]
+      },
+      {
+       "type": "bee",
+       "x": 1250,
+       "y": 350,
+       "s": 1.3
+      },
+      {
+       "type": "mark",
+       "kind": "x",
+       "x": 1250,
+       "y": 350,
+       "s": 1.3,
+       "in": "@without"
+      },
+      {
+       "type": "text",
+       "text": "RARE FOODS",
+       "font": "title",
+       "size": 100,
+       "color": "#f2a541",
+       "outline": "#1f1d1a",
+       "x": 1250,
+       "y": 650,
+       "in": "@rare",
+       "enter": "zoom"
+      }
+     ]
+    },
+    "p06",
+    "p07",
+    "p08",
+    {
+     "id": "px2",
+     "say": "Which one would you miss the most? Full video on the channel.",
+     "bg": "mint",
+     "ground": 900,
+     "hold": 0.6,
+     "items": [
+      {
+       "type": "guy",
+       "x": 600,
+       "y": 900,
+       "pose": "shrug",
+       "face": "smirk",
+       "keys": [
+        {
+         "at": "@full",
+         "pose": "pointUp",
+         "face": "excited"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "text": "FULL VIDEO\nON THE CHANNEL",
+       "font": "title",
+       "size": 96,
+       "color": "#f2a541",
+       "outline": "#1f1d1a",
+       "x": 1250,
+       "y": 450,
+       "in": "@full"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "thumb": {
+  "bg": "tgreen",
+  "ground": 1000,
+  "items": [
+   {
+    "type": "flower",
+    "x": 1700,
+    "y": 1000,
+    "h": 320
+   },
+   {
+    "type": "bee",
+    "x": 1350,
+    "y": 430,
+    "s": 3.0,
+    "still": true
+   },
+   {
+    "type": "mark",
+    "kind": "x",
+    "x": 1350,
+    "y": 430,
+    "s": 2.6
+   },
+   {
+    "type": "guy",
+    "x": 430,
+    "y": 1000,
+    "s": 0.9,
+    "pose": "shock",
+    "face": "shock"
+   },
+   {
+    "type": "text",
+    "text": "NO MORE\nBEES?!",
+    "font": "title",
+    "size": 150,
+    "color": "#ffd54a",
+    "outline": "#1f1d1a",
+    "x": 650,
+    "y": 290
+   }
+  ]
+ },
+ "meta": {
+  "titles": [
+   "What If All the Bees Disappeared?",
+   "What If Bees Went Extinct Tomorrow?",
+   "Every Bee Vanishes. Here's What Happens to Your Food"
+  ],
+  "description": "What if every bee on Earth disappeared overnight?\n\nIn this animated what-if, we look at why bees matter (pollen!), why we probably wouldn't all starve (wheat, rice and corn are pollinated by the wind), which foods would get rare and expensive, how farmers in parts of China have pollinated fruit trees by hand, why even milk could cost more, and what you can do to help bees today.\n\nThe numbers are rounded and come from commonly cited sources like the UN's Food and Agriculture Organization.\n\nWhich food would you miss the most? Tell me in the comments!\n\n#whatif #animation #bees #nature #science #hypothetical",
+  "tags": [
+   "what if",
+   "what if bees disappeared",
+   "bees",
+   "pollination",
+   "nature",
+   "food",
+   "science",
+   "animation",
+   "stick figure animation",
+   "what if scenario",
+   "hypothetical",
+   "environment"
+  ],
+  "short_title": "What if all the bees disappeared? 🐝 #whatif #animation",
+  "short_description": "3 out of 4 food crops need some help from pollinators. Full video on the channel! #whatif #bees #animation",
+  "pinned_comment": "Which food would you miss the most without bees? 🐝"
+ }
+}
