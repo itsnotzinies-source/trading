@@ -716,17 +716,159 @@ const Globe: PropFC = ({it, t, k}) => {
           <circle cx={0} cy={0} r={r} />
         </clipPath>
       </defs>
-      <circle cx={0} cy={0} r={r} fill="#64b5f6" />
+      <circle cx={0} cy={0} r={r} fill={str(it.sea, '#64b5f6')} />
       <g clipPath={`url(#${id})`}>
         {[-2, 0, 2].map((shift) =>
           blobs.map((b, i) => {
             let x = ((b.x + off * 2 + shift) % 2) - 1;
             x = x < -1 ? x + 2 : x;
-            return <ellipse key={`${shift}-${i}`} cx={x * r * 1.5} cy={b.y * r} rx={b.w * r} ry={b.h * r} fill="#81c784" stroke={INK} strokeWidth={3} />;
+            return <ellipse key={`${shift}-${i}`} cx={x * r * 1.5} cy={b.y * r} rx={b.w * r} ry={b.h * r} fill={str(it.land, '#81c784')} stroke={INK} strokeWidth={3} />;
           }),
         )}
       </g>
+      {it.craters
+        ? [-0.75, -0.42, -0.1, 0.22, 0.5, 0.8].map((cx, i) => {
+            let x = ((cx + off * 2 + 1) % 2) - 1;
+            x = x < -1 ? x + 2 : x;
+            const cy = (i % 2 ? 0.12 : -0.1) * r;
+            return <circle key={`c${i}`} cx={x * r * 0.95} cy={cy} r={r * 0.06} fill="#8d6e63" stroke={INK} strokeWidth={3} clipPath={`url(#${id})`} />;
+          })
+        : null}
+      {it.equator ? <line x1={-r} y1={0} x2={r} y2={0} stroke="#e53935" strokeWidth={5} strokeDasharray="16 12" /> : null}
+      {it.ringShadow || it.shadowAt !== undefined ? (
+        <g clipPath={`url(#${id})`}>
+          <rect x={-r} y={r * 0.18} width={r * 2} height={r * 0.32} fill="#1f1d1a" opacity={0.36 * (it.shadowAt === undefined ? 1 : clamp((t - num(it.shadowAt, 0)) / 1.2))} />
+        </g>
+      ) : null}
       <RCircle cx={0} cy={0} d={r * 2} o={{strokeWidth: 6}} k={k} />
+    </g>
+  );
+};
+
+// anéis à volta de um globo: metade de trás atrás do planeta, metade da frente por cima
+const ringHalf = (ri: number, ro: number, f: number, front: boolean) =>
+  front
+    ? `M ${-ro} 0 A ${ro} ${ro * f} 0 0 0 ${ro} 0 L ${ri} 0 A ${ri} ${ri * f} 0 0 1 ${-ri} 0 Z`
+    : `M ${-ro} 0 A ${ro} ${ro * f} 0 0 1 ${ro} 0 L ${ri} 0 A ${ri} ${ri * f} 0 0 0 ${-ri} 0 Z`;
+const RingBand: React.FC<{r: number; g: number; f: number; front: boolean; col: string}> = ({r, g, f, front, col}) => {
+  const ri = r * (1.18 + 0.2 * (1 - g));
+  const ro = r * (1.18 + 0.58 * g);
+  const rm = (ri + ro) / 2;
+  const mid = front ? `M ${-rm} 0 A ${rm} ${rm * f} 0 0 0 ${rm} 0` : `M ${-rm} 0 A ${rm} ${rm * f} 0 0 1 ${rm} 0`;
+  return (
+    <g opacity={0.25 + 0.75 * g}>
+      <path d={ringHalf(ri, ro, f, front)} fill={col} stroke={INK} strokeWidth={4} opacity={front ? 0.92 : 1} />
+      <path d={mid} fill="none" stroke="#b9a37a" strokeWidth={Math.max(2, (ro - ri) * 0.12)} />
+    </g>
+  );
+};
+const RingedGlobe: PropFC = (props) => {
+  const {it, t} = props;
+  const r = num(it.r, 160);
+  const ra = num(it.ringAt, -1e9);
+  const g = ra > -1e8 ? clamp((t - ra) / num(it.ringDur, 1.4)) : 1;
+  const eg = 1 - Math.pow(1 - g, 3);
+  const f = num(it.flat, 0.26);
+  const col = str(it.ringColor, '#efe3c4');
+  const tilt = num(it.tilt, -12);
+  return (
+    <g>
+      {it.zone ? <circle cx={0} cy={0} r={r * 1.95} fill="#e53935" fillOpacity={0.08} stroke="#e53935" strokeWidth={6} strokeDasharray="22 16" /> : null}
+      {g > 0 ? (
+        <g transform={`rotate(${tilt})`}>
+          <RingBand r={r} g={eg} f={f} front={false} col={col} />
+        </g>
+      ) : null}
+      <Globe {...props} />
+      {g > 0 ? (
+        <g transform={`rotate(${tilt})`}>
+          <RingBand r={r} g={eg} f={f} front col={col} />
+        </g>
+      ) : null}
+    </g>
+  );
+};
+
+// o anel visto do chão: arco largo no céu (latitudes médias) ou linha fina (equador)
+const SkyRing: PropFC = ({it, lt}) => {
+  const w = num(it.w, 1500);
+  const h = num(it.h, 620);
+  const th = num(it.thick, 90);
+  const dr = num(it.draw, 0);
+  const p = dr > 0 ? clamp(lt / dr) : 1;
+  const ep = 1 - Math.pow(1 - p, 3);
+  const glow = it.glow !== false;
+  if (str(it.view, 'arc') === 'line') {
+    const len = h * ep;
+    return (
+      <g>
+        {glow ? <line x1={0} y1={0} x2={0} y2={-len} stroke="#fff6d6" strokeWidth={26} opacity={0.35} strokeLinecap="round" /> : null}
+        <line x1={0} y1={0} x2={0} y2={-len} stroke="#fff6d6" strokeWidth={9} strokeLinecap="round" />
+        <line x1={0} y1={0} x2={0} y2={-len} stroke={INK} strokeWidth={2} opacity={0.5} />
+      </g>
+    );
+  }
+  const bands = [
+    {d: 0, c: str(it.color, '#f3e7c6')},
+    {d: th * 0.34, c: '#e2cfa0'},
+    {d: th * 0.62, c: '#f7eed6'},
+  ];
+  const a1 = Math.PI * ep;
+  const arcPts = (rx: number, ry: number) => {
+    const pts: string[] = [];
+    const n = 48;
+    for (let i = 0; i <= n; i++) {
+      const a = Math.PI - (a1 * i) / n;
+      pts.push(`${(Math.cos(a) * rx).toFixed(1)} ${(-Math.sin(a) * ry).toFixed(1)}`);
+    }
+    return pts;
+  };
+  const band = (rx: number, ry: number, rx2: number, ry2: number) => {
+    const o = arcPts(rx, ry);
+    const i = arcPts(rx2, ry2).reverse();
+    return `M ${o.join(' L ')} L ${i.join(' L ')} Z`;
+  };
+  const rx = w / 2;
+  return (
+    <g>
+      {glow ? <path d={band(rx + 22, h + 22, rx - th - 22, h - th - 22)} fill="#fff6d6" opacity={0.22} /> : null}
+      {bands.map((b, i) => (
+        <path key={i} d={band(rx - b.d, h - b.d, rx - (bands[i + 1]?.d ?? th), h - (bands[i + 1]?.d ?? th))} fill={b.c} opacity={0.95} />
+      ))}
+      <path d={`M ${arcPts(rx, h).join(' L ')}`} fill="none" stroke={INK} strokeWidth={4} />
+      <path d={`M ${arcPts(rx - th, h - th).join(' L ')}`} fill="none" stroke={INK} strokeWidth={3} opacity={0.7} />
+    </g>
+  );
+};
+
+// estrelas cadentes em repetição
+const Meteors: PropFC = ({it, t, k}) => {
+  const w = num(it.w, 1600);
+  const h = num(it.h, 500);
+  const n = num(it.n, 6);
+  const per = num(it.every, 1.6);
+  const r = rng(53 + k);
+  return (
+    <g>
+      {Array.from({length: n}).map((_, i) => {
+        const ph = r() * per;
+        const x0 = (r() - 0.3) * w;
+        const y0 = (r() - 0.5) * h;
+        const cyc = (t + ph) / per;
+        const lc = cyc - Math.floor(cyc);
+        if (lc > 0.45) return null;
+        const q = lc / 0.45;
+        const len = 160 * Math.sin(q * Math.PI);
+        const x = x0 - q * 300;
+        const y = y0 + q * 200;
+        const ang = Math.atan2(200, -300);
+        return (
+          <g key={i} opacity={Math.sin(q * Math.PI)}>
+            <line x1={x} y1={y} x2={x - Math.cos(ang) * len} y2={y - Math.sin(ang) * len} stroke="#fff6d6" strokeWidth={5} strokeLinecap="round" />
+            <circle cx={x} cy={y} r={6} fill="#ffffff" />
+          </g>
+        );
+      })}
     </g>
   );
 };
@@ -2051,7 +2193,10 @@ export const PROPS: Record<string, PropFC> = {
   bee: Bee,
   flower: Flower,
   fruit: Fruit,
-  dino: Dino, ball: Ball, scale: Scale, eye: Eye, shirt: Shirt, frog: Frog, penguin: Penguin,
+  dino: Dino,
+  ringglobe: RingedGlobe,
+  skyring: SkyRing,
+  meteors: Meteors, ball: Ball, scale: Scale, eye: Eye, shirt: Shirt, frog: Frog, penguin: Penguin,
   cable: Cable,
   frame: Frame,
 };

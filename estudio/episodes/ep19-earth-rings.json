@@ -1,0 +1,1648 @@
+{
+ "id": "ep19-earth-rings",
+ "title": "What If Earth Had Rings?",
+ "voice": "am_michael",
+ "speed": 1.05,
+ "accent": "#ffd54a",
+ "captions": "long",
+ "music": {
+  "mood": "wonder",
+  "seed": 151,
+  "vol": 0.08
+ },
+ "scenes": [
+  {
+   "id": "r01",
+   "say": "Look up at the night sky. Now imagine a giant glowing band stretching all the way across it, from one side of the horizon to the other. What if Earth had rings, just like Saturn?",
+   "bg": "night",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06,
+    "punch": [
+     {
+      "at": "@rings",
+      "amt": 0.07
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@imagine",
+     "name": "whooshup",
+     "vol": 0.4
+    },
+    {
+     "at": "@glowing",
+     "name": "sparkle",
+     "vol": 0.45
+    },
+    {
+     "at": "@rings",
+     "name": "magic",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "stars",
+     "x": 960,
+     "y": 300,
+     "w": 1900,
+     "h": 560,
+     "n": 45
+    },
+    {
+     "type": "skyring",
+     "x": 1060,
+     "y": 900,
+     "w": 1500,
+     "h": 640,
+     "thick": 95,
+     "draw": 1.8,
+     "in": "@imagine"
+    },
+    {
+     "type": "text",
+     "text": "WHAT IF EARTH\nHAD RINGS?",
+     "font": "title",
+     "size": 96,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1060,
+     "y": 640,
+     "in": "@rings"
+    },
+    {
+     "type": "guy",
+     "x": 470,
+     "y": 900,
+     "pose": "stand",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@look",
+       "pose": "pointUp",
+       "face": "neutral"
+      },
+      {
+       "at": "@glowing",
+       "pose": "shock",
+       "face": "wow"
+      },
+      {
+       "at": "@rings",
+       "pose": "cheer",
+       "face": "excited"
+      }
+     ],
+     "s": 0.9
+    }
+   ]
+  },
+  {
+   "id": "r02",
+   "say": "And this might not be pure fantasy. In 2024, scientists looked at 21 craters from a strange period, around 466 million years ago, when lots of space rocks hit Earth. Every single one formed close to the equator. Their explanation? Back then, Earth may have actually had a ring.",
+   "bg": "night",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05,
+    "punch": [
+     {
+      "at": "@ring",
+      "amt": 0.07
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@craters",
+     "name": "thud",
+     "vol": 0.4
+    },
+    {
+     "at": "@rocks",
+     "name": "thud",
+     "vol": 0.35
+    },
+    {
+     "at": "@every",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@ring",
+     "name": "magic",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "ringglobe",
+     "x": 1250,
+     "y": 430,
+     "r": 185,
+     "craters": true,
+     "equator": true,
+     "ringAt": "@ring",
+     "in": "@craters"
+    },
+    {
+     "type": "text",
+     "text": "466 MILLION YEARS AGO",
+     "font": "title",
+     "size": 62,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1250,
+     "y": 790,
+     "in": "@466",
+     "out": "@every"
+    },
+    {
+     "type": "text",
+     "text": "ALL NEAR THE EQUATOR",
+     "font": "title",
+     "size": 62,
+     "color": "#ffffff",
+     "x": 1250,
+     "y": 790,
+     "in": "@every",
+     "box": "#e53935",
+     "rot": -2
+    },
+    {
+     "type": "guy",
+     "x": 450,
+     "y": 900,
+     "pose": "think",
+     "face": "think",
+     "keys": [
+      {
+       "at": "@scientists",
+       "pose": "present",
+       "face": "happy"
+      },
+      {
+       "at": "@every",
+       "pose": "shock",
+       "face": "wow"
+      },
+      {
+       "at": "@ring",
+       "pose": "cheer",
+       "face": "excited"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r03",
+   "say": "So how do you even get rings? Get too close to a planet, into a kind of danger zone, and its gravity pulls so much harder on your near side than your far side that you get torn to pieces. A passing asteroid or a moon gets shredded into billions of bits, which spread out into a flat, spinning disk.",
+   "bg": "space",
+   "cam": {
+    "z0": 1.02,
+    "z1": 1.06
+   },
+   "sfx": [
+    {
+     "at": "@close",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@danger",
+     "name": "alarm",
+     "vol": 0.25
+    },
+    {
+     "at": "@torn",
+     "name": "thud",
+     "vol": 0.5
+    },
+    {
+     "at": "@shredded",
+     "name": "scratch",
+     "vol": 0.35
+    },
+    {
+     "at": "@spread",
+     "name": "magic",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "ringglobe",
+     "x": 760,
+     "y": 520,
+     "r": 160,
+     "zone": true,
+     "ringAt": "@spread",
+     "tilt": -10
+    },
+    {
+     "type": "text",
+     "text": "ROCHE LIMIT",
+     "font": "title",
+     "size": 64,
+     "color": "#ffffff",
+     "x": 760,
+     "y": 120,
+     "in": "@danger",
+     "box": "#e53935"
+    },
+    {
+     "type": "rock",
+     "x": 1700,
+     "y": 220,
+     "s": 0.6,
+     "in": "@close",
+     "out": "@torn",
+     "to": [
+      {
+       "at": "@close",
+       "x": 1700,
+       "y": 220
+      },
+      {
+       "at": "@torn",
+       "x": 1040,
+       "y": 440
+      }
+     ]
+    },
+    {
+     "type": "burst",
+     "x": 1040,
+     "y": 420,
+     "r": 120,
+     "color": "#ffd54a",
+     "in": "@torn",
+     "out": "@torn+0.9"
+    },
+    {
+     "type": "text",
+     "text": "BILLIONS\nOF BITS",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1480,
+     "y": 760,
+     "in": "@billions"
+    }
+   ]
+  },
+  {
+   "id": "r04",
+   "say": "And this is actually going to happen to Mars. Its little moon, Phobos, is slowly spiraling inward. In a few tens of millions of years, it should get ripped apart and turn into a ring.",
+   "bg": "space",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@mars",
+     "name": "ding",
+     "vol": 0.35
+    },
+    {
+     "at": "@spiraling",
+     "name": "whoosh",
+     "vol": 0.3
+    },
+    {
+     "at": "@ripped",
+     "name": "thud",
+     "vol": 0.45
+    },
+    {
+     "at": "@ring",
+     "name": "magic",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "ringglobe",
+     "x": 900,
+     "y": 500,
+     "r": 150,
+     "sea": "#d9653b",
+     "land": "#b84f2b",
+     "ringColor": "#d8c7a8",
+     "ringAt": "@ring",
+     "ringDur": 0.8,
+     "tilt": -8,
+     "speed": 12
+    },
+    {
+     "type": "text",
+     "text": "MARS",
+     "font": "title",
+     "size": 80,
+     "color": "#ffb74d",
+     "outline": "#1f1d1a",
+     "x": 900,
+     "y": 120,
+     "in": "@mars"
+    },
+    {
+     "type": "ball",
+     "d": 58,
+     "color": "#d6d6d6",
+     "x": 1072,
+     "y": 398,
+     "in": "@phobos",
+     "out": "@ripped+0.15",
+     "to": [
+      {
+       "at": 0,
+       "x": 1072,
+       "y": 398
+      },
+      {
+       "at": "@little",
+       "x": 1223,
+       "y": 475
+      },
+      {
+       "at": "@phobos",
+       "x": 1163,
+       "y": 560
+      },
+      {
+       "at": "@slowly",
+       "x": 947,
+       "y": 602
+      },
+      {
+       "at": "@spiraling",
+       "x": 722,
+       "y": 577
+      },
+      {
+       "at": "@inward",
+       "x": 626,
+       "y": 508
+      },
+      {
+       "at": "@few",
+       "x": 706,
+       "y": 441
+      },
+      {
+       "at": "@tens",
+       "x": 896,
+       "y": 416
+      },
+      {
+       "at": "@millions",
+       "x": 1068,
+       "y": 445
+      },
+      {
+       "at": "@years",
+       "x": 1119,
+       "y": 504
+      },
+      {
+       "at": "@ripped",
+       "x": 1032,
+       "y": 553
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "PHOBOS",
+     "font": "title",
+     "size": 64,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1480,
+     "y": 300,
+     "in": "@phobos",
+     "out": "@ripped"
+    },
+    {
+     "type": "burst",
+     "x": 1032,
+     "y": 553,
+     "r": 90,
+     "color": "#ffd54a",
+     "in": "@ripped",
+     "out": "@ripped+0.8"
+    },
+    {
+     "type": "text",
+     "text": "TENS OF MILLIONS\nOF YEARS",
+     "font": "title",
+     "size": 60,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1460,
+     "y": 860,
+     "in": "@tens"
+    }
+   ]
+  },
+  {
+   "id": "r05",
+   "say": "What you'd see would depend on where you live. Standing on the equator, you'd see the rings edge-on: just a thin, bright line slicing straight up through the sky.",
+   "bg": "night",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@equator",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@line",
+     "name": "whooshup",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "stars",
+     "x": 960,
+     "y": 300,
+     "w": 1900,
+     "h": 560,
+     "n": 45
+    },
+    {
+     "type": "sign",
+     "x": 820,
+     "y": 900,
+     "text": "EQUATOR",
+     "in": "@equator"
+    },
+    {
+     "type": "skyring",
+     "view": "line",
+     "x": 1250,
+     "y": 900,
+     "h": 760,
+     "draw": 1.2,
+     "in": "@thin"
+    },
+    {
+     "type": "text",
+     "text": "A THIN\nLINE",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1560,
+     "y": 420,
+     "in": "@line"
+    },
+    {
+     "type": "guy",
+     "x": 520,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@equator",
+       "pose": "hips",
+       "face": "happy"
+      },
+      {
+       "at": "@thin",
+       "pose": "pointUp",
+       "face": "wow"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r06",
+   "say": "But travel north, and that line opens up into a huge glowing arch across the southern sky. From places like Europe or the US, it would be the biggest thing up there.",
+   "bg": "night",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06,
+    "punch": [
+     {
+      "at": "@biggest",
+      "amt": 0.06
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@travel",
+     "name": "swish",
+     "vol": 0.35
+    },
+    {
+     "at": "@opens",
+     "name": "whooshup",
+     "vol": 0.45
+    },
+    {
+     "at": "@biggest",
+     "name": "sparkle",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "stars",
+     "x": 960,
+     "y": 300,
+     "w": 1900,
+     "h": 560,
+     "n": 45
+    },
+    {
+     "type": "skyring",
+     "x": 960,
+     "y": 900,
+     "w": 1600,
+     "h": 620,
+     "thick": 100,
+     "draw": 1.6,
+     "in": "@opens"
+    },
+    {
+     "type": "text",
+     "text": "THE SOUTHERN SKY",
+     "font": "title",
+     "size": 72,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 560,
+     "in": "@southern"
+    },
+    {
+     "type": "text",
+     "text": "EUROPE / USA",
+     "font": "title",
+     "size": 56,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 680,
+     "in": "@europe"
+    },
+    {
+     "type": "guy",
+     "x": 260,
+     "y": 900,
+     "pose": "walk",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@opens",
+       "pose": "shock",
+       "face": "wow"
+      },
+      {
+       "at": "@biggest",
+       "pose": "cheer",
+       "face": "excited"
+      }
+     ],
+     "to": [
+      {
+       "at": 0,
+       "x": 260
+      },
+      {
+       "at": "@opens",
+       "x": 470
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r07",
+   "say": "Head far enough toward the poles, and the rings would sink below the horizon. Up there, you might not see them at all.",
+   "bg": "night",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.04
+   },
+   "sfx": [
+    {
+     "at": "@sink",
+     "name": "whoosh",
+     "vol": 0.35
+    },
+    {
+     "at": "@all",
+     "name": "wrong",
+     "vol": 0.3
+    }
+   ],
+   "items": [
+    {
+     "type": "stars",
+     "x": 960,
+     "y": 300,
+     "w": 1900,
+     "h": 560,
+     "n": 45
+    },
+    {
+     "type": "skyring",
+     "x": 1150,
+     "y": 900,
+     "w": 1100,
+     "h": 300,
+     "thick": 60,
+     "to": [
+      {
+       "at": "@sink",
+       "s": 1
+      },
+      {
+       "at": "@horizon+0.6",
+       "s": 0.05
+      }
+     ]
+    },
+    {
+     "type": "penguin",
+     "x": 1500,
+     "y": 900,
+     "wave": true,
+     "in": "@poles"
+    },
+    {
+     "type": "text",
+     "text": "NO RINGS?!",
+     "font": "title",
+     "size": 90,
+     "color": "#ffffff",
+     "x": 1150,
+     "y": 380,
+     "in": "@all",
+     "box": "#e53935",
+     "rot": -3
+    },
+    {
+     "type": "guy",
+     "x": 550,
+     "y": 900,
+     "pose": "pointUp",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@sink",
+       "pose": "pointUp",
+       "face": "worried"
+      },
+      {
+       "at": "@all",
+       "pose": "shrug",
+       "face": "blank"
+      }
+     ],
+     "acc": "beanie"
+    }
+   ]
+  },
+  {
+   "id": "r08",
+   "say": "If the rings were made of ice, like Saturn's, they'd reflect sunlight all night long. Nights would be much brighter, almost like extra moonlight every single night. Great for late-night walks. Terrible for stargazing.",
+   "bg": "night",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@reflect",
+     "name": "sparkle",
+     "vol": 0.4
+    },
+    {
+     "at": "@brighter",
+     "name": "chime",
+     "vol": 0.4
+    },
+    {
+     "at": "@terrible",
+     "name": "wrong",
+     "vol": 0.35
+    }
+   ],
+   "items": [
+    {
+     "type": "stars",
+     "x": 960,
+     "y": 300,
+     "w": 1900,
+     "h": 560,
+     "n": 45
+    },
+    {
+     "type": "skyring",
+     "x": 960,
+     "y": 900,
+     "w": 1600,
+     "h": 620,
+     "thick": 100
+    },
+    {
+     "type": "shade",
+     "x": 960,
+     "y": 540,
+     "color": "#fff3c4",
+     "opacity": 0.47,
+     "in": "@brighter"
+    },
+    {
+     "type": "text",
+     "text": "BRIGHTER\nNIGHTS",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1100,
+     "y": 560,
+     "in": "@brighter",
+     "out": "@terrible"
+    },
+    {
+     "type": "text",
+     "text": "STARGAZING:\nRUINED",
+     "font": "title",
+     "size": 72,
+     "color": "#ffffff",
+     "x": 1150,
+     "y": 560,
+     "in": "@terrible",
+     "box": "#e53935",
+     "rot": 3
+    },
+    {
+     "type": "guy",
+     "x": 280,
+     "y": 900,
+     "pose": "walk",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@great",
+       "pose": "walk",
+       "face": "grin"
+      },
+      {
+       "at": "@terrible",
+       "pose": "facepalm",
+       "face": "sad"
+      }
+     ],
+     "to": [
+      {
+       "at": 0,
+       "x": 280
+      },
+      {
+       "at": "@terrible",
+       "x": 600
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r09",
+   "say": "The rings would also cast a huge shadow on the planet. In winter, that shadow falls across your half of the world and blocks part of the sunlight. So winters would get even colder.",
+   "bg": "night",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@shadow",
+     "name": "whoosh",
+     "vol": 0.35
+    },
+    {
+     "at": "@colder",
+     "name": "freeze",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "sun",
+     "x": 230,
+     "y": 230,
+     "r": 80
+    },
+    {
+     "type": "ringglobe",
+     "x": 900,
+     "y": 450,
+     "r": 190,
+     "shadowAt": "@shadow",
+     "tilt": -6
+    },
+    {
+     "type": "text",
+     "text": "RING SHADOW",
+     "font": "title",
+     "size": 60,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 900,
+     "y": 820,
+     "in": "@shadow"
+    },
+    {
+     "type": "text",
+     "text": "COLDER\nWINTERS",
+     "font": "title",
+     "size": 80,
+     "color": "#ffffff",
+     "x": 1560,
+     "y": 300,
+     "in": "@colder",
+     "box": "#1e88e5",
+     "rot": -3
+    },
+    {
+     "type": "thermo",
+     "x": 1700,
+     "y": 700,
+     "from": 0.6,
+     "to": 0.12,
+     "dur": 2,
+     "in": "@colder"
+    },
+    {
+     "type": "guy",
+     "x": 1450,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@winter",
+       "pose": "hips",
+       "face": "worried"
+      },
+      {
+       "at": "@colder",
+       "pose": "shiver",
+       "face": "scared"
+      }
+     ],
+     "acc": "beanie"
+    }
+   ]
+  },
+  {
+   "id": "r10",
+   "say": "Some places might even watch the Sun disappear behind the rings in the middle of the day. Scientists suggest that the ancient ring's shadow may even have helped push Earth into an ice age.",
+   "bg": "sky",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05,
+    "punch": [
+     {
+      "at": "@ice",
+      "amt": 0.07
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@disappear",
+     "name": "whoosh",
+     "vol": 0.35
+    },
+    {
+     "at": "@ice",
+     "name": "freeze",
+     "vol": 0.5
+    }
+   ],
+   "items": [
+    {
+     "type": "sun",
+     "x": 640,
+     "y": 200,
+     "r": 60,
+     "to": [
+      {
+       "at": 0,
+       "x": 640,
+       "y": 200
+      },
+      {
+       "at": "@middle",
+       "x": 960,
+       "y": 370
+      }
+     ]
+    },
+    {
+     "type": "skyring",
+     "x": 960,
+     "y": 900,
+     "w": 1600,
+     "h": 600,
+     "thick": 140,
+     "glow": false
+    },
+    {
+     "type": "text",
+     "text": "ICE AGE?",
+     "font": "title",
+     "size": 110,
+     "color": "#ffffff",
+     "x": 960,
+     "y": 560,
+     "in": "@ice",
+     "box": "#1e88e5",
+     "rot": -3
+    },
+    {
+     "type": "rain",
+     "x": 960,
+     "y": 400,
+     "w": 1900,
+     "n": 40,
+     "color": "#ffffff",
+     "in": "@ice"
+    },
+    {
+     "type": "guy",
+     "x": 420,
+     "y": 900,
+     "pose": "pointUp",
+     "face": "wow",
+     "keys": [
+      {
+       "at": "@scientists",
+       "pose": "think",
+       "face": "think"
+      },
+      {
+       "at": "@ice",
+       "pose": "shiver",
+       "face": "scared"
+      }
+     ],
+     "acc": "beanie"
+    }
+   ]
+  },
+  {
+   "id": "r11",
+   "say": "Now the bad news. The rings would sit right where many of our satellites orbit. Anything crossing them would get sandblasted by bits of rock and ice, moving many times faster than a bullet. Space travel would get a lot more complicated.",
+   "bg": "space",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@bad",
+     "name": "wrong",
+     "vol": 0.35
+    },
+    {
+     "at": "@sandblasted",
+     "name": "glitch",
+     "vol": 0.45
+    },
+    {
+     "at": "@faster",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@complicated",
+     "name": "boing",
+     "vol": 0.3
+    }
+   ],
+   "items": [
+    {
+     "type": "ringglobe",
+     "x": 800,
+     "y": 560,
+     "r": 170
+    },
+    {
+     "type": "satellite",
+     "x": 1450,
+     "y": 260,
+     "in": "@satellites",
+     "out": "@sandblasted+0.3",
+     "to": [
+      {
+       "at": "@satellites",
+       "x": 1450,
+       "y": 260
+      },
+      {
+       "at": "@sandblasted",
+       "x": 1180,
+       "y": 470
+      }
+     ]
+    },
+    {
+     "type": "burst",
+     "x": 1180,
+     "y": 470,
+     "r": 110,
+     "color": "#ffd54a",
+     "in": "@sandblasted",
+     "out": "@sandblasted+1"
+    },
+    {
+     "type": "text",
+     "text": "FASTER THAN\nA BULLET",
+     "font": "title",
+     "size": 72,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 800,
+     "in": "@faster"
+    },
+    {
+     "type": "text",
+     "text": "BAD NEWS",
+     "font": "title",
+     "size": 80,
+     "color": "#ffffff",
+     "x": 800,
+     "y": 140,
+     "in": "@bad",
+     "box": "#e53935",
+     "rot": -3,
+     "out": "@satellites"
+    }
+   ]
+  },
+  {
+   "id": "r12",
+   "say": "And rings don't last forever. Bits slowly fall out of them and rain down as shooting stars, mostly near the equator. You'd get a meteor show every night, plus the occasional rock hitting the ground. Which is exactly the kind of clue those ancient craters left behind.",
+   "bg": "night",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05,
+    "punch": [
+     {
+      "at": "@clue",
+      "amt": 0.07
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@shooting",
+     "name": "sparkle",
+     "vol": 0.45
+    },
+    {
+     "at": "@meteor",
+     "name": "whoosh",
+     "vol": 0.35
+    },
+    {
+     "at": "@ground",
+     "name": "thud",
+     "vol": 0.55
+    },
+    {
+     "at": "@clue",
+     "name": "ding",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "stars",
+     "x": 960,
+     "y": 300,
+     "w": 1900,
+     "h": 560,
+     "n": 45
+    },
+    {
+     "type": "skyring",
+     "x": 960,
+     "y": 900,
+     "w": 1600,
+     "h": 620,
+     "thick": 100
+    },
+    {
+     "type": "meteors",
+     "x": 1050,
+     "y": 330,
+     "w": 1300,
+     "h": 300,
+     "n": 7,
+     "every": 1.4,
+     "in": "@shooting"
+    },
+    {
+     "type": "text",
+     "text": "METEOR SHOW\nEVERY NIGHT",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 560,
+     "in": "@meteor",
+     "out": "@rock"
+    },
+    {
+     "type": "rock",
+     "x": 1600,
+     "y": 150,
+     "s": 0.5,
+     "in": "@rock",
+     "to": [
+      {
+       "at": "@rock",
+       "x": 1600,
+       "y": 150
+      },
+      {
+       "at": "@ground",
+       "x": 1350,
+       "y": 900
+      }
+     ]
+    },
+    {
+     "type": "burst",
+     "x": 1350,
+     "y": 860,
+     "r": 110,
+     "color": "#ffb74d",
+     "in": "@ground",
+     "out": "@ground+0.8"
+    },
+    {
+     "type": "crack",
+     "x": 1350,
+     "y": 905,
+     "w": 300,
+     "in": "@ground"
+    },
+    {
+     "type": "text",
+     "text": "CLUE!",
+     "font": "title",
+     "size": 100,
+     "color": "#ffffff",
+     "x": 1350,
+     "y": 600,
+     "in": "@clue",
+     "box": "#e53935",
+     "rot": 4
+    },
+    {
+     "type": "guy",
+     "x": 480,
+     "y": 900,
+     "pose": "pointUp",
+     "face": "wow",
+     "keys": [
+      {
+       "at": "@meteor",
+       "pose": "cheer",
+       "face": "excited"
+      },
+      {
+       "at": "@rock",
+       "pose": "scared",
+       "face": "shock"
+      },
+      {
+       "at": "@clue",
+       "pose": "point",
+       "face": "smirk"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r13",
+   "say": "Still, humans would have loved them. Every culture would tell stories about the rings. And travelers could even work out how far north or south they were, just by checking how high the rings sat in the sky.",
+   "bg": "dusk",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@loved",
+     "name": "chime",
+     "vol": 0.4
+    },
+    {
+     "at": "@stories",
+     "name": "magic",
+     "vol": 0.35
+    },
+    {
+     "at": "@travelers",
+     "name": "swish",
+     "vol": 0.35
+    },
+    {
+     "at": "@high",
+     "name": "ding",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "skyring",
+     "x": 960,
+     "y": 900,
+     "w": 1600,
+     "h": 560,
+     "thick": 90,
+     "glow": false
+    },
+    {
+     "type": "text",
+     "text": "A RING-SHAPED\nCOMPASS",
+     "font": "title",
+     "size": 70,
+     "color": "#ffffff",
+     "x": 1450,
+     "y": 300,
+     "in": "@travelers",
+     "box": "#43a047",
+     "rot": -3
+    },
+    {
+     "type": "books",
+     "x": 1350,
+     "y": 900,
+     "in": "@stories",
+     "out": "@travelers"
+    },
+    {
+     "type": "guy",
+     "x": 600,
+     "y": 900,
+     "pose": "cheer",
+     "face": "love",
+     "keys": [
+      {
+       "at": "@stories",
+       "pose": "present",
+       "face": "happy"
+      },
+      {
+       "at": "@travelers",
+       "pose": "hold",
+       "face": "think",
+       "hold": "map"
+      },
+      {
+       "at": "@high",
+       "pose": "pointUp",
+       "face": "grin"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r14",
+   "say": "So, would rings be worth it? Colder winters, tricky space travel, and the odd falling rock, in exchange for the most beautiful sky in the solar system. Honestly? I'd take that deal. Would you? Tell me in the comments.",
+   "bg": "night",
+   "ground": 900,
+   "hold": 0.8,
+   "cam": {
+    "z0": 1.06,
+    "z1": 1.0
+   },
+   "sfx": [
+    {
+     "at": "@worth",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@beautiful",
+     "name": "sparkle",
+     "vol": 0.5
+    },
+    {
+     "at": "@deal",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@comments",
+     "name": "pop",
+     "vol": 0.35
+    }
+   ],
+   "items": [
+    {
+     "type": "stars",
+     "x": 960,
+     "y": 300,
+     "w": 1900,
+     "h": 560,
+     "n": 45
+    },
+    {
+     "type": "skyring",
+     "x": 960,
+     "y": 900,
+     "w": 1600,
+     "h": 620,
+     "thick": 100
+    },
+    {
+     "type": "meteors",
+     "x": 1050,
+     "y": 330,
+     "w": 1300,
+     "h": 300,
+     "n": 4,
+     "every": 2.2
+    },
+    {
+     "type": "text",
+     "text": "WORTH IT?",
+     "font": "title",
+     "size": 110,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 560,
+     "in": "@worth",
+     "out": "@beautiful"
+    },
+    {
+     "type": "text",
+     "text": "THE MOST BEAUTIFUL\nSKY EVER",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1060,
+     "y": 560,
+     "in": "@beautiful"
+    },
+    {
+     "type": "guy",
+     "x": 430,
+     "y": 900,
+     "pose": "shrug",
+     "face": "smirk",
+     "keys": [
+      {
+       "at": "@exchange",
+       "pose": "present",
+       "face": "happy"
+      },
+      {
+       "at": "@honestly",
+       "pose": "cheer",
+       "face": "grin"
+      },
+      {
+       "at": "@would#2",
+       "pose": "point",
+       "face": "happy"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "short": {
+  "header": "What if Earth had rings?",
+  "scenes": [
+   "r01",
+   "r05",
+   "r06",
+   "r08",
+   {
+    "id": "ro1",
+    "say": "And there is a dark side too. Full video on the channel.",
+    "bg": "blue",
+    "ground": 900,
+    "hold": 0.6,
+    "items": [
+     {
+      "type": "guy",
+      "x": 600,
+      "y": 900,
+      "pose": "shrug",
+      "face": "smirk",
+      "keys": [
+       {
+        "at": "@full",
+        "pose": "pointUp",
+        "face": "excited"
+       }
+      ]
+     },
+     {
+      "type": "text",
+      "text": "FULL VIDEO\nON THE CHANNEL",
+      "font": "title",
+      "size": 96,
+      "color": "#2f7fb8",
+      "outline": "#1f1d1a",
+      "x": 1250,
+      "y": 450,
+      "in": "@full"
+     }
+    ]
+   }
+  ]
+ },
+ "extra_shorts": [
+  {
+   "header": "Mars is going to get rings",
+   "title": "Mars is going to get rings 🪐 #whatif #space",
+   "description": "How planets get rings, and why Mars will probably have one in a few tens of millions of years. Full video on the channel! #whatif #space #mars #animation",
+   "scenes": [
+    {
+     "id": "rx1",
+     "say": "Did you know Mars is probably going to get rings?",
+     "bg": "space",
+     "cam": {
+      "z0": 1.06,
+      "z1": 1.0
+     },
+     "sfx": [
+      {
+       "at": "@mars",
+       "name": "magic",
+       "vol": 0.45
+      }
+     ],
+     "items": [
+      {
+       "type": "ringglobe",
+       "x": 960,
+       "y": 520,
+       "r": 170,
+       "sea": "#d9653b",
+       "land": "#b84f2b",
+       "ringColor": "#d8c7a8",
+       "speed": 12,
+       "tilt": -8
+      },
+      {
+       "type": "text",
+       "text": "MARS\nWITH RINGS?",
+       "font": "title",
+       "size": 90,
+       "color": "#ffb74d",
+       "outline": "#1f1d1a",
+       "x": 960,
+       "y": 150,
+       "in": "@mars"
+      }
+     ]
+    },
+    "r03",
+    "r04",
+    "r12",
+    {
+     "id": "rx2",
+     "say": "Want to see what Earth would look like? Full video on the channel.",
+     "bg": "blue",
+     "ground": 900,
+     "hold": 0.6,
+     "items": [
+      {
+       "type": "guy",
+       "x": 600,
+       "y": 900,
+       "pose": "shrug",
+       "face": "smirk",
+       "keys": [
+        {
+         "at": "@full",
+         "pose": "pointUp",
+         "face": "excited"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "text": "FULL VIDEO\nON THE CHANNEL",
+       "font": "title",
+       "size": 96,
+       "color": "#2f7fb8",
+       "outline": "#1f1d1a",
+       "x": 1250,
+       "y": 450,
+       "in": "@full"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "thumb": {
+  "bg": "tdark",
+  "ground": 1000,
+  "items": [
+   {
+    "type": "stars",
+    "x": 960,
+    "y": 400,
+    "w": 1900,
+    "h": 800,
+    "n": 50
+   },
+   {
+    "type": "ringglobe",
+    "x": 1330,
+    "y": 500,
+    "r": 250,
+    "tilt": -14
+   },
+   {
+    "type": "guy",
+    "x": 380,
+    "y": 1000,
+    "s": 1.2,
+    "pose": "shock",
+    "face": "wow"
+   },
+   {
+    "type": "text",
+    "text": "EARTH\nRINGS?!",
+    "font": "title",
+    "size": 178,
+    "color": "#ffd54a",
+    "outline": "#1f1d1a",
+    "x": 580,
+    "y": 290
+   }
+  ]
+ },
+ "meta": {
+  "titles": [
+   "What If Earth Had Rings Like Saturn?",
+   "What If Earth Had Rings?",
+   "Earth May Have Had Rings. What Would That Look Like?"
+  ],
+  "description": "What if Earth had rings, just like Saturn?\n\nIn this animated what-if, we look at how planets get rings, what the sky would look like from the equator, from Europe and the US, and from near the poles, brighter nights, colder winters, trouble for satellites and a meteor show every night.\n\nIt might not be pure fantasy: a 2024 study found that 21 craters from about 466 million years ago all formed close to the equator, and suggested Earth may have had a ring back then. And Mars is expected to get rings when its moon Phobos breaks apart, in a few tens of millions of years.\n\nWould you want rings? Tell me in the comments!\n\n#whatif #animation #space #earth #saturn #science #hypothetical",
+  "tags": [
+   "what if",
+   "what if earth had rings",
+   "earth rings",
+   "rings like saturn",
+   "saturn",
+   "phobos",
+   "mars rings",
+   "roche limit",
+   "space",
+   "science",
+   "animation",
+   "stick figure animation",
+   "hypothetical"
+  ],
+  "short_title": "What if Earth had rings? 🪐 #whatif #animation",
+  "short_description": "The sky would look incredible. But there's a catch. Full video on the channel! #whatif #space #animation",
+  "pinned_comment": "Rings: worth the colder winters? 🪐"
+ }
+}

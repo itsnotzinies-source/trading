@@ -26,7 +26,7 @@ PROP_HALF = {
 }
 # elementos de cenário que podem (e devem) sair das margens
 DECOR = {'shade', 'confetti', 'stars', 'rain', 'sea', 'wave', 'road', 'skyline', 'zzz', 'burst', 'bubbles',
-         'vines', 'tunnel', 'crack', 'axis', 'cable', 'frame', 'hill', 'arrow', 'grass'}
+         'vines', 'tunnel', 'crack', 'axis', 'cable', 'frame', 'hill', 'arrow', 'grass', 'skyring', 'meteors'}
 
 
 def item_half(it):
@@ -58,9 +58,9 @@ def item_half(it):
     if t == 'blackhole':
         r = float(it.get('r', 110))
         return None if r > 300 else r * 2.4
-    if t in ('fullmoon', 'planet', 'globe', 'moon'):
+    if t in ('fullmoon', 'planet', 'globe', 'moon', 'ringglobe'):
         r = float(it.get('r', 100))
-        return None if r > 300 else r * (1.8 if it.get('ring') else 1.15)
+        return None if r > 300 else r * (1.8 if it.get('ring') or t == 'ringglobe' else 1.15)
     if 'w' in it:
         try:
             return float(it['w']) * s / 2
