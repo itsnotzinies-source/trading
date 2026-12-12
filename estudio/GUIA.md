@@ -4,41 +4,21 @@ Tudo o que está nesta pasta foi feito por código: guiões, voz, animação, m�
 
 ## 1. O que está pronto
 
-| # | Episódio | Longo | Shorts | Miniatura |
-|---|---|---|---|---|
-| 1 | What If You Never Had to Sleep Again? | 2:29 | 2 | sim |
-| 2 | What If You Could Stop Time? | 2:14 | 2 | sim |
-| 3 | What If the Internet Disappeared for a Week? | 2:17 | 2 | sim |
-| 4 | What If You Won the Lottery Tomorrow? | 1:59 | 2 | sim |
-| 5 | What If You Were the Last Person on Earth? | 2:17 | 2 | sim |
-| 6 | What If the Moon Disappeared? | 2:12 | 2 | sim |
-| 7 | What If You Lived on Mars? | 2:05 | 2 | sim |
-| 8 | What If You Could Breathe Underwater? | 2:11 | 2 | sim |
-| 9 | What If You Were the Size of an Ant? | 2:04 | 2 | sim |
-| 10 | What If the Sun Disappeared? | 2:23 | 2 | sim |
-| 11 | What If Earth Stopped Spinning? | 2:00 | 2 | sim |
-| 12 | What If You Fell Into a Black Hole? | 2:02 | 2 | sim |
-| 13 | What If All the Bees Disappeared? | 2:02 | 2 | sim |
-| 14 | What If Dinosaurs Never Went Extinct? | 1:44 | 2 | sim |
-| 15 | What If Gravity Suddenly Doubled? | 1:48 | 2 | sim |
-| 16 | What If You Became Invisible? | 1:41 | 2 | sim |
-| 17 | What If All of Antarctica's Ice Melted? | 1:53 | 2 | sim |
-| 18 | What If You Could Live Forever? | 1:41 | 2 | sim |
-| 19 | What If Earth Had Rings? | 3:18 | 2 | sim |
-| 20 | What If You Lived on the Moon? | 2:52 | 2 | sim |
-| 21 | What If You Were 10 Times Bigger? | 2:34 | 2 | sim |
+O estúdio (a galeria publicada na conversa) é a referência do dia a dia: mostra cada episódio, os textos para copiar e, na secção "Publicar", o que sai em cada dia, com o nome do ficheiro HD e se ele já está pronto. Os episódios de 1 a 21 têm 2 a 3 minutos; a partir do 22 têm 8 a 10 minutos.
 
 Cada episódio fica em `out/<episódio>/`:
 
-- `<id>.mp4`: vídeo longo, 1920x1080.
+- `<id>.mp4`: vídeo longo, 2560x1440 (1440p). O YouTube usa um codec melhor nos vídeos 1440p, e isso nota-se mesmo em 1080p.
 - `<id>_short.mp4` e `<id>_short2.mp4`: Shorts verticais, 1080x1920, com menos de 60 s.
 - `<id>_thumb.png`: miniatura, 1280x720.
 - `<id>.srt`: legendas em inglês, para carregar no YouTube.
-- `<id>_upload.md`: três títulos à escolha, a descrição, as tags, o comentário fixado e o título e a descrição de cada Short.
+- `<id>_upload.md` e `<id>_meta.json`: três títulos à escolha, a descrição (com capítulos nos episódios longos), as tags, o comentário fixado e o título e a descrição de cada Short.
+
+Os ficheiros para publicar seguem na conversa com o dia do calendário no nome, por exemplo `D01_12dez_no-sleep_LONGO_HD.mp4`. Só os ficheiros que acabam em `_HD.mp4` estão na qualidade final.
 
 O kit do canal está em `out/channel/`: `avatar.png` (800x800) e `banner.png` (2560x1440, já com a zona segura para telemóvel).
 
-Os vídeos não vão para o git, porque são grandes. Estão na galeria (ver o resumo da conversa) e podem ser gerados outra vez com um comando (secção 7).
+Os vídeos não vão para o git, porque são grandes. Podem ser gerados outra vez com um comando (secção 7).
 
 ## 2. Criar o canal
 
@@ -78,7 +58,7 @@ Os vídeos não vão para o git, porque são grandes. Estão na galeria (ver o r
 
 ## 3. Publicar cada vídeo no YouTube
 
-1. Carrega o `.mp4`. Cola o título e a descrição do `_upload.md` (escolhe um dos três títulos).
+1. Carrega o ficheiro `_LONGO_HD.mp4`. Cola o título e a descrição do `_upload.md` ou do estúdio (escolhe um dos três títulos). Os capítulos que estão na descrição aparecem sozinhos no vídeo.
 2. Carrega a miniatura `_thumb.png`.
 3. **Público:** escolhe "Não, não é para crianças", se o público-alvo forem adolescentes e adultos. A decisão legal é tua. Os vídeos marcados "para crianças" ficam sem comentários e rendem menos.
 4. **Conteúdo alterado ou sintético:** o YouTube só obriga a declarar conteúdo *realista* que possa enganar, e a animação está explicitamente fora dessa regra. A voz é sintética, mas não imita nenhuma pessoa real. Podes deixar "Não". Se preferires ser transparente, escrever na descrição "Narrated with a synthetic voice" não te prejudica: o YouTube diz que declarar não reduz o alcance nem a monetização.
@@ -86,71 +66,23 @@ Os vídeos não vão para o git, porque são grandes. Estão na galeria (ver o r
 6. Adiciona um ecrã final que aponte para o vídeo seguinte, nos últimos 5 a 8 segundos. Os vídeos acabam com o pedido para subscrever, que fica bem com o ecrã final por cima.
 7. Depois de publicar, fixa o comentário que está no `_upload.md`.
 
-**Shorts:** carrega `_short.mp4` e `_short2.mp4` como vídeos normais. O YouTube reconhece-os como Shorts por serem verticais e terem menos de 3 minutos. Usa o título do Short que está no `_upload.md`. No Short, liga o vídeo longo em "Vídeo relacionado".
+**Shorts:** carrega os ficheiros `_short1_HD.mp4` e `_short2_HD.mp4` como vídeos normais. O YouTube reconhece-os como Shorts por serem verticais e terem menos de 3 minutos. Usa o título do Short que está no `_upload.md`. No Short, liga o vídeo longo em "Vídeo relacionado".
 
 **TikTok:**
 
 - O mesmo ficheiro vertical, com a descrição do Short e 3 a 5 hashtags.
 - O TikTok pede que se marque conteúdo gerado por IA que seja realista. Estes vídeos são desenhos animados, mas a voz é sintética, por isso recomendo ligar a etiqueta "Conteúdo gerado por IA" para não haver problemas.
 
-## 4. Calendário de publicação (12/12/2026 a 22/01/2027)
+## 4. Calendário de publicação
 
-Um vídeo longo a cada dois dias e um Short por dia, durante 42 dias. Cada Short vai para o YouTube Shorts, o TikTok e o Instagram (Reels). Horas de Portugal: os longos às 18:00 (13:00 em Nova Iorque) e os Shorts às 20:00 (15:00 em Nova Iorque), depois do longo, porque dizem "full video on the channel".
+Um vídeo longo a cada dois dias e um Short por dia. Cada Short vai para o YouTube Shorts, o TikTok e o Instagram (Reels). Horas de Portugal: os longos às 18:00 (13:00 em Nova Iorque) e os Shorts às 20:00 (15:00 em Nova Iorque), depois do longo, porque dizem "full video on the channel". O primeiro dia é 12/12/2026.
 
-O episódio 5 (último humano na Terra) ficou para o fim, por o tema ser parecido com um texto conhecido do xkcd.
+O calendário é gerado por `python3 tools/calendario.py` a partir dos episódios renderizados, por isso cresce sozinho quando há episódios novos. Fica em dois sítios:
 
-A folha `out/calendario/Beanie_Ponders_calendario.xlsx` tem cada publicação numa linha, com o ficheiro, o título, a descrição ou legenda, as tags e o comentário fixado. A data de início está na célula B1: se a mudares, as outras datas acompanham. A galeria tem o mesmo calendário, com caixas para marcar o que já agendaste. Para gerar tudo com outra data de início: `python3 tools/calendario.py AAAA-MM-DD` e depois `python3 tools/gallery.py`.
+- no estúdio, na secção "Publicar" (abre no dia de hoje, com setas para os dias seguintes) e no calendário logo abaixo;
+- na folha `out/calendario/Beanie_Ponders_calendario.xlsx`, com o nome do ficheiro HD de cada publicação. Mudar a data na célula B1 muda todas as datas.
 
-**Como agendar:**
-
-- **YouTube** (no computador): YouTube Studio → Criar → Carregar vídeos, até 15 de cada vez. Cola o título e a descrição, escolhe "Não é para crianças", carrega a miniatura e o .srt nos longos e, em "Visibilidade", escolhe "Agendar". Não há limite de antecedência, por isso dá para agendar tudo de uma vez.
-- **Instagram** (na app): + → Reel → Short → cola a legenda "TikTok e Instagram" → Mais opções → Agendar. A app deixa agendar até 75 dias à frente.
-- **TikTok** (no computador): TikTok Studio → Carregar → cola a mesma legenda, liga "Conteúdo gerado por IA" e escolhe "Agendar". Só deixa agendar cerca de 10 dias à frente, por isso faz isto em lotes de 10 dias.
-
-| Dia | Data | 18:00 YouTube (longo) | 20:00 Short (YouTube, TikTok, Instagram) |
-|---|---|---|---|
-| 1 | 12/12/2026 (sáb) | You Never Had to Sleep Again | Short 1 de "You Never Had to Sleep Again" |
-| 2 | 13/12/2026 (dom) | — | Short 2 de "You Never Had to Sleep Again" |
-| 3 | 14/12/2026 (seg) | You Could Stop Time | Short 1 de "You Could Stop Time" |
-| 4 | 15/12/2026 (ter) | — | Short 2 de "You Could Stop Time" |
-| 5 | 16/12/2026 (qua) | The Internet Disappeared for a Week | Short 1 de "The Internet Disappeared for a Week" |
-| 6 | 17/12/2026 (qui) | — | Short 2 de "The Internet Disappeared for a Week" |
-| 7 | 18/12/2026 (sex) | You Won the Lottery Tomorrow | Short 1 de "You Won the Lottery Tomorrow" |
-| 8 | 19/12/2026 (sáb) | — | Short 2 de "You Won the Lottery Tomorrow" |
-| 9 | 20/12/2026 (dom) | The Moon Disappeared | Short 1 de "The Moon Disappeared" |
-| 10 | 21/12/2026 (seg) | — | Short 2 de "The Moon Disappeared" |
-| 11 | 22/12/2026 (ter) | You Lived on Mars | Short 1 de "You Lived on Mars" |
-| 12 | 23/12/2026 (qua) | — | Short 2 de "You Lived on Mars" |
-| 13 | 24/12/2026 (qui) | You Could Breathe Underwater | Short 1 de "You Could Breathe Underwater" |
-| 14 | 25/12/2026 (sex) | — | Short 2 de "You Could Breathe Underwater" |
-| 15 | 26/12/2026 (sáb) | You Were the Size of an Ant | Short 1 de "You Were the Size of an Ant" |
-| 16 | 27/12/2026 (dom) | — | Short 2 de "You Were the Size of an Ant" |
-| 17 | 28/12/2026 (seg) | The Sun Disappeared | Short 1 de "The Sun Disappeared" |
-| 18 | 29/12/2026 (ter) | — | Short 2 de "The Sun Disappeared" |
-| 19 | 30/12/2026 (qua) | Earth Stopped Spinning | Short 1 de "Earth Stopped Spinning" |
-| 20 | 31/12/2026 (qui) | — | Short 2 de "Earth Stopped Spinning" |
-| 21 | 01/01/2027 (sex) | You Fell Into a Black Hole | Short 1 de "You Fell Into a Black Hole" |
-| 22 | 02/01/2027 (sáb) | — | Short 2 de "You Fell Into a Black Hole" |
-| 23 | 03/01/2027 (dom) | All the Bees Disappeared | Short 1 de "All the Bees Disappeared" |
-| 24 | 04/01/2027 (seg) | — | Short 2 de "All the Bees Disappeared" |
-| 25 | 05/01/2027 (ter) | Dinosaurs Never Went Extinct | Short 1 de "Dinosaurs Never Went Extinct" |
-| 26 | 06/01/2027 (qua) | — | Short 2 de "Dinosaurs Never Went Extinct" |
-| 27 | 07/01/2027 (qui) | Gravity Suddenly Doubled | Short 1 de "Gravity Suddenly Doubled" |
-| 28 | 08/01/2027 (sex) | — | Short 2 de "Gravity Suddenly Doubled" |
-| 29 | 09/01/2027 (sáb) | You Became Invisible | Short 1 de "You Became Invisible" |
-| 30 | 10/01/2027 (dom) | — | Short 2 de "You Became Invisible" |
-| 31 | 11/01/2027 (seg) | All of Antarctica's Ice Melted | Short 1 de "All of Antarctica's Ice Melted" |
-| 32 | 12/01/2027 (ter) | — | Short 2 de "All of Antarctica's Ice Melted" |
-| 33 | 13/01/2027 (qua) | You Could Live Forever | Short 1 de "You Could Live Forever" |
-| 34 | 14/01/2027 (qui) | — | Short 2 de "You Could Live Forever" |
-| 35 | 15/01/2027 (sex) | Earth Had Rings | Short 1 de "Earth Had Rings" |
-| 36 | 16/01/2027 (sáb) | — | Short 2 de "Earth Had Rings" |
-| 37 | 17/01/2027 (dom) | You Lived on the Moon | Short 1 de "You Lived on the Moon" |
-| 38 | 18/01/2027 (seg) | — | Short 2 de "You Lived on the Moon" |
-| 39 | 19/01/2027 (ter) | You Were 10 Times Bigger | Short 1 de "You Were 10 Times Bigger" |
-| 40 | 20/01/2027 (qua) | — | Short 2 de "You Were 10 Times Bigger" |
-| 41 | 21/01/2027 (qui) | You Were the Last Person on Earth | Short 1 de "You Were the Last Person on Earth" |
-| 42 | 22/01/2027 (sex) | — | Short 2 de "You Were the Last Person on Earth" |
+O episódio 5 (último humano na Terra) fica sempre no fim, por o tema ser parecido com um texto conhecido do xkcd.
 
 Publicar sempre à mesma hora ajuda. Ao fim de duas semanas, o YouTube Studio (separador "Público") mostra a que horas os teus espectadores estão online, e passas a usar essa hora.
 
