@@ -80,6 +80,8 @@ export function guyState(it: Item, t: number): State {
     if (k.hold !== undefined) hold = k.hold;
     if (k.talk !== undefined) talk = k.talk;
   }
+  // posição: keyframes de "keys" e de "to" (como nos outros objetos)
+  const moves = [...keys, ...((it.to as typeof keys | undefined) ?? [])].sort((a, b) => a.at - b.at);
   const BLEND = 0.22;
   let pose = poseAt(curName, t, curAdj);
   if (since < BLEND) pose = lerpPose(poseAt(prevName, t, prevAdj), pose, easeInOut(since / BLEND));
@@ -89,9 +91,9 @@ export function guyState(it: Item, t: number): State {
     dir,
     hold,
     talk,
-    x: interpTrack(keys, 'x', (it.x as number) ?? 960, t),
-    y: interpTrack(keys, 'y', (it.y as number) ?? 900, t),
-    s: interpTrack(keys, 's', (it.s as number) ?? 1, t),
+    x: interpTrack(moves, 'x', (it.x as number) ?? 960, t),
+    y: interpTrack(moves, 'y', (it.y as number) ?? 900, t),
+    s: interpTrack(moves, 's', (it.s as number) ?? 1, t),
   };
 }
 

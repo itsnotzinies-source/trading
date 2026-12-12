@@ -1822,6 +1822,37 @@ const Shoe: PropFC = ({it, k}) => (
   </g>
 );
 
+// ---------------- gravidade ----------------
+const Ball: PropFC = ({it, k}) => {
+  const d = num(it.d, 90);
+  const col = str(it.color, '#ff8a3d');
+  const r = d / 2;
+  return (
+    <g>
+      <RCircle cx={0} cy={0} d={d} o={SOLID(col, {strokeWidth: 5})} k={k} />
+      <RLine x1={-r} y1={0} x2={r} y2={0} o={{strokeWidth: 3.5}} k={k + 1} />
+      <RLine x1={0} y1={-r} x2={0} y2={r} o={{strokeWidth: 3.5}} k={k + 2} />
+      <RCurve pts={[[-r * 0.7, -r * 0.7], [-r * 0.25, 0], [-r * 0.7, r * 0.7]]} o={{strokeWidth: 3.5}} k={k + 3} />
+      <RCurve pts={[[r * 0.7, -r * 0.7], [r * 0.25, 0], [r * 0.7, r * 0.7]]} o={{strokeWidth: 3.5}} k={k + 4} />
+    </g>
+  );
+};
+
+// balança de casa de banho; (0,0) no chão ao centro
+const Scale: PropFC = ({it, k}) => {
+  const w = num(it.w, 240);
+  const h = 46;
+  const text = str(it.text, '70 kg');
+  const warn = it.warn === true;
+  return (
+    <g>
+      <RRect x={-w / 2} y={-h} w={w} h={h} o={SOLID('#eceff1', {strokeWidth: 5})} k={k} />
+      <RRect x={-62} y={-h + 8} w={124} h={30} o={SOLID(warn ? '#ffcdd2' : '#c8e6c9', {strokeWidth: 3})} k={k + 1} />
+      <InkText x={0} y={-h + 23} text={text} size={24} font="Luckiest Guy" fill={warn ? '#c62828' : INK} />
+    </g>
+  );
+};
+
 export const PROPS: Record<string, PropFC> = {
   fish: Fish,
   whale: Whale,
@@ -1930,7 +1961,7 @@ export const PROPS: Record<string, PropFC> = {
   bee: Bee,
   flower: Flower,
   fruit: Fruit,
-  dino: Dino,
+  dino: Dino, ball: Ball, scale: Scale,
   cable: Cable,
   frame: Frame,
 };

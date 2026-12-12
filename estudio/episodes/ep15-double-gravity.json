@@ -1,0 +1,1387 @@
+{
+  "id": "ep15-double-gravity",
+  "title": "What If Gravity Suddenly Doubled?",
+  "voice": "am_michael",
+  "speed": 1.05,
+  "accent": "#f2a541",
+  "captions": "long",
+  "music": {
+    "mood": "quirky",
+    "seed": 131,
+    "vol": 0.08
+  },
+  "scenes": [
+    {
+      "id": "g01",
+      "say": "You've never felt it change, but gravity holds you to the ground every second of your life. So what if, one morning, it suddenly doubled?",
+      "bg": "bedroom",
+      "ground": 900,
+      "cam": {
+        "z0": 1.0,
+        "z1": 1.05,
+        "shake": [
+          {
+            "at": "@doubled",
+            "dur": 0.6,
+            "amt": 10
+          }
+        ]
+      },
+      "sfx": [
+        {
+          "at": "@doubled",
+          "name": "thud",
+          "vol": 0.6
+        }
+      ],
+      "items": [
+        {
+          "type": "bed",
+          "x": 1500,
+          "y": 900
+        },
+        {
+          "type": "arrow",
+          "x": 1000,
+          "y": 380,
+          "x2": 0,
+          "y2": 380,
+          "bend": 0.03,
+          "in": "@gravity",
+          "out": "@doubled"
+        },
+        {
+          "type": "text",
+          "text": "GRAVITY",
+          "font": "title",
+          "size": 80,
+          "color": "#f2a541",
+          "outline": "#1f1d1a",
+          "x": 1000,
+          "y": 310,
+          "in": "@gravity",
+          "out": "@doubled"
+        },
+        {
+          "type": "text",
+          "text": "WHAT IF IT\nDOUBLED?",
+          "font": "title",
+          "size": 100,
+          "color": "#ffffff",
+          "outline": "#1f1d1a",
+          "x": 1150,
+          "y": 260,
+          "in": "@doubled",
+          "enter": "zoom"
+        },
+        {
+          "type": "guy",
+          "x": 650,
+          "y": 900,
+          "pose": "stretch",
+          "face": "sleepy",
+          "keys": [
+            {
+              "at": "@gravity",
+              "pose": "present",
+              "face": "neutral"
+            },
+            {
+              "at": "@morning",
+              "pose": "stand",
+              "face": "happy"
+            },
+            {
+              "at": "@doubled",
+              "pose": "shock",
+              "face": "shock"
+            }
+          ],
+          "stretch": {
+            "at": "@doubled",
+            "dur": 0.35,
+            "amt": 0.85,
+            "dir": "y",
+            "feet": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "g02",
+      "say": "The moment it happens, you'd feel twice as heavy. If you weigh 70 kilograms, your body would suddenly feel like 140.",
+      "bg": "blue",
+      "ground": 900,
+      "cam": {
+        "z0": 1.0,
+        "z1": 1.05,
+        "punch": [
+          {
+            "at": "@140",
+            "amt": 0.08
+          }
+        ]
+      },
+      "sfx": [
+        {
+          "at": "@twice",
+          "name": "thud",
+          "vol": 0.55
+        },
+        {
+          "at": "@140",
+          "name": "wrong",
+          "vol": 0.4
+        }
+      ],
+      "items": [
+        {
+          "type": "scale",
+          "x": 650,
+          "y": 900,
+          "text": "70 KG",
+          "out": "@140",
+          "exit": "none"
+        },
+        {
+          "type": "scale",
+          "x": 650,
+          "y": 900,
+          "text": "140 KG",
+          "warn": true,
+          "in": "@140",
+          "enter": "none"
+        },
+        {
+          "type": "text",
+          "text": "2X HEAVIER",
+          "font": "title",
+          "size": 110,
+          "color": "#ffffff",
+          "box": "#e53935",
+          "x": 1300,
+          "y": 400,
+          "in": "@twice",
+          "out": "@70",
+          "rot": -3
+        },
+        {
+          "type": "bignum",
+          "value": 70,
+          "suffix": " KG",
+          "label": "YOUR WEIGHT",
+          "size": 200,
+          "x": 1300,
+          "y": 400,
+          "in": "@70",
+          "out": "@140",
+          "count": false
+        },
+        {
+          "type": "bignum",
+          "value": 140,
+          "suffix": " KG",
+          "label": "WHAT IT FEELS LIKE",
+          "size": 200,
+          "x": 1300,
+          "y": 400,
+          "in": "@140",
+          "circle": true
+        },
+        {
+          "type": "guy",
+          "x": 650,
+          "y": 854,
+          "pose": "stand",
+          "face": "neutral",
+          "keys": [
+            {
+              "at": "@twice",
+              "pose": "tired",
+              "face": "worried"
+            },
+            {
+              "at": "@70",
+              "pose": "present",
+              "face": "think"
+            },
+            {
+              "at": "@140",
+              "pose": "shock",
+              "face": "shock"
+            }
+          ],
+          "stretch": {
+            "at": "@twice",
+            "dur": 0.4,
+            "amt": 0.88,
+            "dir": "y",
+            "feet": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "g03",
+      "say": "Getting out of bed would feel like carrying another person on your back. Climbing stairs would be exhausting, and your heart would have to work harder to push blood up to your brain.",
+      "bg": "room",
+      "ground": 900,
+      "cam": {
+        "z0": 1.0,
+        "z1": 1.05
+      },
+      "sfx": [
+        {
+          "at": "@heart",
+          "name": "heartbeat",
+          "vol": 0.55
+        }
+      ],
+      "items": [
+        {
+          "type": "box",
+          "x": 650,
+          "y": 528,
+          "w": 190,
+          "h": 110,
+          "text": "+70 KG",
+          "in": "@carrying",
+          "out": "@climbing",
+          "enter": "drop"
+        },
+        {
+          "type": "guy",
+          "x": 600,
+          "y": 900,
+          "pose": "stand",
+          "face": "neutral",
+          "keys": [
+            {
+              "at": "@carrying",
+              "pose": "tired",
+              "face": "tired"
+            },
+            {
+              "at": "@climbing",
+              "pose": "walk",
+              "face": "tired"
+            },
+            {
+              "at": "@heart",
+              "pose": "tired",
+              "face": "worried"
+            }
+          ]
+        },
+        {
+          "type": "brain",
+          "x": 1300,
+          "y": 230,
+          "s": 0.8,
+          "in": "@brain"
+        },
+        {
+          "type": "mark",
+          "kind": "heart",
+          "x": 1300,
+          "y": 560,
+          "s": 1.2,
+          "in": "@heart",
+          "float": 6
+        },
+        {
+          "type": "arrow",
+          "x": 1300,
+          "y": 470,
+          "x2": 0,
+          "y2": -130,
+          "bend": 0.05,
+          "in": "@push"
+        },
+        {
+          "type": "text",
+          "text": "WORKING HARDER",
+          "font": "title",
+          "size": 70,
+          "color": "#e53935",
+          "outline": "#1f1d1a",
+          "x": 1300,
+          "y": 720,
+          "in": "@harder"
+        }
+      ]
+    },
+    {
+      "id": "g04",
+      "say": "Most healthy people would survive. Fighter pilots handle even stronger forces for short bursts. But you'd be tired all the time.",
+      "bg": "sky",
+      "ground": 900,
+      "cam": {
+        "z0": 1.0,
+        "z1": 1.05
+      },
+      "sfx": [
+        {
+          "at": "@survive",
+          "name": "ding",
+          "vol": 0.45
+        },
+        {
+          "at": "@fighter",
+          "name": "whoosh",
+          "vol": 0.5
+        },
+        {
+          "at": "@tired",
+          "name": "snore",
+          "vol": 0.4
+        }
+      ],
+      "items": [
+        {
+          "type": "mark",
+          "kind": "check",
+          "x": 1300,
+          "y": 400,
+          "s": 1.4,
+          "in": "@survive",
+          "out": "@fighter"
+        },
+        {
+          "type": "plane",
+          "x": 1300,
+          "y": 330,
+          "in": "@fighter",
+          "out": "@tired",
+          "enter": "slideR",
+          "float": 10
+        },
+        {
+          "type": "text",
+          "text": "UP TO 9 G\n(FOR SECONDS)",
+          "font": "title",
+          "size": 70,
+          "color": "#ffffff",
+          "outline": "#1f1d1a",
+          "x": 1300,
+          "y": 600,
+          "in": "@stronger",
+          "out": "@tired"
+        },
+        {
+          "type": "text",
+          "text": "TIRED.\nALL. DAY.",
+          "font": "title",
+          "size": 100,
+          "color": "#ffffff",
+          "box": "#5b6abf",
+          "x": 1300,
+          "y": 450,
+          "in": "@tired",
+          "rot": -3
+        },
+        {
+          "type": "zzz",
+          "x": 720,
+          "y": 420,
+          "in": "@tired"
+        },
+        {
+          "type": "guy",
+          "x": 600,
+          "y": 900,
+          "pose": "hips",
+          "face": "happy",
+          "keys": [
+            {
+              "at": "@fighter",
+              "pose": "pointUp",
+              "face": "wow"
+            },
+            {
+              "at": "@tired",
+              "pose": "tired",
+              "face": "sleepy"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g05",
+      "say": "Jumping would be a joke. You'd jump less than half as high, and a thrown ball would land about half as far away.",
+      "bg": "grassland",
+      "ground": 900,
+      "cam": {
+        "z0": 1.0,
+        "z1": 1.04
+      },
+      "sfx": [
+        {
+          "at": "@jumping",
+          "name": "boing",
+          "vol": 0.45
+        },
+        {
+          "at": "@thrown",
+          "name": "swish",
+          "vol": 0.45
+        },
+        {
+          "at": "@away",
+          "name": "thud",
+          "vol": 0.4
+        }
+      ],
+      "items": [
+        {
+          "type": "sign",
+          "x": 1700,
+          "y": 900,
+          "s": 0.8,
+          "text": "NORMAL",
+          "in": "@thrown"
+        },
+        {
+          "type": "text",
+          "text": "TINY JUMP",
+          "font": "title",
+          "size": 80,
+          "color": "#ffffff",
+          "outline": "#1f1d1a",
+          "x": 450,
+          "y": 300,
+          "in": "@less",
+          "out": "@thrown"
+        },
+        {
+          "type": "ball",
+          "x": 640,
+          "y": 640,
+          "d": 70,
+          "in": "@thrown",
+          "enter": "none",
+          "to": [
+            {
+              "at": "@thrown",
+              "x": 640,
+              "y": 640
+            },
+            {
+              "at": "@half#2",
+              "x": 900,
+              "y": 560
+            },
+            {
+              "at": "@away",
+              "x": 1150,
+              "y": 865
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "HALF AS FAR",
+          "font": "title",
+          "size": 80,
+          "color": "#f2a541",
+          "outline": "#1f1d1a",
+          "x": 1150,
+          "y": 400,
+          "in": "@half#2"
+        },
+        {
+          "type": "guy",
+          "x": 500,
+          "y": 900,
+          "pose": "stand",
+          "face": "happy",
+          "keys": [
+            {
+              "at": "@jumping",
+              "pose": "jump",
+              "face": "determined"
+            },
+            {
+              "at": "@less",
+              "pose": "shrug",
+              "face": "smirk"
+            },
+            {
+              "at": "@thrown",
+              "pose": "point",
+              "face": "determined"
+            },
+            {
+              "at": "@away",
+              "pose": "facepalm",
+              "face": "sad"
+            }
+          ],
+          "to": [
+            {
+              "at": "@jumping",
+              "y": 900
+            },
+            {
+              "at": "@jumping+0.3",
+              "y": 860
+            },
+            {
+              "at": "@jumping+0.6",
+              "y": 900
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g06",
+      "say": "Falls would be more dangerous too. Trip on the stairs, and you'd hit the ground with twice the energy. Even a small fall could break bones.",
+      "bg": "peach",
+      "ground": 900,
+      "cam": {
+        "z0": 1.0,
+        "z1": 1.05,
+        "shake": [
+          {
+            "at": "@ground",
+            "dur": 0.5,
+            "amt": 12
+          }
+        ]
+      },
+      "sfx": [
+        {
+          "at": "@trip",
+          "name": "whoosh",
+          "vol": 0.45
+        },
+        {
+          "at": "@ground",
+          "name": "thud",
+          "vol": 0.65
+        }
+      ],
+      "items": [
+        {
+          "type": "burst",
+          "x": 850,
+          "y": 860,
+          "r": 180,
+          "color": "#fff59d",
+          "in": "@ground",
+          "out": "@ground+0.6",
+          "sfx": false
+        },
+        {
+          "type": "bignum",
+          "value": 2,
+          "suffix": "X",
+          "label": "THE IMPACT ENERGY",
+          "size": 200,
+          "x": 1400,
+          "y": 380,
+          "in": "@twice",
+          "out": "@small",
+          "count": false
+        },
+        {
+          "type": "text",
+          "text": "CAREFUL!",
+          "font": "title",
+          "size": 110,
+          "color": "#ffffff",
+          "box": "#e53935",
+          "x": 1400,
+          "y": 400,
+          "in": "@small",
+          "rot": -4
+        },
+        {
+          "type": "guy",
+          "x": 450,
+          "y": 900,
+          "pose": "walk",
+          "face": "happy",
+          "keys": [
+            {
+              "at": "@trip",
+              "pose": "fall",
+              "face": "shock"
+            },
+            {
+              "at": "@ground",
+              "pose": "lie",
+              "face": "dizzy"
+            }
+          ],
+          "to": [
+            {
+              "at": "@trip",
+              "x": 450,
+              "y": 900
+            },
+            {
+              "at": "@ground",
+              "x": 850,
+              "y": 900
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g07",
+      "say": "Look up, and the sky would be emptier. Many planes would suddenly be too heavy to take off, and getting rockets into space would become much, much harder.",
+      "bg": "sky",
+      "ground": 900,
+      "cam": {
+        "z0": 1.0,
+        "z1": 1.05
+      },
+      "sfx": [
+        {
+          "at": "@take",
+          "name": "wrong",
+          "vol": 0.4
+        },
+        {
+          "at": "@rockets",
+          "name": "rumble",
+          "vol": 0.4
+        }
+      ],
+      "items": [
+        {
+          "type": "cloud",
+          "x": 500,
+          "y": 180,
+          "s": 0.8
+        },
+        {
+          "type": "plane",
+          "x": 520,
+          "y": 820,
+          "s": 0.9,
+          "in": "@planes"
+        },
+        {
+          "type": "mark",
+          "kind": "x",
+          "x": 520,
+          "y": 620,
+          "in": "@take"
+        },
+        {
+          "type": "rocket",
+          "x": 1500,
+          "y": 700,
+          "s": 1.2,
+          "fire": false,
+          "in": "@rockets",
+          "enter": "slideU"
+        },
+        {
+          "type": "text",
+          "text": "MUCH,\nMUCH HARDER",
+          "font": "title",
+          "size": 80,
+          "color": "#ffffff",
+          "outline": "#1f1d1a",
+          "x": 1500,
+          "y": 250,
+          "in": "@much"
+        },
+        {
+          "type": "guy",
+          "x": 1000,
+          "y": 900,
+          "pose": "pointUp",
+          "face": "neutral",
+          "keys": [
+            {
+              "at": "@emptier",
+              "pose": "think",
+              "face": "think"
+            },
+            {
+              "at": "@planes",
+              "pose": "pointBack",
+              "face": "worried"
+            },
+            {
+              "at": "@rockets",
+              "pose": "point",
+              "face": "worried"
+            },
+            {
+              "at": "@much",
+              "pose": "facepalm",
+              "face": "sad"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g08",
+      "say": "Down on the ground, some older bridges and buildings could crack under the extra weight, and the tallest trees might struggle to pull water up to their leaves.",
+      "bg": "street",
+      "ground": 900,
+      "cam": {
+        "z0": 1.0,
+        "z1": 1.05,
+        "shake": [
+          {
+            "at": "@crack",
+            "dur": 0.6,
+            "amt": 8
+          }
+        ]
+      },
+      "sfx": [
+        {
+          "at": "@crack",
+          "name": "scratch",
+          "vol": 0.5
+        },
+        {
+          "at": "@pull",
+          "name": "bubble",
+          "vol": 0.4
+        }
+      ],
+      "items": [
+        {
+          "type": "house",
+          "x": 560,
+          "y": 900
+        },
+        {
+          "type": "crack",
+          "x": 560,
+          "y": 925,
+          "w": 420,
+          "in": "@crack"
+        },
+        {
+          "type": "text",
+          "text": "EXTRA WEIGHT",
+          "font": "title",
+          "size": 70,
+          "color": "#ffffff",
+          "outline": "#1f1d1a",
+          "x": 560,
+          "y": 330,
+          "in": "@extra"
+        },
+        {
+          "type": "tree",
+          "x": 1400,
+          "y": 900,
+          "size": 1.3
+        },
+        {
+          "type": "arrow",
+          "x": 1620,
+          "y": 860,
+          "x2": 0,
+          "y2": -420,
+          "bend": 0.04,
+          "color": "#4f9fe0",
+          "in": "@pull"
+        },
+        {
+          "type": "text",
+          "text": "WATER\nUP?",
+          "font": "title",
+          "size": 60,
+          "color": "#4f9fe0",
+          "outline": "#1f1d1a",
+          "x": 1760,
+          "y": 560,
+          "in": "@pull"
+        },
+        {
+          "type": "guy",
+          "x": 1000,
+          "y": 900,
+          "pose": "stand",
+          "face": "neutral",
+          "keys": [
+            {
+              "at": "@crack",
+              "pose": "scared",
+              "face": "scared"
+            },
+            {
+              "at": "@tallest",
+              "pose": "point",
+              "face": "think"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g09",
+      "say": "Even the air would change. Gravity would squeeze the atmosphere closer to the ground, so air pressure would roughly double. It would feel like being 10 meters underwater, but you could still breathe.",
+      "bg": "sky",
+      "ground": 900,
+      "cam": {
+        "z0": 1.0,
+        "z1": 1.05
+      },
+      "sfx": [
+        {
+          "at": "@squeeze",
+          "name": "whoosh",
+          "vol": 0.4
+        },
+        {
+          "at": "@underwater",
+          "name": "bubble",
+          "vol": 0.5
+        },
+        {
+          "at": "@breathe",
+          "name": "ding",
+          "vol": 0.4
+        }
+      ],
+      "items": [
+        {
+          "type": "arrow",
+          "x": 1150,
+          "y": 120,
+          "x2": 0,
+          "y2": 200,
+          "bend": 0.02,
+          "in": "@squeeze",
+          "out": "@double"
+        },
+        {
+          "type": "arrow",
+          "x": 1550,
+          "y": 120,
+          "x2": 0,
+          "y2": 200,
+          "bend": 0.02,
+          "in": "@squeeze",
+          "out": "@double"
+        },
+        {
+          "type": "text",
+          "text": "SQUEEZED AIR",
+          "font": "title",
+          "size": 70,
+          "color": "#ffffff",
+          "outline": "#1f1d1a",
+          "x": 1350,
+          "y": 420,
+          "in": "@squeeze",
+          "out": "@double"
+        },
+        {
+          "type": "bignum",
+          "value": 2,
+          "suffix": "X",
+          "label": "AIR PRESSURE",
+          "size": 200,
+          "x": 1350,
+          "y": 380,
+          "in": "@double",
+          "out": "@feel",
+          "count": false
+        },
+        {
+          "type": "text",
+          "text": "LIKE 10 M\nUNDERWATER",
+          "font": "title",
+          "size": 80,
+          "color": "#ffffff",
+          "box": "#4f9fe0",
+          "x": 1350,
+          "y": 400,
+          "in": "@underwater"
+        },
+        {
+          "type": "bubbles",
+          "x": 700,
+          "y": 420,
+          "w": 60,
+          "h": 300,
+          "n": 7,
+          "in": "@underwater"
+        },
+        {
+          "type": "mark",
+          "kind": "check",
+          "x": 1350,
+          "y": 680,
+          "in": "@breathe"
+        },
+        {
+          "type": "guy",
+          "x": 600,
+          "y": 900,
+          "pose": "stand",
+          "face": "neutral",
+          "keys": [
+            {
+              "at": "@squeeze",
+              "pose": "scared",
+              "face": "worried"
+            },
+            {
+              "at": "@double",
+              "pose": "present",
+              "face": "think"
+            },
+            {
+              "at": "@underwater",
+              "pose": "float",
+              "face": "wow"
+            },
+            {
+              "at": "@breathe",
+              "pose": "cheer",
+              "face": "happy"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g10",
+      "say": "And over many generations, life might adapt by getting shorter, stockier and stronger. Basically, everyone would be built like a weightlifter.",
+      "bg": "mint",
+      "ground": 900,
+      "cam": {
+        "z0": 1.0,
+        "z1": 1.05
+      },
+      "sfx": [
+        {
+          "at": "@shorter",
+          "name": "pop",
+          "vol": 0.4
+        },
+        {
+          "at": "@stockier",
+          "name": "pop",
+          "vol": 0.4
+        },
+        {
+          "at": "@stronger",
+          "name": "pop",
+          "vol": 0.4
+        },
+        {
+          "at": "@weightlifter",
+          "name": "chime",
+          "vol": 0.45
+        }
+      ],
+      "items": [
+        {
+          "type": "text",
+          "text": "SHORTER",
+          "font": "title",
+          "size": 80,
+          "color": "#ffffff",
+          "box": "#43a047",
+          "x": 1350,
+          "y": 260,
+          "in": "@shorter"
+        },
+        {
+          "type": "text",
+          "text": "STOCKIER",
+          "font": "title",
+          "size": 80,
+          "color": "#ffffff",
+          "box": "#f2a541",
+          "x": 1350,
+          "y": 400,
+          "in": "@stockier"
+        },
+        {
+          "type": "text",
+          "text": "STRONGER",
+          "font": "title",
+          "size": 80,
+          "color": "#ffffff",
+          "box": "#e53935",
+          "x": 1350,
+          "y": 540,
+          "in": "@stronger"
+        },
+        {
+          "type": "guy",
+          "x": 650,
+          "y": 900,
+          "pose": "stand",
+          "face": "neutral",
+          "keys": [
+            {
+              "at": "@generations",
+              "pose": "think",
+              "face": "think"
+            },
+            {
+              "at": "@stronger",
+              "pose": "hips",
+              "face": "determined"
+            },
+            {
+              "at": "@weightlifter",
+              "pose": "celebrate",
+              "face": "proud"
+            }
+          ],
+          "stretch": {
+            "at": "@shorter",
+            "dur": 1.2,
+            "amt": 0.8,
+            "dir": "y",
+            "feet": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "g11",
+      "say": "So, would you rather live with double gravity, or half gravity? Tell me in the comments, and subscribe for more what-ifs.",
+      "bg": "yellow",
+      "ground": 900,
+      "hold": 0.8,
+      "cam": {
+        "z0": 1.0,
+        "z1": 1.05
+      },
+      "items": [
+        {
+          "type": "text",
+          "text": "DOUBLE",
+          "font": "title",
+          "size": 70,
+          "color": "#ffffff",
+          "box": "#e53935",
+          "x": 1130,
+          "y": 330,
+          "in": "@double"
+        },
+        {
+          "type": "text",
+          "text": "OR",
+          "font": "title",
+          "size": 70,
+          "x": 1350,
+          "y": 330,
+          "in": "@half"
+        },
+        {
+          "type": "text",
+          "text": "HALF",
+          "font": "title",
+          "size": 70,
+          "color": "#ffffff",
+          "box": "#43a047",
+          "x": 1540,
+          "y": 330,
+          "in": "@half"
+        },
+        {
+          "type": "text",
+          "text": "SUBSCRIBE",
+          "font": "title",
+          "size": 80,
+          "color": "#ffffff",
+          "box": "#e53935",
+          "x": 1350,
+          "y": 650,
+          "in": "@subscribe"
+        },
+        {
+          "type": "guy",
+          "x": 600,
+          "y": 900,
+          "pose": "think",
+          "face": "think",
+          "keys": [
+            {
+              "at": "@comments",
+              "pose": "point",
+              "face": "happy"
+            },
+            {
+              "at": "@subscribe",
+              "pose": "wave",
+              "face": "grin"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "short": {
+    "header": "What if gravity suddenly doubled?",
+    "scenes": [
+      "g01",
+      "g02",
+      "g05",
+      "g06",
+      {
+        "id": "go1",
+        "say": "And that's just the beginning. Full video on the channel.",
+        "bg": "blue",
+        "ground": 900,
+        "hold": 0.6,
+        "items": [
+          {
+            "type": "guy",
+            "x": 600,
+            "y": 900,
+            "pose": "shrug",
+            "face": "smirk",
+            "keys": [
+              {
+                "at": "@full",
+                "pose": "pointUp",
+                "face": "excited"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "FULL VIDEO\nON THE CHANNEL",
+            "font": "title",
+            "size": 96,
+            "color": "#f2a541",
+            "outline": "#1f1d1a",
+            "x": 1250,
+            "y": 450,
+            "in": "@full"
+          }
+        ]
+      }
+    ]
+  },
+  "extra_shorts": [
+    {
+      "header": "Could you survive double gravity?",
+      "title": "Could your body handle double gravity? #whatif",
+      "description": "Heavier body, harder heart, thicker air. Full video on the channel! #whatif #gravity #animation",
+      "scenes": [
+        {
+          "id": "gx1",
+          "say": "Imagine waking up tomorrow, and gravity is twice as strong. Could your body handle it?",
+          "bg": "bedroom",
+          "ground": 900,
+          "cam": {
+            "z0": 1.06,
+            "z1": 1.0,
+            "punch": [
+              {
+                "at": "@twice",
+                "amt": 0.08
+              }
+            ]
+          },
+          "sfx": [
+            {
+              "at": "@twice",
+              "name": "thud",
+              "vol": 0.55
+            }
+          ],
+          "items": [
+            {
+              "type": "text",
+              "text": "2X GRAVITY",
+              "font": "title",
+              "size": 110,
+              "color": "#ffffff",
+              "box": "#e53935",
+              "x": 1250,
+              "y": 330,
+              "in": "@twice",
+              "rot": -3
+            },
+            {
+              "type": "guy",
+              "x": 650,
+              "y": 900,
+              "pose": "stretch",
+              "face": "sleepy",
+              "keys": [
+                {
+                  "at": "@twice",
+                  "pose": "shock",
+                  "face": "shock"
+                },
+                {
+                  "at": "@could",
+                  "pose": "think",
+                  "face": "worried"
+                }
+              ],
+              "stretch": {
+                "at": "@twice",
+                "dur": 0.35,
+                "amt": 0.85,
+                "dir": "y",
+                "feet": true
+              }
+            }
+          ]
+        },
+        "g03",
+        "g04",
+        "g09",
+        "g10",
+        {
+          "id": "gx2",
+          "say": "Would you survive double gravity? Full video on the channel.",
+          "bg": "blue",
+          "ground": 900,
+          "hold": 0.6,
+          "items": [
+            {
+              "type": "guy",
+              "x": 600,
+              "y": 900,
+              "pose": "shrug",
+              "face": "smirk",
+              "keys": [
+                {
+                  "at": "@full",
+                  "pose": "pointUp",
+                  "face": "excited"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "FULL VIDEO\nON THE CHANNEL",
+              "font": "title",
+              "size": 96,
+              "color": "#f2a541",
+              "outline": "#1f1d1a",
+              "x": 1250,
+              "y": 450,
+              "in": "@full"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "thumb": {
+    "bg": "tpurple",
+    "ground": 1000,
+    "items": [
+      {
+        "type": "arrow",
+        "x": 250,
+        "y": 40,
+        "x2": 0,
+        "y2": 120,
+        "bend": 0.02,
+        "color": "#ffd54a",
+        "s": 2
+      },
+      {
+        "type": "arrow",
+        "x": 470,
+        "y": 20,
+        "x2": 0,
+        "y2": 120,
+        "bend": 0.02,
+        "color": "#ffd54a",
+        "s": 2
+      },
+      {
+        "type": "arrow",
+        "x": 690,
+        "y": 40,
+        "x2": 0,
+        "y2": 120,
+        "bend": 0.02,
+        "color": "#ffd54a",
+        "s": 2
+      },
+      {
+        "type": "scale",
+        "x": 470,
+        "y": 1000,
+        "s": 1.8,
+        "text": "140 KG",
+        "warn": true
+      },
+      {
+        "type": "guy",
+        "x": 470,
+        "y": 917,
+        "s": 1.25,
+        "pose": "shock",
+        "face": "shock",
+        "stretch": {
+          "at": -1,
+          "dur": 0.5,
+          "amt": 0.62,
+          "dir": "y",
+          "feet": true
+        }
+      },
+      {
+        "type": "text",
+        "text": "DOUBLE\nGRAVITY?!",
+        "font": "title",
+        "size": 160,
+        "color": "#ffd54a",
+        "outline": "#1f1d1a",
+        "x": 1310,
+        "y": 360
+      },
+      {
+        "type": "text",
+        "text": "2X HEAVIER",
+        "font": "title",
+        "size": 90,
+        "color": "#ffffff",
+        "box": "#e53935",
+        "x": 1310,
+        "y": 760,
+        "rot": -4
+      }
+    ]
+  },
+  "meta": {
+    "titles": [
+      "What If Gravity Suddenly Doubled?",
+      "What If Earth's Gravity Was Twice as Strong?",
+      "Could You Survive Double Gravity?"
+    ],
+    "description": "What if you woke up tomorrow and gravity was suddenly twice as strong?\n\nIn this animated what-if, we look at what double gravity would do to your body, your heart and your jumps, why falls would get more dangerous, why many planes and rockets would struggle to leave the ground, what happens to buildings, trees and the air you breathe, and how life might change over many generations.\n\nThe numbers are simplified, rounded estimates for a fun thought experiment.\n\nWould you rather live with double gravity or half gravity? Tell me in the comments!\n\n#whatif #animation #gravity #physics #science #hypothetical",
+    "tags": [
+      "what if",
+      "what if gravity doubled",
+      "double gravity",
+      "gravity",
+      "physics",
+      "science",
+      "animation",
+      "stick figure animation",
+      "what if scenario",
+      "hypothetical",
+      "human body",
+      "space"
+    ],
+    "short_title": "What if gravity suddenly doubled? 🌍 #whatif #animation",
+    "short_description": "You'd feel twice as heavy, and jumps would be tiny. Full video on the channel! #whatif #gravity #animation",
+    "pinned_comment": "Double gravity or half gravity: which would you pick? 🤔"
+  }
+}
