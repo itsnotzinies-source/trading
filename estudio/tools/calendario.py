@@ -21,7 +21,7 @@ from openpyxl.utils import get_column_letter
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, 'out', 'calendario')
 CHANNEL = 'Beanie Ponders'
-START = dt.date.fromisoformat(sys.argv[1]) if len(sys.argv) > 1 else dt.date(2026, 12, 12)
+START = dt.date(2026, 12, 12)  # dia 1: o longo e o Short 1 do episódio 1 saíram neste dia
 LONG_TIME = '18:00'   # hora de Portugal; 13:00 em Nova Iorque
 SHORT_TIME = '20:00'  # 15:00 em Nova Iorque; depois do longo
 LAST = ['ep05-last-person']  # tema parecido com um texto conhecido: fica para o fim
@@ -52,7 +52,7 @@ def load():
     return eps
 
 
-def build(eps):
+def build(eps, start=START):
     days = []
     for i, ep in enumerate(eps):
         eid, m = ep['id'], ep.get('meta', {})
@@ -71,13 +71,13 @@ def build(eps):
             posts.append({'time': SHORT_TIME, 'where': 'TikTok + Instagram', 'kind': f'Short {k + 1}', 'ep': eid,
                           'file': f, 'title': '', 'text': social_caption(st, sd), 'tags': '', 'pinned': '', 'thumb': '', 'srt': ''})
             posts.sort(key=lambda p: p['time'])
-            date = START + dt.timedelta(days=len(days))
+            date = start + dt.timedelta(days=len(days))
             days.append({'day': len(days) + 1, 'date': date.isoformat(), 'weekday': WEEKDAYS[date.weekday()],
                          'episode': ep['title'], 'posts': posts})
     return days
 
 
-def xlsx(days, path):
+def xlsx(days, path, start=START):
     wb = Workbook()
     ws = wb.active
     ws.title = 'Calendário'
@@ -85,7 +85,7 @@ def xlsx(days, path):
     head = PatternFill('solid', fgColor='F2A541')
     ws['A1'] = 'Data de início'
     ws['A1'].font = Font(bold=True)
-    ws['B1'] = START
+    ws['B1'] = start
     ws['B1'].number_format = 'dd/mm/yyyy'
     ws['B1'].fill = yellow
     ws['C1'] = 'Muda esta data e todas as outras acompanham. Horas de Portugal.'
@@ -118,11 +118,12 @@ def xlsx(days, path):
 
 
 def main():
+    start = dt.date.fromisoformat(sys.argv[1]) if len(sys.argv) > 1 else START
     os.makedirs(OUT, exist_ok=True)
-    days = build(load())
-    cal = {'channel': CHANNEL, 'start': START.isoformat(), 'long_time': LONG_TIME, 'short_time': SHORT_TIME, 'days': days}
+    days = build(load(), start)
+    cal = {'channel': CHANNEL, 'start': start.isoformat(), 'long_time': LONG_TIME, 'short_time': SHORT_TIME, 'days': days}
     json.dump(cal, open(os.path.join(OUT, 'calendario.json'), 'w'), ensure_ascii=False, indent=1)
-    xlsx(days, os.path.join(OUT, 'Beanie_Ponders_calendario.xlsx'))
+    xlsx(days, os.path.join(OUT, 'Beanie_Ponders_calendario.xlsx'), start)
     n = sum(len(d['posts']) for d in days)
     print(f"{len(days)} dias, de {days[0]['date']} a {days[-1]['date']}, {n} publicações")
 

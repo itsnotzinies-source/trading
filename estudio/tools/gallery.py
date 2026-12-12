@@ -5,6 +5,7 @@ import glob
 import json
 import os
 import subprocess
+import sys
 
 from calendario import social_caption
 
@@ -23,10 +24,24 @@ def newer(src, dst):
     return not os.path.exists(dst) or os.path.getmtime(src) > os.path.getmtime(dst)
 
 
-def video(src, dst, w, h):
-    if newer(src, dst):
-        ff(['-i', src, '-vf', f'scale={w}:{h}', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '31',
-            '-c:a', 'aac', '-b:a', '80k', '-movflags', '+faststart', dst])
+# Uso: gallery.py [ep02-stop-time,ep03-no-internet]  (só refaz os vídeos desses episódios)
+ONLY = set(sys.argv[1].split(',')) if len(sys.argv) > 1 else None
+STAMP = os.path.join(M, '.quality.json')
+stamps = json.load(open(STAMP)) if os.path.exists(STAMP) else {}
+
+
+def video(src, dst, w, h, maxrate):
+    """Versão para ver no telemóvel: 720p, nítida, mas abaixo dos 32 MiB por ficheiro do servidor da galeria."""
+    q = f'{w}x{h} crf22 max{maxrate}'
+    name = os.path.basename(dst)
+    if ONLY is not None and not any(name.startswith(e) for e in ONLY):
+        return
+    if newer(src, dst) or stamps.get(name) != q:
+        ff(['-i', src, '-vf', f'scale={w}:{h}:flags=lanczos', '-c:v', 'libx264', '-preset', 'medium', '-crf', '22',
+            '-maxrate', maxrate, '-bufsize', '2M', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '128k',
+            '-movflags', '+faststart', dst])
+        stamps[name] = q
+        json.dump(stamps, open(STAMP, 'w'), indent=1)
 
 
 def image(src, dst, w, q=82):
@@ -50,7 +65,7 @@ for p in sorted(glob.glob(os.path.join(ROOT, 'episodes', '*.json'))):
     meta = ep.get('meta', {})
     e = {'id': eid, 'title': ep['title'], 'dur': round(duration(long)), 'titles': meta.get('titles', [ep['title']]),
          'description': meta.get('description', ''), 'tags': meta.get('tags', []), 'pinned': meta.get('pinned_comment', ''), 'shorts': []}
-    video(long, os.path.join(M, f'{eid}.mp4'), 854, 480)
+    video(long, os.path.join(M, f'{eid}.mp4'), 1280, 720, '1100k')
     th = os.path.join(od, f'{eid}_thumb.png')
     if os.path.exists(th):
         image(th, os.path.join(M, f'{eid}_thumb.jpg'), 960)
@@ -63,10 +78,10 @@ for p in sorted(glob.glob(os.path.join(ROOT, 'episodes', '*.json'))):
         if not os.path.exists(sp):
             continue
         dst = os.path.join(M, f'{eid}_short{suf}.mp4')
-        video(sp, dst, 432, 768)
+        video(sp, dst, 720, 1280, '1200k')
         poster = os.path.join(M, f'{eid}_short{suf}.jpg')
-        if newer(sp, poster):
-            ff(['-ss', '1.2', '-i', sp, '-frames:v', '1', '-vf', 'scale=432:768', '-q:v', '4', poster])
+        if newer(sp, poster) and (ONLY is None or eid in ONLY):
+            ff(['-ss', '1.2', '-i', sp, '-frames:v', '1', '-vf', 'scale=540:960', '-q:v', '3', poster])
         title = meta.get('short_title', '') if n == 0 else sh.get('title', '')
         desc = meta.get('short_description', '') if n == 0 else sh.get('description', '')
         e['shorts'].append({'file': f'media/{eid}_short{suf}.mp4', 'poster': f'media/{eid}_short{suf}.jpg', 'title': title, 'description': desc,
