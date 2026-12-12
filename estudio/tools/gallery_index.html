@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Estúdio What If Doodles</title>
+<meta name="claude:search" content="Galeria de um canal de animações 'what if' com bonecos desenhados à mão: vídeos longos, Shorts verticais, miniaturas e textos prontos a copiar para o YouTube e TikTok. Inclui calendário de publicação e kit do canal (avatar e banner). Parece um painel de estúdio de vídeos.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Luckiest+Guy&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fffaf0,#1b1916);--card:light-dark(#ffffff,#26231f);--ink:light-dark(#1f1d1a,#f3ece0);--soft:light-dark(#6b645a,#b9b0a2);--line:light-dark(#1f1d1a,#4a443c);--or:#f2a541;--blue:#3f6fd1;--red:#e53935}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Luckiest Guy",Impact,sans-serif;font-weight:400;line-height:1.05;letter-spacing:.5px;margin:0}
+h1{font-size:clamp(34px,6vw,52px)}
+h2{font-size:clamp(28px,4.4vw,40px)}
+h3{font-size:22px}
+img,video{max-width:100%;display:block}
+a{color:inherit}
+.band{padding-block:clamp(24px,4vw,56px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.hero{background:#6a9cf0;color:#fff;padding:0}
+.hero img{width:100%;max-height:52vh;object-fit:cover;object-position:center 45%}
+.hero .wrap{padding:22px max(5vw,16px) 28px;display:flex;flex-wrap:wrap;gap:12px 28px;align-items:end;justify-content:space-between}
+.hero h1{color:#fff;-webkit-text-stroke:2px #1f1d1a;paint-order:stroke fill;text-shadow:0 4px 0 #1f1d1a}
+.stats{display:flex;gap:22px;flex-wrap:wrap}
+.stat b{display:block;font:400 40px/1 "Luckiest Guy",sans-serif;color:#ffd54a;-webkit-text-stroke:1.5px #1f1d1a;paint-order:stroke fill}
+.stat span{font-weight:700}
+nav.scroll{display:flex;gap:8px;overflow-x:auto;padding:12px max(5vw,16px);background:var(--card);border-bottom:3px solid var(--line);position:sticky;top:0;z-index:5}
+nav.scroll a{flex:none;text-decoration:none;font-weight:800;padding:8px 14px;border:2.5px solid var(--line);border-radius:999px;min-height:44px;display:flex;align-items:center}
+nav.scroll a:focus-visible,button:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.cal{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin-top:18px}
+.day{background:var(--card);border:2.5px solid var(--line);border-radius:14px;padding:10px 12px}
+.day b{font-family:"Luckiest Guy",sans-serif;font-weight:400;font-size:20px;color:var(--or);-webkit-text-stroke:1px #1f1d1a;paint-order:stroke fill}
+.day p{margin:4px 0 0;font-size:14px}
+.day .l{font-weight:800}
+.ep{border-top:3px solid var(--line)}
+.ep:nth-of-type(even){background:light-dark(#fbf0c9,#221f1a)}
+.eph{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin-bottom:16px}
+.num{font:400 54px/1 "Luckiest Guy",sans-serif;color:var(--or);-webkit-text-stroke:2px #1f1d1a;paint-order:stroke fill}
+.grid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:22px}
+@media(max-width:860px){.grid{grid-template-columns:minmax(0,1fr)}}
+.player{border:3px solid var(--line);border-radius:16px;overflow:hidden;background:#000}
+.player video{width:100%;aspect-ratio:16/9}
+.shorts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.sh .player video{aspect-ratio:9/16}
+.sh p{margin:8px 0 0;font-weight:700;font-size:14px}
+.box{background:var(--card);border:2.5px solid var(--line);border-radius:14px;padding:14px 16px;margin-top:14px}
+.row{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:6px}
+.row h3{font-size:18px}
+.txt{white-space:pre-wrap;margin:0;font-size:15px}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tags span{font-size:13px;background:light-dark(#eef3fb,#2f3340);border-radius:999px;padding:3px 10px}
+.titles{list-style:none;margin:0;padding:0}
+.titles li{display:flex;gap:10px;justify-content:space-between;align-items:center;padding:6px 0;border-bottom:1px dashed var(--soft)}
+.titles li:last-child{border:0}
+button{font:800 14px Nunito,sans-serif;background:var(--or);color:#1f1d1a;border:2.5px solid #1f1d1a;border-radius:10px;padding:8px 12px;min-height:44px;cursor:pointer;flex:none}
+button.ok{background:#66bb6a}
+.thumbs{display:flex;gap:10px;align-items:center;margin-top:14px}
+.thumbs img{border:3px solid var(--line);border-radius:12px;width:100%}
+.kit{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:22px;align-items:start;margin-top:18px}
+@media(max-width:700px){.kit{grid-template-columns:minmax(0,1fr)}}
+.kit img{border:3px solid var(--line);border-radius:16px}
+.kit .av{border-radius:50%}
+.note{color:var(--soft);font-size:14px}
+ul.names{margin:6px 0 0;padding-left:20px}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <img src="media/banner.jpg" alt="Banner do canal: boneco de gorro laranja e um cão num prado, com o nome What If Doodles">
+  <div class="wrap">
+    <div>
+      <h1>Estúdio What If Doodles</h1>
+      <p style="margin:6px 0 0;font-weight:700">Tudo pronto a publicar. Vídeos aqui em versão leve, só para veres; os ficheiros originais seguiram na conversa.</p>
+    </div>
+    <div class="stats" id="stats"></div>
+  </div>
+</header>
+<nav class="scroll" id="nav"><a href="#calendario">Calendário</a><a href="#kit">Kit do canal</a></nav>
+
+<section class="band" id="calendario"><div class="wrap">
+  <h2>Calendário das primeiras semanas</h2>
+  <p class="note">Um vídeo longo a cada dois dias e um Short por dia, sempre à mesma hora. Os Shorts vão para o YouTube e para o TikTok.</p>
+  <div class="cal" id="cal"></div>
+</div></section>
+
+<main id="eps"></main>
+
+<section class="band ep" id="kit"><div class="wrap">
+  <h2>Kit do canal</h2>
+  <div class="kit">
+    <img class="av" src="media/avatar.jpg" alt="Avatar: o boneco de gorro laranja sobre fundo azul">
+    <div>
+      <div class="box" style="margin-top:0">
+        <div class="row"><h3>Descrição do canal</h3><button data-copy="chan">Copiar</button></div>
+        <p class="txt" id="chan">Hand-drawn animated "what if" stories. What if you never slept again? What if the Moon disappeared? What if you lived on Mars? We follow the science (and a little imagination) to see what would really happen. New videos every week.</p>
+      </div>
+      <div class="box">
+        <h3>Nome</h3>
+        <p style="margin:6px 0 0">"What If Doodles" está no banner como provisório. Confirma se o nome e o @handle estão livres antes de criares as contas. Outras ideias:</p>
+        <ul class="names"><li>Doodle Hypothesis</li><li>Beanie Asks What If</li><li>Sketchy Scenarios</li><li>Tiny What-Ifs</li></ul>
+      </div>
+      <div class="box">
+        <h3>Antes de publicar</h3>
+        <ul style="margin:6px 0 0;padding-left:20px">
+          <li>Em "Público", escolhe "Não é para crianças" se o público-alvo forem adolescentes e adultos.</li>
+          <li>Carrega o ficheiro .srt como legenda em inglês e a miniatura .png.</li>
+          <li>No TikTok, liga a etiqueta "Conteúdo gerado por IA" (a voz é sintética).</li>
+          <li>Revê cada vídeo e muda o que quiseres: o YouTube não monetiza canais que parecem produzidos em série sem intervenção humana.</li>
+        </ul>
+        <p class="note" style="margin-bottom:0">O guia completo está em estudio/GUIA.md, no repositório.</p>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<script>
+{
+const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
+const mmss = (s) => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
+const store = new Map();
+let n = 0;
+const copyBtn = (text) => { const id = 'c' + (n++); store.set(id, text); return `<button data-copy-text="${id}">Copiar</button>`; };
+
+const render = (eps) => {
+  const shorts = eps.reduce((a, e) => a + e.shorts.length, 0);
+  const mins = Math.round(eps.reduce((a, e) => a + e.dur, 0) / 60);
+  document.getElementById('stats').innerHTML = [[eps.length, 'episódios'], [shorts, 'Shorts'], [mins + ' min', 'de animação']]
+    .map(([b, s]) => `<div class="stat"><b>${esc(b)}</b><span>${esc(s)}</span></div>`).join('');
+  document.getElementById('nav').innerHTML = `<a href="#calendario">Calendário</a>` + eps.map((e, i) => `<a href="#${esc(e.id)}">${i + 1}. ${esc(e.title.replace(/^What If /, '').replace(/\?$/, ''))}</a>`).join('') + `<a href="#kit">Kit do canal</a>`;
+  const days = [];
+  eps.forEach((e, i) => {
+    days.push({long: e.title, short: e.shorts[0] ? `Short 1 do ep. ${i + 1}` : ''});
+    days.push({long: '', short: e.shorts[1] ? `Short 2 do ep. ${i + 1}` : ''});
+  });
+  document.getElementById('cal').innerHTML = days.map((d, i) => `<div class="day"><b>Dia ${i + 1}</b>${d.long ? `<p class="l">${esc(d.long)}</p>` : ''}${d.short ? `<p>${esc(d.short)}</p>` : ''}</div>`).join('');
+  document.getElementById('eps').innerHTML = eps.map((e, i) => `
+  <section class="band ep" id="${esc(e.id)}"><div class="wrap">
+    <div class="eph"><span class="num">${i + 1}</span><h2>${esc(e.title)}</h2><span class="note">${mmss(e.dur)} · ${e.shorts.length} Shorts</span></div>
+    <div class="grid">
+      <div>
+        <div class="player"><video controls preload="none" playsinline poster="media/${esc(e.id)}_thumb.jpg" src="media/${esc(e.id)}.mp4"></video></div>
+        <div class="box"><div class="row"><h3>Títulos (escolhe um)</h3></div>
+          <ul class="titles">${e.titles.map((t) => `<li><span>${esc(t)}</span>${copyBtn(t)}</li>`).join('')}</ul></div>
+        <div class="box"><div class="row"><h3>Descrição</h3>${copyBtn(e.description)}</div><p class="txt">${esc(e.description)}</p></div>
+        <div class="box"><div class="row"><h3>Tags</h3>${copyBtn(e.tags.join(', '))}</div><div class="tags">${e.tags.map((t) => `<span>${esc(t)}</span>`).join('')}</div></div>
+        <div class="box"><div class="row"><h3>Comentário fixado</h3>${copyBtn(e.pinned)}</div><p class="txt">${esc(e.pinned)}</p></div>
+      </div>
+      <div>
+        <div class="shorts">${e.shorts.map((s, k) => `<div class="sh"><div class="player"><video controls preload="none" playsinline poster="${esc(s.poster)}" src="${esc(s.file)}"></video></div><p>Short ${k + 1} · ${s.dur}s</p></div>`).join('')}</div>
+        ${e.shorts.map((s, k) => `<div class="box"><div class="row"><h3>Short ${k + 1}: título</h3>${copyBtn(s.title)}</div><p class="txt">${esc(s.title)}</p>
+          <div class="row" style="margin-top:10px"><h3>Descrição</h3>${copyBtn(s.description)}</div><p class="txt">${esc(s.description)}</p></div>`).join('')}
+        <div class="thumbs"><img src="media/${esc(e.id)}_thumb.jpg" alt="Miniatura do episódio ${i + 1}" loading="lazy"></div>
+      </div>
+    </div>
+  </div></section>`).join('');
+};
+
+const copy = async (btn, text) => {
+  try { await navigator.clipboard.writeText(text); btn.textContent = 'Copiado'; btn.classList.add('ok'); }
+  catch (err) { btn.textContent = 'Seleciona e copia'; }
+  setTimeout(() => { btn.textContent = 'Copiar'; btn.classList.remove('ok'); }, 1600);
+};
+document.addEventListener('click', (ev) => {
+  const b = ev.target.closest('button');
+  if (!b) return;
+  if (b.dataset.copyText) copy(b, store.get(b.dataset.copyText) || '');
+  else if (b.dataset.copy) copy(b, document.getElementById(b.dataset.copy).textContent);
+});
+
+fetch('data.json').then((r) => r.json()).then(render).catch(() => {
+  document.getElementById('eps').innerHTML = '<p class="band">Não consegui carregar a lista de episódios.</p>';
+});
+}
+</script>
+</body>
+</html>
