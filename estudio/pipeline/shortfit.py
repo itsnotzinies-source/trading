@@ -1,0 +1,135 @@
+"""Enquadramento automático das cenas nos Shorts.
+
+No Short, o painel mostra só a faixa central da cena (cerca de x 243–1677 a
+zoom 1). Aqui estima-se a largura do que está em cena (texto, números,
+bonecos, adereços) e calcula-se, por cena, um afastamento extra da câmara
+(fit.z <= 1) e um desvio horizontal (fit.dx) para que nada fique cortado.
+"""
+
+HALF_PANEL = 717  # meia largura visível do painel do Short, em unidades da cena, a zoom 1
+MIN_Z = 0.72  # a este zoom vê-se a cena inteira na horizontal
+MARGIN = 30
+
+# meia largura aproximada (a escala s=1) dos adereços mais comuns
+PROP_HALF = {
+    'tree': 160, 'house': 180, 'car': 150, 'rocket': 80, 'phone': 90, 'calendar': 150, 'window': 150,
+    'dog': 100, 'ant': 70, 'shoe': 250, 'whale': 350, 'fish': 80, 'angler': 220, 'jelly': 70, 'turtle': 120,
+    'sub': 220, 'crowd': 250, 'tv': 150, 'desk': 200, 'bed': 220, 'flag': 60, 'owl': 60, 'deer': 120,
+    'coral': 100, 'powerplant': 200, 'streetlight': 40, 'satellite': 120, 'laptop': 120, 'fridge': 100,
+    'door': 80, 'trophy': 70, 'sign': 120, 'atm': 90, 'box': 90, 'money': 90, 'mug': 40, 'mark': 50,
+    'thermo': 45, 'castle': 220, 'storm': 220, 'cloud': 160, 'bird': 50, 'dolphin': 140, 'plane': 160,
+    'bulb': 60, 'brain': 120, 'battery': 90, 'hourglass': 70, 'wifi': 80, 'server': 90, 'podmic': 60,
+    'ticket': 90, 'quake': 200, 'glass': 40, 'card': 70, 'letter': 70, 'papermap': 120, 'lamp': 60,
+    'nightstand': 60, 'clock': 120, 'digital': 160, 'chair': 70, 'books': 80, 'shelf': 140, 'can': 50,
+    'bolt': 60, 'trash': 60, 'leaf': 60, 'cube': 120, 'drop': 60, 'fire': 70, 'blanket': 200,
+}
+# elementos de cenário que podem (e devem) sair das margens
+DECOR = {'shade', 'confetti', 'stars', 'rain', 'sea', 'wave', 'road', 'skyline', 'zzz', 'burst', 'bubbles',
+         'vines', 'tunnel', 'crack', 'axis', 'cable', 'frame', 'hill', 'arrow', 'grass'}
+
+
+def item_half(it):
+    t = it.get('type')
+    s = float(it.get('s', 1) or 1)
+    if t in DECOR:
+        return None
+    if t == 'text':
+        lines = str(it.get('text', '')).split('\n')
+        n = max(len(l) for l in lines) if lines else 0
+        f = 0.56 if it.get('font', 'title') == 'title' else 0.44
+        return float(it.get('size', 60)) * f * n / 2 + (25 if it.get('box') or it.get('marker') else 0)
+    if t == 'bignum':
+        txt = f"{it.get('prefix', '')}{it.get('value', '')}{it.get('suffix', '')}"
+        w1 = float(it.get('size', 160)) * 0.58 * len(txt) / 2
+        w2 = float(it.get('labelSize', 44)) * 0.52 * len(str(it.get('label', ''))) / 2
+        return max(w1, w2)
+    if t == 'guy':
+        return 75 * s
+    if t == 'bubble':
+        n = max((len(l) for l in str(it.get('text', '')).split('\n')), default=0)
+        return float(it.get('w', min(n, 26) * 14 + 70)) / 2
+    if t in ('sun',):
+        r = float(it.get('r', 90))
+        return None if r > 300 else r * 1.65
+    if t in ('fullmoon', 'planet', 'globe', 'moon'):
+        r = float(it.get('r', 100))
+        return None if r > 300 else r * (1.8 if it.get('ring') else 1.15)
+    if 'w' in it:
+        try:
+            return float(it['w']) * s / 2
+        except (TypeError, ValueError):
+            pass
+    if t == 'tree':
+        return 160 * float(it.get('size', 1) or 1)
+    return PROP_HALF.get(t, 90) * s
+
+
+def content_extent(sc):
+    lo, hi = None, None
+    for it in sc.get('items', []):
+        h = item_half(it)
+        if h is None or h > 750:
+            continue
+        xs = [it.get('x', 960)]
+        for k in (it.get('to') or []) + (it.get('keys') or []):
+            if isinstance(k, dict) and 'x' in k:
+                xs.append(k['x'])
+        for x in xs:
+            try:
+                x = float(x)
+            except (TypeError, ValueError):
+                continue
+            if x < 0 or x > 1920:  # sai de cena de propósito
+                continue
+            a, b = x - h, x + h
+            lo = a if lo is None else min(lo, a)
+            hi = b if hi is None else max(hi, b)
+    return lo, hi
+
+
+def short_fit(sc):
+    lo, hi = content_extent(sc)
+    if lo is None:
+        return None
+    c = sc.get('cam') or {}
+    z0 = float(c.get('z0', 1))
+    z1 = float(c.get('z1', c.get('z0', 1.04)))
+    x0 = float(c.get('x0', 960))
+    x1 = float(c.get('x1', c.get('x0', 960)))
+    ends = [(z0, x0), (z1, x1)]
+    A, B = lo - MARGIN, hi + MARGIN
+
+    def feasible(f):
+        dlo, dhi = -1e9, 1e9
+        for z, fx in ends:
+            hw = HALF_PANEL / (z * f)
+            dlo = max(dlo, B - fx - hw)
+            dhi = min(dhi, A - fx + hw)
+        return (dlo, dhi) if dlo <= dhi else None
+
+    def edge_range(f):
+        elo, ehi = -1e9, 1e9
+        for z, fx in ends:
+            hw = HALF_PANEL / (z * f)
+            elo = max(elo, -40 - fx + hw)
+            ehi = min(ehi, 1960 - fx - hw)
+        return elo, ehi
+
+    f, r = 1.0, None
+    while f >= MIN_Z - 1e-9:
+        r = feasible(f)
+        if r:
+            break
+        f = round(f - 0.01, 2)
+    if r:
+        lo_, hi_ = r
+        elo, ehi = edge_range(f)
+        if max(lo_, elo) <= min(hi_, ehi):  # cabe sem mostrar as bordas da cena
+            lo_, hi_ = max(lo_, elo), min(hi_, ehi)
+        dx = min(max(0.0, lo_), hi_)
+    else:
+        f = MIN_Z
+        dx = (A + B) / 2 - (x0 + x1) / 2
+    if f >= 0.995 and abs(dx) < 1:
+        return None
+    return {'z': round(f, 3), 'dx': round(dx, 1)}

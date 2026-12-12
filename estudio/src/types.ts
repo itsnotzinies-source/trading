@@ -63,6 +63,7 @@ export type SceneData = {
   unfreezeAt?: number | null;
   freezeX?: number;
   freezeY?: number;
+  fit?: {z: number; dx: number} | null; // só nos Shorts (pipeline/shortfit.py)
 };
 
 export type EpisodeProps = {

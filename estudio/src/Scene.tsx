@@ -185,7 +185,10 @@ function camera(sc: SceneData, t: number) {
       sy += Math.cos(d * 71) * a;
     }
   }
-  return `translate(${960 + sx} ${540 + sy}) scale(${z}) translate(${-fx} ${-fy})`;
+  // nos Shorts, sc.fit afasta e desloca a câmara para nada ficar fora do painel
+  const fz = sc.fit?.z ?? 1;
+  const fdx = sc.fit?.dx ?? 0;
+  return `translate(${960 + sx} ${540 + sy}) scale(${z * fz}) translate(${-(fx + fdx)} ${-fy})`;
 }
 
 export const SceneView: React.FC<{sc: SceneData; accent: string; frameOverride?: number; vb?: number[]; children?: React.ReactNode}> = ({sc, accent, frameOverride, vb, children}) => {

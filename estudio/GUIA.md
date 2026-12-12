@@ -13,6 +13,8 @@ Tudo o que está nesta pasta foi feito por código: guiões, voz, animação, m�
 | 5 | What If You Were the Last Person on Earth? | 2:18 | 2 | sim |
 | 6 | What If the Moon Disappeared? | 2:13 | 2 | sim |
 | 7 | What If You Lived on Mars? | 2:06 | 2 | sim |
+| 8 | What If You Could Breathe Underwater? | 2:12 | 2 | sim |
+| 9 | What If You Were the Size of an Ant? | 2:04 | 2 | sim |
 
 Cada episódio fica em `out/<episódio>/`:
 
@@ -70,9 +72,9 @@ Para mudar o nome no banner, edita o texto em `channel/banner.json` e corre o co
 - O mesmo ficheiro vertical, com a descrição do Short e 3 a 5 hashtags.
 - O TikTok pede que se marque conteúdo gerado por IA que seja realista. Estes vídeos são desenhos animados, mas a voz é sintética, por isso recomendo ligar a etiqueta "Conteúdo gerado por IA" para não haver problemas.
 
-## 4. Calendário sugerido (primeiras duas semanas)
+## 4. Calendário sugerido (primeiras duas semanas e meia)
 
-O objetivo é ter o canal com ritmo desde o primeiro dia sem gastar tudo de uma vez. A regra simples: um vídeo longo a cada dois ou três dias e um Short por dia.
+O objetivo é ter o canal com ritmo desde o primeiro dia sem gastar tudo de uma vez. A regra simples: um vídeo longo a cada dois dias e um Short por dia. Com 9 episódios e 18 Shorts, isto dá 18 dias de publicações.
 
 | Dia | YouTube longo | Short (YouTube + TikTok) |
 |---|---|---|
@@ -80,16 +82,20 @@ O objetivo é ter o canal com ritmo desde o primeiro dia sem gastar tudo de uma 
 | 2 | — | Ep 1 Short 2 |
 | 3 | Ep 2 — Stop Time | Ep 2 Short 1 |
 | 4 | — | Ep 2 Short 2 |
-| 5 | — | Ep 3 Short 1 |
-| 6 | Ep 3 — No Internet | Ep 3 Short 2 |
-| 7 | — | Ep 4 Short 1 |
-| 8 | Ep 4 — Lottery | Ep 4 Short 2 |
-| 9 | — | Ep 5 Short 1 |
-| 10 | Ep 5 — Last Person | Ep 5 Short 2 |
-| 11 | — | Ep 6 Short 1 |
-| 12 | Ep 6 — No Moon | Ep 6 Short 2 |
-| 13 | — | Ep 7 Short 1 |
-| 14 | Ep 7 — Mars | Ep 7 Short 2 |
+| 5 | Ep 3 — No Internet | Ep 3 Short 1 |
+| 6 | — | Ep 3 Short 2 |
+| 7 | Ep 4 — Lottery | Ep 4 Short 1 |
+| 8 | — | Ep 4 Short 2 |
+| 9 | Ep 5 — Last Person | Ep 5 Short 1 |
+| 10 | — | Ep 5 Short 2 |
+| 11 | Ep 6 — No Moon | Ep 6 Short 1 |
+| 12 | — | Ep 6 Short 2 |
+| 13 | Ep 7 — Mars | Ep 7 Short 1 |
+| 14 | — | Ep 7 Short 2 |
+| 15 | Ep 8 — Underwater | Ep 8 Short 1 |
+| 16 | — | Ep 8 Short 2 |
+| 17 | Ep 9 — Ant Size | Ep 9 Short 1 |
+| 18 | — | Ep 9 Short 2 |
 
 Publicar sempre à mesma hora ajuda. Ao fim de duas semanas, o YouTube Studio (separador "Público") mostra a que horas os teus espectadores estão online, e passas a usar essa hora.
 
@@ -139,7 +145,7 @@ uv venv --python 3.12 .venv-tts && uv pip install --python .venv-tts/bin/python 
 python3 pipeline/assets.py          # textura de papel
 
 # um episódio completo (voz + verificação + longo + Shorts + miniatura)
-.venv-tts/bin/python pipeline/build.py episodes/ep08-xxx.json --qa
+.venv-tts/bin/python pipeline/build.py episodes/ep10-xxx.json --qa
 
 # só uma parte
 .venv-tts/bin/python pipeline/build.py episodes/ep01-no-sleep.json --only thumb

@@ -27,6 +27,7 @@ from scipy.signal import resample_poly
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import audio as A  # noqa: E402
+from shortfit import short_fit  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PUBLIC = os.path.join(ROOT, 'public')
@@ -382,7 +383,10 @@ def main():
             raise SystemExit('corrige as pistas acima')
         L = mix(ep, sscenes, stotal, ep.get('music', {}), os.path.join(epdir, f'short{suf}_mix.wav'))
         log(f'Short{suf}: {stotal:.1f}s, {L:.1f} LUFS -> -14')
-        props = {**base, 'audio': f'ep/{eid}/short{suf}_mix.wav', 'scenes': public_scenes(sscenes), 'header': sh.get('header', ep['title'])}
+        pub = public_scenes(sscenes)
+        for sc in pub:
+            sc['fit'] = short_fit(sc)
+        props = {**base, 'audio': f'ep/{eid}/short{suf}_mix.wav', 'scenes': pub, 'header': sh.get('header', ep['title'])}
         pp = os.path.join(epdir, f'short{suf}_props.json')
         json.dump(props, open(pp, 'w'))
         if not args.no_render:
