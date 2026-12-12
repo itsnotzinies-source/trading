@@ -10,6 +10,7 @@ import {Aurora, EarthCut, MagField, Strata} from './earthprops';
 import {Galaxy, Station, Warp} from './spaceprops';
 import {Blob, Bone, Bottle, Cabin, Capsule, Cupola, Flame, SleepBag, SpaceToilet, Tortilla, Treadmill} from './issprops';
 import {Bathy, DepthChart, Gauge, MarineSnow, PlasticBag, Shrimp, Squid, Vent} from './oceanprops';
+import {Asteroid, Fallen, Fireball, Shock, Telescope, Tsunami} from './impactprops';
 
 export type PropFC = React.FC<{it: Item; t: number; lt: number; k: number; accent: string; dark?: boolean}>;
 
@@ -2232,6 +2233,12 @@ export const PROPS: Record<string, PropFC> = {
   depthchart: DepthChart,
   bathy: Bathy,
   vent: Vent,
+  asteroid: Asteroid,
+  telescope: Telescope,
+  tsunami: Tsunami,
+  shock: Shock,
+  fallen: Fallen,
+  fireball: Fireball,
   gasgiant: GasGiant,
   pluto: Pluto,
   tub: Tub,

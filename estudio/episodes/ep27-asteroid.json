@@ -1,0 +1,3913 @@
+{
+ "id": "ep27-asteroid",
+ "title": "What If a Giant Asteroid Hit Earth?",
+ "voice": "am_michael",
+ "speed": 1.05,
+ "accent": "#ff7043",
+ "captions": "long",
+ "music": {
+  "mood": "space",
+  "seed": 271,
+  "vol": 0.08
+ },
+ "scenes": [
+  {
+   "id": "a01",
+   "say": "Right now, somewhere out in space, a rock ten kilometers wide is heading straight for Earth. It's moving twenty times faster than a bullet, it's taller than Mount Everest, and when it hits, it will release more energy than every bomb ever built, combined. So, what would really happen?",
+   "bg": "space",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.07,
+    "punch": [
+     {
+      "at": "@combined",
+      "amt": 0.07
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@rock",
+     "name": "rumble",
+     "vol": 0.45
+    },
+    {
+     "at": "@ten",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@twenty",
+     "name": "whoosh",
+     "vol": 0.5
+    },
+    {
+     "at": "@Everest",
+     "name": "thud",
+     "vol": 0.4
+    },
+    {
+     "at": "@energy",
+     "name": "drumroll",
+     "vol": 0.3
+    },
+    {
+     "at": "@combined",
+     "name": "thud",
+     "vol": 0.55
+    }
+   ],
+   "items": [
+    {
+     "type": "globe",
+     "x": 400,
+     "y": 700,
+     "r": 220,
+     "speed": 8
+    },
+    {
+     "type": "asteroid",
+     "x": 1600,
+     "y": 260,
+     "r": 110,
+     "in": "@rock",
+     "to": [
+      {
+       "at": "@rock",
+       "x": 1600,
+       "y": 260
+      },
+      {
+       "at": "end",
+       "x": 900,
+       "y": 520
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "10 KM WIDE",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 820,
+     "in": "@ten",
+     "out": "@twenty"
+    },
+    {
+     "type": "text",
+     "text": "20× FASTER\nTHAN A BULLET",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 820,
+     "in": "@twenty",
+     "out": "@energy"
+    },
+    {
+     "type": "text",
+     "text": "MORE THAN EVERY\nBOMB EVER BUILT",
+     "font": "title",
+     "size": 80,
+     "color": "#ff8a65",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 830,
+     "in": "@energy"
+    }
+   ]
+  },
+  {
+   "id": "a02",
+   "say": "Here's the deal. This is exactly the kind of rock that wiped out the dinosaurs, sixty six million years ago. Let's see what it would do today, step by step. And then, what we could do to stop it.",
+   "bg": "grassland",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@dinosaurs",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@sixty",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@today",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@stop",
+     "name": "whooshup",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "dino",
+     "x": 1350,
+     "y": 900,
+     "in": "@dinosaurs",
+     "out": "@today"
+    },
+    {
+     "type": "text",
+     "text": "66 MILLION\nYEARS AGO",
+     "font": "title",
+     "size": 90,
+     "color": "#2f7fb8",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 300,
+     "in": "@sixty",
+     "out": "@today"
+    },
+    {
+     "type": "text",
+     "text": "TODAY?",
+     "font": "title",
+     "size": 120,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 330,
+     "in": "@today",
+     "out": "@stop"
+    },
+    {
+     "type": "text",
+     "text": "CAN WE\nSTOP IT?",
+     "font": "title",
+     "size": 110,
+     "color": "#2f7fb8",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 330,
+     "in": "@stop"
+    },
+    {
+     "type": "guy",
+     "x": 600,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@dinosaurs",
+       "pose": "shock",
+       "face": "wow"
+      },
+      {
+       "at": "@today",
+       "pose": "scared",
+       "face": "scared"
+      },
+      {
+       "at": "@stop",
+       "pose": "think",
+       "face": "think"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a03",
+   "say": "First, the good news. Space rocks hit us every single day. But almost all of them are tiny, like grains of sand, and they burn up high in the sky. Those are shooting stars. Together, they dump dozens of tons of space dust on Earth every day.",
+   "bg": "night",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@good",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@every",
+     "name": "sparkle",
+     "vol": 0.35
+    },
+    {
+     "at": "@sand",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@shooting",
+     "name": "sparkle",
+     "vol": 0.45
+    },
+    {
+     "at": "@tons",
+     "name": "thud",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "stars"
+    },
+    {
+     "type": "meteors",
+     "x": 960,
+     "y": 300,
+     "n": 8,
+     "every": 1.4,
+     "in": "@every"
+    },
+    {
+     "type": "text",
+     "text": "EVERY DAY",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 300,
+     "in": "@every",
+     "out": "@shooting"
+    },
+    {
+     "type": "text",
+     "text": "SHOOTING STARS",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 300,
+     "in": "@shooting",
+     "out": "@tons"
+    },
+    {
+     "type": "text",
+     "text": "DOZENS OF TONS\nOF DUST A DAY",
+     "font": "title",
+     "size": 80,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 330,
+     "in": "@tons"
+    },
+    {
+     "type": "guy",
+     "x": 600,
+     "y": 900,
+     "pose": "stand",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@shooting",
+       "pose": "point",
+       "face": "excited"
+      },
+      {
+       "at": "@tons",
+       "pose": "shrug",
+       "face": "smirk"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a03b",
+   "say": "Most asteroids live in the asteroid belt, between Mars and Jupiter: millions of rocks left over from when the planets formed. Every now and then, Jupiter's gravity, or a crash between two rocks, knocks one onto a path that crosses ours.",
+   "bg": "space",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@belt",
+     "name": "sparkle",
+     "vol": 0.45
+    },
+    {
+     "at": "@Jupiter",
+     "name": "magic",
+     "vol": 0.4
+    },
+    {
+     "at": "@millions",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@crash",
+     "name": "thud",
+     "vol": 0.45
+    },
+    {
+     "at": "@crosses",
+     "name": "whoosh",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "sun",
+     "x": 960,
+     "y": 540,
+     "r": 70
+    },
+    {
+     "type": "asteroid",
+     "x": 960,
+     "y": 540,
+     "r": 14,
+     "orbit": {
+      "cx": 960,
+      "cy": 540,
+      "rx": 480,
+      "ry": 190,
+      "a0": 0,
+      "speed": 9
+     },
+     "in": "@belt"
+    },
+    {
+     "type": "asteroid",
+     "x": 960,
+     "y": 540,
+     "r": 20,
+     "orbit": {
+      "cx": 960,
+      "cy": 540,
+      "rx": 505,
+      "ry": 200,
+      "a0": 30,
+      "speed": 10
+     },
+     "in": "@belt"
+    },
+    {
+     "type": "asteroid",
+     "x": 960,
+     "y": 540,
+     "r": 26,
+     "orbit": {
+      "cx": 960,
+      "cy": 540,
+      "rx": 530,
+      "ry": 210,
+      "a0": 60,
+      "speed": 11
+     },
+     "in": "@belt"
+    },
+    {
+     "type": "asteroid",
+     "x": 960,
+     "y": 540,
+     "r": 14,
+     "orbit": {
+      "cx": 960,
+      "cy": 540,
+      "rx": 555,
+      "ry": 220,
+      "a0": 90,
+      "speed": 9
+     },
+     "in": "@belt"
+    },
+    {
+     "type": "asteroid",
+     "x": 960,
+     "y": 540,
+     "r": 20,
+     "orbit": {
+      "cx": 960,
+      "cy": 540,
+      "rx": 480,
+      "ry": 190,
+      "a0": 120,
+      "speed": 10
+     },
+     "in": "@belt"
+    },
+    {
+     "type": "asteroid",
+     "x": 960,
+     "y": 540,
+     "r": 26,
+     "orbit": {
+      "cx": 960,
+      "cy": 540,
+      "rx": 505,
+      "ry": 200,
+      "a0": 150,
+      "speed": 11
+     },
+     "in": "@belt"
+    },
+    {
+     "type": "asteroid",
+     "x": 960,
+     "y": 540,
+     "r": 14,
+     "orbit": {
+      "cx": 960,
+      "cy": 540,
+      "rx": 530,
+      "ry": 210,
+      "a0": 180,
+      "speed": 9
+     },
+     "in": "@belt"
+    },
+    {
+     "type": "asteroid",
+     "x": 960,
+     "y": 540,
+     "r": 20,
+     "orbit": {
+      "cx": 960,
+      "cy": 540,
+      "rx": 555,
+      "ry": 220,
+      "a0": 210,
+      "speed": 10
+     },
+     "in": "@belt"
+    },
+    {
+     "type": "asteroid",
+     "x": 960,
+     "y": 540,
+     "r": 26,
+     "orbit": {
+      "cx": 960,
+      "cy": 540,
+      "rx": 480,
+      "ry": 190,
+      "a0": 240,
+      "speed": 11
+     },
+     "in": "@belt"
+    },
+    {
+     "type": "asteroid",
+     "x": 960,
+     "y": 540,
+     "r": 14,
+     "orbit": {
+      "cx": 960,
+      "cy": 540,
+      "rx": 505,
+      "ry": 200,
+      "a0": 270,
+      "speed": 9
+     },
+     "in": "@belt"
+    },
+    {
+     "type": "asteroid",
+     "x": 960,
+     "y": 540,
+     "r": 20,
+     "orbit": {
+      "cx": 960,
+      "cy": 540,
+      "rx": 530,
+      "ry": 210,
+      "a0": 300,
+      "speed": 10
+     },
+     "in": "@belt"
+    },
+    {
+     "type": "asteroid",
+     "x": 960,
+     "y": 540,
+     "r": 26,
+     "orbit": {
+      "cx": 960,
+      "cy": 540,
+      "rx": 555,
+      "ry": 220,
+      "a0": 330,
+      "speed": 11
+     },
+     "in": "@belt"
+    },
+    {
+     "type": "planet",
+     "x": 1270,
+     "y": 540,
+     "r": 26,
+     "color": "#e57345",
+     "in": "@Mars"
+    },
+    {
+     "type": "gasgiant",
+     "kind": "jupiter",
+     "x": 1720,
+     "y": 540,
+     "r": 90,
+     "in": "@Jupiter"
+    },
+    {
+     "type": "text",
+     "text": "ASTEROID BELT",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 140,
+     "in": "@belt",
+     "out": "@crash"
+    },
+    {
+     "type": "asteroid",
+     "x": 1500,
+     "y": 700,
+     "r": 30,
+     "in": "@knocks",
+     "to": [
+      {
+       "at": "@knocks",
+       "x": 1500,
+       "y": 700
+      },
+      {
+       "at": "end",
+       "x": 1000,
+       "y": 900
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "KNOCKED TOWARD US",
+     "font": "title",
+     "size": 80,
+     "color": "#ff8a65",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 140,
+     "in": "@knocks"
+    }
+   ]
+  },
+  {
+   "id": "a04",
+   "say": "The bigger the rock, the rarer it is. Something the size of a car hits about once a year, and usually explodes harmlessly in the sky. A rock the size of a big building comes every few centuries. And a monster ten kilometers wide? Roughly once every hundred million years.",
+   "bg": "paper",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@car",
+     "name": "honk",
+     "vol": 0.35
+    },
+    {
+     "at": "@year",
+     "name": "ding",
+     "vol": 0.35
+    },
+    {
+     "at": "@building",
+     "name": "thud",
+     "vol": 0.4
+    },
+    {
+     "at": "@centuries",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@monster",
+     "name": "rumble",
+     "vol": 0.45
+    },
+    {
+     "at": "@hundred",
+     "name": "ding",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "car",
+     "x": 350,
+     "y": 520,
+     "s": 0.6,
+     "in": "@car"
+    },
+    {
+     "type": "text",
+     "text": "CAR SIZE:\n~1 PER YEAR",
+     "font": "title",
+     "size": 56,
+     "color": "#2f7fb8",
+     "outline": "#1f1d1a",
+     "x": 350,
+     "y": 760,
+     "in": "@year"
+    },
+    {
+     "type": "skyline",
+     "x": 960,
+     "y": 560,
+     "w": 360,
+     "in": "@building"
+    },
+    {
+     "type": "text",
+     "text": "BUILDING SIZE:\nEVERY FEW\nCENTURIES",
+     "font": "title",
+     "size": 52,
+     "color": "#ef6c00",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 780,
+     "in": "@centuries"
+    },
+    {
+     "type": "asteroid",
+     "x": 1570,
+     "y": 440,
+     "r": 130,
+     "in": "@monster"
+    },
+    {
+     "type": "text",
+     "text": "10 KM:\n~1 PER 100\nMILLION YEARS",
+     "font": "title",
+     "size": 52,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1570,
+     "y": 780,
+     "in": "@hundred"
+    }
+   ]
+  },
+  {
+   "id": "a05",
+   "say": "In 2013, a rock about twenty meters wide exploded over the city of Chelyabinsk, in Russia. For a moment, it was brighter than the Sun. The shock wave shattered windows all over the city, and about fifteen hundred people were hurt, mostly by flying glass.",
+   "bg": "sky",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06,
+    "punch": [
+     {
+      "at": "@shattered",
+      "amt": 0.07
+     }
+    ],
+    "shake": [
+     {
+      "at": "@shattered",
+      "dur": 0.8,
+      "amt": 14
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@2013",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@exploded",
+     "name": "thud",
+     "vol": 0.55
+    },
+    {
+     "at": "@brighter",
+     "name": "sparkle",
+     "vol": 0.45
+    },
+    {
+     "at": "@shattered",
+     "name": "glitch",
+     "vol": 0.5
+    },
+    {
+     "at": "@fifteen",
+     "name": "wrong",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "skyline",
+     "x": 960,
+     "y": 900,
+     "w": 1900
+    },
+    {
+     "type": "asteroid",
+     "x": 1650,
+     "y": 120,
+     "r": 30,
+     "entry": 25,
+     "in": "@twenty",
+     "out": "@exploded",
+     "to": [
+      {
+       "at": "@twenty",
+       "x": 1650,
+       "y": 120
+      },
+      {
+       "at": "@exploded",
+       "x": 1100,
+       "y": 330
+      }
+     ]
+    },
+    {
+     "type": "fireball",
+     "x": 1100,
+     "y": 330,
+     "r": 150,
+     "in": "@exploded",
+     "out": "@shattered"
+    },
+    {
+     "type": "shade",
+     "in": "@brighter",
+     "out": "@shattered",
+     "color": "#ffffff",
+     "opacity": 0.6,
+     "fadeDur": 0.2
+    },
+    {
+     "type": "shock",
+     "x": 1100,
+     "y": 330,
+     "max": 900,
+     "in": "@shock"
+    },
+    {
+     "type": "text",
+     "text": "2013",
+     "font": "title",
+     "size": 100,
+     "color": "#2f7fb8",
+     "outline": "#1f1d1a",
+     "x": 500,
+     "y": 200,
+     "in": "@2013"
+    },
+    {
+     "type": "text",
+     "text": "~1,500 HURT\nBY GLASS",
+     "font": "title",
+     "size": 70,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 500,
+     "y": 380,
+     "in": "@fifteen"
+    }
+   ]
+  },
+  {
+   "id": "a06",
+   "say": "In 1908, something bigger exploded over a remote forest in Siberia, called Tunguska. It flattened about eighty million trees, over an area bigger than a whole city. And all the trees fell pointing away from the blast.",
+   "bg": "wild",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@1908",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@exploded",
+     "name": "thud",
+     "vol": 0.55
+    },
+    {
+     "at": "@flattened",
+     "name": "rumble",
+     "vol": 0.5
+    },
+    {
+     "at": "@eighty",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@away",
+     "name": "whoosh",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "tree",
+     "x": 200,
+     "y": 900,
+     "size": 0.8,
+     "out": "@flattened"
+    },
+    {
+     "type": "tree",
+     "x": 420,
+     "y": 900,
+     "size": 0.8,
+     "out": "@flattened"
+    },
+    {
+     "type": "tree",
+     "x": 640,
+     "y": 900,
+     "size": 0.8,
+     "out": "@flattened"
+    },
+    {
+     "type": "tree",
+     "x": 860,
+     "y": 900,
+     "size": 0.8,
+     "out": "@flattened"
+    },
+    {
+     "type": "tree",
+     "x": 1080,
+     "y": 900,
+     "size": 0.8,
+     "out": "@flattened"
+    },
+    {
+     "type": "tree",
+     "x": 1300,
+     "y": 900,
+     "size": 0.8,
+     "out": "@flattened"
+    },
+    {
+     "type": "tree",
+     "x": 1520,
+     "y": 900,
+     "size": 0.8,
+     "out": "@flattened"
+    },
+    {
+     "type": "tree",
+     "x": 1740,
+     "y": 900,
+     "size": 0.8,
+     "out": "@flattened"
+    },
+    {
+     "type": "fireball",
+     "x": 960,
+     "y": 250,
+     "r": 160,
+     "in": "@exploded",
+     "out": "@flattened+0.6"
+    },
+    {
+     "type": "fallen",
+     "x": 960,
+     "y": 900,
+     "w": 1800,
+     "n": 14,
+     "in": "@flattened",
+     "enter": "none"
+    },
+    {
+     "type": "text",
+     "text": "1908: TUNGUSKA",
+     "font": "title",
+     "size": 90,
+     "color": "#2f7fb8",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 160,
+     "in": "@1908",
+     "out": "@exploded"
+    },
+    {
+     "type": "text",
+     "text": "80 MILLION TREES",
+     "font": "title",
+     "size": 90,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 450,
+     "in": "@eighty"
+    },
+    {
+     "type": "text",
+     "text": "ALL POINTING AWAY",
+     "font": "title",
+     "size": 70,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 600,
+     "in": "@away"
+    }
+   ]
+  },
+  {
+   "id": "a07",
+   "say": "And about fifty thousand years ago, a chunk of iron around fifty meters wide hit what is now Arizona. It dug a crater more than a kilometer across. You can still go and visit it today.",
+   "bg": "mars",
+   "ground": 880,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@fifty",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@iron",
+     "name": "thud",
+     "vol": 0.4
+    },
+    {
+     "at": "@Arizona",
+     "name": "thud",
+     "vol": 0.5
+    },
+    {
+     "at": "@crater",
+     "name": "rumble",
+     "vol": 0.45
+    },
+    {
+     "at": "@visit",
+     "name": "pop",
+     "vol": 0.35
+    }
+   ],
+   "items": [
+    {
+     "type": "asteroid",
+     "x": 1600,
+     "y": 120,
+     "r": 40,
+     "entry": 30,
+     "color": "#757575",
+     "in": "@iron",
+     "out": "@Arizona",
+     "to": [
+      {
+       "at": "@iron",
+       "x": 1600,
+       "y": 120
+      },
+      {
+       "at": "@Arizona",
+       "x": 1100,
+       "y": 860
+      }
+     ]
+    },
+    {
+     "type": "crater",
+     "x": 1100,
+     "y": 880,
+     "w": 700,
+     "in": "@Arizona"
+    },
+    {
+     "type": "text",
+     "text": "50,000 YEARS AGO",
+     "font": "title",
+     "size": 80,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1100,
+     "y": 250,
+     "in": "@fifty",
+     "out": "@crater"
+    },
+    {
+     "type": "text",
+     "text": "1.2 KM WIDE",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1100,
+     "y": 300,
+     "in": "@crater"
+    },
+    {
+     "type": "guy",
+     "x": 400,
+     "y": 880,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@Arizona",
+       "pose": "shock",
+       "face": "wow"
+      },
+      {
+       "at": "@visit",
+       "pose": "point",
+       "face": "happy"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a08",
+   "say": "But our rock is ten kilometers wide. Let's say it's heading for a shallow sea, just like the one that ended the dinosaurs. In the sky, it would look like a second Sun, getting bigger and brighter every second.",
+   "bg": "sky",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.08
+   },
+   "sfx": [
+    {
+     "at": "@ten",
+     "name": "rumble",
+     "vol": 0.45
+    },
+    {
+     "at": "@sea",
+     "name": "splash",
+     "vol": 0.35
+    },
+    {
+     "at": "@second",
+     "name": "sparkle",
+     "vol": 0.45
+    },
+    {
+     "at": "@brighter",
+     "name": "whooshup",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "sea",
+     "x": 960,
+     "y": 900,
+     "w": 2000
+    },
+    {
+     "type": "sun",
+     "x": 400,
+     "y": 220,
+     "r": 70
+    },
+    {
+     "type": "asteroid",
+     "x": 1450,
+     "y": 300,
+     "r": 30,
+     "entry": 30,
+     "in": "@second",
+     "to": [
+      {
+       "at": "@second",
+       "s": 1.0
+      },
+      {
+       "at": "end",
+       "s": 2.6
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "A SECOND SUN?",
+     "font": "title",
+     "size": 90,
+     "color": "#e65100",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 520,
+     "in": "@second"
+    }
+   ]
+  },
+  {
+   "id": "a09",
+   "say": "It's moving so fast that it crosses the whole atmosphere in a few seconds. And it's so big that when the bottom touches the ground, the top is still about as high as planes fly.",
+   "bg": "sky",
+   "ground": 950,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@fast",
+     "name": "whoosh",
+     "vol": 0.5
+    },
+    {
+     "at": "@seconds",
+     "name": "tick",
+     "vol": 0.4
+    },
+    {
+     "at": "@bottom",
+     "name": "thud",
+     "vol": 0.5
+    },
+    {
+     "at": "@planes",
+     "name": "whoosh",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "asteroid",
+     "x": 960,
+     "y": 560,
+     "r": 380,
+     "entry": 35,
+     "in": "@big"
+    },
+    {
+     "type": "plane",
+     "x": 1600,
+     "y": 180,
+     "s": 0.6,
+     "in": "@planes"
+    },
+    {
+     "type": "text",
+     "text": "A FEW SECONDS",
+     "font": "title",
+     "size": 80,
+     "color": "#2f7fb8",
+     "outline": "#1f1d1a",
+     "x": 450,
+     "y": 200,
+     "in": "@seconds",
+     "out": "@big"
+    },
+    {
+     "type": "text",
+     "text": "TOP = AT\nPLANE HEIGHT",
+     "font": "title",
+     "size": 80,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 450,
+     "y": 260,
+     "in": "@planes"
+    }
+   ]
+  },
+  {
+   "id": "a10",
+   "say": "The impact releases as much energy as billions of atomic bombs, all at once. The rock itself is vaporized, and so is the ground it hits. A fireball bursts out, hotter than the surface of the Sun.",
+   "bg": "sky",
+   "ground": 950,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.08,
+    "punch": [
+     {
+      "at": "@impact",
+      "amt": 0.1
+     }
+    ],
+    "shake": [
+     {
+      "at": "@impact",
+      "dur": 1.5,
+      "amt": 22
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@impact",
+     "name": "thud",
+     "vol": 0.7
+    },
+    {
+     "at": "@billions",
+     "name": "rumble",
+     "vol": 0.55
+    },
+    {
+     "at": "@vaporized",
+     "name": "fire",
+     "vol": 0.45
+    },
+    {
+     "at": "@fireball",
+     "name": "fire",
+     "vol": 0.55
+    }
+   ],
+   "items": [
+    {
+     "type": "shade",
+     "in": "@impact",
+     "color": "#ffffff",
+     "opacity": 1,
+     "fadeDur": 0.15,
+     "out": "@impact+0.5"
+    },
+    {
+     "type": "fireball",
+     "x": 960,
+     "y": 900,
+     "r": 520,
+     "grow": 2.5,
+     "in": "@impact+0.4"
+    },
+    {
+     "type": "text",
+     "text": "BILLIONS OF\nATOMIC BOMBS",
+     "font": "title",
+     "size": 90,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 260,
+     "in": "@billions",
+     "out": "@fireball"
+    },
+    {
+     "type": "text",
+     "text": "HOTTER THAN\nTHE SUN",
+     "font": "title",
+     "size": 100,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 260,
+     "in": "@fireball"
+    }
+   ]
+  },
+  {
+   "id": "a11",
+   "say": "In an instant, it digs a hole tens of kilometers deep. Then the ground rebounds, like a drop splashing in water, and settles into a crater about one hundred and eighty kilometers wide.",
+   "bg": "dusk",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@hole",
+     "name": "thud",
+     "vol": 0.5
+    },
+    {
+     "at": "@rebounds",
+     "name": "boing",
+     "vol": 0.45
+    },
+    {
+     "at": "@splashing",
+     "name": "splash",
+     "vol": 0.45
+    },
+    {
+     "at": "@crater",
+     "name": "rumble",
+     "vol": 0.45
+    },
+    {
+     "at": "@hundred",
+     "name": "ding",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "crater",
+     "x": 960,
+     "y": 900,
+     "w": 1500,
+     "in": "@hole"
+    },
+    {
+     "type": "drop",
+     "x": 1600,
+     "y": 380,
+     "r": 70,
+     "in": "@splashing"
+    },
+    {
+     "type": "text",
+     "text": "~180 KM WIDE",
+     "font": "title",
+     "size": 110,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 300,
+     "in": "@hundred"
+    }
+   ]
+  },
+  {
+   "id": "a12",
+   "say": "The shock shakes the entire planet, with an earthquake stronger than any ever recorded. Landslides crash down, and volcanoes may rumble, thousands of kilometers away.",
+   "bg": "dusk",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05,
+    "shake": [
+     {
+      "at": "@shock",
+      "dur": 2.0,
+      "amt": 16
+     },
+     {
+      "at": "@earthquake",
+      "dur": 2.5,
+      "amt": 18
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@shock",
+     "name": "rumble",
+     "vol": 0.6
+    },
+    {
+     "at": "@earthquake",
+     "name": "rumble",
+     "vol": 0.6
+    },
+    {
+     "at": "@Landslides",
+     "name": "thud",
+     "vol": 0.45
+    },
+    {
+     "at": "@volcanoes",
+     "name": "fire",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "mountain",
+     "x": 1350,
+     "y": 900,
+     "h": 420,
+     "w": 600,
+     "in": 0
+    },
+    {
+     "type": "crack",
+     "x": 700,
+     "y": 905,
+     "w": 900,
+     "in": "@earthquake"
+    },
+    {
+     "type": "fire",
+     "x": 1350,
+     "y": 490,
+     "in": "@volcanoes"
+    },
+    {
+     "type": "text",
+     "text": "BIGGEST QUAKE\nEVER",
+     "font": "title",
+     "size": 100,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 600,
+     "y": 300,
+     "in": "@earthquake"
+    },
+    {
+     "type": "guy",
+     "x": 400,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@shock",
+       "pose": "scared",
+       "face": "scared"
+      },
+      {
+       "at": "@volcanoes",
+       "pose": "shock",
+       "face": "wow"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a13",
+   "say": "Then the ocean strikes back. A wave more than a kilometer tall rises near the impact. And smaller, but still enormous waves race across entire oceans, flooding coasts on the other side of the world.",
+   "bg": "dusk",
+   "ground": 950,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06,
+    "punch": [
+     {
+      "at": "@kilometer",
+      "amt": 0.06
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@ocean",
+     "name": "splash",
+     "vol": 0.5
+    },
+    {
+     "at": "@wave",
+     "name": "whooshup",
+     "vol": 0.55
+    },
+    {
+     "at": "@kilometer",
+     "name": "thud",
+     "vol": 0.5
+    },
+    {
+     "at": "@race",
+     "name": "splash",
+     "vol": 0.45
+    },
+    {
+     "at": "@flooding",
+     "name": "splash",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "tsunami",
+     "x": 900,
+     "y": 960,
+     "w": 1500,
+     "h": 760,
+     "grow": 2.0,
+     "in": "@wave"
+    },
+    {
+     "type": "skyline",
+     "x": 1650,
+     "y": 950,
+     "w": 500,
+     "s": 0.6
+    },
+    {
+     "type": "text",
+     "text": "1+ KM TALL",
+     "font": "title",
+     "size": 100,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1550,
+     "y": 220,
+     "in": "@kilometer"
+    }
+   ]
+  },
+  {
+   "id": "a14",
+   "say": "Meanwhile, the blast throws trillions of tons of molten rock high into space. Within an hour or so, it starts raining back down all over the planet, like a storm of shooting stars.",
+   "bg": "space",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@blast",
+     "name": "thud",
+     "vol": 0.5
+    },
+    {
+     "at": "@trillions",
+     "name": "rumble",
+     "vol": 0.45
+    },
+    {
+     "at": "@hour",
+     "name": "clock",
+     "vol": 0.4
+    },
+    {
+     "at": "@raining",
+     "name": "sparkle",
+     "vol": 0.5
+    },
+    {
+     "at": "@storm",
+     "name": "whoosh",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "globe",
+     "x": 960,
+     "y": 600,
+     "r": 300,
+     "speed": 8
+    },
+    {
+     "type": "fireball",
+     "x": 780,
+     "y": 380,
+     "r": 60,
+     "in": "@blast"
+    },
+    {
+     "type": "meteors",
+     "x": 960,
+     "y": 540,
+     "w": 1400,
+     "h": 900,
+     "n": 16,
+     "every": 1.0,
+     "in": "@raining"
+    },
+    {
+     "type": "text",
+     "text": "TRILLIONS OF TONS",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 140,
+     "in": "@trillions",
+     "out": "@raining"
+    },
+    {
+     "type": "text",
+     "text": "A STORM OF\nSHOOTING STARS",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 140,
+     "in": "@storm"
+    }
+   ]
+  },
+  {
+   "id": "a15",
+   "say": "With so much hot debris streaking through the air, the whole sky could glow like an oven for hours. Many scientists think that this set off wildfires in many parts of the world.",
+   "bg": "bluesunset",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@debris",
+     "name": "whoosh",
+     "vol": 0.45
+    },
+    {
+     "at": "@oven",
+     "name": "fire",
+     "vol": 0.5
+    },
+    {
+     "at": "@wildfires",
+     "name": "fire",
+     "vol": 0.55
+    }
+   ],
+   "items": [
+    {
+     "type": "shade",
+     "color": "#ff5722",
+     "opacity": 0.55,
+     "in": "@glow",
+     "fadeDur": 2
+    },
+    {
+     "type": "meteors",
+     "x": 960,
+     "y": 300,
+     "n": 12,
+     "every": 1.0
+    },
+    {
+     "type": "tree",
+     "x": 250,
+     "y": 900,
+     "size": 0.8
+    },
+    {
+     "type": "tree",
+     "x": 530,
+     "y": 900,
+     "size": 0.8
+    },
+    {
+     "type": "tree",
+     "x": 810,
+     "y": 900,
+     "size": 0.8
+    },
+    {
+     "type": "tree",
+     "x": 1090,
+     "y": 900,
+     "size": 0.8
+    },
+    {
+     "type": "tree",
+     "x": 1370,
+     "y": 900,
+     "size": 0.8
+    },
+    {
+     "type": "tree",
+     "x": 1650,
+     "y": 900,
+     "size": 0.8
+    },
+    {
+     "type": "fire",
+     "x": 250,
+     "y": 760,
+     "in": "@wildfires"
+    },
+    {
+     "type": "fire",
+     "x": 810,
+     "y": 760,
+     "in": "@wildfires"
+    },
+    {
+     "type": "fire",
+     "x": 1370,
+     "y": 760,
+     "in": "@wildfires"
+    },
+    {
+     "type": "text",
+     "text": "SKY LIKE AN OVEN",
+     "font": "title",
+     "size": 90,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 250,
+     "in": "@oven"
+    }
+   ]
+  },
+  {
+   "id": "a16",
+   "say": "So where you are matters. Near the impact, it's over instantly. Thousands of kilometers away, you'd feel the ground shake, then watch the sky turn red. And on the other side of the planet, you might have a few hours before the falling debris reaches you.",
+   "bg": "paper",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@matters",
+     "name": "think",
+     "vol": 0.35
+    },
+    {
+     "at": "@instantly",
+     "name": "thud",
+     "vol": 0.45
+    },
+    {
+     "at": "@Thousands",
+     "name": "rumble",
+     "vol": 0.4
+    },
+    {
+     "at": "@red",
+     "name": "fire",
+     "vol": 0.35
+    },
+    {
+     "at": "@other",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@hours",
+     "name": "clock",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "globe",
+     "x": 960,
+     "y": 520,
+     "r": 300,
+     "speed": 8,
+     "in": 0
+    },
+    {
+     "type": "fireball",
+     "x": 760,
+     "y": 330,
+     "r": 50,
+     "in": "@Near"
+    },
+    {
+     "type": "text",
+     "text": "NEAR: INSTANT",
+     "font": "title",
+     "size": 64,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 400,
+     "y": 220,
+     "in": "@instantly"
+    },
+    {
+     "type": "text",
+     "text": "FAR: QUAKE,\nRED SKY",
+     "font": "title",
+     "size": 64,
+     "color": "#ef6c00",
+     "outline": "#1f1d1a",
+     "x": 1550,
+     "y": 300,
+     "in": "@red"
+    },
+    {
+     "type": "text",
+     "text": "OTHER SIDE:\nA FEW HOURS",
+     "font": "title",
+     "size": 64,
+     "color": "#2f7fb8",
+     "outline": "#1f1d1a",
+     "x": 1550,
+     "y": 760,
+     "in": "@hours"
+    }
+   ]
+  },
+  {
+   "id": "a17",
+   "say": "But the worst part comes next. Dust, soot and sulfur spread around the whole Earth, high in the sky, and block out the Sun. Day turns into a dim, cold twilight, for months, maybe years.",
+   "bg": "sky",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@worst",
+     "name": "drumroll",
+     "vol": 0.3
+    },
+    {
+     "at": "@Dust",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@block",
+     "name": "thud",
+     "vol": 0.4
+    },
+    {
+     "at": "@twilight",
+     "name": "wrong",
+     "vol": 0.45
+    },
+    {
+     "at": "@years",
+     "name": "clock",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "sun",
+     "x": 1400,
+     "y": 240,
+     "r": 100
+    },
+    {
+     "type": "cloud",
+     "x": 200,
+     "y": 220,
+     "s": 1.3,
+     "color": "#546e7a",
+     "in": "@Dust"
+    },
+    {
+     "type": "cloud",
+     "x": 500,
+     "y": 290,
+     "s": 1.3,
+     "color": "#546e7a",
+     "in": "@Dust"
+    },
+    {
+     "type": "cloud",
+     "x": 800,
+     "y": 220,
+     "s": 1.3,
+     "color": "#546e7a",
+     "in": "@Dust"
+    },
+    {
+     "type": "cloud",
+     "x": 1100,
+     "y": 290,
+     "s": 1.3,
+     "color": "#546e7a",
+     "in": "@Dust"
+    },
+    {
+     "type": "cloud",
+     "x": 1400,
+     "y": 220,
+     "s": 1.3,
+     "color": "#546e7a",
+     "in": "@Dust"
+    },
+    {
+     "type": "cloud",
+     "x": 1700,
+     "y": 290,
+     "s": 1.3,
+     "color": "#546e7a",
+     "in": "@Dust"
+    },
+    {
+     "type": "cloud",
+     "x": 2000,
+     "y": 220,
+     "s": 1.3,
+     "color": "#546e7a",
+     "in": "@Dust"
+    },
+    {
+     "type": "shade",
+     "in": "@block",
+     "color": "#263238",
+     "opacity": 0.65,
+     "fadeDur": 2.5
+    },
+    {
+     "type": "text",
+     "text": "MONTHS?\nYEARS?",
+     "font": "title",
+     "size": 100,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 560,
+     "in": "@years"
+    },
+    {
+     "type": "guy",
+     "x": 500,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@block",
+       "pose": "think",
+       "face": "worried"
+      },
+      {
+       "at": "@twilight",
+       "pose": "sad",
+       "face": "sad"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a18",
+   "say": "Temperatures drop by many degrees. Without sunlight, plants stop growing. And when plants stop, the animals that eat them starve, and then so do the animals that eat those.",
+   "bg": "tdark",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@Temperatures",
+     "name": "freeze",
+     "vol": 0.45
+    },
+    {
+     "at": "@plants",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@starve",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@those",
+     "name": "thud",
+     "vol": 0.35
+    }
+   ],
+   "items": [
+    {
+     "type": "thermo",
+     "x": 400,
+     "y": 620,
+     "from": 0.7,
+     "to": 0.15,
+     "dur": 2,
+     "in": "@Temperatures"
+    },
+    {
+     "type": "flower",
+     "x": 900,
+     "y": 900,
+     "wilt": 0.8,
+     "color": "#a1887f",
+     "in": "@plants"
+    },
+    {
+     "type": "deer",
+     "x": 1300,
+     "y": 900,
+     "in": "@animals"
+    },
+    {
+     "type": "dino",
+     "x": 1650,
+     "y": 900,
+     "s": 0.7,
+     "in": "@those"
+    },
+    {
+     "type": "arrow",
+     "x": 1000,
+     "y": 700,
+     "x2": 200,
+     "y2": 0,
+     "in": "@animals",
+     "color": "#ffffff"
+    },
+    {
+     "type": "arrow",
+     "x": 1420,
+     "y": 700,
+     "x2": 120,
+     "y2": 0,
+     "in": "@those",
+     "color": "#ffffff"
+    },
+    {
+     "type": "text",
+     "text": "NO SUN = NO FOOD",
+     "font": "title",
+     "size": 90,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1150,
+     "y": 250,
+     "in": "@plants"
+    }
+   ]
+  },
+  {
+   "id": "a19",
+   "say": "That's what happened sixty six million years ago. About three out of four species on Earth died out, including every dinosaur that couldn't fly.",
+   "bg": "tdark",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@sixty",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@three",
+     "name": "wrong",
+     "vol": 0.5
+    },
+    {
+     "at": "@dinosaur",
+     "name": "thud",
+     "vol": 0.45
+    },
+    {
+     "at": "@fly",
+     "name": "chirp",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "dino",
+     "x": 1300,
+     "y": 900,
+     "in": "@dinosaur"
+    },
+    {
+     "type": "mark",
+     "kind": "x",
+     "x": 1300,
+     "y": 650,
+     "in": "@dinosaur+0.4"
+    },
+    {
+     "type": "bird",
+     "x": 1650,
+     "y": 350,
+     "in": "@fly"
+    },
+    {
+     "type": "text",
+     "text": "3 IN 4 SPECIES\nGONE",
+     "font": "title",
+     "size": 100,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 600,
+     "y": 330,
+     "in": "@three"
+    }
+   ]
+  },
+  {
+   "id": "a19b",
+   "say": "How do we know all this? Scientists found the crater, buried under Mexico's Yucatan Peninsula. And all over the world, there's a thin layer of clay from that exact moment, full of iridium: a metal that's rare on Earth, but common in asteroids.",
+   "bg": "paper",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@know",
+     "name": "think",
+     "vol": 0.35
+    },
+    {
+     "at": "@crater",
+     "name": "thud",
+     "vol": 0.4
+    },
+    {
+     "at": "@Mexico",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@clay",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@iridium",
+     "name": "sparkle",
+     "vol": 0.5
+    },
+    {
+     "at": "@asteroids",
+     "name": "chime",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "strata",
+     "x": 1300,
+     "y": 300,
+     "w": 900,
+     "bands": [
+      [
+       180,
+       "#c8a77e"
+      ],
+      [
+       26,
+       "#37474f"
+      ],
+      [
+       260,
+       "#a1887f"
+      ]
+     ],
+     "in": "@clay"
+    },
+    {
+     "type": "arrow",
+     "x": 700,
+     "y": 430,
+     "x2": 180,
+     "y2": 60,
+     "in": "@clay",
+     "color": "#37474f"
+    },
+    {
+     "type": "text",
+     "text": "THE CLAY LAYER",
+     "font": "title",
+     "size": 64,
+     "color": "#37474f",
+     "outline": "#1f1d1a",
+     "x": 520,
+     "y": 360,
+     "in": "@clay"
+    },
+    {
+     "type": "text",
+     "text": "IRIDIUM = ASTEROID\nFINGERPRINT",
+     "font": "title",
+     "size": 70,
+     "color": "#ef6c00",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 200,
+     "in": "@iridium"
+    },
+    {
+     "type": "text",
+     "text": "CRATER: YUCATAN,\nMEXICO",
+     "font": "title",
+     "size": 64,
+     "color": "#2f7fb8",
+     "outline": "#1f1d1a",
+     "x": 520,
+     "y": 680,
+     "in": "@Mexico"
+    },
+    {
+     "type": "guy",
+     "x": 380,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@know",
+       "pose": "think",
+       "face": "think"
+      },
+      {
+       "at": "@iridium",
+       "pose": "point",
+       "face": "excited"
+      }
+     ],
+     "in": 0
+    }
+   ]
+  },
+  {
+   "id": "a20",
+   "say": "The survivors were small. Animals that could hide underground or in water, eat almost anything, and get by on very little food. Like our tiny furry ancestors, and the birds, which are the dinosaurs' living descendants.",
+   "bg": "grassland",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@survivors",
+     "name": "chime",
+     "vol": 0.45
+    },
+    {
+     "at": "@underground",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@water",
+     "name": "splash",
+     "vol": 0.35
+    },
+    {
+     "at": "@furry",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@birds",
+     "name": "chirp",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "tunnel",
+     "x": 700,
+     "y": 960,
+     "in": "@underground"
+    },
+    {
+     "type": "turtle",
+     "x": 1050,
+     "y": 900,
+     "s": 0.6,
+     "in": "@water"
+    },
+    {
+     "type": "ant",
+     "x": 700,
+     "y": 900,
+     "s": 1.6,
+     "color": "#8d6e63",
+     "in": "@furry"
+    },
+    {
+     "type": "text",
+     "text": "OUR ANCESTORS",
+     "font": "title",
+     "size": 64,
+     "color": "#6d4c41",
+     "outline": "#1f1d1a",
+     "x": 700,
+     "y": 650,
+     "in": "@furry"
+    },
+    {
+     "type": "bird",
+     "x": 1500,
+     "y": 420,
+     "in": "@birds"
+    },
+    {
+     "type": "text",
+     "text": "BIRDS =\nLIVING DINOSAURS",
+     "font": "title",
+     "size": 64,
+     "color": "#2f7fb8",
+     "outline": "#1f1d1a",
+     "x": 1500,
+     "y": 680,
+     "in": "@descendants"
+    },
+    {
+     "type": "text",
+     "text": "SMALL SURVIVORS",
+     "font": "title",
+     "size": 90,
+     "color": "#2e7d32",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 180,
+     "in": "@survivors"
+    }
+   ]
+  },
+  {
+   "id": "a21",
+   "say": "And life came back. It took years for the skies to clear, and millions of years for life to become as rich as before. But without that rock, mammals might never have taken over. And we might not be here.",
+   "bg": "grassland",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "sfx": [
+    {
+     "at": "@back",
+     "name": "chime",
+     "vol": 0.45
+    },
+    {
+     "at": "@clear",
+     "name": "sparkle",
+     "vol": 0.4
+    },
+    {
+     "at": "@millions",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@mammals",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@here",
+     "name": "magic",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "sun",
+     "x": 1600,
+     "y": 220,
+     "r": 90,
+     "in": "@clear"
+    },
+    {
+     "type": "tree",
+     "x": 300,
+     "y": 900,
+     "size": 0.9,
+     "in": "@millions"
+    },
+    {
+     "type": "tree",
+     "x": 630,
+     "y": 900,
+     "size": 0.9,
+     "in": "@millions"
+    },
+    {
+     "type": "tree",
+     "x": 960,
+     "y": 900,
+     "size": 0.9,
+     "in": "@millions"
+    },
+    {
+     "type": "tree",
+     "x": 1290,
+     "y": 900,
+     "size": 0.9,
+     "in": "@millions"
+    },
+    {
+     "type": "flower",
+     "x": 1700,
+     "y": 900,
+     "bloom": true,
+     "in": "@millions"
+    },
+    {
+     "type": "text",
+     "text": "WE MIGHT NOT\nBE HERE",
+     "font": "title",
+     "size": 100,
+     "color": "#2f7fb8",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 320,
+     "in": "@here"
+    },
+    {
+     "type": "guy",
+     "x": 960,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@mammals",
+       "pose": "think",
+       "face": "think"
+      },
+      {
+       "at": "@here",
+       "pose": "shock",
+       "face": "wow"
+      }
+     ],
+     "in": "@mammals"
+    }
+   ]
+  },
+  {
+   "id": "a22",
+   "say": "So, could we stop it today? Step one is seeing it coming. Telescopes around the world scan the sky every night. Astronomers have already found more than ninety percent of the near-Earth asteroids bigger than a kilometer. And none of them is on course to hit us.",
+   "bg": "night",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@stop",
+     "name": "whooshup",
+     "vol": 0.4
+    },
+    {
+     "at": "@seeing",
+     "name": "sparkle",
+     "vol": 0.4
+    },
+    {
+     "at": "@Telescopes",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@ninety",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@none",
+     "name": "chime",
+     "vol": 0.5
+    }
+   ],
+   "items": [
+    {
+     "type": "stars"
+    },
+    {
+     "type": "telescope",
+     "x": 700,
+     "y": 900,
+     "in": "@Telescopes"
+    },
+    {
+     "type": "asteroid",
+     "x": 1500,
+     "y": 250,
+     "r": 40,
+     "in": "@ninety"
+    },
+    {
+     "type": "text",
+     "text": "STEP 1: SPOT IT",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 450,
+     "in": "@seeing",
+     "out": "@ninety"
+    },
+    {
+     "type": "text",
+     "text": "90%+ OF THE\nBIG ONES FOUND",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 470,
+     "in": "@ninety",
+     "out": "@none"
+    },
+    {
+     "type": "text",
+     "text": "NONE COMING!",
+     "font": "title",
+     "size": 100,
+     "color": "#69f0ae",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 470,
+     "in": "@none"
+    },
+    {
+     "type": "guy",
+     "x": 400,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@Telescopes",
+       "pose": "point",
+       "face": "think"
+      },
+      {
+       "at": "@none",
+       "pose": "cheer",
+       "face": "excited"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a23",
+   "say": "The hard part is the medium ones, a few hundred meters wide. Not enough to end the world, but enough to wipe out a region. We've found fewer than half of those. That's why new space telescopes are being built just to hunt them.",
+   "bg": "night",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@medium",
+     "name": "think",
+     "vol": 0.35
+    },
+    {
+     "at": "@region",
+     "name": "thud",
+     "vol": 0.45
+    },
+    {
+     "at": "@half",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@telescopes",
+     "name": "whooshup",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "stars"
+    },
+    {
+     "type": "asteroid",
+     "x": 1350,
+     "y": 400,
+     "r": 90,
+     "in": "@medium"
+    },
+    {
+     "type": "text",
+     "text": "A FEW HUNDRED M",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 160,
+     "in": "@hundred",
+     "out": "@half"
+    },
+    {
+     "type": "text",
+     "text": "LESS THAN HALF\nFOUND",
+     "font": "title",
+     "size": 80,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 680,
+     "in": "@half"
+    },
+    {
+     "type": "satellite",
+     "x": 500,
+     "y": 300,
+     "s": 1.0,
+     "in": "@telescopes"
+    },
+    {
+     "type": "text",
+     "text": "NEW HUNTER\nTELESCOPES",
+     "font": "title",
+     "size": 70,
+     "color": "#90caf9",
+     "outline": "#1f1d1a",
+     "x": 500,
+     "y": 560,
+     "in": "@telescopes"
+    }
+   ]
+  },
+  {
+   "id": "a23b",
+   "say": "And small ones can still surprise us. In 2008, astronomers spotted a rock just a few meters wide only about twenty hours before it hit. It burned up over Sudan, and scientists later collected hundreds of its pieces in the desert.",
+   "bg": "dusk",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@surprise",
+     "name": "boing",
+     "vol": 0.4
+    },
+    {
+     "at": "@2008",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@twenty",
+     "name": "clock",
+     "vol": 0.45
+    },
+    {
+     "at": "@burned",
+     "name": "fire",
+     "vol": 0.45
+    },
+    {
+     "at": "@pieces",
+     "name": "pop",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "asteroid",
+     "x": 1600,
+     "y": 100,
+     "r": 20,
+     "entry": 25,
+     "in": "@burned",
+     "out": "@collected",
+     "to": [
+      {
+       "at": "@burned",
+       "x": 1600,
+       "y": 100
+      },
+      {
+       "at": "@Sudan",
+       "x": 1100,
+       "y": 400
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "2008",
+     "font": "title",
+     "size": 100,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 600,
+     "y": 200,
+     "in": "@2008"
+    },
+    {
+     "type": "text",
+     "text": "SPOTTED ~20 HOURS\nBEFORE IMPACT",
+     "font": "title",
+     "size": 64,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 600,
+     "y": 360,
+     "in": "@twenty"
+    },
+    {
+     "type": "rock",
+     "x": 900,
+     "y": 905,
+     "w": 50,
+     "h": 26,
+     "color": "#424242",
+     "in": "@collected"
+    },
+    {
+     "type": "rock",
+     "x": 1040,
+     "y": 905,
+     "w": 50,
+     "h": 26,
+     "color": "#424242",
+     "in": "@collected"
+    },
+    {
+     "type": "rock",
+     "x": 1180,
+     "y": 905,
+     "w": 50,
+     "h": 26,
+     "color": "#424242",
+     "in": "@collected"
+    },
+    {
+     "type": "rock",
+     "x": 1320,
+     "y": 905,
+     "w": 50,
+     "h": 26,
+     "color": "#424242",
+     "in": "@collected"
+    },
+    {
+     "type": "rock",
+     "x": 1460,
+     "y": 905,
+     "w": 50,
+     "h": 26,
+     "color": "#424242",
+     "in": "@collected"
+    },
+    {
+     "type": "guy",
+     "x": 400,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@surprise",
+       "pose": "shock",
+       "face": "wow"
+      },
+      {
+       "at": "@collected",
+       "pose": "point",
+       "face": "happy"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a24",
+   "say": "Step two: push it. In 2022, NASA tested this for real. A spacecraft called DART smashed into a small asteroid named Dimorphos, at about twenty two thousand kilometers an hour, on purpose.",
+   "bg": "space",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06,
+    "punch": [
+     {
+      "at": "@purpose",
+      "amt": 0.07
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@push",
+     "name": "whoosh",
+     "vol": 0.45
+    },
+    {
+     "at": "@2022",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@DART",
+     "name": "whooshup",
+     "vol": 0.45
+    },
+    {
+     "at": "@smashed",
+     "name": "thud",
+     "vol": 0.6
+    },
+    {
+     "at": "@purpose",
+     "name": "pop",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "asteroid",
+     "x": 1400,
+     "y": 540,
+     "r": 180,
+     "color": "#a1887f"
+    },
+    {
+     "type": "asteroid",
+     "x": 1050,
+     "y": 300,
+     "r": 50,
+     "orbit": {
+      "cx": 1400,
+      "cy": 540,
+      "rx": 420,
+      "ry": 140,
+      "a0": 160,
+      "speed": 20
+     }
+    },
+    {
+     "type": "satellite",
+     "x": 100,
+     "y": 200,
+     "s": 0.6,
+     "in": "@DART",
+     "out": "@smashed",
+     "to": [
+      {
+       "at": "@DART",
+       "x": 100
+      },
+      {
+       "at": "@smashed",
+       "x": 1000,
+       "y": 300
+      }
+     ]
+    },
+    {
+     "type": "burst",
+     "x": 1000,
+     "y": 300,
+     "r": 120,
+     "in": "@smashed"
+    },
+    {
+     "type": "text",
+     "text": "STEP 2: PUSH IT",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 600,
+     "y": 800,
+     "in": "@push",
+     "out": "@2022"
+    },
+    {
+     "type": "text",
+     "text": "NASA DART, 2022",
+     "font": "title",
+     "size": 80,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 600,
+     "y": 800,
+     "in": "@2022",
+     "out": "@smashed"
+    },
+    {
+     "type": "text",
+     "text": "22,000 KM/H",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 600,
+     "y": 800,
+     "in": "@twenty"
+    }
+   ]
+  },
+  {
+   "id": "a25",
+   "say": "And it worked. The crash changed the asteroid's orbit around its bigger partner by about thirty two minutes. That's a tiny nudge. But if you push early enough, years ahead, a tiny nudge is all you need to make an asteroid miss.",
+   "bg": "space",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@worked",
+     "name": "cheer",
+     "vol": 0.35
+    },
+    {
+     "at": "@thirty",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@nudge",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@early",
+     "name": "clock",
+     "vol": 0.4
+    },
+    {
+     "at": "@miss",
+     "name": "whoosh",
+     "vol": 0.5
+    }
+   ],
+   "items": [
+    {
+     "type": "globe",
+     "x": 1500,
+     "y": 540,
+     "r": 160,
+     "speed": 8,
+     "in": "@early"
+    },
+    {
+     "type": "asteroid",
+     "x": 300,
+     "y": 540,
+     "r": 50,
+     "in": "@early",
+     "to": [
+      {
+       "at": "@early",
+       "x": 300,
+       "y": 540
+      },
+      {
+       "at": "@miss",
+       "x": 1250,
+       "y": 360
+      },
+      {
+       "at": "end",
+       "x": 1900,
+       "y": 200
+      }
+     ]
+    },
+    {
+     "type": "arrow",
+     "x": 350,
+     "y": 600,
+     "x2": 1000,
+     "y2": 0,
+     "in": "@early",
+     "out": "@miss",
+     "color": "#e57373"
+    },
+    {
+     "type": "text",
+     "text": "IT WORKED!",
+     "font": "title",
+     "size": 110,
+     "color": "#69f0ae",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@worked",
+     "out": "@thirty"
+    },
+    {
+     "type": "text",
+     "text": "ORBIT: -32 MINUTES",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@thirty",
+     "out": "@early"
+    },
+    {
+     "type": "text",
+     "text": "PUSH EARLY = MISS",
+     "font": "title",
+     "size": 90,
+     "color": "#69f0ae",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 880,
+     "in": "@miss"
+    }
+   ]
+  },
+  {
+   "id": "a26",
+   "say": "Other ideas include parking a heavy spacecraft next to the asteroid, and letting its gravity slowly tug it off course. Or, as a last resort, setting off a nuclear blast nearby, to blow part of its surface off and push it away.",
+   "bg": "space",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@parking",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@gravity",
+     "name": "magic",
+     "vol": 0.4
+    },
+    {
+     "at": "@tug",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@nuclear",
+     "name": "thud",
+     "vol": 0.55
+    },
+    {
+     "at": "@push",
+     "name": "whoosh",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "asteroid",
+     "x": 1100,
+     "y": 520,
+     "r": 160
+    },
+    {
+     "type": "satellite",
+     "x": 1450,
+     "y": 350,
+     "s": 0.8,
+     "in": "@parking",
+     "out": "@nuclear"
+    },
+    {
+     "type": "text",
+     "text": "GRAVITY TRACTOR",
+     "font": "title",
+     "size": 80,
+     "color": "#90caf9",
+     "outline": "#1f1d1a",
+     "x": 600,
+     "y": 250,
+     "in": "@gravity",
+     "out": "@nuclear"
+    },
+    {
+     "type": "fireball",
+     "x": 1400,
+     "y": 380,
+     "r": 120,
+     "in": "@blast",
+     "out": "@push"
+    },
+    {
+     "type": "text",
+     "text": "LAST RESORT",
+     "font": "title",
+     "size": 90,
+     "color": "#ffffff",
+     "x": 600,
+     "y": 250,
+     "in": "@resort",
+     "box": "#e53935"
+    }
+   ]
+  },
+  {
+   "id": "a27",
+   "say": "What about blowing it to pieces, like in the movies? Bad idea. You might just turn one giant bullet into a shotgun blast of smaller ones, still heading right for us.",
+   "bg": "space",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@movies",
+     "name": "drumroll",
+     "vol": 0.3
+    },
+    {
+     "at": "@Bad",
+     "name": "wrong",
+     "vol": 0.5
+    },
+    {
+     "at": "@shotgun",
+     "name": "thud",
+     "vol": 0.5
+    },
+    {
+     "at": "@us",
+     "name": "wrong",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "asteroid",
+     "x": 1000,
+     "y": 520,
+     "r": 160,
+     "out": "@shotgun"
+    },
+    {
+     "type": "asteroid",
+     "x": 850,
+     "y": 430,
+     "r": 40,
+     "in": "@shotgun",
+     "to": [
+      {
+       "at": "@shotgun",
+       "x": 1000,
+       "y": 520
+      },
+      {
+       "at": "end",
+       "x": 525.0,
+       "y": 423.0
+      }
+     ]
+    },
+    {
+     "type": "asteroid",
+     "x": 1120,
+     "y": 400,
+     "r": 40,
+     "in": "@shotgun",
+     "to": [
+      {
+       "at": "@shotgun",
+       "x": 1000,
+       "y": 520
+      },
+      {
+       "at": "end",
+       "x": 660.0,
+       "y": 384.0
+      }
+     ]
+    },
+    {
+     "type": "asteroid",
+     "x": 940,
+     "y": 650,
+     "r": 40,
+     "in": "@shotgun",
+     "to": [
+      {
+       "at": "@shotgun",
+       "x": 1000,
+       "y": 520
+      },
+      {
+       "at": "end",
+       "x": 570.0,
+       "y": 709.0
+      }
+     ]
+    },
+    {
+     "type": "asteroid",
+     "x": 1150,
+     "y": 600,
+     "r": 40,
+     "in": "@shotgun",
+     "to": [
+      {
+       "at": "@shotgun",
+       "x": 1000,
+       "y": 520
+      },
+      {
+       "at": "end",
+       "x": 675.0,
+       "y": 644.0
+      }
+     ]
+    },
+    {
+     "type": "asteroid",
+     "x": 1000,
+     "y": 510,
+     "r": 40,
+     "in": "@shotgun",
+     "to": [
+      {
+       "at": "@shotgun",
+       "x": 1000,
+       "y": 520
+      },
+      {
+       "at": "end",
+       "x": 600.0,
+       "y": 527.0
+      }
+     ]
+    },
+    {
+     "type": "asteroid",
+     "x": 800,
+     "y": 560,
+     "r": 40,
+     "in": "@shotgun",
+     "to": [
+      {
+       "at": "@shotgun",
+       "x": 1000,
+       "y": 520
+      },
+      {
+       "at": "end",
+       "x": 500.0,
+       "y": 592.0
+      }
+     ]
+    },
+    {
+     "type": "globe",
+     "x": 250,
+     "y": 540,
+     "r": 140,
+     "speed": 8
+    },
+    {
+     "type": "text",
+     "text": "LIKE IN THE MOVIES?",
+     "font": "title",
+     "size": 80,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1100,
+     "y": 180,
+     "in": "@movies",
+     "out": "@Bad"
+    },
+    {
+     "type": "text",
+     "text": "BAD IDEA!",
+     "font": "title",
+     "size": 110,
+     "color": "#ffffff",
+     "x": 1100,
+     "y": 180,
+     "in": "@Bad",
+     "box": "#e53935"
+    }
+   ]
+  },
+  {
+   "id": "a28",
+   "say": "The key is time. A ten kilometer asteroid is easy to spot, decades ahead. With that much warning, a small push could save the planet. With only a few months' warning, our options get very limited.",
+   "bg": "paper",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@time",
+     "name": "clock",
+     "vol": 0.45
+    },
+    {
+     "at": "@decades",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@save",
+     "name": "chime",
+     "vol": 0.45
+    },
+    {
+     "at": "@months",
+     "name": "wrong",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "hourglass",
+     "x": 960,
+     "y": 480,
+     "s": 1.4,
+     "in": "@time"
+    },
+    {
+     "type": "text",
+     "text": "DECADES = EASY",
+     "font": "title",
+     "size": 80,
+     "color": "#2e7d32",
+     "outline": "#1f1d1a",
+     "x": 450,
+     "y": 330,
+     "in": "@decades"
+    },
+    {
+     "type": "text",
+     "text": "MONTHS = HARD",
+     "font": "title",
+     "size": 80,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1500,
+     "y": 330,
+     "in": "@months"
+    },
+    {
+     "type": "guy",
+     "x": 960,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@save",
+       "pose": "cheer",
+       "face": "happy"
+      },
+      {
+       "at": "@months",
+       "pose": "facepalm",
+       "face": "tired"
+      }
+     ],
+     "in": "@save"
+    }
+   ]
+  },
+  {
+   "id": "a29",
+   "say": "And in 2029, you'll be able to watch a real close call. An asteroid called Apophis, about three hundred and forty meters wide, will pass closer to Earth than some of our satellites. It won't hit us. And from a dark spot, you'll be able to see it crawl across the sky without a telescope.",
+   "bg": "night",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@2029",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@Apophis",
+     "name": "magic",
+     "vol": 0.45
+    },
+    {
+     "at": "@satellites",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@won't",
+     "name": "chime",
+     "vol": 0.5
+    },
+    {
+     "at": "@crawl",
+     "name": "sparkle",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "stars"
+    },
+    {
+     "type": "asteroid",
+     "x": 300,
+     "y": 200,
+     "r": 22,
+     "in": "@Apophis",
+     "to": [
+      {
+       "at": "@Apophis",
+       "x": 300,
+       "y": 200
+      },
+      {
+       "at": "end",
+       "x": 1700,
+       "y": 330
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "APRIL 2029: APOPHIS",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 470,
+     "in": "@Apophis",
+     "out": "@won't"
+    },
+    {
+     "type": "text",
+     "text": "CLOSER THAN\nSOME SATELLITES",
+     "font": "title",
+     "size": 70,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 470,
+     "in": "@satellites",
+     "out": "@won't"
+    },
+    {
+     "type": "text",
+     "text": "IT WON'T HIT US",
+     "font": "title",
+     "size": 90,
+     "color": "#69f0ae",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 470,
+     "in": "@won't"
+    },
+    {
+     "type": "guy",
+     "x": 400,
+     "y": 900,
+     "pose": "stand",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@crawl",
+       "pose": "point",
+       "face": "excited"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a30",
+   "say": "So, if a giant asteroid hit Earth, we'd get a fireball, a crater wider than some countries, a wave a kilometer tall, and years of darkness. But unlike the dinosaurs, we have telescopes, and we've already practiced pushing one away.",
+   "bg": "space",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "sfx": [
+    {
+     "at": "@fireball",
+     "name": "fire",
+     "vol": 0.4
+    },
+    {
+     "at": "@crater",
+     "name": "thud",
+     "vol": 0.4
+    },
+    {
+     "at": "@wave",
+     "name": "splash",
+     "vol": 0.4
+    },
+    {
+     "at": "@darkness",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@telescopes",
+     "name": "chime",
+     "vol": 0.45
+    },
+    {
+     "at": "@pushing",
+     "name": "whoosh",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "globe",
+     "x": 960,
+     "y": 560,
+     "r": 230,
+     "speed": 8
+    },
+    {
+     "type": "text",
+     "text": "FIREBALL",
+     "font": "title",
+     "size": 64,
+     "color": "#ff8a65",
+     "outline": "#1f1d1a",
+     "x": 400,
+     "y": 250,
+     "in": "@fireball",
+     "out": "@telescopes"
+    },
+    {
+     "type": "text",
+     "text": "CRATER",
+     "font": "title",
+     "size": 64,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 400,
+     "y": 400,
+     "in": "@crater",
+     "out": "@telescopes"
+    },
+    {
+     "type": "text",
+     "text": "MEGA WAVE",
+     "font": "title",
+     "size": 64,
+     "color": "#90caf9",
+     "outline": "#1f1d1a",
+     "x": 1520,
+     "y": 250,
+     "in": "@wave",
+     "out": "@telescopes"
+    },
+    {
+     "type": "text",
+     "text": "DARKNESS",
+     "font": "title",
+     "size": 64,
+     "color": "#b0bec5",
+     "outline": "#1f1d1a",
+     "x": 1520,
+     "y": 400,
+     "in": "@darkness",
+     "out": "@telescopes"
+    },
+    {
+     "type": "telescope",
+     "x": 450,
+     "y": 950,
+     "s": 0.8,
+     "in": "@telescopes"
+    },
+    {
+     "type": "asteroid",
+     "x": 1600,
+     "y": 300,
+     "r": 40,
+     "in": "@pushing",
+     "to": [
+      {
+       "at": "@pushing",
+       "x": 1600,
+       "y": 300
+      },
+      {
+       "at": "end",
+       "x": 1900,
+       "y": 100
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "WE CAN FIGHT BACK",
+     "font": "title",
+     "size": 80,
+     "color": "#69f0ae",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 920,
+     "in": "@pushing"
+    }
+   ]
+  },
+  {
+   "id": "a31",
+   "say": "So, should we spend more on protecting the planet from asteroids? Tell me in the comments. And if you want to see what else could happen to our planet, you know what to do.",
+   "bg": "space",
+   "hold": 0.8,
+   "cam": {
+    "z0": 1.06,
+    "z1": 1.0
+   },
+   "sfx": [
+    {
+     "at": "@protecting",
+     "name": "chime",
+     "vol": 0.4
+    },
+    {
+     "at": "@comments",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@planet#2",
+     "name": "whooshup",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "globe",
+     "x": 300,
+     "y": 900,
+     "r": 300,
+     "speed": 8
+    },
+    {
+     "type": "asteroid",
+     "x": 1600,
+     "y": 250,
+     "r": 70
+    },
+    {
+     "type": "text",
+     "text": "PROTECT\nTHE PLANET?",
+     "font": "title",
+     "size": 110,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 360,
+     "in": "@protecting"
+    },
+    {
+     "type": "guy",
+     "x": 960,
+     "y": 900,
+     "pose": "stand",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@protecting",
+       "pose": "point",
+       "face": "excited"
+      },
+      {
+       "at": "@comments",
+       "pose": "pointUp",
+       "face": "happy"
+      },
+      {
+       "at": "@planet#2",
+       "pose": "wave",
+       "face": "grin"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "short": {
+  "header": "What if a giant asteroid hit Earth?",
+  "scenes": [
+   {
+    "id": "ax1",
+    "say": "A rock ten kilometers wide hits the ocean. Here's the next hour.",
+    "bg": "space",
+    "cam": {
+     "z0": 1.06,
+     "z1": 1.0
+    },
+    "sfx": [
+     {
+      "at": "@rock",
+      "name": "rumble",
+      "vol": 0.5
+     },
+     {
+      "at": "@hour",
+      "name": "clock",
+      "vol": 0.45
+     }
+    ],
+    "items": [
+     {
+      "type": "globe",
+      "x": 960,
+      "y": 1300,
+      "r": 600,
+      "speed": 8
+     },
+     {
+      "type": "asteroid",
+      "x": 960,
+      "y": 400,
+      "r": 120,
+      "entry": 40
+     }
+    ]
+   },
+   "a10",
+   "a13",
+   "a14",
+   {
+    "id": "ao1",
+    "say": "Full video on the channel.",
+    "bg": "blue",
+    "ground": 900,
+    "hold": 0.6,
+    "items": [
+     {
+      "type": "guy",
+      "x": 600,
+      "y": 900,
+      "pose": "shrug",
+      "face": "smirk",
+      "keys": [
+       {
+        "at": "@full",
+        "pose": "pointUp",
+        "face": "excited"
+       }
+      ]
+     },
+     {
+      "type": "text",
+      "text": "FULL VIDEO\nON THE CHANNEL",
+      "font": "title",
+      "size": 96,
+      "color": "#2f7fb8",
+      "outline": "#1f1d1a",
+      "x": 1250,
+      "y": 450,
+      "in": "@full"
+     }
+    ]
+   }
+  ]
+ },
+ "extra_shorts": [
+  {
+   "header": "Could we stop an asteroid?",
+   "title": "NASA crashed into an asteroid on purpose 🚀 #whatif #space",
+   "description": "In 2022, NASA's DART spacecraft hit an asteroid and changed its orbit. Full video on the channel! #whatif #asteroid #nasa #animation",
+   "scenes": [
+    "a24",
+    "a25",
+    "a27",
+    {
+     "id": "ao2",
+     "say": "And how close is the next one? Full video on the channel.",
+     "bg": "blue",
+     "ground": 900,
+     "hold": 0.6,
+     "items": [
+      {
+       "type": "guy",
+       "x": 600,
+       "y": 900,
+       "pose": "shrug",
+       "face": "smirk",
+       "keys": [
+        {
+         "at": "@full",
+         "pose": "pointUp",
+         "face": "excited"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "text": "FULL VIDEO\nON THE CHANNEL",
+       "font": "title",
+       "size": 96,
+       "color": "#2f7fb8",
+       "outline": "#1f1d1a",
+       "x": 1250,
+       "y": 450,
+       "in": "@full"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "thumb": {
+  "bg": "dusk",
+  "ground": 900,
+  "items": [
+   {
+    "type": "sea",
+    "x": 960,
+    "y": 900,
+    "w": 2000
+   },
+   {
+    "type": "asteroid",
+    "x": 1300,
+    "y": 380,
+    "r": 230,
+    "entry": 30
+   },
+   {
+    "type": "guy",
+    "x": 420,
+    "y": 950,
+    "s": 1.2,
+    "pose": "scared",
+    "face": "scared"
+   },
+   {
+    "type": "text",
+    "text": "10 KM\nWIDE",
+    "font": "title",
+    "size": 160,
+    "color": "#ffd54a",
+    "outline": "#1f1d1a",
+    "x": 520,
+    "y": 330
+   }
+  ]
+ },
+ "meta": {
+  "titles": [
+   "What If a Giant Asteroid Hit Earth?",
+   "What If the Dinosaur-Killing Asteroid Hit Earth Today?",
+   "What Would Happen If a 10 KM Asteroid Hit Earth?"
+  ],
+  "description": "What if an asteroid the size of the one that killed the dinosaurs hit Earth today?\n\nIn this animated what-if, we look at the space rocks that hit us every day, Chelyabinsk, Tunguska and Meteor Crater, and then follow a 10 km asteroid from a second Sun in the sky to a 180 km crater, a kilometer-tall wave, a rain of molten rock and years of darkness. Then the good news: telescopes, NASA's DART mission that really moved an asteroid, and the 2029 flyby of Apophis.\n\nChapters\n0:00 The challenge\nNumbers are rounded estimates.\n\nShould we spend more on planetary defense? Tell me in the comments!\n\n#whatif #asteroid #space #dinosaurs #animation",
+  "tags": [
+   "what if",
+   "what if an asteroid hit earth",
+   "asteroid impact",
+   "asteroid",
+   "dinosaur extinction",
+   "chicxulub",
+   "tunguska",
+   "chelyabinsk",
+   "nasa dart",
+   "apophis",
+   "planetary defense",
+   "space",
+   "science",
+   "stick figure animation",
+   "hypothetical",
+   "animated story"
+  ],
+  "short_title": "What if a 10 km asteroid hit the ocean? ☄️ #whatif #space",
+  "short_description": "A fireball, a kilometer-tall wave and a rain of molten rock. Full video on the channel! #whatif #asteroid #space #animation",
+  "pinned_comment": "We already moved an asteroid once, on purpose. Should we spend more on protecting the planet? ☄️👇"
+ }
+}

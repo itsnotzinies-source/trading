@@ -2710,7 +2710,7 @@
      "vol": 0.45
     },
     {
-     "at": "@inside",
+     "at": "@inside#2",
      "name": "pop",
      "vol": 0.4
     }
@@ -2777,7 +2777,7 @@
      "color": "#ffffff",
      "x": 1350,
      "y": 220,
-     "in": "@inside",
+     "in": "@inside#2",
      "box": "#e53935"
     },
     {
@@ -2794,7 +2794,7 @@
        "y": 820
       },
       {
-       "at": "@inside",
+       "at": "@inside#2",
        "pose": "point",
        "face": "grin",
        "y": 820
