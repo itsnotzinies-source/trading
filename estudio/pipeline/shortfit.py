@@ -12,6 +12,7 @@ MARGIN = 30
 
 # meia largura aproximada (a escala s=1) dos adereços mais comuns
 PROP_HALF = {
+    'squid': 400, 'shrimp': 90, 'plasticbag': 90, 'gauge': 150, 'bathy': 170, 'vent': 200,
     'spacetoilet': 230, 'sleepbag': 100, 'treadmill': 180, 'tortilla': 110, 'bottle': 55, 'capsule': 120, 'flame': 50,
     'tub': 280, 'crater': 130, 'dome': 210, 'ball': 50, 'scale': 120, 'eye': 135, 'shirt': 110, 'frog': 150, 'penguin': 70, 'hourglass': 80, 'chart': 280, 'tree': 160, 'house': 180, 'car': 150, 'rocket': 80, 'phone': 90, 'calendar': 150, 'window': 150,
     'dog': 100, 'ant': 70, 'shoe': 250, 'whale': 350, 'fish': 80, 'angler': 220, 'jelly': 70, 'turtle': 120,
@@ -28,7 +29,7 @@ PROP_HALF = {
 # elementos de cenário que podem (e devem) sair das margens
 DECOR = {'diamonds', 'wind', 'shade', 'confetti', 'stars', 'rain', 'sea', 'wave', 'road', 'skyline', 'zzz', 'burst', 'bubbles',
          'vines', 'tunnel', 'crack', 'axis', 'cable', 'frame', 'hill', 'arrow', 'grass', 'skyring', 'meteors', 'dust',
-         'strata', 'warp', 'aurora', 'cabin'}
+         'strata', 'warp', 'aurora', 'cabin', 'marinesnow'}
 
 
 def item_half(it):
@@ -60,6 +61,8 @@ def item_half(it):
     if t == 'blackhole':
         r = float(it.get('r', 110))
         return None if r > 300 else r * 2.4
+    if t == 'depthchart':
+        return float(it.get('w', 520)) / 2 + 280
     if t == 'cupola':
         r = float(it.get('r', 380))
         return None if r > 450 else r * s

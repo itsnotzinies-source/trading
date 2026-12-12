@@ -1,0 +1,4102 @@
+{
+ "id": "ep26-deep-dive",
+ "title": "What If You Dove to the Bottom of the Ocean?",
+ "voice": "am_michael",
+ "speed": 1.05,
+ "accent": "#26c6da",
+ "captions": "long",
+ "music": {
+  "mood": "space",
+  "seed": 263,
+  "vol": 0.08
+ },
+ "scenes": [
+  {
+   "id": "d01",
+   "say": "You're about to sink to the deepest place on Earth. Eleven kilometers down, into total darkness, where the water presses on you like the weight of fifty jumbo jets. You'll meet glowing monsters, giant squid, and the deepest fish ever filmed. So, what would really happen?",
+   "bg": "deep",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06,
+    "punch": [
+     {
+      "at": "@fifty",
+      "amt": 0.07
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@sink",
+     "name": "bubble",
+     "vol": 0.45
+    },
+    {
+     "at": "@Eleven",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@darkness",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@fifty",
+     "name": "thud",
+     "vol": 0.5
+    },
+    {
+     "at": "@glowing",
+     "name": "sparkle",
+     "vol": 0.4
+    },
+    {
+     "at": "@squid",
+     "name": "splash",
+     "vol": 0.35
+    },
+    {
+     "at": "@fish",
+     "name": "pop",
+     "vol": 0.35
+    }
+   ],
+   "items": [
+    {
+     "type": "marinesnow",
+     "x": 960,
+     "y": 540
+    },
+    {
+     "type": "bathy",
+     "x": 960,
+     "y": 300,
+     "to": [
+      {
+       "at": "@sink",
+       "y": 300
+      },
+      {
+       "at": "@darkness",
+       "y": 520
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "11 KM DOWN",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 860,
+     "in": "@Eleven",
+     "out": "@fifty"
+    },
+    {
+     "type": "plane",
+     "x": 960,
+     "y": 860,
+     "s": 0.6,
+     "in": "@fifty",
+     "out": "@glowing"
+    },
+    {
+     "type": "text",
+     "text": "× 50",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1200,
+     "y": 860,
+     "in": "@fifty",
+     "out": "@glowing"
+    },
+    {
+     "type": "angler",
+     "x": 450,
+     "y": 520,
+     "in": "@glowing"
+    },
+    {
+     "type": "squid",
+     "x": 1500,
+     "y": 820,
+     "s": 0.6,
+     "in": "@squid"
+    },
+    {
+     "type": "fish",
+     "x": 500,
+     "y": 860,
+     "color": "#f8bbd0",
+     "in": "@fish"
+    }
+   ]
+  },
+  {
+   "id": "d02",
+   "say": "Here's the deal. Your target is the Challenger Deep, at the bottom of the Mariana Trench, in the Pacific Ocean. It's almost eleven kilometers deep. If you dropped Mount Everest in there, its peak would still be about two kilometers underwater.",
+   "bg": "ocean",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@Challenger",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@Mariana",
+     "name": "chime",
+     "vol": 0.4
+    },
+    {
+     "at": "@eleven",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@Everest",
+     "name": "thud",
+     "vol": 0.45
+    },
+    {
+     "at": "@two",
+     "name": "splash",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "depthchart",
+     "x": 1300,
+     "y": 120,
+     "w": 300,
+     "h": 860,
+     "zones": [
+      [
+       "OCEAN",
+       0,
+       "#1e5aa0"
+      ]
+     ],
+     "maxDepth": 11000,
+     "nums": false,
+     "in": "@Mariana"
+    },
+    {
+     "type": "mountain",
+     "x": 1300,
+     "y": 980,
+     "h": 690,
+     "w": 290,
+     "snow": true,
+     "label": "EVEREST",
+     "labelSize": 34,
+     "labelColor": "#ffffff",
+     "in": "@Everest"
+    },
+    {
+     "type": "text",
+     "text": "~11 KM",
+     "font": "title",
+     "size": 80,
+     "color": "#2f7fb8",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 70,
+     "in": "@eleven"
+    },
+    {
+     "type": "text",
+     "text": "+2 KM OF WATER\nABOVE THE PEAK",
+     "font": "title",
+     "size": 54,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 220,
+     "in": "@two"
+    },
+    {
+     "type": "text",
+     "text": "CHALLENGER\nDEEP",
+     "font": "title",
+     "size": 90,
+     "color": "#2f7fb8",
+     "outline": "#1f1d1a",
+     "x": 560,
+     "y": 300,
+     "in": "@Challenger"
+    },
+    {
+     "type": "guy",
+     "x": 560,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@Challenger",
+       "pose": "point",
+       "face": "happy"
+      },
+      {
+       "at": "@Everest",
+       "pose": "shock",
+       "face": "wow"
+      },
+      {
+       "at": "@two",
+       "pose": "think",
+       "face": "think"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d03",
+   "say": "To get there, you'll need help. But let's start with what your own body can handle, and then switch to a submarine built for the job.",
+   "bg": "ocean",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@help",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@body",
+     "name": "ding",
+     "vol": 0.35
+    },
+    {
+     "at": "@submarine",
+     "name": "whooshup",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "guy",
+     "x": 600,
+     "y": 760,
+     "pose": "float",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@body",
+       "pose": "hips",
+       "face": "proud",
+       "y": 760
+      },
+      {
+       "at": "@submarine",
+       "pose": "point",
+       "face": "excited",
+       "y": 760
+      }
+     ],
+     "acc": [
+      "helmet"
+     ],
+     "shirt": "#263238"
+    },
+    {
+     "type": "bubbles",
+     "x": 640,
+     "y": 300,
+     "n": 8,
+     "w": 80,
+     "h": 300
+    },
+    {
+     "type": "bathy",
+     "x": 1350,
+     "y": 520,
+     "light": false,
+     "in": "@submarine"
+    }
+   ]
+  },
+  {
+   "id": "d04",
+   "say": "The first two hundred meters are the sunlight zone. It's where almost all the ocean life you know lives: coral reefs, turtles, dolphins, and most of the fish we eat. Seaweed and algae grow here, because there's enough light.",
+   "bg": "reef",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@sunlight",
+     "name": "sparkle",
+     "vol": 0.45
+    },
+    {
+     "at": "@coral",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@turtles",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@dolphins",
+     "name": "chirp",
+     "vol": 0.35
+    },
+    {
+     "at": "@fish",
+     "name": "bubble",
+     "vol": 0.35
+    }
+   ],
+   "items": [
+    {
+     "type": "depthchart",
+     "x": 120,
+     "y": 90,
+     "w": 70,
+     "h": 880,
+     "size": 28,
+     "nums": false,
+     "show": 1,
+     "marker": 0.0
+    },
+    {
+     "type": "text",
+     "text": "SUNLIGHT ZONE",
+     "font": "title",
+     "size": 90,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1100,
+     "y": 160,
+     "in": "@sunlight"
+    },
+    {
+     "type": "coral",
+     "x": 900,
+     "y": 1000,
+     "in": "@coral"
+    },
+    {
+     "type": "coral",
+     "x": 1500,
+     "y": 1000,
+     "color": "#ba68c8",
+     "in": "@coral"
+    },
+    {
+     "type": "turtle",
+     "x": 1350,
+     "y": 520,
+     "in": "@turtles"
+    },
+    {
+     "type": "dolphin",
+     "x": 800,
+     "y": 420,
+     "in": "@dolphins"
+    },
+    {
+     "type": "fish",
+     "x": 1650,
+     "y": 760,
+     "in": "@fish"
+    },
+    {
+     "type": "fish",
+     "x": 1150,
+     "y": 800,
+     "color": "#ffb74d",
+     "in": "@fish"
+    }
+   ]
+  },
+  {
+   "id": "d05",
+   "say": "Every ten meters you go down, the pressure goes up by the weight of the whole atmosphere. At just ten meters, the water squeezes you twice as hard as on the surface. You feel it first in your ears.",
+   "bg": "ocean",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "sfx": [
+    {
+     "at": "@ten",
+     "name": "tick",
+     "vol": 0.4
+    },
+    {
+     "at": "@pressure",
+     "name": "thud",
+     "vol": 0.4
+    },
+    {
+     "at": "@twice",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@ears",
+     "name": "boing",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "depthchart",
+     "x": 120,
+     "y": 90,
+     "w": 70,
+     "h": 880,
+     "size": 28,
+     "nums": false,
+     "show": 1,
+     "marker": 0.001
+    },
+    {
+     "type": "gauge",
+     "x": 1350,
+     "y": 450,
+     "r": 170,
+     "from": 0.1,
+     "to": 0.2,
+     "dur": 2,
+     "label": "PRESSURE",
+     "in": "@pressure"
+    },
+    {
+     "type": "text",
+     "text": "10 M = 2× PRESSURE",
+     "font": "title",
+     "size": 80,
+     "color": "#2f7fb8",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 780,
+     "in": "@twice"
+    },
+    {
+     "type": "guy",
+     "x": 700,
+     "y": 800,
+     "pose": "float",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@twice",
+       "pose": "float",
+       "face": "worried",
+       "y": 800
+      },
+      {
+       "at": "@ears",
+       "pose": "facepalm",
+       "face": "tired",
+       "y": 800
+      }
+     ],
+     "acc": [
+      "helmet"
+     ],
+     "shirt": "#263238"
+    }
+   ]
+  },
+  {
+   "id": "d06",
+   "say": "Most scuba divers stay above forty meters. The deepest scuba dive ever was about three hundred and thirty meters, and it took the diver around fourteen hours to come back up safely.",
+   "bg": "ocean",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@forty",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@deepest",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@three",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@fourteen",
+     "name": "clock",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "depthchart",
+     "x": 120,
+     "y": 90,
+     "w": 70,
+     "h": 880,
+     "size": 28,
+     "nums": false,
+     "show": 2,
+     "marker": 0.03
+    },
+    {
+     "type": "text",
+     "text": "SCUBA: ~40 M",
+     "font": "title",
+     "size": 80,
+     "color": "#2f7fb8",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 220,
+     "in": "@forty",
+     "out": "@deepest"
+    },
+    {
+     "type": "text",
+     "text": "RECORD: ~330 M",
+     "font": "title",
+     "size": 90,
+     "color": "#2f7fb8",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 220,
+     "in": "@three"
+    },
+    {
+     "type": "clock",
+     "x": 1300,
+     "y": 560,
+     "r": 120,
+     "h": 2,
+     "m": 0,
+     "spin": true,
+     "in": "@fourteen"
+    },
+    {
+     "type": "text",
+     "text": "14 HOURS UP",
+     "font": "title",
+     "size": 80,
+     "color": "#e65100",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 790,
+     "in": "@fourteen"
+    },
+    {
+     "type": "guy",
+     "x": 700,
+     "y": 800,
+     "pose": "float",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@three",
+       "pose": "cheer",
+       "face": "excited",
+       "y": 800
+      },
+      {
+       "at": "@fourteen",
+       "pose": "float",
+       "face": "tired",
+       "y": 800
+      }
+     ],
+     "acc": [
+      "helmet"
+     ],
+     "shirt": "#263238"
+    }
+   ]
+  },
+  {
+   "id": "d07",
+   "say": "Why so long? Under pressure, gas from the air you breathe dissolves into your blood. Come up too fast, and it forms bubbles inside you, like opening a shaken soda. Divers call it the bends, and it can kill you.",
+   "bg": "ocean",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "sfx": [
+    {
+     "at": "@gas",
+     "name": "bubble",
+     "vol": 0.4
+    },
+    {
+     "at": "@blood",
+     "name": "heartbeat",
+     "vol": 0.4
+    },
+    {
+     "at": "@bubbles",
+     "name": "bubble",
+     "vol": 0.5
+    },
+    {
+     "at": "@soda",
+     "name": "splash",
+     "vol": 0.45
+    },
+    {
+     "at": "@bends",
+     "name": "wrong",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "can",
+     "x": 1350,
+     "y": 620,
+     "text": "SODA",
+     "color": "#e53935",
+     "s": 1.6,
+     "in": "@soda"
+    },
+    {
+     "type": "bubbles",
+     "x": 1350,
+     "y": 460,
+     "n": 14,
+     "w": 160,
+     "h": 300,
+     "in": "@soda"
+    },
+    {
+     "type": "bubbles",
+     "x": 700,
+     "y": 600,
+     "n": 10,
+     "w": 120,
+     "h": 260,
+     "in": "@bubbles"
+    },
+    {
+     "type": "text",
+     "text": "THE BENDS",
+     "font": "title",
+     "size": 110,
+     "color": "#ffffff",
+     "x": 1350,
+     "y": 220,
+     "in": "@bends",
+     "box": "#e53935"
+    },
+    {
+     "type": "guy",
+     "x": 700,
+     "y": 820,
+     "pose": "float",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@blood",
+       "pose": "think",
+       "face": "think",
+       "y": 820
+      },
+      {
+       "at": "@bubbles",
+       "pose": "scared",
+       "face": "scared",
+       "y": 820
+      }
+     ],
+     "acc": [
+      "helmet"
+     ],
+     "shirt": "#263238"
+    }
+   ]
+  },
+  {
+   "id": "d08",
+   "say": "So now you climb into your submarine: a thick metal ball, just big enough for one or two people. Below two hundred meters, you enter the twilight zone. The light fades to a deep blue, and soon, to almost nothing.",
+   "bg": "deep",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@climb",
+     "name": "snap",
+     "vol": 0.4
+    },
+    {
+     "at": "@ball",
+     "name": "thud",
+     "vol": 0.4
+    },
+    {
+     "at": "@twilight",
+     "name": "magic",
+     "vol": 0.45
+    },
+    {
+     "at": "@nothing",
+     "name": "whoosh",
+     "vol": 0.35
+    }
+   ],
+   "items": [
+    {
+     "type": "depthchart",
+     "x": 120,
+     "y": 90,
+     "w": 70,
+     "h": 880,
+     "size": 28,
+     "nums": false,
+     "show": 2,
+     "marker": 0.018
+    },
+    {
+     "type": "bathy",
+     "x": 1150,
+     "y": 520,
+     "light": false,
+     "out": "@twilight"
+    },
+    {
+     "type": "text",
+     "text": "ROOM FOR 1–2",
+     "font": "title",
+     "size": 70,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1150,
+     "y": 200,
+     "in": "@one",
+     "out": "@twilight"
+    },
+    {
+     "type": "bathy",
+     "x": 1150,
+     "y": 520,
+     "in": "@twilight"
+    },
+    {
+     "type": "text",
+     "text": "TWILIGHT ZONE",
+     "font": "title",
+     "size": 90,
+     "color": "#90caf9",
+     "outline": "#1f1d1a",
+     "x": 1150,
+     "y": 180,
+     "in": "@twilight"
+    },
+    {
+     "type": "shade",
+     "in": "@nothing",
+     "color": "#0b1a33",
+     "opacity": 0.5,
+     "fadeDur": 1.5
+    }
+   ]
+  },
+  {
+   "id": "d08b",
+   "say": "Inside, it's cramped and it gets chilly, because the cold water outside cools the metal walls. You sit curled up for hours, with a few tiny windows, a bank of screens, and a very bright light pointing out into the dark.",
+   "bg": "deep",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "sfx": [
+    {
+     "at": "@cramped",
+     "name": "thud",
+     "vol": 0.4
+    },
+    {
+     "at": "@chilly",
+     "name": "freeze",
+     "vol": 0.4
+    },
+    {
+     "at": "@hours",
+     "name": "clock",
+     "vol": 0.4
+    },
+    {
+     "at": "@screens",
+     "name": "ding",
+     "vol": 0.35
+    },
+    {
+     "at": "@light",
+     "name": "sparkle",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "depthchart",
+     "x": 120,
+     "y": 90,
+     "w": 70,
+     "h": 880,
+     "size": 28,
+     "nums": false,
+     "show": 2,
+     "marker": 0.027
+    },
+    {
+     "type": "blob",
+     "x": 1000,
+     "y": 560,
+     "r": 330,
+     "color": "#cfd8dc",
+     "opacity": 0.9
+    },
+    {
+     "type": "guy",
+     "x": 1000,
+     "y": 780,
+     "pose": "sitThink",
+     "face": "tired",
+     "keys": [
+      {
+       "at": "@chilly",
+       "pose": "sitThink",
+       "face": "worried"
+      },
+      {
+       "at": "@screens",
+       "pose": "type",
+       "face": "neutral"
+      },
+      {
+       "at": "@light",
+       "pose": "point",
+       "face": "happy"
+      }
+     ],
+     "acc": [
+      "helmet"
+     ],
+     "shirt": "#263238",
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "CRAMPED",
+     "font": "title",
+     "size": 80,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1600,
+     "y": 300,
+     "in": "@cramped",
+     "out": "@screens"
+    },
+    {
+     "type": "text",
+     "text": "COLD",
+     "font": "title",
+     "size": 80,
+     "color": "#90caf9",
+     "outline": "#1f1d1a",
+     "x": 1600,
+     "y": 420,
+     "in": "@chilly",
+     "out": "@screens"
+    },
+    {
+     "type": "laptop",
+     "x": 1180,
+     "y": 700,
+     "in": "@screens"
+    },
+    {
+     "type": "text",
+     "text": "LIGHTS ON",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1600,
+     "y": 360,
+     "in": "@light"
+    }
+   ]
+  },
+  {
+   "id": "d09",
+   "say": "This is where the biggest migration on the planet happens. Every night, billions of fish, shrimp and squid swim up hundreds of meters to feed near the surface, and then dive back down before sunrise.",
+   "bg": "deep",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@biggest",
+     "name": "drumroll",
+     "vol": 0.3
+    },
+    {
+     "at": "@night",
+     "name": "magic",
+     "vol": 0.35
+    },
+    {
+     "at": "@billions",
+     "name": "whooshup",
+     "vol": 0.45
+    },
+    {
+     "at": "@sunrise",
+     "name": "whoosh",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "depthchart",
+     "x": 120,
+     "y": 90,
+     "w": 70,
+     "h": 880,
+     "size": 28,
+     "nums": false,
+     "show": 2,
+     "marker": 0.045
+    },
+    {
+     "type": "text",
+     "text": "BIGGEST MIGRATION\nON EARTH",
+     "font": "title",
+     "size": 80,
+     "color": "#90caf9",
+     "outline": "#1f1d1a",
+     "x": 1150,
+     "y": 200,
+     "in": "@biggest",
+     "out": "@billions"
+    },
+    {
+     "type": "fish",
+     "x": 600,
+     "y": 820,
+     "s": 0.6,
+     "color": "#b0bec5",
+     "in": "@billions",
+     "to": [
+      {
+       "at": "@billions",
+       "y": 820
+      },
+      {
+       "at": "@sunrise",
+       "y": 300
+      },
+      {
+       "at": "end",
+       "y": 760
+      }
+     ]
+    },
+    {
+     "type": "fish",
+     "x": 830,
+     "y": 820,
+     "s": 0.6,
+     "color": "#b0bec5",
+     "in": "@billions",
+     "to": [
+      {
+       "at": "@billions",
+       "y": 820
+      },
+      {
+       "at": "@sunrise",
+       "y": 300
+      },
+      {
+       "at": "end",
+       "y": 760
+      }
+     ]
+    },
+    {
+     "type": "fish",
+     "x": 1060,
+     "y": 820,
+     "s": 0.6,
+     "color": "#b0bec5",
+     "in": "@billions",
+     "to": [
+      {
+       "at": "@billions",
+       "y": 820
+      },
+      {
+       "at": "@sunrise",
+       "y": 300
+      },
+      {
+       "at": "end",
+       "y": 760
+      }
+     ]
+    },
+    {
+     "type": "fish",
+     "x": 1290,
+     "y": 820,
+     "s": 0.6,
+     "color": "#b0bec5",
+     "in": "@billions",
+     "to": [
+      {
+       "at": "@billions",
+       "y": 820
+      },
+      {
+       "at": "@sunrise",
+       "y": 300
+      },
+      {
+       "at": "end",
+       "y": 760
+      }
+     ]
+    },
+    {
+     "type": "fish",
+     "x": 1520,
+     "y": 820,
+     "s": 0.6,
+     "color": "#b0bec5",
+     "in": "@billions",
+     "to": [
+      {
+       "at": "@billions",
+       "y": 820
+      },
+      {
+       "at": "@sunrise",
+       "y": 300
+      },
+      {
+       "at": "end",
+       "y": 760
+      }
+     ]
+    },
+    {
+     "type": "fish",
+     "x": 600,
+     "y": 910,
+     "s": 0.6,
+     "color": "#b0bec5",
+     "in": "@billions",
+     "to": [
+      {
+       "at": "@billions",
+       "y": 910
+      },
+      {
+       "at": "@sunrise",
+       "y": 390
+      },
+      {
+       "at": "end",
+       "y": 850
+      }
+     ]
+    },
+    {
+     "type": "fish",
+     "x": 830,
+     "y": 910,
+     "s": 0.6,
+     "color": "#b0bec5",
+     "in": "@billions",
+     "to": [
+      {
+       "at": "@billions",
+       "y": 910
+      },
+      {
+       "at": "@sunrise",
+       "y": 390
+      },
+      {
+       "at": "end",
+       "y": 850
+      }
+     ]
+    },
+    {
+     "type": "fish",
+     "x": 1060,
+     "y": 910,
+     "s": 0.6,
+     "color": "#b0bec5",
+     "in": "@billions",
+     "to": [
+      {
+       "at": "@billions",
+       "y": 910
+      },
+      {
+       "at": "@sunrise",
+       "y": 390
+      },
+      {
+       "at": "end",
+       "y": 850
+      }
+     ]
+    },
+    {
+     "type": "fish",
+     "x": 1290,
+     "y": 910,
+     "s": 0.6,
+     "color": "#b0bec5",
+     "in": "@billions",
+     "to": [
+      {
+       "at": "@billions",
+       "y": 910
+      },
+      {
+       "at": "@sunrise",
+       "y": 390
+      },
+      {
+       "at": "end",
+       "y": 850
+      }
+     ]
+    },
+    {
+     "type": "fish",
+     "x": 1520,
+     "y": 910,
+     "s": 0.6,
+     "color": "#b0bec5",
+     "in": "@billions",
+     "to": [
+      {
+       "at": "@billions",
+       "y": 910
+      },
+      {
+       "at": "@sunrise",
+       "y": 390
+      },
+      {
+       "at": "end",
+       "y": 850
+      }
+     ]
+    },
+    {
+     "type": "shrimp",
+     "x": 1700,
+     "y": 700,
+     "in": "@shrimp",
+     "to": [
+      {
+       "at": "@shrimp",
+       "y": 700
+      },
+      {
+       "at": "@sunrise",
+       "y": 260
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "EVERY NIGHT",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1150,
+     "y": 200,
+     "in": "@billions"
+    }
+   ]
+  },
+  {
+   "id": "d10",
+   "say": "Down here, you might see a sperm whale hunting. They can dive more than two kilometers deep, and hold their breath for over an hour, looking for squid.",
+   "bg": "deep",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@sperm",
+     "name": "splash",
+     "vol": 0.4
+    },
+    {
+     "at": "@two",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@hour",
+     "name": "clock",
+     "vol": 0.4
+    },
+    {
+     "at": "@squid",
+     "name": "pop",
+     "vol": 0.35
+    }
+   ],
+   "items": [
+    {
+     "type": "depthchart",
+     "x": 120,
+     "y": 90,
+     "w": 70,
+     "h": 880,
+     "size": 28,
+     "nums": false,
+     "show": 3,
+     "marker": 0.136
+    },
+    {
+     "type": "whale",
+     "x": 1150,
+     "y": 560,
+     "color": "#78909c",
+     "in": "@sperm",
+     "to": [
+      {
+       "at": "@sperm",
+       "x": 1400,
+       "y": 420
+      },
+      {
+       "at": "end",
+       "x": 1000,
+       "y": 640
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "2+ KM DEEP",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1150,
+     "y": 180,
+     "in": "@two",
+     "out": "@hour"
+    },
+    {
+     "type": "text",
+     "text": "1+ HOUR ON\nONE BREATH",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1150,
+     "y": 200,
+     "in": "@hour"
+    }
+   ]
+  },
+  {
+   "id": "d11",
+   "say": "And its favorite prey might drift right past your window. The giant squid can grow longer than a bus, around twelve meters, and its eyes are as big as dinner plates.",
+   "bg": "deep",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.07,
+    "punch": [
+     {
+      "at": "@eyes",
+      "amt": 0.07
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@prey",
+     "name": "whoosh",
+     "vol": 0.35
+    },
+    {
+     "at": "@giant",
+     "name": "thud",
+     "vol": 0.45
+    },
+    {
+     "at": "@bus",
+     "name": "honk",
+     "vol": 0.35
+    },
+    {
+     "at": "@twelve",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@eyes",
+     "name": "sparkle",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "depthchart",
+     "x": 120,
+     "y": 90,
+     "w": 70,
+     "h": 880,
+     "size": 28,
+     "nums": false,
+     "show": 2,
+     "marker": 0.073
+    },
+    {
+     "type": "bathy",
+     "x": 1550,
+     "y": 420,
+     "s": 0.7
+    },
+    {
+     "type": "squid",
+     "x": 1000,
+     "y": 720,
+     "in": "@giant",
+     "to": [
+      {
+       "at": "@giant",
+       "x": 1100
+      },
+      {
+       "at": "end",
+       "x": 850
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "~12 M LONG",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 900,
+     "y": 200,
+     "in": "@twelve",
+     "out": "@eyes"
+    },
+    {
+     "type": "text",
+     "text": "EYES = DINNER PLATES",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 900,
+     "y": 200,
+     "in": "@eyes"
+    }
+   ]
+  },
+  {
+   "id": "d12",
+   "say": "At one thousand meters, you reach the midnight zone. No sunlight gets here at all. It's pitch black, the water is just a few degrees above freezing, and the pressure is a hundred times stronger than at the surface.",
+   "bg": "abyss",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@midnight",
+     "name": "magic",
+     "vol": 0.45
+    },
+    {
+     "at": "@black",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@freezing",
+     "name": "freeze",
+     "vol": 0.4
+    },
+    {
+     "at": "@hundred",
+     "name": "thud",
+     "vol": 0.5
+    }
+   ],
+   "items": [
+    {
+     "type": "depthchart",
+     "x": 120,
+     "y": 90,
+     "w": 70,
+     "h": 880,
+     "size": 28,
+     "nums": false,
+     "show": 3,
+     "marker": 0.091
+    },
+    {
+     "type": "marinesnow",
+     "x": 960,
+     "y": 540
+    },
+    {
+     "type": "bathy",
+     "x": 1150,
+     "y": 560
+    },
+    {
+     "type": "text",
+     "text": "MIDNIGHT ZONE",
+     "font": "title",
+     "size": 90,
+     "color": "#b39ddb",
+     "outline": "#1f1d1a",
+     "x": 1150,
+     "y": 160,
+     "in": "@midnight"
+    },
+    {
+     "type": "thermo",
+     "x": 1650,
+     "y": 600,
+     "from": 0.4,
+     "to": 0.12,
+     "dur": 1.5,
+     "in": "@freezing"
+    },
+    {
+     "type": "text",
+     "text": "~4 °C",
+     "font": "title",
+     "size": 60,
+     "color": "#90caf9",
+     "outline": "#1f1d1a",
+     "x": 1650,
+     "y": 820,
+     "in": "@freezing"
+    },
+    {
+     "type": "text",
+     "text": "100× PRESSURE",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1150,
+     "y": 900,
+     "in": "@hundred"
+    }
+   ]
+  },
+  {
+   "id": "d13",
+   "say": "But it isn't totally dark. About three out of four animals down here make their own light. They flash to find a partner, to scare off predators, or to lure in food.",
+   "bg": "abyss",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "sfx": [
+    {
+     "at": "@dark",
+     "name": "whoosh",
+     "vol": 0.35
+    },
+    {
+     "at": "@three",
+     "name": "sparkle",
+     "vol": 0.45
+    },
+    {
+     "at": "@flash",
+     "name": "zip",
+     "vol": 0.4
+    },
+    {
+     "at": "@scare",
+     "name": "boing",
+     "vol": 0.35
+    },
+    {
+     "at": "@lure",
+     "name": "sparkle",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "depthchart",
+     "x": 120,
+     "y": 90,
+     "w": 70,
+     "h": 880,
+     "size": 28,
+     "nums": false,
+     "show": 3,
+     "marker": 0.136
+    },
+    {
+     "type": "marinesnow",
+     "x": 960,
+     "y": 540
+    },
+    {
+     "type": "jelly",
+     "x": 700,
+     "y": 450,
+     "glow": true,
+     "color": "#80deea",
+     "in": "@light"
+    },
+    {
+     "type": "jelly",
+     "x": 1500,
+     "y": 600,
+     "glow": true,
+     "color": "#ce93d8",
+     "in": "@light"
+    },
+    {
+     "type": "jelly",
+     "x": 1100,
+     "y": 780,
+     "glow": true,
+     "color": "#a5d6a7",
+     "in": "@flash"
+    },
+    {
+     "type": "text",
+     "text": "3 IN 4 ANIMALS\nMAKE LIGHT",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1100,
+     "y": 200,
+     "in": "@three"
+    }
+   ]
+  },
+  {
+   "id": "d14",
+   "say": "Like the anglerfish, with a glowing lure hanging in front of its huge mouth. Small fish swim toward the light, and, snap. And the males of some species are tiny. They bite onto a female, and fuse with her body for life.",
+   "bg": "abyss",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06,
+    "punch": [
+     {
+      "at": "@snap",
+      "amt": 0.08
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@anglerfish",
+     "name": "magic",
+     "vol": 0.4
+    },
+    {
+     "at": "@lure",
+     "name": "sparkle",
+     "vol": 0.4
+    },
+    {
+     "at": "@snap",
+     "name": "snap",
+     "vol": 0.6
+    },
+    {
+     "at": "@tiny",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@fuse",
+     "name": "boing",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "depthchart",
+     "x": 120,
+     "y": 90,
+     "w": 70,
+     "h": 880,
+     "size": 28,
+     "nums": false,
+     "show": 3,
+     "marker": 0.182
+    },
+    {
+     "type": "marinesnow",
+     "x": 960,
+     "y": 540
+    },
+    {
+     "type": "angler",
+     "x": 800,
+     "y": 540,
+     "s": 1.4,
+     "in": "@anglerfish"
+    },
+    {
+     "type": "fish",
+     "x": 1300,
+     "y": 500,
+     "s": 0.5,
+     "color": "#b0bec5",
+     "in": "@Small",
+     "out": "@snap",
+     "to": [
+      {
+       "at": "@Small",
+       "x": 1300
+      },
+      {
+       "at": "@snap",
+       "x": 900
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "SNAP!",
+     "font": "title",
+     "size": 120,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 260,
+     "in": "@snap",
+     "out": "@tiny"
+    },
+    {
+     "type": "text",
+     "text": "FUSED FOR LIFE",
+     "font": "title",
+     "size": 80,
+     "color": "#f48fb1",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 260,
+     "in": "@fuse"
+    }
+   ]
+  },
+  {
+   "id": "d15",
+   "say": "Food is rare down here. Most of it falls from above as marine snow: tiny flakes of dead plankton, poop and dust, drifting down for weeks.",
+   "bg": "abyss",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@rare",
+     "name": "wrong",
+     "vol": 0.35
+    },
+    {
+     "at": "@snow",
+     "name": "sparkle",
+     "vol": 0.45
+    },
+    {
+     "at": "@poop",
+     "name": "boing",
+     "vol": 0.4
+    },
+    {
+     "at": "@weeks",
+     "name": "clock",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "depthchart",
+     "x": 120,
+     "y": 90,
+     "w": 70,
+     "h": 880,
+     "size": 28,
+     "nums": false,
+     "show": 3,
+     "marker": 0.227
+    },
+    {
+     "type": "marinesnow",
+     "x": 960,
+     "y": 540,
+     "n": 140,
+     "in": "@snow"
+    },
+    {
+     "type": "text",
+     "text": "MARINE SNOW",
+     "font": "title",
+     "size": 100,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1100,
+     "y": 220,
+     "in": "@snow"
+    },
+    {
+     "type": "text",
+     "text": "(DEAD PLANKTON\n+ POOP + DUST)",
+     "font": "title",
+     "size": 64,
+     "color": "#b0bec5",
+     "outline": "#1f1d1a",
+     "x": 1100,
+     "y": 420,
+     "in": "@plankton"
+    },
+    {
+     "type": "text",
+     "text": "FALLS FOR WEEKS",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1100,
+     "y": 840,
+     "in": "@weeks"
+    }
+   ]
+  },
+  {
+   "id": "d15b",
+   "say": "One animal that eats it is the vampire squid. Despite the scary name, it's only about the size of a football, and it doesn't hunt at all. And when it's in danger, instead of ink, it squirts out a cloud of glowing goo.",
+   "bg": "abyss",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "sfx": [
+    {
+     "at": "@vampire",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@football",
+     "name": "boing",
+     "vol": 0.4
+    },
+    {
+     "at": "@hunt",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@danger",
+     "name": "alarm",
+     "vol": 0.3
+    },
+    {
+     "at": "@glowing",
+     "name": "sparkle",
+     "vol": 0.5
+    }
+   ],
+   "items": [
+    {
+     "type": "depthchart",
+     "x": 120,
+     "y": 90,
+     "w": 70,
+     "h": 880,
+     "size": 28,
+     "nums": false,
+     "show": 3,
+     "marker": 0.236
+    },
+    {
+     "type": "marinesnow",
+     "x": 960,
+     "y": 540,
+     "n": 90
+    },
+    {
+     "type": "squid",
+     "x": 1050,
+     "y": 560,
+     "s": 0.55,
+     "color": "#8e24aa",
+     "in": "@vampire"
+    },
+    {
+     "type": "text",
+     "text": "VAMPIRE SQUID",
+     "font": "title",
+     "size": 90,
+     "color": "#ce93d8",
+     "outline": "#1f1d1a",
+     "x": 1050,
+     "y": 220,
+     "in": "@vampire",
+     "out": "@football"
+    },
+    {
+     "type": "text",
+     "text": "FOOTBALL-SIZED",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1050,
+     "y": 220,
+     "in": "@football",
+     "out": "@danger"
+    },
+    {
+     "type": "blob",
+     "x": 820,
+     "y": 520,
+     "r": 150,
+     "color": "#80deea",
+     "opacity": 0.7,
+     "in": "@glowing"
+    },
+    {
+     "type": "text",
+     "text": "GLOWING GOO!",
+     "font": "title",
+     "size": 90,
+     "color": "#80deea",
+     "outline": "#1f1d1a",
+     "x": 1050,
+     "y": 220,
+     "in": "@glowing"
+    }
+   ]
+  },
+  {
+   "id": "d16",
+   "say": "At about three thousand eight hundred meters, you pass the depth where the Titanic rests. It took searchers seventy three years to find it.",
+   "bg": "abyss",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@three",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@Titanic",
+     "name": "chime",
+     "vol": 0.4
+    },
+    {
+     "at": "@seventy",
+     "name": "clock",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "depthchart",
+     "x": 120,
+     "y": 90,
+     "w": 70,
+     "h": 880,
+     "size": 28,
+     "nums": false,
+     "show": 3,
+     "marker": 0.345
+    },
+    {
+     "type": "marinesnow",
+     "x": 960,
+     "y": 540
+    },
+    {
+     "type": "bathy",
+     "x": 1500,
+     "y": 460,
+     "s": 0.8
+    },
+    {
+     "type": "text",
+     "text": "3,800 M",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 900,
+     "y": 220,
+     "in": "@three"
+    },
+    {
+     "type": "text",
+     "text": "TITANIC DEPTH",
+     "font": "title",
+     "size": 80,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 900,
+     "y": 360,
+     "in": "@Titanic"
+    },
+    {
+     "type": "text",
+     "text": "FOUND AFTER 73 YEARS",
+     "font": "title",
+     "size": 70,
+     "color": "#b0bec5",
+     "outline": "#1f1d1a",
+     "x": 900,
+     "y": 820,
+     "in": "@seventy"
+    }
+   ]
+  },
+  {
+   "id": "d17",
+   "say": "Past four thousand meters, you're in the abyss. Most of the deep ocean floor is down here: huge flat plains of soft mud, covering about half of our planet's surface.",
+   "bg": "abyss",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@abyss",
+     "name": "magic",
+     "vol": 0.45
+    },
+    {
+     "at": "@plains",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@mud",
+     "name": "splash",
+     "vol": 0.35
+    },
+    {
+     "at": "@half",
+     "name": "ding",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "depthchart",
+     "x": 120,
+     "y": 90,
+     "w": 70,
+     "h": 880,
+     "size": 28,
+     "nums": false,
+     "show": 4,
+     "marker": 0.364
+    },
+    {
+     "type": "marinesnow",
+     "x": 960,
+     "y": 540
+    },
+    {
+     "type": "bathy",
+     "x": 1150,
+     "y": 520
+    },
+    {
+     "type": "text",
+     "text": "THE ABYSS",
+     "font": "title",
+     "size": 100,
+     "color": "#9fa8da",
+     "outline": "#1f1d1a",
+     "x": 1150,
+     "y": 160,
+     "in": "@abyss"
+    },
+    {
+     "type": "text",
+     "text": "~HALF OF\nEARTH'S SURFACE",
+     "font": "title",
+     "size": 70,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1150,
+     "y": 800,
+     "in": "@half"
+    }
+   ]
+  },
+  {
+   "id": "d18",
+   "say": "And we know surprisingly little about it. Only about a quarter of the ocean floor has been mapped in detail. We have better maps of the surface of Mars.",
+   "bg": "paper",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@little",
+     "name": "wrong",
+     "vol": 0.35
+    },
+    {
+     "at": "@quarter",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@Mars",
+     "name": "magic",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "globe",
+     "x": 600,
+     "y": 500,
+     "r": 220,
+     "speed": 8,
+     "in": "@little"
+    },
+    {
+     "type": "text",
+     "text": "~25% MAPPED",
+     "font": "title",
+     "size": 80,
+     "color": "#2f7fb8",
+     "outline": "#1f1d1a",
+     "x": 600,
+     "y": 820,
+     "in": "@quarter"
+    },
+    {
+     "type": "planet",
+     "x": 1350,
+     "y": 500,
+     "r": 180,
+     "color": "#e57345",
+     "in": "@Mars"
+    },
+    {
+     "type": "text",
+     "text": "MARS: BETTER MAPS",
+     "font": "title",
+     "size": 70,
+     "color": "#c0582b",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 820,
+     "in": "@Mars"
+    }
+   ]
+  },
+  {
+   "id": "d19",
+   "say": "Animals here move slowly to save energy. Sea cucumbers crawl across the mud, and some single living cells grow as big as your fist.",
+   "bg": "abyss",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@slowly",
+     "name": "snore",
+     "vol": 0.35
+    },
+    {
+     "at": "@cucumbers",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@cells",
+     "name": "bubble",
+     "vol": 0.4
+    },
+    {
+     "at": "@fist",
+     "name": "ding",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "depthchart",
+     "x": 120,
+     "y": 90,
+     "w": 70,
+     "h": 880,
+     "size": 28,
+     "nums": false,
+     "show": 4,
+     "marker": 0.436
+    },
+    {
+     "type": "marinesnow",
+     "x": 960,
+     "y": 540
+    },
+    {
+     "type": "bathy",
+     "x": 1500,
+     "y": 420,
+     "s": 0.7
+    },
+    {
+     "type": "rock",
+     "x": 800,
+     "y": 905,
+     "w": 260,
+     "h": 70,
+     "color": "#c2185b",
+     "in": "@cucumbers",
+     "to": [
+      {
+       "at": "@cucumbers",
+       "x": 800
+      },
+      {
+       "at": "end",
+       "x": 900
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "SEA CUCUMBER",
+     "font": "title",
+     "size": 60,
+     "color": "#f48fb1",
+     "outline": "#1f1d1a",
+     "x": 800,
+     "y": 760,
+     "in": "@cucumbers"
+    },
+    {
+     "type": "blob",
+     "x": 1250,
+     "y": 840,
+     "r": 50,
+     "color": "#d7ccc8",
+     "in": "@cells"
+    },
+    {
+     "type": "text",
+     "text": "ONE CELL!",
+     "font": "title",
+     "size": 60,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1250,
+     "y": 700,
+     "in": "@fist"
+    }
+   ]
+  },
+  {
+   "id": "d19b",
+   "say": "Sometimes, a real feast falls from above. When a whale dies, its body can sink all the way to the floor. It's called a whale fall, and it can feed a whole community of deep sea creatures for decades. Some worms that live on the bones have no mouth and no stomach at all.",
+   "bg": "abyss",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@feast",
+     "name": "magic",
+     "vol": 0.4
+    },
+    {
+     "at": "@sink",
+     "name": "whoosh",
+     "vol": 0.45
+    },
+    {
+     "at": "@fall#2",
+     "name": "thud",
+     "vol": 0.5
+    },
+    {
+     "at": "@decades",
+     "name": "clock",
+     "vol": 0.4
+    },
+    {
+     "at": "@mouth",
+     "name": "boing",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "depthchart",
+     "x": 120,
+     "y": 90,
+     "w": 70,
+     "h": 880,
+     "size": 28,
+     "nums": false,
+     "show": 4,
+     "marker": 0.455
+    },
+    {
+     "type": "marinesnow",
+     "x": 960,
+     "y": 540
+    },
+    {
+     "type": "whale",
+     "x": 1100,
+     "y": 300,
+     "color": "#90a4ae",
+     "in": "@whale",
+     "out": "@fall#2+0.4",
+     "to": [
+      {
+       "at": "@whale",
+       "y": 300
+      },
+      {
+       "at": "@fall#2",
+       "y": 800
+      }
+     ]
+    },
+    {
+     "type": "bone",
+     "x": 850,
+     "y": 860,
+     "w": 200,
+     "rot": -15,
+     "in": "@fall#2"
+    },
+    {
+     "type": "bone",
+     "x": 1020,
+     "y": 830,
+     "w": 200,
+     "rot": -5,
+     "in": "@fall#2"
+    },
+    {
+     "type": "bone",
+     "x": 1190,
+     "y": 860,
+     "w": 200,
+     "rot": 5,
+     "in": "@fall#2"
+    },
+    {
+     "type": "bone",
+     "x": 1360,
+     "y": 830,
+     "w": 200,
+     "rot": 15,
+     "in": "@fall#2"
+    },
+    {
+     "type": "fish",
+     "x": 800,
+     "y": 650,
+     "s": 0.6,
+     "color": "#b0bec5",
+     "in": "@community"
+    },
+    {
+     "type": "shrimp",
+     "x": 1400,
+     "y": 780,
+     "in": "@community"
+    },
+    {
+     "type": "text",
+     "text": "WHALE FALL",
+     "font": "title",
+     "size": 100,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1100,
+     "y": 200,
+     "in": "@fall#2",
+     "out": "@decades"
+    },
+    {
+     "type": "text",
+     "text": "FOOD FOR DECADES",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1100,
+     "y": 200,
+     "in": "@decades",
+     "out": "@mouth"
+    },
+    {
+     "type": "text",
+     "text": "WORMS WITH\nNO MOUTH",
+     "font": "title",
+     "size": 80,
+     "color": "#f48fb1",
+     "outline": "#1f1d1a",
+     "x": 1100,
+     "y": 220,
+     "in": "@mouth"
+    }
+   ]
+  },
+  {
+   "id": "d19c",
+   "say": "In some places, the floor has cracks where scorching water shoots out, heated by the rocks underneath. These hydrothermal vents can reach about four hundred degrees Celsius, but the water doesn't boil, because of the enormous pressure. And around them live giant tube worms, crabs and shrimp, getting their energy not from the Sun, but from chemicals.",
+   "bg": "abyss",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@cracks",
+     "name": "rumble",
+     "vol": 0.4
+    },
+    {
+     "at": "@scorching",
+     "name": "fire",
+     "vol": 0.45
+    },
+    {
+     "at": "@four",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@boil",
+     "name": "bubble",
+     "vol": 0.35
+    },
+    {
+     "at": "@giant",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@chemicals",
+     "name": "magic",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "depthchart",
+     "x": 120,
+     "y": 90,
+     "w": 70,
+     "h": 880,
+     "size": 28,
+     "nums": false,
+     "show": 4,
+     "marker": 0.5
+    },
+    {
+     "type": "vent",
+     "x": 1050,
+     "y": 910,
+     "h": 300,
+     "worms": false,
+     "in": "@cracks",
+     "out": "@giant"
+    },
+    {
+     "type": "vent",
+     "x": 1050,
+     "y": 910,
+     "h": 300,
+     "in": "@giant",
+     "enter": "none"
+    },
+    {
+     "type": "text",
+     "text": "~400 °C",
+     "font": "title",
+     "size": 110,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1550,
+     "y": 280,
+     "in": "@four"
+    },
+    {
+     "type": "text",
+     "text": "NO BOILING",
+     "font": "title",
+     "size": 70,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1550,
+     "y": 420,
+     "in": "@boil"
+    },
+    {
+     "type": "shrimp",
+     "x": 1450,
+     "y": 860,
+     "in": "@shrimp"
+    },
+    {
+     "type": "text",
+     "text": "POWERED BY\nCHEMICALS",
+     "font": "title",
+     "size": 70,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1550,
+     "y": 620,
+     "in": "@chemicals"
+    }
+   ]
+  },
+  {
+   "id": "d20",
+   "say": "Below six thousand meters, the floor drops into deep trenches. This is the hadal zone, named after Hades, the Greek god of the underworld.",
+   "bg": "abyss",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@six",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@trenches",
+     "name": "rumble",
+     "vol": 0.45
+    },
+    {
+     "at": "@hadal",
+     "name": "magic",
+     "vol": 0.45
+    },
+    {
+     "at": "@underworld",
+     "name": "wrong",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "depthchart",
+     "x": 120,
+     "y": 90,
+     "w": 70,
+     "h": 880,
+     "size": 28,
+     "nums": false,
+     "show": 5,
+     "marker": 0.545
+    },
+    {
+     "type": "marinesnow",
+     "x": 960,
+     "y": 540
+    },
+    {
+     "type": "bathy",
+     "x": 1150,
+     "y": 520
+    },
+    {
+     "type": "text",
+     "text": "HADAL ZONE",
+     "font": "title",
+     "size": 100,
+     "color": "#ef9a9a",
+     "outline": "#1f1d1a",
+     "x": 1150,
+     "y": 160,
+     "in": "@hadal"
+    },
+    {
+     "type": "text",
+     "text": "HADES =\nUNDERWORLD",
+     "font": "title",
+     "size": 70,
+     "color": "#b0bec5",
+     "outline": "#1f1d1a",
+     "x": 1150,
+     "y": 830,
+     "in": "@Hades"
+    }
+   ]
+  },
+  {
+   "id": "d21",
+   "say": "The pressure keeps climbing. Your submarine's walls are made of titanium almost ten centimeters thick, because every square centimeter of it is being pushed by about a ton of water.",
+   "bg": "abyss",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06,
+    "punch": [
+     {
+      "at": "@ton",
+      "amt": 0.07
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@climbing",
+     "name": "thud",
+     "vol": 0.4
+    },
+    {
+     "at": "@titanium",
+     "name": "snap",
+     "vol": 0.4
+    },
+    {
+     "at": "@ten",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@ton",
+     "name": "thud",
+     "vol": 0.55
+    }
+   ],
+   "items": [
+    {
+     "type": "depthchart",
+     "x": 120,
+     "y": 90,
+     "w": 70,
+     "h": 880,
+     "size": 28,
+     "nums": false,
+     "show": 5,
+     "marker": 0.636
+    },
+    {
+     "type": "gauge",
+     "x": 700,
+     "y": 520,
+     "r": 200,
+     "from": 0.55,
+     "to": 0.95,
+     "dur": 3,
+     "label": "PRESSURE",
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "~10 CM TITANIUM",
+     "font": "title",
+     "size": 80,
+     "color": "#cfd8dc",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 300,
+     "in": "@titanium"
+    },
+    {
+     "type": "text",
+     "text": "1 TON PER CM²",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 620,
+     "in": "@ton"
+    }
+   ]
+  },
+  {
+   "id": "d21b",
+   "say": "And what if you stepped outside without it? The air in your lungs would be squeezed to a tiny fraction of its size in an instant. Your body is mostly water, which barely compresses, but every air space inside you would collapse. So, let's stay inside.",
+   "bg": "abyss",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "sfx": [
+    {
+     "at": "@outside",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@lungs",
+     "name": "heartbeat",
+     "vol": 0.4
+    },
+    {
+     "at": "@squeezed",
+     "name": "thud",
+     "vol": 0.5
+    },
+    {
+     "at": "@water",
+     "name": "bubble",
+     "vol": 0.35
+    },
+    {
+     "at": "@collapse",
+     "name": "thud",
+     "vol": 0.45
+    },
+    {
+     "at": "@inside",
+     "name": "pop",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "depthchart",
+     "x": 120,
+     "y": 90,
+     "w": 70,
+     "h": 880,
+     "size": 28,
+     "nums": false,
+     "show": 5,
+     "marker": 0.682
+    },
+    {
+     "type": "blob",
+     "x": 1350,
+     "y": 480,
+     "r": 150,
+     "color": "#e1f5fe",
+     "in": "@lungs",
+     "out": "@squeezed",
+     "exit": "none"
+    },
+    {
+     "type": "blob",
+     "x": 1350,
+     "y": 480,
+     "r": 22,
+     "color": "#e1f5fe",
+     "in": "@squeezed",
+     "enter": "none"
+    },
+    {
+     "type": "text",
+     "text": "LUNG AIR",
+     "font": "title",
+     "size": 80,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 760,
+     "in": "@lungs",
+     "out": "@water"
+    },
+    {
+     "type": "text",
+     "text": "BODY = MOSTLY WATER",
+     "font": "title",
+     "size": 70,
+     "color": "#90caf9",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 760,
+     "in": "@water"
+    },
+    {
+     "type": "text",
+     "text": "STAY INSIDE!",
+     "font": "title",
+     "size": 100,
+     "color": "#ffffff",
+     "x": 1350,
+     "y": 220,
+     "in": "@inside",
+     "box": "#e53935"
+    },
+    {
+     "type": "guy",
+     "x": 700,
+     "y": 820,
+     "pose": "float",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@squeezed",
+       "pose": "scared",
+       "face": "scared",
+       "y": 820
+      },
+      {
+       "at": "@inside",
+       "pose": "point",
+       "face": "grin",
+       "y": 820
+      }
+     ],
+     "acc": [
+      "helmet"
+     ],
+     "shirt": "#263238"
+    }
+   ]
+  },
+  {
+   "id": "d22",
+   "say": "Scientists like to take styrofoam cups down with them. The pressure squeezes all the air out of the foam, and the cups come back up shrunk to a fraction of their size.",
+   "bg": "paper",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@styrofoam",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@squeezes",
+     "name": "thud",
+     "vol": 0.4
+    },
+    {
+     "at": "@shrunk",
+     "name": "boing",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "glass",
+     "x": 700,
+     "y": 560,
+     "s": 1.6,
+     "in": "@styrofoam"
+    },
+    {
+     "type": "text",
+     "text": "BEFORE",
+     "font": "title",
+     "size": 70,
+     "color": "#2f7fb8",
+     "outline": "#1f1d1a",
+     "x": 700,
+     "y": 820,
+     "in": "@styrofoam"
+    },
+    {
+     "type": "glass",
+     "x": 1250,
+     "y": 620,
+     "s": 0.6,
+     "in": "@shrunk"
+    },
+    {
+     "type": "text",
+     "text": "AFTER",
+     "font": "title",
+     "size": 70,
+     "color": "#c62828",
+     "outline": "#1f1d1a",
+     "x": 1250,
+     "y": 820,
+     "in": "@shrunk"
+    },
+    {
+     "type": "arrow",
+     "x": 880,
+     "y": 560,
+     "x2": 220,
+     "y2": 0,
+     "in": "@squeezes"
+    }
+   ]
+  },
+  {
+   "id": "d23",
+   "say": "And still, there's life. The deepest fish ever filmed is a small, pale snailfish, seen more than eight thousand meters down. It's soft and jelly-like, with no scales, and it looks a bit like a giant tadpole.",
+   "bg": "abyss",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "sfx": [
+    {
+     "at": "@life",
+     "name": "sparkle",
+     "vol": 0.4
+    },
+    {
+     "at": "@snailfish",
+     "name": "chime",
+     "vol": 0.45
+    },
+    {
+     "at": "@eight",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@jelly",
+     "name": "boing",
+     "vol": 0.35
+    },
+    {
+     "at": "@tadpole",
+     "name": "pop",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "depthchart",
+     "x": 120,
+     "y": 90,
+     "w": 70,
+     "h": 880,
+     "size": 28,
+     "nums": false,
+     "show": 5,
+     "marker": 0.755
+    },
+    {
+     "type": "marinesnow",
+     "x": 960,
+     "y": 540
+    },
+    {
+     "type": "bathy",
+     "x": 1500,
+     "y": 420,
+     "s": 0.7
+    },
+    {
+     "type": "fish",
+     "x": 900,
+     "y": 640,
+     "s": 1.6,
+     "color": "#f8bbd0",
+     "in": "@snailfish",
+     "to": [
+      {
+       "at": "@snailfish",
+       "x": 950
+      },
+      {
+       "at": "end",
+       "x": 820
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "SNAILFISH",
+     "font": "title",
+     "size": 100,
+     "color": "#f8bbd0",
+     "outline": "#1f1d1a",
+     "x": 900,
+     "y": 250,
+     "in": "@snailfish",
+     "out": "@eight"
+    },
+    {
+     "type": "text",
+     "text": "8,000+ M",
+     "font": "title",
+     "size": 110,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 900,
+     "y": 250,
+     "in": "@eight"
+    }
+   ]
+  },
+  {
+   "id": "d24",
+   "say": "Scientists think fish can't live much deeper than that. To survive the pressure, their cells use a special chemical, and below about eight thousand two hundred meters, they'd need so much of it that their bodies would stop working.",
+   "bg": "abyss",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@deeper",
+     "name": "whoosh",
+     "vol": 0.35
+    },
+    {
+     "at": "@chemical",
+     "name": "bubble",
+     "vol": 0.4
+    },
+    {
+     "at": "@eight",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@stop",
+     "name": "wrong",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "depthchart",
+     "x": 120,
+     "y": 90,
+     "w": 70,
+     "h": 880,
+     "size": 28,
+     "nums": false,
+     "show": 5,
+     "marker": 0.745
+    },
+    {
+     "type": "fish",
+     "x": 900,
+     "y": 520,
+     "s": 1.2,
+     "color": "#f8bbd0"
+    },
+    {
+     "type": "arrow",
+     "x": 600,
+     "y": 760,
+     "x2": 900,
+     "y2": 0,
+     "in": "@eight",
+     "color": "#e57373"
+    },
+    {
+     "type": "text",
+     "text": "FISH LIMIT: ~8,200 M",
+     "font": "title",
+     "size": 80,
+     "color": "#e57373",
+     "outline": "#1f1d1a",
+     "x": 1100,
+     "y": 860,
+     "in": "@eight"
+    },
+    {
+     "type": "text",
+     "text": "NO FISH BELOW",
+     "font": "title",
+     "size": 80,
+     "color": "#ffffff",
+     "x": 1100,
+     "y": 200,
+     "in": "@stop",
+     "box": "#e53935"
+    }
+   ]
+  },
+  {
+   "id": "d25",
+   "say": "Deeper still, it's the kingdom of the amphipods: shrimp-like scavengers that swarm over anything that falls to the bottom. Some kinds grow as long as your hand.",
+   "bg": "abyss",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@kingdom",
+     "name": "drumroll",
+     "vol": 0.3
+    },
+    {
+     "at": "@amphipods",
+     "name": "pop",
+     "vol": 0.45
+    },
+    {
+     "at": "@swarm",
+     "name": "bubble",
+     "vol": 0.45
+    },
+    {
+     "at": "@hand",
+     "name": "ding",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "depthchart",
+     "x": 120,
+     "y": 90,
+     "w": 70,
+     "h": 880,
+     "size": 28,
+     "nums": false,
+     "show": 5,
+     "marker": 0.864
+    },
+    {
+     "type": "marinesnow",
+     "x": 960,
+     "y": 540
+    },
+    {
+     "type": "shrimp",
+     "x": 700,
+     "y": 760,
+     "s": 0.8,
+     "in": "@amphipods"
+    },
+    {
+     "type": "shrimp",
+     "x": 930,
+     "y": 760,
+     "s": 0.9500000000000001,
+     "in": "@swarm"
+    },
+    {
+     "type": "shrimp",
+     "x": 1160,
+     "y": 760,
+     "s": 1.1,
+     "in": "@swarm"
+    },
+    {
+     "type": "shrimp",
+     "x": 1390,
+     "y": 760,
+     "s": 0.8,
+     "in": "@swarm"
+    },
+    {
+     "type": "shrimp",
+     "x": 700,
+     "y": 850,
+     "s": 0.9500000000000001,
+     "in": "@swarm"
+    },
+    {
+     "type": "shrimp",
+     "x": 930,
+     "y": 850,
+     "s": 1.1,
+     "in": "@swarm"
+    },
+    {
+     "type": "shrimp",
+     "x": 1160,
+     "y": 850,
+     "s": 0.8,
+     "in": "@swarm"
+    },
+    {
+     "type": "shrimp",
+     "x": 1390,
+     "y": 850,
+     "s": 0.9500000000000001,
+     "in": "@swarm"
+    },
+    {
+     "type": "text",
+     "text": "AMPHIPODS",
+     "font": "title",
+     "size": 100,
+     "color": "#ffccbc",
+     "outline": "#1f1d1a",
+     "x": 1050,
+     "y": 220,
+     "in": "@amphipods"
+    }
+   ]
+  },
+  {
+   "id": "d26",
+   "say": "After about four hours, your submarine finally touches the bottom. The Challenger Deep. Almost eleven thousand meters down. It's dark, it's cold, and outside your window, the floor is covered in pale, soft mud.",
+   "bg": "abyss",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06,
+    "punch": [
+     {
+      "at": "@Challenger",
+      "amt": 0.06
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@four",
+     "name": "clock",
+     "vol": 0.4
+    },
+    {
+     "at": "@touches",
+     "name": "thud",
+     "vol": 0.55
+    },
+    {
+     "at": "@Challenger",
+     "name": "chime",
+     "vol": 0.5
+    },
+    {
+     "at": "@eleven",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@mud",
+     "name": "splash",
+     "vol": 0.35
+    }
+   ],
+   "items": [
+    {
+     "type": "depthchart",
+     "x": 120,
+     "y": 90,
+     "w": 70,
+     "h": 880,
+     "size": 28,
+     "nums": false,
+     "show": 5,
+     "marker": 0.991
+    },
+    {
+     "type": "marinesnow",
+     "x": 960,
+     "y": 540
+    },
+    {
+     "type": "bathy",
+     "x": 1150,
+     "y": 300,
+     "to": [
+      {
+       "at": "@four",
+       "y": 300
+      },
+      {
+       "at": "@touches",
+       "y": 780
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "THE BOTTOM!",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1150,
+     "y": 160,
+     "in": "@Challenger"
+    },
+    {
+     "type": "text",
+     "text": "~10,900 M",
+     "font": "title",
+     "size": 80,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1150,
+     "y": 300,
+     "in": "@eleven"
+    }
+   ]
+  },
+  {
+   "id": "d27",
+   "say": "The first people to make it were Jacques Piccard and Don Walsh, in 1960, in a submarine called the Trieste. On the way down, one of its windows cracked with a loud bang. They kept going anyway, and spent about twenty minutes on the bottom.",
+   "bg": "abyss",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@1960",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@Trieste",
+     "name": "chime",
+     "vol": 0.4
+    },
+    {
+     "at": "@cracked",
+     "name": "glitch",
+     "vol": 0.5
+    },
+    {
+     "at": "@bang",
+     "name": "thud",
+     "vol": 0.55
+    },
+    {
+     "at": "@twenty",
+     "name": "clock",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "marinesnow",
+     "x": 960,
+     "y": 540
+    },
+    {
+     "type": "bathy",
+     "x": 1150,
+     "y": 560,
+     "color": "#90a4ae"
+    },
+    {
+     "type": "text",
+     "text": "1960",
+     "font": "title",
+     "size": 110,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1150,
+     "y": 160,
+     "in": "@1960"
+    },
+    {
+     "type": "text",
+     "text": "TRIESTE",
+     "font": "title",
+     "size": 80,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1150,
+     "y": 290,
+     "in": "@Trieste",
+     "out": "@cracked"
+    },
+    {
+     "type": "crack",
+     "x": 1120,
+     "y": 560,
+     "in": "@cracked"
+    },
+    {
+     "type": "text",
+     "text": "CRACK!",
+     "font": "title",
+     "size": 100,
+     "color": "#ffffff",
+     "x": 1150,
+     "y": 290,
+     "in": "@cracked",
+     "box": "#e53935",
+     "out": "@twenty"
+    },
+    {
+     "type": "text",
+     "text": "20 MIN ON THE BOTTOM",
+     "font": "title",
+     "size": 70,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1150,
+     "y": 290,
+     "in": "@twenty"
+    }
+   ]
+  },
+  {
+   "id": "d28",
+   "say": "In 2012, film director James Cameron went down alone. And since 2019, new expeditions have taken a couple of dozen more people to the bottom. That's still far fewer people than have been to space.",
+   "bg": "abyss",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@2012",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@alone",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@2019",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@dozen",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@space",
+     "name": "whooshup",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "marinesnow",
+     "x": 960,
+     "y": 540
+    },
+    {
+     "type": "bathy",
+     "x": 1300,
+     "y": 560,
+     "color": "#66bb6a"
+    },
+    {
+     "type": "text",
+     "text": "2012: SOLO DIVE",
+     "font": "title",
+     "size": 70,
+     "color": "#a5d6a7",
+     "outline": "#1f1d1a",
+     "x": 650,
+     "y": 260,
+     "in": "@2012"
+    },
+    {
+     "type": "text",
+     "text": "A FEW DOZEN\nPEOPLE EVER",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 650,
+     "y": 520,
+     "in": "@dozen"
+    },
+    {
+     "type": "text",
+     "text": "FEWER THAN SPACE",
+     "font": "title",
+     "size": 70,
+     "color": "#90caf9",
+     "outline": "#1f1d1a",
+     "x": 650,
+     "y": 800,
+     "in": "@space"
+    }
+   ]
+  },
+  {
+   "id": "d29",
+   "say": "And when explorers got there, they found something sad: our trash. A plastic bag has been spotted nearly eleven kilometers down, and tiny bits of plastic have been found inside the amphipods living there.",
+   "bg": "abyss",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "sfx": [
+    {
+     "at": "@sad",
+     "name": "wrong",
+     "vol": 0.45
+    },
+    {
+     "at": "@plastic",
+     "name": "scratch",
+     "vol": 0.4
+    },
+    {
+     "at": "@tiny",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@amphipods",
+     "name": "wrong",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "marinesnow",
+     "x": 960,
+     "y": 540
+    },
+    {
+     "type": "bathy",
+     "x": 1500,
+     "y": 420,
+     "s": 0.7
+    },
+    {
+     "type": "plasticbag",
+     "x": 850,
+     "y": 700,
+     "s": 1.4,
+     "in": "@plastic"
+    },
+    {
+     "type": "text",
+     "text": "OUR TRASH",
+     "font": "title",
+     "size": 100,
+     "color": "#ffffff",
+     "x": 850,
+     "y": 260,
+     "in": "@trash",
+     "box": "#e53935",
+     "out": "@tiny"
+    },
+    {
+     "type": "shrimp",
+     "x": 1300,
+     "y": 820,
+     "s": 1.4,
+     "in": "@amphipods"
+    },
+    {
+     "type": "text",
+     "text": "PLASTIC INSIDE",
+     "font": "title",
+     "size": 80,
+     "color": "#ffccbc",
+     "outline": "#1f1d1a",
+     "x": 1150,
+     "y": 260,
+     "in": "@amphipods"
+    }
+   ]
+  },
+  {
+   "id": "d30",
+   "say": "Then it's time to go home. You drop your heavy weights, and your submarine floats back up, slowly, through the hadal zone, the abyss, the midnight zone, and the twilight. A few hours later, you see sunlight again.",
+   "bg": "deep",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@drop",
+     "name": "thud",
+     "vol": 0.45
+    },
+    {
+     "at": "@floats",
+     "name": "whooshup",
+     "vol": 0.45
+    },
+    {
+     "at": "@hadal",
+     "name": "bubble",
+     "vol": 0.3
+    },
+    {
+     "at": "@midnight",
+     "name": "bubble",
+     "vol": 0.3
+    },
+    {
+     "at": "@sunlight",
+     "name": "sparkle",
+     "vol": 0.5
+    }
+   ],
+   "items": [
+    {
+     "type": "depthchart",
+     "x": 120,
+     "y": 90,
+     "w": 70,
+     "h": 880,
+     "size": 28,
+     "nums": false,
+     "marker": 1.0,
+     "out": "@floats"
+    },
+    {
+     "type": "depthchart",
+     "x": 120,
+     "y": 90,
+     "w": 70,
+     "h": 880,
+     "size": 28,
+     "nums": false,
+     "marker": 0.0,
+     "in": "@sunlight"
+    },
+    {
+     "type": "bathy",
+     "x": 1150,
+     "y": 700,
+     "to": [
+      {
+       "at": "@drop",
+       "y": 700
+      },
+      {
+       "at": "@sunlight",
+       "y": 320
+      }
+     ]
+    },
+    {
+     "type": "rock",
+     "x": 1150,
+     "y": 900,
+     "w": 160,
+     "h": 70,
+     "in": "@drop",
+     "to": [
+      {
+       "at": "@drop",
+       "y": 820
+      },
+      {
+       "at": "end",
+       "y": 1150
+      }
+     ]
+    },
+    {
+     "type": "shade",
+     "in": "@sunlight",
+     "color": "#a9d8f2",
+     "opacity": 0.75,
+     "fadeDur": 1.2
+    },
+    {
+     "type": "text",
+     "text": "SUNLIGHT!",
+     "font": "title",
+     "size": 100,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1150,
+     "y": 160,
+     "in": "@sunlight"
+    }
+   ]
+  },
+  {
+   "id": "d31",
+   "say": "So here's the strange part. The bottom of the ocean is only eleven kilometers below the surface. Space starts at about one hundred kilometers above it. And yet, the deep sea is one of the hardest places on Earth to reach, and one of the least explored.",
+   "bg": "paper",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@strange",
+     "name": "magic",
+     "vol": 0.4
+    },
+    {
+     "at": "@eleven",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@Space",
+     "name": "whooshup",
+     "vol": 0.45
+    },
+    {
+     "at": "@hardest",
+     "name": "thud",
+     "vol": 0.4
+    },
+    {
+     "at": "@explored",
+     "name": "chime",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "arrow",
+     "x": 600,
+     "y": 700,
+     "x2": 0,
+     "y2": 140,
+     "in": "@eleven",
+     "color": "#2f7fb8"
+    },
+    {
+     "type": "text",
+     "text": "11 KM DOWN",
+     "font": "title",
+     "size": 70,
+     "color": "#2f7fb8",
+     "outline": "#1f1d1a",
+     "x": 600,
+     "y": 930,
+     "in": "@eleven"
+    },
+    {
+     "type": "arrow",
+     "x": 1300,
+     "y": 700,
+     "x2": 0,
+     "y2": -560,
+     "in": "@Space",
+     "color": "#7e57c2"
+    },
+    {
+     "type": "text",
+     "text": "100 KM UP",
+     "font": "title",
+     "size": 70,
+     "color": "#7e57c2",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 90,
+     "in": "@Space"
+    },
+    {
+     "type": "sea",
+     "x": 960,
+     "y": 700,
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "HARDEST TO REACH",
+     "font": "title",
+     "size": 70,
+     "color": "#ffffff",
+     "x": 960,
+     "y": 450,
+     "in": "@hardest",
+     "box": "#e53935"
+    }
+   ]
+  },
+  {
+   "id": "d32",
+   "say": "So, a trip to the bottom of the ocean means crushing pressure, total darkness, glowing monsters, and a plastic bag waiting for you at the very bottom. Eleven kilometers down, and still, life finds a way.",
+   "bg": "abyss",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "sfx": [
+    {
+     "at": "@crushing",
+     "name": "thud",
+     "vol": 0.4
+    },
+    {
+     "at": "@darkness",
+     "name": "whoosh",
+     "vol": 0.35
+    },
+    {
+     "at": "@glowing",
+     "name": "sparkle",
+     "vol": 0.4
+    },
+    {
+     "at": "@plastic",
+     "name": "wrong",
+     "vol": 0.35
+    },
+    {
+     "at": "@life",
+     "name": "chime",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "marinesnow",
+     "x": 960,
+     "y": 540
+    },
+    {
+     "type": "bathy",
+     "x": 1500,
+     "y": 420,
+     "s": 0.7
+    },
+    {
+     "type": "angler",
+     "x": 650,
+     "y": 520,
+     "in": "@glowing"
+    },
+    {
+     "type": "plasticbag",
+     "x": 1050,
+     "y": 760,
+     "in": "@plastic"
+    },
+    {
+     "type": "fish",
+     "x": 900,
+     "y": 380,
+     "color": "#f8bbd0",
+     "s": 1.2,
+     "in": "@life"
+    },
+    {
+     "type": "text",
+     "text": "LIFE FINDS A WAY",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 160,
+     "in": "@life"
+    }
+   ]
+  },
+  {
+   "id": "d33",
+   "say": "Would you take the dive? Tell me in the comments. And if you want to come along on the next trip, you know what to do.",
+   "bg": "deep",
+   "hold": 0.8,
+   "cam": {
+    "z0": 1.06,
+    "z1": 1.0
+   },
+   "sfx": [
+    {
+     "at": "@dive",
+     "name": "bubble",
+     "vol": 0.4
+    },
+    {
+     "at": "@comments",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@trip",
+     "name": "whooshup",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "marinesnow",
+     "x": 960,
+     "y": 540
+    },
+    {
+     "type": "bathy",
+     "x": 1500,
+     "y": 300,
+     "s": 0.7
+    },
+    {
+     "type": "text",
+     "text": "WOULD YOU\nDIVE?",
+     "font": "title",
+     "size": 120,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 380,
+     "in": "@dive"
+    },
+    {
+     "type": "guy",
+     "x": 960,
+     "y": 900,
+     "pose": "float",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@dive",
+       "pose": "point",
+       "face": "excited",
+       "y": 900
+      },
+      {
+       "at": "@comments",
+       "pose": "pointUp",
+       "face": "happy",
+       "y": 900
+      },
+      {
+       "at": "@trip",
+       "pose": "wave",
+       "face": "grin",
+       "y": 900
+      }
+     ],
+     "acc": [
+      "helmet"
+     ],
+     "shirt": "#263238"
+    }
+   ]
+  }
+ ],
+ "short": {
+  "header": "What lives at the bottom of the ocean?",
+  "scenes": [
+   {
+    "id": "dx1",
+    "say": "Eleven kilometers under the sea, it's pitch black. But something is glowing.",
+    "bg": "abyss",
+    "cam": {
+     "z0": 1.06,
+     "z1": 1.0
+    },
+    "sfx": [
+     {
+      "at": "@black",
+      "name": "whoosh",
+      "vol": 0.45
+     },
+     {
+      "at": "@glowing",
+      "name": "sparkle",
+      "vol": 0.45
+     }
+    ],
+    "items": [
+     {
+      "type": "marinesnow",
+      "x": 960,
+      "y": 540
+     },
+     {
+      "type": "angler",
+      "x": 960,
+      "y": 540,
+      "s": 1.3,
+      "in": "@glowing"
+     }
+    ]
+   },
+   "d13",
+   "d14",
+   "d23",
+   {
+    "id": "do1",
+    "say": "Full video on the channel.",
+    "bg": "blue",
+    "ground": 900,
+    "hold": 0.6,
+    "items": [
+     {
+      "type": "guy",
+      "x": 600,
+      "y": 900,
+      "pose": "shrug",
+      "face": "smirk",
+      "keys": [
+       {
+        "at": "@full",
+        "pose": "pointUp",
+        "face": "excited"
+       }
+      ]
+     },
+     {
+      "type": "text",
+      "text": "FULL VIDEO\nON THE CHANNEL",
+      "font": "title",
+      "size": 96,
+      "color": "#2f7fb8",
+      "outline": "#1f1d1a",
+      "x": 1250,
+      "y": 450,
+      "in": "@full"
+     }
+    ]
+   }
+  ]
+ },
+ "extra_shorts": [
+  {
+   "header": "How deep is the deepest ocean?",
+   "title": "Mount Everest fits in here 🌊 #whatif #ocean",
+   "description": "The Mariana Trench is so deep that Everest would still be 2 km underwater. Full video on the channel! #whatif #ocean #deepsea #animation",
+   "scenes": [
+    "d02",
+    "d11",
+    "d21",
+    {
+     "id": "do2",
+     "say": "And it gets way deeper. Full video on the channel.",
+     "bg": "blue",
+     "ground": 900,
+     "hold": 0.6,
+     "items": [
+      {
+       "type": "guy",
+       "x": 600,
+       "y": 900,
+       "pose": "shrug",
+       "face": "smirk",
+       "keys": [
+        {
+         "at": "@full",
+         "pose": "pointUp",
+         "face": "excited"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "text": "FULL VIDEO\nON THE CHANNEL",
+       "font": "title",
+       "size": 96,
+       "color": "#2f7fb8",
+       "outline": "#1f1d1a",
+       "x": 1250,
+       "y": 450,
+       "in": "@full"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "thumb": {
+  "bg": "abyss",
+  "items": [
+   {
+    "type": "marinesnow",
+    "x": 960,
+    "y": 540
+   },
+   {
+    "type": "angler",
+    "x": 1350,
+    "y": 560,
+    "s": 2.0
+   },
+   {
+    "type": "bathy",
+    "x": 520,
+    "y": 380,
+    "s": 1.1,
+    "light": false
+   },
+   {
+    "type": "text",
+    "text": "11 KM\nDOWN",
+    "font": "title",
+    "size": 160,
+    "color": "#ffd54a",
+    "outline": "#1f1d1a",
+    "x": 520,
+    "y": 800
+   }
+  ]
+ },
+ "meta": {
+  "titles": [
+   "What If You Dove to the Bottom of the Ocean?",
+   "I Went 11 KM Down to the Bottom of the Ocean (Animated)",
+   "What Lives at the Bottom of the Mariana Trench?"
+  ],
+  "description": "What if you went all the way down to the deepest point of the ocean?\n\nIn this animated what-if, we dive through every layer of the ocean to the Challenger Deep, almost 11 km down in the Mariana Trench. We pass the sunlight, twilight and midnight zones, meet sperm whales, giant squid and glowing anglerfish, watch marine snow fall, find the deepest fish ever filmed, and learn why fish can't live any deeper. Plus the 1960 Trieste dive, the cracked window, and the plastic waiting at the very bottom.\n\nChapters\n0:00 The challenge\nNumbers are rounded estimates.\n\nWould you take the dive? Tell me in the comments!\n\n#whatif #ocean #deepsea #marianatrench #animation",
+  "tags": [
+   "what if",
+   "bottom of the ocean",
+   "mariana trench",
+   "challenger deep",
+   "deep sea",
+   "deep sea creatures",
+   "anglerfish",
+   "giant squid",
+   "snailfish",
+   "ocean zones",
+   "midnight zone",
+   "ocean",
+   "science",
+   "stick figure animation",
+   "hypothetical",
+   "animated story"
+  ],
+  "short_title": "What glows at the bottom of the ocean? 🌊 #whatif #ocean",
+  "short_description": "3 in 4 deep-sea animals make their own light. Full video on the channel! #whatif #deepsea #ocean #animation",
+  "pinned_comment": "Eleven kilometers down, and there was a plastic bag waiting. Would you still take the dive? 🌊👇"
+ }
+}
