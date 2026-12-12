@@ -94,7 +94,8 @@ ul.names{margin:6px 0 0;padding-left:20px}
 .cp .txt{max-height:220px;overflow:auto}
 .tip{font-size:14px;margin:10px 0 0;padding:8px 12px;border-radius:10px;background:light-dark(#eef3fb,#2a2e38)}
 .dl{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
-.dl a{display:inline-flex;align-items:center;min-height:44px;padding:8px 14px;border:2.5px solid var(--line);border-radius:10px;font-weight:800;text-decoration:none;background:light-dark(#fff6e0,#2f2a22)}
+.dl button.alt{background:light-dark(#fff6e0,#2f2a22);color:var(--ink);border-color:var(--line)}
+body.nodl .dlb{display:none}
 .swap{border-color:#e53935;background:light-dark(#fff0ee,#2d2120)}
 .swap ol{margin:6px 0 0;padding-left:20px}
 .swap.ok{opacity:.55}
@@ -115,7 +116,7 @@ details summary{cursor:pointer;font-weight:800;min-height:32px}
   <div class="wrap">
     <div>
       <h1>Estúdio Beanie Ponders</h1>
-      <p style="margin:6px 0 0;font-weight:700">Aqui vês os vídeos em 720p para os rever no telemóvel. Os ficheiros para publicar estão em HD (1440p os longos, 1080x1920 os Shorts) e seguiram na conversa, com o dia no nome: D01_12dez_…_HD.mp4.</p>
+      <p style="margin:6px 0 0;font-weight:700">Aqui vês versões leves para rever no telemóvel: o primeiro minuto de cada vídeo longo e os Shorts inteiros. A galeria só aceita 256 MB no total, por isso estão comprimidas. Publica sempre os ficheiros HD (1440p os longos, 1080x1920 os Shorts), que seguiram na conversa com o dia no nome: D01_12dez_…_HD.mp4.</p>
     </div>
     <div class="stats" id="stats"></div>
   </div>
@@ -159,9 +160,9 @@ details summary{cursor:pointer;font-weight:800;min-height:32px}
     <div class="box"><h3>YouTube: vídeo longo (18:00)</h3><ol>
       <li>No computador: YouTube Studio → Criar → Carregar vídeos → o ficheiro <span class="file">_LONGO_HD</span>.</li>
       <li>Cola o título e a descrição. Os capítulos que estão na descrição aparecem sozinhos no vídeo.</li>
-      <li>Carrega a miniatura (botão "Miniatura" no dia). Público: "Não, não é para crianças".</li>
+      <li>Carrega a miniatura (botão "Descarregar miniatura" no dia). Público: "Não, não é para crianças".</li>
       <li>Em "Mostrar mais": cola as tags. "Conteúdo alterado": Não (só é obrigatório para imagens realistas, não para animação).</li>
-      <li>Em "Elementos do vídeo": Legendas → Carregar ficheiro → "Com tempos" → o ficheiro .srt. Ecrã final: um vídeo + botão de subscrever.</li>
+      <li>Em "Elementos do vídeo": Legendas → Inglês → Carregar ficheiro → "Sem tempos" → a transcrição (.txt). O YouTube acerta os tempos sozinho. Ecrã final: um vídeo + botão de subscrever.</li>
       <li>Visibilidade → Agendar → a data e as 18:00.</li>
       <li>Quando o vídeo sair, publica o comentário fixado e fixa-o (⋮ → Fixar).</li>
     </ol></div>
@@ -241,6 +242,24 @@ let cur = 0;
 let showDay = () => {};
 const pad = (x) => String(x).padStart(2, '0');
 const todayIso = () => { const d = new Date(); return `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`; };
+const dlReady = (window.claude && window.claude.use) ? window.claude.use('downloads').catch(() => null) : Promise.resolve(null);
+dlReady.then((d) => { if (!d) document.body.classList.add('nodl'); });
+const dlMsg = (btn, text) => { const n = btn.closest('.post')?.querySelector('.dlnote'); if (n) { n.textContent = text; n.hidden = !text; } };
+const download = async (btn) => {
+  const d = await dlReady;
+  if (!d) return dlMsg(btn, 'Aqui não dá para descarregar. Abre o estúdio no claude.ai.');
+  dlMsg(btn, '');
+  try {
+    const blob = await (await fetch(btn.dataset.dl)).blob();
+    await d.save({filename: btn.dataset.name, data: blob});
+  } catch (err) {
+    const code = err && err.code;
+    if (code === 'declined') return;
+    if (code === 'rate_limited') return dlMsg(btn, 'Já há um pedido aberto. Espera um pouco e tenta outra vez.');
+    if (code === 'host_unavailable') return dlMsg(btn, 'Esta app não guarda ficheiros. Abre o estúdio no browser ou no computador.');
+    dlMsg(btn, 'Não consegui descarregar este ficheiro aqui.');
+  }
+};
 const loadDone = () => { try { return JSON.parse(localStorage.getItem('bp-done') || '{}'); } catch (err) { return {}; } };
 const copyBtn = (text) => { const id = 'c' + (n++); store.set(id, text); return `<button data-copy-text="${id}">Copiar</button>`; };
 
@@ -264,7 +283,7 @@ const render = ({eps, calendar}) => {
 
   // Publicar: os textos de um dia, por ordem, com o ficheiro HD de cada publicação
   const row = (label, text) => text ? `<div class="cp"><div class="row"><h3>${esc(label)}</h3>${copyBtn(text)}</div><p class="txt">${esc(text)}</p></div>` : '';
-  const longTip = 'Público: "Não é para crianças". Elementos do vídeo: carrega o .srt e põe o ecrã final. Quando sair, publica e fixa o comentário.';
+  const longTip = 'Público: "Não é para crianças". Elementos do vídeo: carrega a transcrição em Legendas ("Sem tempos") e põe o ecrã final. Quando sair, publica e fixa o comentário.';
   showDay = (i) => {
     if (!days.length) return;
     cur = Math.max(0, Math.min(days.length - 1, i));
@@ -282,7 +301,7 @@ const render = ({eps, calendar}) => {
         body = row('Título', p.title)
           + (others.length ? `<details class="cp"><summary>Outros títulos possíveis</summary><ul class="titles">${others.map((t) => `<li><span>${esc(t)}</span>${copyBtn(t)}</li>`).join('')}</ul></details>` : '')
           + row('Descrição (com capítulos)', p.text) + row('Tags', p.tags) + row('Comentário fixado (depois de sair)', p.pinned)
-          + `<div class="dl">${e.thumb_full ? `<a href="${esc(e.thumb_full)}" download>Miniatura (JPG 1280x720)</a>` : ''}${e.srt ? `<a href="${esc(e.srt)}" download>Legendas (.srt)</a>` : ''}</div>`
+          + `<div class="dl">${e.thumb_full ? `<button class="alt dlb" data-dl="${esc(e.thumb_full)}" data-name="${esc(p.ep)}_miniatura.jpg">Descarregar miniatura (JPG 1280x720)</button>` : ''}${e.transcript ? `<button class="alt dlb" data-dl="${esc(e.transcript)}" data-name="${esc(p.ep)}_transcricao.txt">Descarregar transcrição (legendas)</button>` : ''}</div><p class="note dlnote" hidden></p>`
           + `<p class="tip">${esc(longTip)}</p>`;
       } else if (p.where === 'YouTube Shorts') {
         body = row('Título do Short', p.title) + row('Descrição do Short', p.text)
@@ -310,7 +329,8 @@ const render = ({eps, calendar}) => {
     <div class="eph"><span class="num">${i + 1}</span><h2>${esc(e.title)}</h2><span class="note">${mmss(e.dur)} · ${e.shorts.length} Shorts</span></div>
     <div class="grid">
       <div>
-        <div class="player"><video controls preload="none" playsinline poster="media/${esc(e.id)}_thumb.jpg" src="media/${esc(e.id)}.mp4"></video></div>
+        <div class="player">${e.preview === false ? `<img src="media/${esc(e.id)}_thumb.jpg" alt="Miniatura do episódio ${i + 1}; a pré-visualização ainda está a ser preparada">` : `<video controls preload="none" playsinline poster="media/${esc(e.id)}_thumb.jpg" src="media/${esc(e.id)}.mp4"></video>`}</div>
+        <p class="note">${e.preview === false ? 'Pré-visualização a caminho. O ficheiro HD para publicar segue na conversa.' : 'Pré-visualização: o primeiro minuto, em versão leve. O vídeo completo em HD segue na conversa.'}</p>
         <div class="box"><div class="row"><h3>Títulos (escolhe um)</h3></div>
           <ul class="titles">${e.titles.map((t) => `<li><span>${esc(t)}</span>${copyBtn(t)}</li>`).join('')}</ul></div>
         <div class="box"><div class="row"><h3>Descrição</h3>${copyBtn(e.description)}</div><p class="txt">${esc(e.description)}</p></div>
@@ -318,7 +338,7 @@ const render = ({eps, calendar}) => {
         <div class="box"><div class="row"><h3>Comentário fixado</h3>${copyBtn(e.pinned)}</div><p class="txt">${esc(e.pinned)}</p></div>
       </div>
       <div>
-        <div class="shorts">${e.shorts.map((s, k) => `<div class="sh"><div class="player"><video controls preload="none" playsinline poster="${esc(s.poster)}" src="${esc(s.file)}"></video></div><p>Short ${k + 1} · ${s.dur}s</p></div>`).join('')}</div>
+        <div class="shorts">${e.shorts.filter((s) => s.preview !== false).map((s, k) => `<div class="sh"><div class="player"><video controls preload="none" playsinline poster="${esc(s.poster)}" src="${esc(s.file)}"></video></div><p>Short ${k + 1} · ${s.dur}s</p></div>`).join('')}</div>
         ${e.shorts.map((s, k) => `<div class="box"><div class="row"><h3>Short ${k + 1}: título</h3>${copyBtn(s.title)}</div><p class="txt">${esc(s.title)}</p>
           <div class="row" style="margin-top:10px"><h3>Descrição</h3>${copyBtn(s.description)}</div><p class="txt">${esc(s.description)}</p>
           <div class="row" style="margin-top:10px"><h3>TikTok e Instagram</h3>${copyBtn(s.social)}</div><p class="txt">${esc(s.social)}</p></div>`).join('')}
@@ -358,6 +378,7 @@ document.addEventListener('click', (ev) => {
     const i = days.findIndex((d) => d.posts.some((p) => !dn[`${d.day}|${p.where}`]));
     return showDay(i < 0 ? days.length - 1 : i);
   }
+  if (b.dataset.dl) return download(b);
   if (b.dataset.open) { showDay(+b.dataset.open); document.getElementById('publicar').scrollIntoView(); return; }
   if (b.dataset.copyText) copy(b, store.get(b.dataset.copyText) || '');
   else if (b.dataset.copy) copy(b, document.getElementById(b.dataset.copy).textContent);
