@@ -30,7 +30,7 @@ export const Captions: React.FC<{words: Word[]; t: number; mode: 'long' | 'short
   const groups = React.useMemo(() => groupWords(words, big ? 3 : 6, big ? 18 : 34), [words, big]);
   const g = groups.find((gg) => t >= gg.s - 0.05 && t < gg.e);
   if (!g) return null;
-  const size = big ? 92 : 58;
+  const size = big ? 104 : 58;
   const age = t - g.s;
   const pop = big ? 0.85 + 0.15 * Math.min(1, age / 0.12) : 1;
   return (

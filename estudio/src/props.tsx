@@ -265,7 +265,7 @@ const Phone: PropFC = ({it, t, k, accent}) => {
       ) : null}
       {shown.slice(-5).map((m, i) => {
         const right = m.side === 'r';
-        const bw = Math.min(w - 60, 26 + m.text.length * 15);
+        const bw = Math.min(w - 50, 30 + m.text.length * 17);
         const y = -h / 2 + 110 + i * 78;
         const x = right ? w / 2 - 24 - bw : -w / 2 + 24;
         const age = t - (m.at ?? 0);
@@ -273,7 +273,7 @@ const Phone: PropFC = ({it, t, k, accent}) => {
         return (
           <g key={i} transform={`translate(${x + bw / 2} ${y + 28}) scale(${sc}) translate(${-(x + bw / 2)} ${-(y + 28)})`}>
             <rect x={x} y={y} width={bw} height={56} rx={22} fill={right ? accent : '#ffffff'} stroke={INK} strokeWidth={3} />
-            <text x={x + bw / 2} y={y + 30} fontFamily="Kalam" fontWeight={700} fontSize={26} textAnchor="middle" dominantBaseline="middle" fill={INK}>
+            <text x={x + bw / 2} y={y + 30} fontFamily="Kalam" fontWeight={700} fontSize={30} textAnchor="middle" dominantBaseline="middle" fill={INK}>
               {m.text}
             </text>
           </g>
@@ -294,7 +294,7 @@ const Phone: PropFC = ({it, t, k, accent}) => {
 // ---------------- balões e texto ----------------
 const Bubble: PropFC = ({it, k}) => {
   const text = str(it.text, '...');
-  const size = num(it.size, 44);
+  const size = num(it.size, 54);
   const lines = text.split('\n');
   const longest = Math.max(...lines.map((l) => l.length));
   const w = num(it.w, Math.max(160, longest * size * 0.52 + 60));
@@ -378,7 +378,7 @@ const BigNum: PropFC = ({it, lt, k, accent}) => {
     <g>
       {it.circle ? <REllipse cx={0} cy={0} w={size * 3.2} h={size * 1.6} o={{stroke: str(it.color, accent), strokeWidth: 8, roughness: 2.2}} k={k} /> : null}
       <InkText x={0} y={0} text={`${str(it.prefix, '')}${fmt(v)}${str(it.suffix, '')}`} size={size} font="Luckiest Guy" fill={str(it.color, accent)} stroke={INK} sw={size * 0.08} weight={400} />
-      {label ? <InkText x={0} y={size * 0.78} text={label} size={size * 0.3} font="Kalam" fill={INK} /> : null}
+      {label ? <InkText x={0} y={size * 0.78} text={label} size={num(it.labelSize, Math.min(size * 0.3, 1500 / Math.max(8, label.length)))} font="Kalam" fill={INK} /> : null}
     </g>
   );
 };
@@ -647,8 +647,8 @@ const Arrow: PropFC = ({it, lt, k}) => {
 };
 
 const Calendar: PropFC = ({it, lt, k, accent}) => {
-  const flip = num(it.flip, 0);
-  const day = num(it.day, 1) + (flip ? Math.floor(clamp(lt / num(it.flipDur, 2)) * flip) : 0);
+  const pages = num(it.pages, 0);
+  const day = num(it.day, 1) + (pages ? Math.floor(clamp(lt / num(it.flipDur, 2)) * pages) : 0);
   const top = str(it.top, 'DAY');
   return (
     <g>
@@ -677,7 +677,9 @@ const Brain: PropFC = ({it, lt, t, k}) => {
       <RCurve pts={[[0, -120], [10, -60], [-10, 0], [10, 90]]} o={{strokeWidth: 4.5}} k={k + 2} />
       <RCurve pts={[[60, -80], [100, -40], [70, 0], [110, 40]]} o={{strokeWidth: 4.5}} k={k + 3} />
       {parts.map((p, i) => {
-        const prog = clean ? clamp((lt * p.sp - i * 0.08) / 1.5) : 0;
+        const c0 = num(it.cleanAt, -1e9);
+        const lc = c0 > -1e8 ? t - c0 : lt;
+        const prog = clean && lc > 0 ? clamp((lc * p.sp - i * 0.08) / 1.5) : 0;
         const dist = prog * 420;
         const x = p.x + Math.cos(p.ang) * dist;
         const y = p.y + Math.sin(p.ang) * dist + Math.sin(t * 3 + i) * 3;
@@ -1055,7 +1057,133 @@ const Frame: PropFC = ({it, k}) => {
   );
 };
 
+const Shade: PropFC = ({it, lt}) => {
+  const dur = num(it.fadeDur, 0.6);
+  const op = num(it.opacity, 0.92) * clamp(lt / dur);
+  return <rect x={-1000} y={-800} width={4000} height={2800} fill={str(it.color, '#0b0b12')} opacity={op} />;
+};
+
+const Glass: PropFC = ({k}) => (
+  <g>
+    <RPath d="M -40 -110 L 40 -110 L 30 0 L -30 0 Z" o={SOLID('#d6eeff', {strokeWidth: 5})} k={k} />
+    <path d="M -34 -60 L 34 -60 L 31 -2 L -31 -2 Z" fill="#7fb3ff" opacity={0.6} />
+  </g>
+);
+
+const Card: PropFC = ({it, k}) => (
+  <g>
+    <RRect x={-150} y={-95} w={300} h={190} o={SOLID(str(it.color, '#5b8def'), {strokeWidth: 6})} k={k} />
+    <rect x={-120} y={-50} width={56} height={40} rx={6} fill="#f6c945" stroke={INK} strokeWidth={3} />
+    <InkText x={0} y={50} text={str(it.text, '**** 4242')} size={40} font="Kalam" fill="#fff" />
+  </g>
+);
+
+const Letter: PropFC = ({k}) => (
+  <g>
+    <RRect x={-130} y={-85} w={260} h={170} o={SOLID('#fffaf0', {strokeWidth: 6})} k={k} />
+    <RLinear pts={[[-130, -85], [0, 10], [130, -85]]} o={{strokeWidth: 5}} k={k + 1} />
+    <rect x={70} y={-70} width={44} height={50} fill="#e57373" stroke={INK} strokeWidth={3} />
+  </g>
+);
+
+const PaperMap: PropFC = ({k}) => (
+  <g>
+    <RPath d="M -240 -150 L -80 -120 L 80 -150 L 240 -120 L 240 150 L 80 120 L -80 150 L -240 120 Z" o={SOLID('#fff3c4', {strokeWidth: 6})} k={k} />
+    <RLine x1={-80} y1={-120} x2={-80} y2={150} o={{strokeWidth: 3}} k={k + 1} />
+    <RLine x1={80} y1={-150} x2={80} y2={120} o={{strokeWidth: 3}} k={k + 2} />
+    <path d="M -180 60 q 80 -120 160 -40 t 160 -60" stroke="#e53935" strokeWidth={7} fill="none" strokeDasharray="14 12" />
+    <InkText x={150} y={-80} text="X" size={70} font="Luckiest Guy" fill="#e53935" weight={400} />
+  </g>
+);
+
+const Atm: PropFC = ({it, k}) => (
+  <g>
+    <RRect x={-120} y={-380} w={240} h={380} o={SOLID('#90a4ae', {strokeWidth: 6})} k={k} />
+    <rect x={-90} y={-340} width={180} height={120} fill={it.error ? '#ef9a9a' : '#9ad0ff'} stroke={INK} strokeWidth={4} />
+    <InkText x={0} y={-280} text={str(it.text, 'ATM')} size={40} font="Luckiest Guy" weight={400} fill={INK} />
+    <RRect x={-60} y={-190} w={120} h={14} o={SOLID(INK)} k={k + 1} />
+    <RRect x={-80} y={-150} w={160} h={90} o={SOLID('#cfd8dc', {strokeWidth: 4})} k={k + 2} />
+  </g>
+);
+
+const Crowd: PropFC = () => null;
+
+const Flag: PropFC = ({it, t, k}) => {
+  const base = str(it.color, '#2e6db4');
+  const cross = str(it.cross, '#f6c945');
+  const wave = Math.sin(t * 4) * 6;
+  return (
+    <g>
+      <RLine x1={-140} y1={-140} x2={-140} y2={260} o={{strokeWidth: 8}} k={k} />
+      <RPath d={`M -140 -140 Q -40 ${-150 + wave} 100 -140 L 100 40 Q -40 ${50 - wave} -140 40 Z`} o={SOLID(base, {strokeWidth: 5})} k={k + 1} />
+      <rect x={-85} y={-140} width={34} height={180} fill={cross} />
+      <rect x={-140} y={-67} width={240} height={34} fill={cross} />
+    </g>
+  );
+};
+
+const Castle: PropFC = ({k}) => (
+  <g>
+    <RRect x={-220} y={-260} w={440} h={260} o={SOLID('#e0d4c0', {strokeWidth: 5})} k={k} />
+    {[-220, -110, 0, 110].map((x, i) => (
+      <RRect key={i} x={x} y={-300} w={56} h={40} o={SOLID('#e0d4c0', {strokeWidth: 4.5})} k={k + 1 + i} />
+    ))}
+    <RRect x={-300} y={-420} w={110} h={420} o={SOLID('#d6c6ac', {strokeWidth: 5})} k={k + 6} />
+    <RRect x={190} y={-420} w={110} h={420} o={SOLID('#d6c6ac', {strokeWidth: 5})} k={k + 7} />
+    <RPoly pts={[[-310, -420], [-245, -520], [-180, -420]]} o={SOLID('#e57373', {strokeWidth: 5})} k={k + 8} />
+    <RPoly pts={[[180, -420], [245, -520], [310, -420]]} o={SOLID('#e57373', {strokeWidth: 5})} k={k + 9} />
+    <RPath d="M -60 0 L -60 -110 Q 0 -170 60 -110 L 60 0 Z" o={SOLID('#8d6e63', {strokeWidth: 5})} k={k + 10} />
+  </g>
+);
+
+const StormCloud: PropFC = ({it, t, k}) => {
+  const dx = Math.sin(t * 1.2) * 10;
+  return (
+    <g transform={`translate(${dx} 0)`}>
+      <RPath d="M -170 30 Q -180 -40 -110 -40 Q -90 -110 -10 -90 Q 50 -140 110 -70 Q 190 -60 170 30 Z" o={SOLID(str(it.fill, '#90a4ae'), {strokeWidth: 5})} k={k} />
+      {it.text ? <InkText x={0} y={-20} text={str(it.text, '')} size={64} font="Luckiest Guy" fill={str(it.textColor, '#ffd54a')} stroke={INK} sw={6} weight={400} /> : null}
+      {[-90, -20, 50, 120].map((x, i) => {
+        const y = 50 + ((t * 300 + i * 40) % 160);
+        return <line key={i} x1={x} y1={y} x2={x - 8} y2={y + 30} stroke="#5c8fd6" strokeWidth={5} strokeLinecap="round" />;
+      })}
+    </g>
+  );
+};
+
+const Satellite: PropFC = ({t, k}) => (
+  <g transform={`rotate(${Math.sin(t * 0.8) * 6})`}>
+    <RRect x={-170} y={-36} w={110} h={72} o={HACH('#5b8def', {strokeWidth: 4.5, hachureGap: 7})} k={k} />
+    <RRect x={60} y={-36} w={110} h={72} o={HACH('#5b8def', {strokeWidth: 4.5, hachureGap: 7})} k={k + 1} />
+    <RLine x1={-60} y1={0} x2={60} y2={0} o={{strokeWidth: 5}} k={k + 2} />
+    <RRect x={-40} y={-50} w={80} h={100} o={SOLID('#cfd8dc', {strokeWidth: 5})} k={k + 3} />
+    <RArc cx={0} cy={66} w={70} h={40} a0={0} a1={Math.PI} closed o={SOLID('#eceff1', {strokeWidth: 4})} k={k + 4} />
+  </g>
+);
+
+const Bolt: PropFC = ({it, t, k}) => {
+  const fl = it.flicker === false ? 1 : 0.75 + 0.25 * Math.abs(Math.sin(t * 37));
+  const pts: [number, number][] = [[0, -520], [-70, -260], [10, -270], [-90, 20], [-10, 10], [-120, 300], [40, -40], [-40, -30], [60, -300], [-20, -290], [60, -520]];
+  return (
+    <g opacity={fl}>
+      <polygon points={pts.map((p) => p.join(',')).join(' ')} fill="#fff59d" opacity={0.35} transform="scale(1.25)" />
+      <RPoly pts={pts} o={SOLID(str(it.color, '#ffeb3b'), {strokeWidth: 6})} k={k} />
+    </g>
+  );
+};
+
 export const PROPS: Record<string, PropFC> = {
+  shade: Shade,
+  flag: Flag,
+  castle: Castle,
+  storm: StormCloud,
+  satellite: Satellite,
+  bolt: Bolt,
+  glass: Glass,
+  card: Card,
+  letter: Letter,
+  papermap: PaperMap,
+  atm: Atm,
+  crowd: Crowd,
   bed: Bed,
   blanket: Blanket,
   window: Window,

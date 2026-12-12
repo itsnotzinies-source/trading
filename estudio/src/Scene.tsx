@@ -39,11 +39,19 @@ export const BG: Record<string, {top: string; bottom?: string; floor?: string; s
   office: {top: '#e9eef2', floor: '#c9b59a'},
   sky: {top: '#a9d8f2', bottom: '#e8f6fd', floor: '#b5d98f'},
   dusk: {top: '#f6b98f', bottom: '#cdb2e0', floor: '#8f9a6a'},
-  night: {top: '#4c5888', bottom: '#6f7cab', floor: '#3c4566', stars: true},
+  night: {top: '#5a679a', bottom: '#7d8abb', floor: '#46507a', stars: true},
   ocean: {top: '#a9d8f2', bottom: '#e8f6fd'},
   space: {top: '#252c4d', bottom: '#3b4370', stars: true},
   street: {top: '#cfe8f5', bottom: '#eef7fb', floor: '#bdbdbd'},
+  tblue: {top: '#6a9cf0', bottom: '#3f6fd1', floor: '#2f58ad'},
+  tred: {top: '#f07a6a', bottom: '#d64c3c', floor: '#a83a2e'},
+  tgreen: {top: '#7fd18a', bottom: '#43a35a', floor: '#2f7d43'},
+  tpurple: {top: '#a58cf0', bottom: '#7356d1', floor: '#5640a8'},
+  tteal: {top: '#5fd0c4', bottom: '#2f9e94', floor: '#237a72'},
+  torange: {top: '#ffb562', bottom: '#f08a24', floor: '#c46a14'},
 };
+
+const DARK = new Set(['night', 'space']);
 
 function hash(s: string) {
   let h = 7;
@@ -111,13 +119,14 @@ function enterFx(kind: string, p: number) {
 
 const ENTER_DUR: Record<string, number> = {pop: 0.4, fade: 0.4, slideL: 0.45, slideR: 0.45, slideU: 0.45, slideD: 0.45, drop: 0.7, grow: 0.5, zoom: 0.35};
 
-export const ItemView: React.FC<{it: Item; t: number; idx: number; sceneId: string; accent: string}> = ({it, t, idx, sceneId, accent}) => {
+export const ItemView: React.FC<{it: Item; t: number; idx: number; sceneId: string; accent: string; dark?: boolean}> = ({it, t, idx, sceneId, accent, dark}) => {
   const tin = it.in ?? 0;
   if (t < tin) return null;
   const enter = it.enter ?? (tin <= 0.05 ? 'none' : it.type === 'guy' ? 'fade' : 'pop');
   const pe = clamp((t - tin) / (ENTER_DUR[enter] ?? 0.4));
   let fx = enterFx(enter, pe);
   if (it.out !== undefined && it.out !== null && t >= it.out) {
+    if (it.exit === 'none') return null;
     const px = clamp((t - it.out) / 0.3);
     if (px >= 1) return null;
     const ex = it.exit ?? 'fade';
@@ -130,7 +139,7 @@ export const ItemView: React.FC<{it: Item; t: number; idx: number; sceneId: stri
     const st = guyState(it, t);
     const piv = `translate(${st.x} ${st.y - 200 * st.s}) scale(${fx.sc} ${fx.sc * fx.sy}) translate(${-st.x} ${-(st.y - 200 * st.s)})`;
     return (
-      <g opacity={fx.op} transform={`translate(${fx.dx} ${fx.dy}) ${piv}`}>
+      <g opacity={fx.op} transform={`translate(${fx.dx} ${fx.dy}) ${piv}`} filter={it.halo !== false || dark ? 'url(#halo)' : undefined}>
         <Guy it={it} t={t} seed={k % 97} />
       </g>
     );
@@ -179,26 +188,60 @@ export const SceneView: React.FC<{sc: SceneData; accent: string; frameOverride?:
   const groundY = sc.ground === undefined || sc.ground === false ? null : sc.ground === true ? 900 : sc.ground;
   const boil = Math.floor(f / 3);
   const flash = sc.flash ? clamp(1 - t / 0.25) : 0;
+  const freezeOn = sc.freezeAt !== undefined && sc.freezeAt !== null && t >= sc.freezeAt && (sc.unfreezeAt === undefined || sc.unfreezeAt === null || t < sc.unfreezeAt);
+  const ring = freezeOn ? clamp((t - (sc.freezeAt as number)) / 0.7) : 1;
   return (
     <SceneCtx.Provider value={{t, words: sc.words, dur: sc.dur, fps, accent}}>
       <BoilCtx.Provider value={boil}>
         <AbsoluteFill style={{background: bg.bottom ? `linear-gradient(${bg.top}, ${bg.bottom})` : bg.top, overflow: 'hidden'}}>
           <svg viewBox="0 0 1920 1080" width="100%" height="100%" style={{position: 'absolute', inset: 0}}>
+            <defs>
+              <filter id="halo" x="-20%" y="-20%" width="140%" height="140%">
+                <feMorphology in="SourceAlpha" operator="dilate" radius="5" result="d" />
+                <feFlood floodColor="#fffaf0" result="w" />
+                <feComposite in="w" in2="d" operator="in" result="o" />
+                <feMerge>
+                  <feMergeNode in="o" />
+                  <feMergeNode in="SourceGraphic" />
+                </feMerge>
+              </filter>
+            </defs>
             <g transform={camera(sc, t)}>
               {bg.stars ? <StarsBg t={t} /> : null}
               {groundY !== null ? (
                 <g>
                   <rect x={-800} y={groundY} width={3520} height={900} fill={bg.floor ?? '#e2cba8'} />
-                  <RLine x1={-800} y1={groundY} x2={2720} y2={groundY} o={{strokeWidth: 6, roughness: 1.2}} k={3} />
+                  <RLine x1={-800} y1={groundY} x2={2720} y2={groundY} o={{strokeWidth: 6, roughness: 0.5, bowing: 0.2, disableMultiStroke: true}} k={3} />
                 </g>
               ) : null}
-              {sc.items.map((it, i) => (
-                <ItemView key={i} it={it} t={t} idx={i} sceneId={sc.id} accent={accent} />
-              ))}
+              {sc.items.map((it, i) => {
+                const frozen = sc.freezeAt !== undefined && sc.freezeAt !== null && t >= sc.freezeAt && !it.live && (sc.unfreezeAt === undefined || sc.unfreezeAt === null || t < sc.unfreezeAt);
+                const ti = frozen ? (sc.freezeAt as number) : t;
+                const view = <ItemView key={i} it={it} t={ti} idx={i} sceneId={sc.id} accent={accent} dark={DARK.has(sc.bg ?? 'paper')} />;
+                return frozen ? (
+                  <BoilCtx.Provider key={i} value={Math.floor(((sc.freezeAt as number) * fps) / 3)}>
+                    {view}
+                  </BoilCtx.Provider>
+                ) : (
+                  view
+                );
+              })}
             </g>
           </svg>
           <Img src={staticFile('paper.png')} style={{position: 'absolute', inset: 0, width: '100%', height: '100%', mixBlendMode: 'multiply', opacity: 0.5}} />
           <AbsoluteFill style={{background: 'radial-gradient(ellipse at center, rgba(0,0,0,0) 62%, rgba(60,40,20,0.16) 100%)'}} />
+          {freezeOn ? (
+            <>
+              <AbsoluteFill style={{background: 'rgba(90,150,255,0.13)', mixBlendMode: 'multiply'}} />
+              {ring < 1 ? (
+                <AbsoluteFill style={{pointerEvents: 'none'}}>
+                  <svg viewBox="0 0 1920 1080" width="100%" height="100%">
+                    <circle cx={sc.freezeX ?? 960} cy={sc.freezeY ?? 540} r={ring * 2200} fill="none" stroke="#bfe0ff" strokeWidth={40 * (1 - ring)} opacity={1 - ring} />
+                  </svg>
+                </AbsoluteFill>
+              ) : null}
+            </>
+          ) : null}
           {children}
           {flash > 0 ? <AbsoluteFill style={{background: '#fff', opacity: flash}} /> : null}
         </AbsoluteFill>

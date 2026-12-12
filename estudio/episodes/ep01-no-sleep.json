@@ -1,0 +1,1418 @@
+{
+ "id": "ep01-no-sleep",
+ "title": "What If You Never Had to Sleep Again?",
+ "voice": "am_michael",
+ "speed": 1.05,
+ "accent": "#f2a541",
+ "captions": "long",
+ "music": {
+  "mood": "curious",
+  "seed": 3,
+  "vol": 0.09
+ },
+ "scenes": [
+  {
+   "id": "s01",
+   "say": "It's 3 a.m. You should be exhausted. But you're not. In fact, you'll never feel tired again.",
+   "bg": "bedroom",
+   "ground": 900,
+   "cam": {
+    "z0": 1.35,
+    "z1": 1.1,
+    "x0": 860,
+    "y0": 720,
+    "x1": 980,
+    "y1": 600,
+    "punch": [
+     {
+      "at": "@never",
+      "amt": 0.1
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "clock",
+     "vol": 0.3
+    }
+   ],
+   "items": [
+    {
+     "type": "window",
+     "x": 1500,
+     "y": 400,
+     "sky": "night"
+    },
+    {
+     "type": "nightstand",
+     "x": 1220,
+     "y": 900
+    },
+    {
+     "type": "digital",
+     "x": 1220,
+     "y": 720,
+     "s": 0.55,
+     "text": "3:00"
+    },
+    {
+     "type": "bed",
+     "x": 820,
+     "y": 900,
+     "blanket": false
+    },
+    {
+     "type": "guy",
+     "x": 830,
+     "y": 900,
+     "pose": "lieAwake",
+     "face": "blank",
+     "keys": [
+      {
+       "at": "@exhausted",
+       "face": "tired"
+      },
+      {
+       "at": "@not",
+       "face": "wow"
+      },
+      {
+       "at": "@never",
+       "face": "excited"
+      }
+     ]
+    },
+    {
+     "type": "blanket",
+     "x": 790,
+     "y": 790,
+     "w": 270
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "say": "Starting tonight, your body simply doesn't need sleep. No naps. No yawns. No alarm clocks. Ever.",
+   "bg": "blue",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05,
+    "punch": [
+     {
+      "at": "@ever",
+      "amt": 0.12
+     }
+    ],
+    "shake": [
+     {
+      "at": "@ever",
+      "dur": 0.4,
+      "amt": 10
+     }
+    ]
+   },
+   "items": [
+    {
+     "type": "guy",
+     "x": 480,
+     "y": 900,
+     "pose": "stand",
+     "face": "wow",
+     "keys": [
+      {
+       "at": "@body",
+       "pose": "present",
+       "face": "neutral"
+      },
+      {
+       "at": "@ever",
+       "pose": "shock",
+       "face": "excited"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "NAPS",
+     "font": "title",
+     "size": 100,
+     "x": 1050,
+     "y": 300,
+     "in": "@naps"
+    },
+    {
+     "type": "mark",
+     "kind": "x",
+     "x": 1050,
+     "y": 300,
+     "s": 1.1,
+     "in": "@naps+0.3"
+    },
+    {
+     "type": "text",
+     "text": "YAWNS",
+     "font": "title",
+     "size": 100,
+     "x": 1500,
+     "y": 300,
+     "in": "@yawns"
+    },
+    {
+     "type": "mark",
+     "kind": "x",
+     "x": 1500,
+     "y": 300,
+     "s": 1.1,
+     "in": "@yawns+0.3"
+    },
+    {
+     "type": "clock",
+     "alarm": true,
+     "x": 1275,
+     "y": 560,
+     "r": 85,
+     "in": "@alarm"
+    },
+    {
+     "type": "mark",
+     "kind": "x",
+     "x": 1275,
+     "y": 560,
+     "s": 1.3,
+     "in": "@clocks"
+    },
+    {
+     "type": "text",
+     "text": "EVER.",
+     "font": "title",
+     "size": 170,
+     "color": "#f2a541",
+     "outline": "#1f1d1a",
+     "x": 1275,
+     "y": 800,
+     "in": "@ever",
+     "enter": "zoom"
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "say": "Sounds weird, but think about it. The average person spends about a third of their life asleep. That's roughly 26 years with your eyes closed.",
+   "bg": "paper",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06,
+    "punch": [
+     {
+      "at": "@26",
+      "amt": 0.1
+     }
+    ]
+   },
+   "items": [
+    {
+     "type": "guy",
+     "x": 440,
+     "y": 900,
+     "pose": "think",
+     "face": "think",
+     "keys": [
+      {
+       "at": "@average",
+       "pose": "present",
+       "face": "neutral"
+      },
+      {
+       "at": "@26",
+       "pose": "shock",
+       "face": "shock"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "1/3",
+     "font": "title",
+     "size": 260,
+     "color": "#5b8def",
+     "outline": "#1f1d1a",
+     "x": 1250,
+     "y": 400,
+     "in": "@third",
+     "out": "@roughly"
+    },
+    {
+     "type": "text",
+     "text": "of your life... asleep",
+     "size": 70,
+     "x": 1250,
+     "y": 640,
+     "in": "@asleep",
+     "out": "@roughly"
+    },
+    {
+     "type": "zzz",
+     "x": 1600,
+     "y": 300,
+     "in": "@asleep",
+     "out": "@roughly"
+    },
+    {
+     "type": "bignum",
+     "value": 26,
+     "label": "YEARS WITH YOUR EYES CLOSED",
+     "size": 280,
+     "x": 1200,
+     "y": 420,
+     "in": "@26",
+     "circle": true
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "say": "So now you've got 8 extra hours, every single day. That's almost 3,000 hours a year.",
+   "bg": "yellow",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "items": [
+    {
+     "type": "guy",
+     "x": 300,
+     "y": 900,
+     "pose": "stand",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@extra",
+       "pose": "hips",
+       "face": "smirk"
+      },
+      {
+       "at": "@almost",
+       "pose": "cheer",
+       "face": "excited"
+      }
+     ]
+    },
+    {
+     "type": "calendar",
+     "x": 820,
+     "y": 420,
+     "day": 1,
+     "pages": 30,
+     "flipDur": 3.5,
+     "top": "DAY",
+     "out": "@almost"
+    },
+    {
+     "type": "clock",
+     "x": 1320,
+     "y": 420,
+     "r": 120,
+     "h": 7,
+     "spin": 8,
+     "out": "@almost"
+    },
+    {
+     "type": "text",
+     "text": "+8 HOURS A DAY",
+     "font": "title",
+     "size": 80,
+     "marker": "#ffffff",
+     "x": 1070,
+     "y": 700,
+     "in": "@extra",
+     "out": "@almost"
+    },
+    {
+     "type": "bignum",
+     "value": 2920,
+     "label": "BONUS HOURS EVERY YEAR",
+     "size": 230,
+     "x": 1100,
+     "y": 420,
+     "in": "@almost",
+     "countDur": 1.4
+    },
+    {
+     "type": "confetti",
+     "x": 960,
+     "y": 0,
+     "in": "@year",
+     "sfx": false
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "say": "According to the U.S. Foreign Service Institute, learning a language like Spanish takes around 600 to 750 hours of class. So you could learn four new languages a year. In your pajamas.",
+   "bg": "office",
+   "ground": 900,
+   "cam": {
+    "z0": 1.08,
+    "z1": 1.0,
+    "x0": 1000,
+    "y0": 600
+   },
+   "items": [
+    {
+     "type": "shelf",
+     "x": 1640,
+     "y": 900
+    },
+    {
+     "type": "chair",
+     "x": 880,
+     "y": 900
+    },
+    {
+     "type": "guy",
+     "x": 905,
+     "y": 900,
+     "pose": "type",
+     "face": "determined",
+     "keys": [
+      {
+       "at": "@four",
+       "face": "excited"
+      },
+      {
+       "at": "@pajamas",
+       "pose": "sitThink",
+       "face": "grin"
+      }
+     ]
+    },
+    {
+     "type": "desk",
+     "x": 1200,
+     "y": 900
+    },
+    {
+     "type": "laptop",
+     "x": 1180,
+     "y": 740,
+     "text": "¡Hola!"
+    },
+    {
+     "type": "books",
+     "x": 1340,
+     "y": 740,
+     "n": 3
+    },
+    {
+     "type": "text",
+     "text": "600–750 HOURS",
+     "font": "title",
+     "size": 80,
+     "marker": "#ffd54a",
+     "x": 640,
+     "y": 170,
+     "in": "@600"
+    },
+    {
+     "type": "bubble",
+     "text": "Hola!",
+     "x": 450,
+     "y": 380,
+     "in": "@four",
+     "tail": "br"
+    },
+    {
+     "type": "bubble",
+     "text": "Bonjour!",
+     "x": 820,
+     "y": 360,
+     "in": "@new",
+     "tail": "b"
+    },
+    {
+     "type": "bubble",
+     "text": "Ciao!",
+     "x": 1200,
+     "y": 360,
+     "in": "@languages",
+     "tail": "bl"
+    },
+    {
+     "type": "bubble",
+     "text": "Olá!",
+     "x": 1530,
+     "y": 380,
+     "in": "@year",
+     "tail": "bl"
+    },
+    {
+     "type": "mark",
+     "kind": "heart",
+     "x": 1000,
+     "y": 520,
+     "s": 0.5,
+     "in": "@pajamas",
+     "sfx": "boing"
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "say": "Night one is amazing. The city is quiet. You clean your whole apartment, finish a book, and start a podcast nobody asked for.",
+   "bg": "night",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "items": [
+    {
+     "type": "moon",
+     "x": 1650,
+     "y": 170,
+     "r": 60
+    },
+    {
+     "type": "skyline",
+     "x": 960,
+     "y": 900,
+     "w": 2200,
+     "n": 10,
+     "night": true,
+     "lit": 0.08,
+     "seed": 4
+    },
+    {
+     "type": "text",
+     "text": "NIGHT 1",
+     "font": "title",
+     "size": 110,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 330,
+     "y": 150
+    },
+    {
+     "type": "guy",
+     "x": 760,
+     "y": 900,
+     "pose": "stand",
+     "face": "happy",
+     "shirt": false,
+     "keys": [
+      {
+       "at": "@clean",
+       "pose": "sweep",
+       "hold": "broom",
+       "face": "determined"
+      },
+      {
+       "at": "@finish",
+       "pose": "read",
+       "hold": "book",
+       "face": "neutral"
+      },
+      {
+       "at": "@podcast",
+       "pose": "mic",
+       "hold": "mic",
+       "face": "excited",
+       "talk": true
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "LISTENERS: 0",
+     "font": "title",
+     "size": 70,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1250,
+     "y": 420,
+     "in": "@nobody"
+    },
+    {
+     "type": "bird",
+     "x": 1450,
+     "y": 600,
+     "in": "@nobody+0.3",
+     "sfx": "chirp"
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "say": "Night two, it gets a little lonely. Everyone you know is asleep, and your group chat has been silent for six hours.",
+   "bg": "lavender",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.07,
+    "x1": 1000
+   },
+   "sfx": [
+    {
+     "at": "@asleep",
+     "name": "pop",
+     "vol": 0.3
+    },
+    {
+     "at": "@silent",
+     "name": "pop",
+     "vol": 0.3
+    },
+    {
+     "at": "@hours",
+     "name": "pop",
+     "vol": 0.3
+    }
+   ],
+   "items": [
+    {
+     "type": "text",
+     "text": "NIGHT 2",
+     "font": "title",
+     "size": 110,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 400,
+     "y": 160
+    },
+    {
+     "type": "guy",
+     "x": 560,
+     "y": 900,
+     "pose": "sitPhone",
+     "hold": "phone",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@lonely",
+       "face": "sad"
+      },
+      {
+       "at": "@silent",
+       "face": "worried"
+      }
+     ]
+    },
+    {
+     "type": "phone",
+     "x": 1250,
+     "y": 460,
+     "s": 1.15,
+     "head": "Group chat",
+     "msgs": [
+      {
+       "text": "anyone up?",
+       "side": "r",
+       "at": "@asleep"
+      },
+      {
+       "text": "hello??",
+       "side": "r",
+       "at": "@silent"
+      },
+      {
+       "text": "guys",
+       "side": "r",
+       "at": "@hours"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "6 hours, 0 replies",
+     "size": 56,
+     "x": 1250,
+     "y": 820,
+     "in": "@hours"
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "say": "But here's the catch. Sleep isn't just resting. While you sleep, your brain switches on a kind of cleaning system that flushes out waste that builds up while you're awake. Scientists call it the [glymphatic](/ɡlɪmfˈæɾɪk/) system.",
+   "bg": "pink",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.08,
+    "x1": 1000,
+    "y1": 500,
+    "punch": [
+     {
+      "at": "@catch",
+      "amt": 0.08
+     }
+    ]
+   },
+   "items": [
+    {
+     "type": "guy",
+     "x": 330,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@catch",
+       "pose": "point",
+       "face": "worried"
+      },
+      {
+       "at": "@brain",
+       "pose": "present",
+       "face": "neutral"
+      },
+      {
+       "at": "@scientists",
+       "pose": "pointUp",
+       "face": "smirk"
+      }
+     ]
+    },
+    {
+     "type": "mark",
+     "kind": "!",
+     "x": 520,
+     "y": 330,
+     "in": "@catch",
+     "out": "@brain"
+    },
+    {
+     "type": "brain",
+     "x": 1080,
+     "y": 450,
+     "s": 1.5,
+     "clean": true,
+     "cleanAt": "@flushes",
+     "in": "@brain"
+    },
+    {
+     "type": "arrow",
+     "x": 1350,
+     "y": 380,
+     "x2": 260,
+     "y2": -120,
+     "in": "@flushes+0.3"
+    },
+    {
+     "type": "arrow",
+     "x": 820,
+     "y": 380,
+     "x2": -230,
+     "y2": -140,
+     "bend": -0.25,
+     "in": "@flushes+0.5"
+    },
+    {
+     "type": "text",
+     "text": "GLYMPHATIC SYSTEM",
+     "font": "title",
+     "size": 80,
+     "marker": "#ffd54a",
+     "x": 1080,
+     "y": 800,
+     "in": "@glymphatic"
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "say": "Some animals have a trick. Dolphins can rest one half of their brain at a time, so they keep swimming and breathing. Your superpower would have to do something like that, cleaning your brain while you're wide awake.",
+   "bg": "ocean",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "splash",
+     "vol": 0.35
+    }
+   ],
+   "items": [
+    {
+     "type": "sun",
+     "x": 260,
+     "y": 190,
+     "r": 70
+    },
+    {
+     "type": "cloud",
+     "x": 760,
+     "y": 170,
+     "w": 240
+    },
+    {
+     "type": "cloud",
+     "x": 1500,
+     "y": 120,
+     "w": 300
+    },
+    {
+     "type": "dolphin",
+     "x": 650,
+     "y": 650,
+     "s": 1.1,
+     "sleepy": true,
+     "to": [
+      {
+       "at": "end",
+       "x": 1000
+      }
+     ]
+    },
+    {
+     "type": "sea",
+     "x": 960,
+     "y": 680
+    },
+    {
+     "type": "thought",
+     "text": "half of me\nis asleep...",
+     "x": 1100,
+     "y": 330,
+     "w": 420,
+     "h": 250,
+     "tx": -260,
+     "ty": 260,
+     "in": "@half",
+     "out": "@superpower"
+    },
+    {
+     "type": "brain",
+     "x": 1450,
+     "y": 330,
+     "s": 0.6,
+     "clean": true,
+     "cleanAt": "@cleaning",
+     "in": "@superpower"
+    },
+    {
+     "type": "text",
+     "text": "WIDE AWAKE",
+     "font": "title",
+     "size": 76,
+     "color": "#f2a541",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 560,
+     "in": "@wide"
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "say": "Because for normal humans, skipping sleep goes badly. Back in 1963, a 17-year-old named Randy Gardner stayed awake for 264 hours. That's 11 days. By the end, he had trouble concentrating, remembering things, and he even started seeing things that weren't there.",
+   "bg": "peach",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06,
+    "punch": [
+     {
+      "at": "@264",
+      "amt": 0.1
+     }
+    ]
+   },
+   "items": [
+    {
+     "type": "guy",
+     "x": 480,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "acc": [
+      "hair"
+     ],
+     "shirt": "#e57373",
+     "keys": [
+      {
+       "at": "@stayed",
+       "pose": "tired",
+       "face": "tired"
+      },
+      {
+       "at": "@trouble",
+       "face": "dizzy"
+      },
+      {
+       "at": "@seeing",
+       "pose": "scared",
+       "face": "scared"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "1963",
+     "font": "title",
+     "size": 90,
+     "x": 1250,
+     "y": 170,
+     "in": "@1963",
+     "out": "@end"
+    },
+    {
+     "type": "bignum",
+     "value": 264,
+     "label": "HOURS AWAKE",
+     "size": 260,
+     "x": 1250,
+     "y": 430,
+     "in": "@264",
+     "out": "@11"
+    },
+    {
+     "type": "calendar",
+     "x": 1250,
+     "y": 470,
+     "day": 1,
+     "pages": 10,
+     "flipDur": 1.2,
+     "top": "DAY",
+     "in": "@11",
+     "out": "@seeing"
+    },
+    {
+     "type": "mark",
+     "kind": "?",
+     "x": 760,
+     "y": 360,
+     "in": "@trouble",
+     "size": 130
+    },
+    {
+     "type": "mark",
+     "kind": "?",
+     "x": 300,
+     "y": 300,
+     "in": "@remembering",
+     "size": 110,
+     "rot": -15
+    },
+    {
+     "type": "dolphin",
+     "x": 1250,
+     "y": 420,
+     "s": 0.8,
+     "in": "@seeing",
+     "float": 20,
+     "sfx": "magic"
+    },
+    {
+     "type": "cloud",
+     "x": 1550,
+     "y": 250,
+     "w": 200,
+     "in": "@weren't",
+     "fill": "#f8bbd0"
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "say": "And there's something else you'd lose. Dreams. Most vivid dreams happen during REM sleep. No sleep, no dreams. No flying over your city. No showing up to school in your underwear.",
+   "bg": "lavender",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "items": [
+    {
+     "type": "guy",
+     "x": 520,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@dreams",
+       "pose": "think",
+       "face": "think"
+      },
+      {
+       "at": "@dreams#3",
+       "pose": "sad",
+       "face": "sad"
+      },
+      {
+       "at": "@underwear",
+       "pose": "facepalm",
+       "face": "worried"
+      }
+     ]
+    },
+    {
+     "type": "thought",
+     "x": 1200,
+     "y": 360,
+     "w": 620,
+     "h": 400,
+     "tx": -460,
+     "ty": 300,
+     "in": "@dreams"
+    },
+    {
+     "type": "text",
+     "text": "REM",
+     "font": "title",
+     "size": 120,
+     "color": "#8e7cc3",
+     "outline": "#1f1d1a",
+     "x": 1200,
+     "y": 360,
+     "in": "@REM",
+     "out": "@flying"
+    },
+    {
+     "type": "skyline",
+     "x": 1200,
+     "y": 480,
+     "s": 0.25,
+     "w": 1800,
+     "n": 8,
+     "seed": 2,
+     "in": "@flying",
+     "out": "@showing",
+     "enter": "fade"
+    },
+    {
+     "type": "guy",
+     "x": 1180,
+     "y": 420,
+     "s": 0.32,
+     "pose": "fly",
+     "face": "happy",
+     "in": "@flying",
+     "out": "@showing",
+     "acc": [
+      "beanie"
+     ]
+    },
+    {
+     "type": "sign",
+     "text": "SCHOOL",
+     "x": 1310,
+     "y": 520,
+     "s": 0.45,
+     "in": "@showing"
+    },
+    {
+     "type": "guy",
+     "x": 1120,
+     "y": 520,
+     "s": 0.36,
+     "pose": "shock",
+     "face": "shock",
+     "in": "@showing",
+     "acc": [
+      "beanie"
+     ]
+    },
+    {
+     "type": "mark",
+     "kind": "x",
+     "x": 1200,
+     "y": 360,
+     "s": 2.2,
+     "in": "@dreams#3",
+     "out": "@flying"
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "say": "Now imagine everyone got this power. Cities would run 24 hours a day. Rush hour at 4 in the morning. And the night shift? That's just... a shift.",
+   "bg": "night",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "items": [
+    {
+     "type": "moon",
+     "x": 1700,
+     "y": 160,
+     "r": 55
+    },
+    {
+     "type": "skyline",
+     "x": 960,
+     "y": 820,
+     "w": 2200,
+     "n": 10,
+     "night": true,
+     "lit": 0.85,
+     "seed": 7,
+     "in": "@cities",
+     "enter": "fade"
+    },
+    {
+     "type": "road",
+     "x": 960,
+     "y": 820,
+     "moving": true
+    },
+    {
+     "type": "car",
+     "x": -200,
+     "y": 870,
+     "moving": true,
+     "color": "#e57373",
+     "in": "@rush",
+     "enter": "none",
+     "to": [
+      {
+       "at": "end",
+       "x": 2200
+      }
+     ]
+    },
+    {
+     "type": "car",
+     "x": -700,
+     "y": 870,
+     "moving": true,
+     "color": "#64b5f6",
+     "in": "@rush",
+     "enter": "none",
+     "to": [
+      {
+       "at": "end",
+       "x": 1700
+      }
+     ]
+    },
+    {
+     "type": "car",
+     "x": -1200,
+     "y": 870,
+     "moving": true,
+     "color": "#ffd54a",
+     "in": "@rush",
+     "enter": "none",
+     "sfx": "honk",
+     "to": [
+      {
+       "at": "end",
+       "x": 1200
+      }
+     ]
+    },
+    {
+     "type": "digital",
+     "x": 1600,
+     "y": 330,
+     "s": 0.7,
+     "text": "4:00",
+     "in": "@4"
+    },
+    {
+     "type": "text",
+     "text": "NIGHT SHIFT",
+     "font": "title",
+     "size": 110,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 900,
+     "y": 300,
+     "in": "@night"
+    },
+    {
+     "type": "mark",
+     "kind": "x",
+     "x": 700,
+     "y": 300,
+     "s": 1.2,
+     "in": "@just"
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "say": "So, would you take it? 26 extra years, but no dreams, ever again. Tell me in the comments.",
+   "bg": "paper",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "items": [
+    {
+     "type": "guy",
+     "x": 650,
+     "y": 900,
+     "pose": "shrug",
+     "face": "think",
+     "keys": [
+      {
+       "at": "@26",
+       "pose": "present",
+       "face": "happy"
+      },
+      {
+       "at": "@dreams",
+       "pose": "sad",
+       "face": "sad"
+      },
+      {
+       "at": "@tell",
+       "pose": "point",
+       "face": "smirk"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "+26 YEARS",
+     "font": "title",
+     "size": 100,
+     "marker": "#a5d6a7",
+     "x": 1250,
+     "y": 300,
+     "in": "@26"
+    },
+    {
+     "type": "mark",
+     "kind": "check",
+     "x": 1600,
+     "y": 300,
+     "in": "@years"
+    },
+    {
+     "type": "text",
+     "text": "NO DREAMS",
+     "font": "title",
+     "size": 100,
+     "marker": "#ef9a9a",
+     "x": 1250,
+     "y": 520,
+     "in": "@dreams"
+    },
+    {
+     "type": "mark",
+     "kind": "x",
+     "x": 1600,
+     "y": 520,
+     "in": "@ever"
+    },
+    {
+     "type": "arrow",
+     "x": 1250,
+     "y": 700,
+     "x2": 180,
+     "y2": 230,
+     "in": "@comments"
+    }
+   ]
+  },
+  {
+   "id": "s14",
+   "say": "And if you're still awake, hit subscribe. Me? I'm going to bed.",
+   "bg": "bedroom",
+   "ground": 900,
+   "hold": 1.8,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.12,
+    "x1": 1050,
+    "y1": 620
+   },
+   "sfx": [
+    {
+     "at": "@bed+0.6",
+     "name": "snore",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "window",
+     "x": 1500,
+     "y": 380,
+     "sky": "night"
+    },
+    {
+     "type": "bed",
+     "x": 1100,
+     "y": 900,
+     "blanket": false
+    },
+    {
+     "type": "guy",
+     "x": 560,
+     "y": 900,
+     "pose": "wave",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@me",
+       "pose": "stretch",
+       "face": "sleepy"
+      },
+      {
+       "at": "@bed",
+       "pose": "lie",
+       "face": "asleep",
+       "x": 1110
+      }
+     ]
+    },
+    {
+     "type": "blanket",
+     "x": 1070,
+     "y": 790,
+     "w": 270,
+     "in": "@bed+0.15",
+     "enter": "fade"
+    },
+    {
+     "type": "text",
+     "text": "SUBSCRIBE",
+     "font": "title",
+     "size": 76,
+     "color": "#ffffff",
+     "box": "#e53935",
+     "x": 600,
+     "y": 300,
+     "in": "@subscribe",
+     "out": "@bed"
+    },
+    {
+     "type": "zzz",
+     "x": 940,
+     "y": 700,
+     "in": "@bed+0.5",
+     "enter": "fade"
+    }
+   ]
+  }
+ ],
+ "short": {
+  "header": "What if you never slept again?",
+  "scenes": [
+   "s01",
+   "s02",
+   "s03",
+   "s10",
+   {
+    "id": "so1",
+    "say": "And that's just the beginning. Watch the full video on the channel.",
+    "bg": "paper",
+    "ground": 900,
+    "hold": 0.6,
+    "items": [
+     {
+      "type": "guy",
+      "x": 600,
+      "y": 900,
+      "pose": "point",
+      "face": "happy",
+      "keys": [
+       {
+        "at": "@full",
+        "pose": "pointUp",
+        "face": "excited"
+       }
+      ]
+     },
+     {
+      "type": "text",
+      "text": "FULL VIDEO\nON THE CHANNEL",
+      "font": "title",
+      "size": 96,
+      "color": "#f2a541",
+      "outline": "#1f1d1a",
+      "x": 1200,
+      "y": 450,
+      "in": "@full"
+     }
+    ]
+   }
+  ]
+ },
+ "thumb": {
+  "bg": "tblue",
+  "ground": 1000,
+  "items": [
+   {
+    "type": "burst",
+    "x": 560,
+    "y": 520,
+    "r": 420,
+    "color": "#ffffff"
+   },
+   {
+    "type": "guy",
+    "x": 560,
+    "y": 1040,
+    "s": 1.75,
+    "pose": "shock",
+    "face": "shock"
+   },
+   {
+    "type": "text",
+    "text": "NEVER\nSLEEP\nAGAIN?",
+    "font": "title",
+    "size": 190,
+    "color": "#ffd54a",
+    "outline": "#1f1d1a",
+    "x": 1360,
+    "y": 520
+   },
+   {
+    "type": "zzz",
+    "x": 1060,
+    "y": 250,
+    "s": 1.4,
+    "color": "#ffffff"
+   },
+   {
+    "type": "mark",
+    "kind": "x",
+    "x": 1080,
+    "y": 170,
+    "s": 1.2
+   }
+  ]
+ },
+ "meta": {
+  "titles": [
+   "What If You Never Had to Sleep Again?",
+   "What If You Never Needed Sleep? (26 Extra Years...)",
+   "I Stopped Sleeping Forever. Here's What Happened"
+  ],
+  "description": "What if, starting tonight, you never needed to sleep again? You'd get about 26 extra years of life awake — but your brain would lose its nightly cleaning system, and you'd never dream again.\n\nIn this animated what-if, we look at what you could do with 2,920 bonus hours a year, why sleep is more than just rest (the glymphatic system), how dolphins cheat with half-brain sleep, and what happened when a 17-year-old stayed awake for 264 hours in 1963.\n\nWould you take the deal? Tell me in the comments.\n\n#whatif #animation #sleep #science #storytime",
+  "tags": [
+   "what if",
+   "what if you never slept",
+   "sleep",
+   "no sleep",
+   "animation",
+   "stick figure animation",
+   "science",
+   "brain",
+   "glymphatic system",
+   "randy gardner",
+   "dolphin sleep",
+   "what if scenario",
+   "hypothetical",
+   "animated story"
+  ],
+  "short_title": "What if you never slept again? 😳 #whatif #animation",
+  "short_description": "26 extra years... but there's a catch. Full video on the channel! #whatif #sleep #animation #science",
+  "pinned_comment": "Would YOU take the deal? 26 extra years awake… but no dreams ever again. 👇"
+ }
+}

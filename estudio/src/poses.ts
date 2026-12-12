@@ -51,8 +51,8 @@ export const POSES: Record<string, Pose> = {
   sitSad: P({lean: 18, head: 28, ls: 10, le: 20, rs: 15, re: 20, lh: 88, lk: 88, rh: 92, rk: 92, free: 1}),
   type: P({lean: 6, head: 12, ls: 52, le: 55, rs: 58, re: 50, lh: 88, lk: 88, rh: 92, rk: 92, free: 1}),
   sitPhone: P({lean: 6, head: 20, ls: 15, le: 30, rs: 48, re: 118, lh: 88, lk: 88, rh: 92, rk: 92, free: 1}),
-  lie: P({rot: -90, ls: -6, le: 4, rs: 6, re: 4, lh: -2, lk: 0, rh: 2, rk: 0, free: 1}),
-  lieAwake: P({rot: -90, head: -8, ls: -20, le: 30, rs: 20, re: 30, lh: -2, lk: 0, rh: 2, rk: 0, free: 1}),
+  lie: P({rot: -90, ls: -6, le: 4, rs: 6, re: 4, lh: -2, lk: 0, rh: 2, rk: 0, free: 1, dy: 22}),
+  lieAwake: P({rot: -90, head: -8, ls: -8, le: 6, rs: 8, re: 6, lh: -2, lk: 0, rh: 2, rk: 0, free: 1, dy: 22}),
   walk: P({}),
   run: P({lean: 14, le: 95, re: 95}),
   jump: P({ls: -138, le: -15, rs: 138, re: 15, lh: 20, lk: 50, rh: 30, rk: 60, free: 1}),
@@ -64,10 +64,15 @@ export const POSES: Record<string, Pose> = {
   mic: P({head: 4, rs: 60, re: 100, ls: -10, le: 30}),
   bow: P({lean: 40, head: 20, ls: 10, le: 10, rs: 10, re: 10}),
   kneel: P({lean: 0, ls: -10, le: 10, rs: 40, re: 60, lh: 70, lk: 160, rh: 0, rk: 90, free: 1, dy: 70}),
+  push: P({lean: 22, head: -6, ls: 85, le: 5, rs: 95, re: 5, lh: -20, lk: 10, rh: 25, rk: 5}),
+  snap: P({rs: 100, re: 95, ls: -10, le: 10, head: -4}),
+  catch: P({lean: 18, head: 18, ls: 60, le: 10, rs: 65, re: 10, lh: 15, lk: 30, rh: -10, rk: 20}),
+  sneak: P({lean: 14, head: 6, ls: 30, le: 80, rs: 35, re: 85, lh: 18, lk: 30, rh: -12, rk: 30}),
+  cane: P({lean: 18, head: 14, rs: 25, re: 10, ls: -5, le: 10, lh: -4, lk: 10, rh: 6, rk: 10}),
   celebrate: P({ls: -40, le: -60, rs: 130, re: 35}),
 };
 
-export const CYCLES = new Set(['walk', 'run', 'type', 'wave', 'cheer', 'dance', 'float', 'fly', 'sweep', 'mic', 'shiver', 'celebrate']);
+export const CYCLES = new Set(['sneakwalk', 'walk', 'run', 'type', 'wave', 'cheer', 'dance', 'float', 'fly', 'sweep', 'mic', 'shiver', 'celebrate']);
 
 // Movimento cíclico (aditivo) aplicado por cima da pose
 export function cycle(name: string, t: number, p: Pose): Pose {
@@ -85,6 +90,21 @@ export function cycle(name: string, t: number, p: Pose): Pose {
       q.le = 14;
       q.re = 14;
       q.lean = 3;
+      break;
+    }
+    case 'sneakwalk': {
+      const ph = t * Math.PI * 2 * 0.6;
+      q.lean = 16;
+      q.head = 6;
+      q.lh = 18 * s(ph) + 6;
+      q.rh = -18 * s(ph) + 6;
+      q.lk = Math.max(0, -s(ph)) * 40 + 20;
+      q.rk = Math.max(0, s(ph)) * 40 + 20;
+      q.ls = 30 + 8 * s(ph);
+      q.rs = 35 - 8 * s(ph);
+      q.le = 85;
+      q.re = 90;
+      q.dy = -Math.abs(s(ph)) * 6;
       break;
     }
     case 'run': {

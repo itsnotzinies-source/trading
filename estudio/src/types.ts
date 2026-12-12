@@ -59,6 +59,10 @@ export type SceneData = {
   words: Word[];
   caption?: boolean;
   flash?: boolean;
+  freezeAt?: number | null;
+  unfreezeAt?: number | null;
+  freezeX?: number;
+  freezeY?: number;
 };
 
 export type EpisodeProps = {
@@ -70,5 +74,6 @@ export type EpisodeProps = {
   captions?: 'long' | 'short' | 'none';
   accent?: string;
   header?: string; // título fixo no topo (Shorts)
+  footer?: string;
   thumb?: {bg?: string; items: Item[]; ground?: boolean | number};
 };

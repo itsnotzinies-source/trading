@@ -67,9 +67,9 @@ export const Episode: React.FC<EpisodeProps> = (p) => {
 };
 
 // ---------- Short / TikTok (1080x1920) ----------
-const PANEL_W = 1080 * 1.22;
+const PANEL_W = 1080 * 1.34;
 const PANEL_H = (PANEL_W * 9) / 16;
-const PANEL_Y = 560;
+const PANEL_Y = 470;
 
 const ShortScene: React.FC<{sc: SceneData; accent: string}> = ({sc, accent}) => {
   const frame = useCurrentFrame();
@@ -79,7 +79,7 @@ const ShortScene: React.FC<{sc: SceneData; accent: string}> = ({sc, accent}) => 
       <div style={{position: 'absolute', left: (1080 - PANEL_W) / 2, top: PANEL_Y, width: PANEL_W, height: PANEL_H, overflow: 'hidden'}}>
         <SceneView sc={sc} accent={accent} />
       </div>
-      <Captions words={sc.words} t={frame / fps} mode="short" y={PANEL_Y + PANEL_H + 200} width={1080} />
+      <Captions words={sc.words} t={frame / fps} mode="short" y={PANEL_Y + PANEL_H + 190} width={1080} />
     </>
   );
 };
@@ -95,11 +95,11 @@ export const Short: React.FC<EpisodeProps> = (p) => {
   return (
     <AbsoluteFill style={{background: '#f6efe1'}}>
       <Img src={staticFile('paper.png')} style={{position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover', mixBlendMode: 'multiply', opacity: 0.5}} />
-      <div style={{position: 'absolute', top: 150, left: 60, right: 60, textAlign: 'center', transform: `rotate(${wob}deg)`}}>
+      <div style={{position: 'absolute', top: 90, height: 330, left: 50, right: 50, display: 'flex', alignItems: 'center', justifyContent: 'center', textAlign: 'center', transform: `rotate(${wob}deg)`}}>
         <span
           style={{
             fontFamily: 'Luckiest Guy',
-            fontSize: header.length > 26 ? 84 : 100,
+            fontSize: header.length > 30 ? 104 : 120,
             lineHeight: 1.05,
             color: accent,
             WebkitTextStroke: '14px #1f1d1a',
@@ -118,6 +118,10 @@ export const Short: React.FC<EpisodeProps> = (p) => {
       <svg width={1080} height={1920} style={{position: 'absolute', inset: 0, pointerEvents: 'none'}}>
         <RRect x={(1080 - PANEL_W) / 2 + 2} y={PANEL_Y} w={PANEL_W - 4} h={PANEL_H} o={{strokeWidth: 10, roughness: 1.4}} k={7} />
       </svg>
+      <div style={{position: 'absolute', bottom: 150, left: 0, right: 0, textAlign: 'center', fontFamily: 'Kalam', fontWeight: 700, fontSize: 48, color: '#1f1d1a', opacity: 0.75}}>
+        {p.footer ?? 'follow for more what-ifs'}
+      </div>
+      <div style={{position: 'absolute', left: 0, bottom: 0, height: 14, width: `${(frame / Math.max(1, end)) * 100}%`, background: accent}} />
       {p.audio ? <Audio src={staticFile(p.audio)} /> : null}
     </AbsoluteFill>
   );

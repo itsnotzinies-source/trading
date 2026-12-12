@@ -273,6 +273,15 @@ const Accessory: React.FC<{kind: string; color: string; k: number}> = ({kind, co
       );
     case 'hair':
       return <path d="M -38 -34 L -30 -62 L -16 -42 L -4 -70 L 8 -44 L 22 -66 L 30 -40 L 42 -54 L 40 -30" stroke={INK} strokeWidth={4.5} fill="none" strokeLinejoin="round" />;
+    case 'beard':
+      return <RPath d="M -30 14 Q -34 62 18 66 Q 58 60 52 10 Q 40 34 20 34 Q -6 34 -30 14 Z" o={{fill: '#d9d9d9', fillStyle: 'solid', strokeWidth: 4, roughness: 0.7}} k={k + 1} />;
+    case 'oldhair':
+      return (
+        <g>
+          <path d="M -48 -10 q -14 -12 -6 -30 q 6 10 12 4 M -44 -26 q -6 -14 4 -24" stroke="#bdbdbd" strokeWidth={9} fill="none" strokeLinecap="round" />
+          <path d="M 40 -34 q 14 -8 14 6" stroke="#bdbdbd" strokeWidth={9} fill="none" strokeLinecap="round" />
+        </g>
+      );
     case 'crown':
       return <RPath d="M -34 -40 L -40 -84 L -18 -62 L 0 -92 L 18 -62 L 40 -84 L 34 -40 Z" o={{fill: '#f6c945', fillStyle: 'solid', strokeWidth: 4, roughness: 0.7}} k={k + 1} />;
     case 'tophat':
@@ -349,6 +358,60 @@ const Held: React.FC<{kind: string; color: string; k: number}> = ({kind, color, 
           <RPath d="M -6 -60 L 58 -60 L 26 8 Z" o={{fill: '#f6c945', fillStyle: 'solid', strokeWidth: 4, roughness: 0.8}} k={k} />
           <circle cx={18} cy={-44} r={6} fill="#d9534f" />
           <circle cx={34} cy={-28} r={6} fill="#d9534f" />
+        </g>
+      );
+    case 'cane':
+      return (
+        <g>
+          <RLine x1={4} y1={-10} x2={30} y2={190} o={{strokeWidth: 7, roughness: 0.4, stroke: '#6d4c41'}} k={k} />
+          <path d="M 4 -10 q -6 -24 -28 -16" stroke="#6d4c41" strokeWidth={7} fill="none" strokeLinecap="round" />
+        </g>
+      );
+    case 'glass':
+      return <RPath d="M 0 -60 L 50 -60 L 42 6 L 8 6 Z" o={{fill: '#bfe3ff', fillStyle: 'solid', strokeWidth: 4, roughness: 0.6}} k={k} />;
+    case 'card':
+      return (
+        <g>
+          <RRect x={-4} y={-56} w={80} h={52} o={{fill: '#5b8def', fillStyle: 'solid', strokeWidth: 4, roughness: 0.6}} k={k} />
+          <rect x={4} y={-44} width={18} height={12} fill="#f6c945" />
+        </g>
+      );
+    case 'letter':
+      return (
+        <g>
+          <RRect x={-6} y={-56} w={86} h={56} o={{fill: '#fffaf0', fillStyle: 'solid', strokeWidth: 4, roughness: 0.6}} k={k} />
+          <path d="M -6 -56 L 37 -24 L 80 -56" stroke={INK} strokeWidth={3.5} fill="none" />
+        </g>
+      );
+    case 'map':
+      return (
+        <g>
+          <RPath d="M -20 -80 L 30 -70 L 80 -80 L 130 -70 L 130 10 L 80 0 L 30 10 L -20 0 Z" o={{fill: '#fff3c4', fillStyle: 'solid', strokeWidth: 4, roughness: 0.7}} k={k} />
+          <path d="M 0 -30 q 30 -30 60 0 t 50 -10" stroke="#e53935" strokeWidth={4} fill="none" strokeDasharray="8 8" />
+        </g>
+      );
+    case 'newspaper':
+      return (
+        <g>
+          <RRect x={-10} y={-96} w={110} h={92} o={{fill: '#f5f5f5', fillStyle: 'solid', strokeWidth: 4, roughness: 0.6}} k={k} />
+          <rect x={2} y={-86} width={86} height={14} fill={INK} />
+          <path d="M 2 -62 L 88 -62 M 2 -48 L 60 -48 M 2 -34 L 88 -34 M 2 -20 L 70 -20" stroke={INK} strokeWidth={3} />
+        </g>
+      );
+    case 'briefcase':
+      return (
+        <g>
+          <RRect x={-40} y={4} w={90} h={66} o={{fill: '#6d4c41', fillStyle: 'solid', strokeWidth: 4, roughness: 0.6}} k={k} />
+          <path d="M -10 4 L -10 -6 L 20 -6 L 20 4" stroke={INK} strokeWidth={4} fill="none" />
+        </g>
+      );
+    case 'pen':
+      return <RLine x1={0} y1={0} x2={34} y2={-50} o={{strokeWidth: 7, roughness: 0.3, stroke: '#1e88e5'}} k={k} />;
+    case 'ticket':
+      return (
+        <g>
+          <RRect x={-6} y={-60} w={100} h={58} o={{fill: '#fff3c4', fillStyle: 'solid', strokeWidth: 4, roughness: 0.6}} k={k} />
+          <path d="M 6 -40 L 80 -40 M 6 -24 L 66 -24" stroke={INK} strokeWidth={3} />
         </g>
       );
     case 'balloon':
