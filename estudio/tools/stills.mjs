@@ -26,4 +26,7 @@ for (const [i, s] of secs.entries()) {
 }
 const cols = comp === 'Short' ? 6 : 4;
 execFileSync('montage', [...files, '-tile', `${cols}x`, '-geometry', '+4+4', '-background', '#333', out]);
+// limpar: frames soltos e o bundle (o bundle leva uma cópia de public/ e ocupa centenas de MB)
+fs.rmSync(tmp, {recursive: true, force: true});
+fs.rmSync(serveUrl, {recursive: true, force: true});
 console.log('ok', out, files.length, 'frames');

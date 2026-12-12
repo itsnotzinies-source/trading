@@ -1,0 +1,3688 @@
+{
+ "id": "ep23-hole-earth",
+ "title": "What If You Dug a Hole Through the Earth?",
+ "voice": "am_michael",
+ "speed": 1.05,
+ "accent": "#ff7043",
+ "captions": "long",
+ "music": {
+  "mood": "space",
+  "seed": 233,
+  "vol": 0.08
+ },
+ "scenes": [
+  {
+   "id": "h01",
+   "say": "Grab a shovel. You're going to dig a hole straight down, through the center of the Earth, and out the other side. On the way, you'll pass rock hotter than lava, an ocean of liquid metal, and a ball of iron as hot as the surface of the Sun. Then you'll jump in. And the fall is the weirdest part of all.",
+   "bg": "space",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06,
+    "punch": [
+     {
+      "at": "@jump",
+      "amt": 0.07
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@shovel",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@straight",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@lava",
+     "name": "bubble",
+     "vol": 0.4
+    },
+    {
+     "at": "@metal",
+     "name": "chime",
+     "vol": 0.4
+    },
+    {
+     "at": "@Sun",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@jump",
+     "name": "whoosh",
+     "vol": 0.5
+    },
+    {
+     "at": "@weirdest",
+     "name": "drumroll",
+     "vol": 0.3
+    }
+   ],
+   "items": [
+    {
+     "type": "earthcut",
+     "x": 1250,
+     "y": 540,
+     "r": 400,
+     "mode": "wedge",
+     "in": "@shovel"
+    },
+    {
+     "type": "earthcut",
+     "x": 1250,
+     "y": 540,
+     "r": 400,
+     "hole": true,
+     "in": "@straight",
+     "enter": "fade"
+    },
+    {
+     "type": "text",
+     "text": "ROCK HOTTER\nTHAN LAVA",
+     "font": "title",
+     "size": 64,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1250,
+     "y": 160,
+     "in": "@lava",
+     "out": "@metal"
+    },
+    {
+     "type": "text",
+     "text": "LIQUID METAL",
+     "font": "title",
+     "size": 70,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1250,
+     "y": 160,
+     "in": "@metal",
+     "out": "@Sun"
+    },
+    {
+     "type": "text",
+     "text": "AS HOT AS\nTHE SUN",
+     "font": "title",
+     "size": 70,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1250,
+     "y": 160,
+     "in": "@Sun",
+     "out": "@jump"
+    },
+    {
+     "type": "earthcut",
+     "x": 1250,
+     "y": 540,
+     "r": 400,
+     "hole": true,
+     "fall": true,
+     "fallDur": 5,
+     "in": "@jump",
+     "enter": "none"
+    },
+    {
+     "type": "guy",
+     "x": 450,
+     "y": 860,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@shovel",
+       "pose": "hold",
+       "face": "excited",
+       "hold": "broom"
+      },
+      {
+       "at": "@lava",
+       "pose": "shock",
+       "face": "wow"
+      },
+      {
+       "at": "@jump",
+       "pose": "jump",
+       "face": "excited",
+       "y": 760
+      },
+      {
+       "at": "@weirdest",
+       "pose": "think",
+       "face": "think"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "h02",
+   "say": "First question: where would you come out? Lots of people think that if you dig straight down from the United States, you'd end up in China. You wouldn't. You'd pop out in the middle of the Indian Ocean. In fact, most land on Earth has ocean on the exact opposite side.",
+   "bg": "space",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@question",
+     "name": "ding",
+     "vol": 0.35
+    },
+    {
+     "at": "@China",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@wouldn",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@Ocean",
+     "name": "splash",
+     "vol": 0.45
+    },
+    {
+     "at": "@opposite",
+     "name": "whoosh",
+     "vol": 0.35
+    }
+   ],
+   "items": [
+    {
+     "type": "globe",
+     "x": 1250,
+     "y": 520,
+     "r": 280,
+     "speed": 8
+    },
+    {
+     "type": "arrow",
+     "x": 1080,
+     "y": 330,
+     "x2": 340,
+     "y2": 380,
+     "bend": 0.0,
+     "in": "@straight",
+     "color": "#ffd54a"
+    },
+    {
+     "type": "text",
+     "text": "USA",
+     "font": "title",
+     "size": 56,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1050,
+     "y": 290,
+     "in": "@United"
+    },
+    {
+     "type": "text",
+     "text": "CHINA?",
+     "font": "title",
+     "size": 70,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1600,
+     "y": 820,
+     "in": "@China",
+     "out": "@wouldn"
+    },
+    {
+     "type": "mark",
+     "kind": "x",
+     "x": 1600,
+     "y": 820,
+     "in": "@wouldn",
+     "out": "@Ocean"
+    },
+    {
+     "type": "text",
+     "text": "INDIAN OCEAN",
+     "font": "title",
+     "size": 64,
+     "color": "#ffffff",
+     "x": 1520,
+     "y": 840,
+     "in": "@Ocean",
+     "box": "#1e88e5"
+    },
+    {
+     "type": "guy",
+     "x": 450,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@question",
+       "pose": "think",
+       "face": "think"
+      },
+      {
+       "at": "@China",
+       "pose": "point",
+       "face": "happy"
+      },
+      {
+       "at": "@wouldn",
+       "pose": "shock",
+       "face": "wow"
+      },
+      {
+       "at": "@opposite",
+       "pose": "shrug",
+       "face": "smirk"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "h03",
+   "say": "There are a few lucky spots. Dig down from Spain, and you'd come out in New Zealand. Dig from parts of China, and you'd end up in Argentina or Chile. So pick your starting point carefully, or bring a swimsuit.",
+   "bg": "blue",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@lucky",
+     "name": "sparkle",
+     "vol": 0.4
+    },
+    {
+     "at": "@Spain",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@Zealand",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@China",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@Argentina",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@swimsuit",
+     "name": "splash",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "text",
+     "text": "SPAIN",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 300,
+     "in": "@Spain"
+    },
+    {
+     "type": "arrow",
+     "x": 1120,
+     "y": 300,
+     "x2": 170,
+     "y2": 0,
+     "bend": 0.0,
+     "in": "@Zealand"
+    },
+    {
+     "type": "text",
+     "text": "NEW ZEALAND",
+     "font": "title",
+     "size": 70,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1560,
+     "y": 300,
+     "in": "@Zealand"
+    },
+    {
+     "type": "text",
+     "text": "CHINA",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 520,
+     "in": "@China"
+    },
+    {
+     "type": "arrow",
+     "x": 1120,
+     "y": 520,
+     "x2": 170,
+     "y2": 0,
+     "bend": 0.0,
+     "in": "@Argentina"
+    },
+    {
+     "type": "text",
+     "text": "ARGENTINA\n/ CHILE",
+     "font": "title",
+     "size": 66,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1540,
+     "y": 520,
+     "in": "@Argentina"
+    },
+    {
+     "type": "guy",
+     "x": 500,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@lucky",
+       "pose": "hips",
+       "face": "happy"
+      },
+      {
+       "at": "@Spain",
+       "pose": "point",
+       "face": "happy"
+      },
+      {
+       "at": "@carefully",
+       "pose": "think",
+       "face": "think"
+      }
+     ],
+     "out": "@swimsuit"
+    },
+    {
+     "type": "guy",
+     "x": 500,
+     "y": 900,
+     "pose": "cheer",
+     "face": "grin",
+     "hold": "balloon",
+     "in": "@swimsuit",
+     "enter": "none"
+    }
+   ]
+  },
+  {
+   "id": "h04",
+   "say": "And it's a long way down. The Earth is about 12,700 kilometers wide. Even if you could drive straight through it at highway speed, without stopping, the trip would take more than five days.",
+   "bg": "space",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@long",
+     "name": "whoosh",
+     "vol": 0.35
+    },
+    {
+     "at": "@12,700",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@drive",
+     "name": "honk",
+     "vol": 0.4
+    },
+    {
+     "at": "@five",
+     "name": "clock",
+     "vol": 0.35
+    }
+   ],
+   "items": [
+    {
+     "type": "globe",
+     "x": 1250,
+     "y": 540,
+     "r": 300,
+     "speed": 8
+    },
+    {
+     "type": "arrow",
+     "x": 1250,
+     "y": 220,
+     "x2": 0,
+     "y2": 640,
+     "in": "@wide",
+     "color": "#ffd54a"
+    },
+    {
+     "type": "bignum",
+     "x": 560,
+     "y": 300,
+     "value": 12700,
+     "suffix": " KM",
+     "size": 110,
+     "label": "STRAIGHT THROUGH",
+     "labelColor": "#ffffff",
+     "color": "#ffd54a",
+     "in": "@12,700",
+     "out": "@five"
+    },
+    {
+     "type": "car",
+     "x": 1250,
+     "y": 300,
+     "s": 0.45,
+     "rot": 90,
+     "in": "@drive",
+     "to": [
+      {
+       "at": "@drive",
+       "y": 300
+      },
+      {
+       "at": "end",
+       "y": 780
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "5+ DAYS\nNON-STOP",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 560,
+     "y": 330,
+     "in": "@five"
+    }
+   ]
+  },
+  {
+   "id": "h05",
+   "say": "So, you start digging. The first few meters are easy: soil, roots, a few very confused worms. Then you hit solid rock, and everything gets slow. Very, very slow.",
+   "bg": "sky",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@digging",
+     "name": "scratch",
+     "vol": 0.4
+    },
+    {
+     "at": "@soil",
+     "name": "thud",
+     "vol": 0.3
+    },
+    {
+     "at": "@worms",
+     "name": "boing",
+     "vol": 0.35
+    },
+    {
+     "at": "@rock",
+     "name": "thud",
+     "vol": 0.5
+    },
+    {
+     "at": "@slow",
+     "name": "tick",
+     "vol": 0.35
+    }
+   ],
+   "items": [
+    {
+     "type": "text",
+     "text": "DEPTH: 0 KM",
+     "font": "title",
+     "size": 54,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 72,
+     "in": 0
+    },
+    {
+     "type": "tree",
+     "x": 1650,
+     "y": 430,
+     "s": 0.8
+    },
+    {
+     "type": "strata",
+     "x": 960,
+     "y": 430,
+     "shaft": {
+      "x": -200,
+      "w": 150,
+      "depth": 260
+     }
+    },
+    {
+     "type": "text",
+     "text": "SOIL",
+     "font": "title",
+     "size": 50,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 490,
+     "in": "@soil"
+    },
+    {
+     "type": "text",
+     "text": "ROCK",
+     "font": "title",
+     "size": 50,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 640,
+     "in": "@rock"
+    },
+    {
+     "type": "text",
+     "text": "SLOOOW",
+     "font": "title",
+     "size": 90,
+     "color": "#ffffff",
+     "x": 1300,
+     "y": 300,
+     "in": "@slow",
+     "box": "#e53935"
+    },
+    {
+     "type": "guy",
+     "x": 760,
+     "y": 430,
+     "pose": "stand",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@digging",
+       "pose": "sweep",
+       "face": "determined",
+       "hold": "broom",
+       "y": 600
+      },
+      {
+       "at": "@rock",
+       "pose": "tired",
+       "face": "tired",
+       "y": 690
+      },
+      {
+       "at": "@slow",
+       "pose": "facepalm",
+       "face": "tired",
+       "y": 690
+      }
+     ],
+     "s": 0.7
+    }
+   ]
+  },
+  {
+   "id": "h06",
+   "say": "The deepest mines in the world, in South Africa, go down about four kilometers. Down there, the rock is around 60 degrees Celsius, so hot that miners need giant cooling systems just to survive a shift.",
+   "bg": "underground",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@mines",
+     "name": "rumble",
+     "vol": 0.4
+    },
+    {
+     "at": "@four",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@60",
+     "name": "alarm",
+     "vol": 0.3
+    },
+    {
+     "at": "@cooling",
+     "name": "whoosh",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "text",
+     "text": "DEPTH: 4 KM",
+     "font": "title",
+     "size": 54,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 72,
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "DEEPEST MINES:\n~4 KM",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 330,
+     "in": "@four",
+     "out": "@60"
+    },
+    {
+     "type": "thermo",
+     "x": 1050,
+     "y": 650,
+     "from": 0.3,
+     "to": 0.6,
+     "dur": 1.4,
+     "in": "@60"
+    },
+    {
+     "type": "text",
+     "text": "ROCK: ~60°C",
+     "font": "title",
+     "size": 100,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 380,
+     "in": "@60",
+     "out": "@cooling"
+    },
+    {
+     "type": "wind",
+     "x": 1450,
+     "y": 520,
+     "w": 600,
+     "h": 300,
+     "n": 10,
+     "speed": 1.2,
+     "color": "#b3e5fc",
+     "in": "@cooling"
+    },
+    {
+     "type": "text",
+     "text": "GIANT COOLING",
+     "font": "title",
+     "size": 80,
+     "color": "#ffffff",
+     "x": 1450,
+     "y": 330,
+     "in": "@cooling",
+     "box": "#039be5"
+    },
+    {
+     "type": "guy",
+     "x": 600,
+     "y": 900,
+     "pose": "stand",
+     "face": "tired",
+     "keys": [
+      {
+       "at": "@60",
+       "pose": "tired",
+       "face": "tired"
+      },
+      {
+       "at": "@cooling",
+       "pose": "hips",
+       "face": "happy"
+      }
+     ],
+     "hold": "torch"
+    }
+   ]
+  },
+  {
+   "id": "h07",
+   "say": "The deepest hole humans have ever dug is the Kola Superdeep Borehole, in Russia. Scientists drilled for about 20 years and reached just over 12 kilometers. At the bottom, it was 180 degrees, way hotter than expected, and they had to stop. And the hole is only about as wide as a dinner plate.",
+   "bg": "street",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@Kola",
+     "name": "chime",
+     "vol": 0.4
+    },
+    {
+     "at": "@20",
+     "name": "clock",
+     "vol": 0.35
+    },
+    {
+     "at": "@12",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@180",
+     "name": "alarm",
+     "vol": 0.3
+    },
+    {
+     "at": "@stop",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@plate",
+     "name": "pop",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "sign",
+     "x": 1350,
+     "y": 900,
+     "text": "KOLA",
+     "in": "@Kola"
+    },
+    {
+     "type": "text",
+     "text": "20 YEARS",
+     "font": "title",
+     "size": 90,
+     "color": "#2f7fb8",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 300,
+     "in": "@20",
+     "out": "@12"
+    },
+    {
+     "type": "bignum",
+     "x": 1350,
+     "y": 330,
+     "value": 12.2,
+     "decimals": 1,
+     "suffix": " KM",
+     "size": 120,
+     "label": "DEEPEST HOLE EVER",
+     "in": "@12",
+     "out": "@180"
+    },
+    {
+     "type": "text",
+     "text": "180°C",
+     "font": "title",
+     "size": 130,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 330,
+     "in": "@180",
+     "out": "@plate"
+    },
+    {
+     "type": "ball",
+     "x": 1350,
+     "y": 380,
+     "d": 150,
+     "color": "#fffaf0",
+     "in": "@plate"
+    },
+    {
+     "type": "ball",
+     "x": 1350,
+     "y": 380,
+     "d": 60,
+     "color": "#2b2420",
+     "in": "@plate"
+    },
+    {
+     "type": "text",
+     "text": "ONLY ~23 CM WIDE",
+     "font": "title",
+     "size": 64,
+     "color": "#2f7fb8",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 560,
+     "in": "@plate"
+    },
+    {
+     "type": "guy",
+     "x": 600,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@Kola",
+       "pose": "point",
+       "face": "happy"
+      },
+      {
+       "at": "@180",
+       "pose": "shock",
+       "face": "wow"
+      },
+      {
+       "at": "@stop",
+       "pose": "sad",
+       "face": "sad"
+      },
+      {
+       "at": "@plate",
+       "pose": "shrug",
+       "face": "smirk"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "h08",
+   "say": "12 kilometers sounds deep. But it's only about 0.2 percent of the way to the center. We have barely scratched the surface.",
+   "bg": "space",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.12
+   },
+   "sfx": [
+    {
+     "at": "@deep",
+     "name": "whoosh",
+     "vol": 0.35
+    },
+    {
+     "at": "@0.2",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@scratched",
+     "name": "scratch",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "earthcut",
+     "x": 960,
+     "y": 1150,
+     "r": 1000
+    },
+    {
+     "type": "ball",
+     "x": 960,
+     "y": 165,
+     "d": 18,
+     "color": "#e53935",
+     "in": "@deep"
+    },
+    {
+     "type": "arrow",
+     "x": 1250,
+     "y": 330,
+     "x2": -270,
+     "y2": -150,
+     "bend": 0.2,
+     "in": "@deep",
+     "color": "#ffd54a"
+    },
+    {
+     "type": "text",
+     "text": "KOLA HOLE",
+     "font": "title",
+     "size": 60,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 360,
+     "in": "@deep"
+    },
+    {
+     "type": "text",
+     "text": "0.2%",
+     "font": "title",
+     "size": 160,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 560,
+     "in": "@0.2"
+    }
+   ]
+  },
+  {
+   "id": "h09",
+   "say": "So, just like our other adventures, you get a magic drill, and a magic suit that keeps you cool and alive, no matter what. Let's keep going.",
+   "bg": "underground",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@drill",
+     "name": "zip",
+     "vol": 0.45
+    },
+    {
+     "at": "@suit",
+     "name": "sparkle",
+     "vol": 0.45
+    },
+    {
+     "at": "@going",
+     "name": "whoosh",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "text",
+     "text": "MAGIC DRILL",
+     "font": "title",
+     "size": 90,
+     "color": "#ffffff",
+     "x": 1350,
+     "y": 330,
+     "in": "@drill",
+     "box": "#7e57c2",
+     "out": "@suit"
+    },
+    {
+     "type": "text",
+     "text": "MAGIC SUIT",
+     "font": "title",
+     "size": 90,
+     "color": "#ffffff",
+     "x": 1350,
+     "y": 330,
+     "in": "@suit",
+     "box": "#43a047",
+     "out": "@going"
+    },
+    {
+     "type": "text",
+     "text": "LET'S GO DEEPER",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 330,
+     "in": "@going"
+    },
+    {
+     "type": "burst",
+     "x": 650,
+     "y": 600,
+     "in": "@suit"
+    },
+    {
+     "type": "guy",
+     "x": 650,
+     "y": 900,
+     "pose": "stand",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@drill",
+       "pose": "holdUp",
+       "face": "excited",
+       "hold": "torch"
+      }
+     ],
+     "out": "@suit",
+     "exit": "none"
+    },
+    {
+     "type": "guy",
+     "x": 650,
+     "y": 900,
+     "pose": "hips",
+     "face": "proud",
+     "keys": [
+      {
+       "at": "@going",
+       "pose": "point",
+       "face": "determined"
+      }
+     ],
+     "acc": [
+      "helmet"
+     ],
+     "in": "@suit",
+     "enter": "none"
+    }
+   ]
+  },
+  {
+   "id": "h10",
+   "say": "The crust, the part of the Earth we live on, is surprisingly thin. Under the oceans, it's only about 5 to 10 kilometers thick. Under the continents, around 30 to 50, and up to 70 under huge mountains. Compared to the whole planet, it's thinner than the shell of an egg.",
+   "bg": "space",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@crust",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@oceans",
+     "name": "splash",
+     "vol": 0.35
+    },
+    {
+     "at": "@continents",
+     "name": "thud",
+     "vol": 0.35
+    },
+    {
+     "at": "@mountains",
+     "name": "rumble",
+     "vol": 0.4
+    },
+    {
+     "at": "@egg",
+     "name": "pop",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "text",
+     "text": "LAYER 1: THE CRUST",
+     "font": "title",
+     "size": 54,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 72,
+     "in": 0
+    },
+    {
+     "type": "earthcut",
+     "x": 660,
+     "y": 560,
+     "r": 360,
+     "labels": false,
+     "hi": "crust",
+     "glow": true,
+     "dim": 0.25,
+     "in": "@crust"
+    },
+    {
+     "type": "text",
+     "text": "OCEANS: 5–10 KM",
+     "font": "title",
+     "size": 64,
+     "color": "#81d4fa",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 330,
+     "in": "@oceans"
+    },
+    {
+     "type": "text",
+     "text": "CONTINENTS: 30–50 KM",
+     "font": "title",
+     "size": 64,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 460,
+     "in": "@continents"
+    },
+    {
+     "type": "text",
+     "text": "MOUNTAINS: UP TO 70 KM",
+     "font": "title",
+     "size": 60,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 590,
+     "in": "@mountains"
+    },
+    {
+     "type": "text",
+     "text": "THINNER THAN\nAN EGGSHELL",
+     "font": "title",
+     "size": 70,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 820,
+     "in": "@egg"
+    }
+   ]
+  },
+  {
+   "id": "h11",
+   "say": "Below the crust is the mantle, and it's enormous. It goes down almost 2,900 kilometers, and makes up about 84 percent of Earth's volume. Most of our planet is mantle.",
+   "bg": "space",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@mantle",
+     "name": "magic",
+     "vol": 0.45
+    },
+    {
+     "at": "@2,900",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@84",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@Most",
+     "name": "pop",
+     "vol": 0.35
+    }
+   ],
+   "items": [
+    {
+     "type": "text",
+     "text": "LAYER 2: THE MANTLE",
+     "font": "title",
+     "size": 54,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 72,
+     "in": 0
+    },
+    {
+     "type": "earthcut",
+     "x": 660,
+     "y": 560,
+     "r": 380,
+     "labels": true,
+     "hi": "mantle",
+     "in": "@mantle"
+    },
+    {
+     "type": "bignum",
+     "x": 1500,
+     "y": 330,
+     "value": 2900,
+     "suffix": " KM",
+     "size": 110,
+     "label": "DEEP",
+     "labelColor": "#ffffff",
+     "color": "#ffd54a",
+     "in": "@2,900",
+     "out": "@84"
+    },
+    {
+     "type": "bignum",
+     "x": 1500,
+     "y": 330,
+     "value": 84,
+     "suffix": "%",
+     "size": 150,
+     "label": "OF EARTH'S VOLUME",
+     "labelColor": "#ffffff",
+     "color": "#ffd54a",
+     "in": "@84"
+    }
+   ]
+  },
+  {
+   "id": "h12",
+   "say": "Here's the surprising part: the mantle isn't a sea of lava. It's mostly solid rock. But it's so hot, from about 1,000 degrees near the top to more than 3,500 at the bottom, that over millions of years, it slowly flows, like super thick toffee.",
+   "bg": "mantle",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@lava",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@solid",
+     "name": "thud",
+     "vol": 0.45
+    },
+    {
+     "at": "@1,000",
+     "name": "ding",
+     "vol": 0.35
+    },
+    {
+     "at": "@3,500",
+     "name": "alarm",
+     "vol": 0.3
+    },
+    {
+     "at": "@flows",
+     "name": "bubble",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "text",
+     "text": "DEPTH: 100 KM",
+     "font": "title",
+     "size": 54,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 72,
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "NOT LAVA",
+     "font": "title",
+     "size": 110,
+     "color": "#ffffff",
+     "x": 1350,
+     "y": 330,
+     "in": "@lava",
+     "box": "#e53935",
+     "out": "@solid"
+    },
+    {
+     "type": "text",
+     "text": "SOLID ROCK",
+     "font": "title",
+     "size": 110,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 330,
+     "in": "@solid",
+     "out": "@hot"
+    },
+    {
+     "type": "thermo",
+     "x": 1050,
+     "y": 650,
+     "from": 0.45,
+     "to": 0.9,
+     "dur": 2.5,
+     "in": "@1,000",
+     "out": "@flows"
+    },
+    {
+     "type": "text",
+     "text": "1,000°C",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1500,
+     "y": 330,
+     "in": "@1,000",
+     "out": "@3,500"
+    },
+    {
+     "type": "text",
+     "text": "3,500°C+",
+     "font": "title",
+     "size": 110,
+     "color": "#ffab40",
+     "outline": "#1f1d1a",
+     "x": 1500,
+     "y": 330,
+     "in": "@3,500",
+     "out": "@flows"
+    },
+    {
+     "type": "text",
+     "text": "IT FLOWS…\nSLOWLY",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 360,
+     "in": "@flows"
+    },
+    {
+     "type": "guy",
+     "x": 600,
+     "y": 720,
+     "pose": "float",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@lava",
+       "pose": "shock",
+       "face": "wow",
+       "y": 720
+      },
+      {
+       "at": "@solid",
+       "pose": "point",
+       "face": "think",
+       "y": 720
+      },
+      {
+       "at": "@flows",
+       "pose": "think",
+       "face": "think",
+       "y": 720
+      }
+     ],
+     "acc": [
+      "helmet"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "h13",
+   "say": "It creeps along at a few centimeters a year, about as fast as your fingernails grow. But that slow movement drags the plates of the crust around. It builds mountains, it causes earthquakes, and when some of that rock melts and rises, it feeds volcanoes.",
+   "bg": "sky",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05,
+    "punch": [
+     {
+      "at": "@earthquakes",
+      "amt": 0.06
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@centimeters",
+     "name": "tick",
+     "vol": 0.35
+    },
+    {
+     "at": "@fingernails",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@plates",
+     "name": "rumble",
+     "vol": 0.4
+    },
+    {
+     "at": "@mountains",
+     "name": "thud",
+     "vol": 0.4
+    },
+    {
+     "at": "@earthquakes",
+     "name": "rumble",
+     "vol": 0.55
+    },
+    {
+     "at": "@volcanoes",
+     "name": "bubble",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "text",
+     "text": "A FEW CM\nPER YEAR",
+     "font": "title",
+     "size": 90,
+     "color": "#2f7fb8",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 330,
+     "in": "@centimeters",
+     "out": "@plates"
+    },
+    {
+     "type": "mountain",
+     "x": 1300,
+     "y": 900,
+     "w": 500,
+     "h": 330,
+     "in": "@mountains",
+     "enter": "grow"
+    },
+    {
+     "type": "quake",
+     "x": 960,
+     "y": 900,
+     "in": "@earthquakes",
+     "out": "@volcanoes"
+    },
+    {
+     "type": "fire",
+     "x": 1300,
+     "y": 580,
+     "s": 0.8,
+     "in": "@volcanoes"
+    },
+    {
+     "type": "guy",
+     "x": 500,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@fingernails",
+       "pose": "holdUp",
+       "face": "think"
+      },
+      {
+       "at": "@mountains",
+       "pose": "point",
+       "face": "wow"
+      },
+      {
+       "at": "@earthquakes",
+       "pose": "scared",
+       "face": "scared"
+      },
+      {
+       "at": "@volcanoes",
+       "pose": "shock",
+       "face": "wow"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "h14",
+   "say": "As you keep drilling, the pressure keeps rising, because of all the rock stacked on top of you. Near the bottom of the mantle, it's more than a million times the air pressure at the surface. Without your suit, you'd be flattened instantly.",
+   "bg": "mantle",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05,
+    "punch": [
+     {
+      "at": "@flattened",
+      "amt": 0.06
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@pressure",
+     "name": "rumble",
+     "vol": 0.45
+    },
+    {
+     "at": "@stacked",
+     "name": "thud",
+     "vol": 0.4
+    },
+    {
+     "at": "@million",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@flattened",
+     "name": "thud",
+     "vol": 0.55
+    }
+   ],
+   "items": [
+    {
+     "type": "text",
+     "text": "DEPTH: 2,800 KM",
+     "font": "title",
+     "size": 54,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 72,
+     "in": 0
+    },
+    {
+     "type": "rock",
+     "x": 600,
+     "y": 120,
+     "w": 220,
+     "h": 80,
+     "color": "#6d4c41",
+     "in": "@stacked+0.00",
+     "enter": "drop"
+    },
+    {
+     "type": "rock",
+     "x": 630,
+     "y": 210,
+     "w": 220,
+     "h": 80,
+     "color": "#6d4c41",
+     "in": "@stacked+0.12",
+     "enter": "drop"
+    },
+    {
+     "type": "rock",
+     "x": 580,
+     "y": 300,
+     "w": 220,
+     "h": 80,
+     "color": "#6d4c41",
+     "in": "@stacked+0.24",
+     "enter": "drop"
+    },
+    {
+     "type": "rock",
+     "x": 615,
+     "y": 390,
+     "w": 220,
+     "h": 80,
+     "color": "#6d4c41",
+     "in": "@stacked+0.36",
+     "enter": "drop"
+    },
+    {
+     "type": "text",
+     "text": "1,000,000×\nPRESSURE",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 360,
+     "in": "@million"
+    },
+    {
+     "type": "can",
+     "x": 1400,
+     "y": 760,
+     "text": "YOU",
+     "in": "@flattened"
+    },
+    {
+     "type": "guy",
+     "x": 600,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@pressure",
+       "pose": "push",
+       "face": "determined"
+      },
+      {
+       "at": "@million",
+       "pose": "tired",
+       "face": "tired"
+      }
+     ],
+     "acc": [
+      "helmet"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "h15",
+   "say": "Then, about 2,900 kilometers down, you suddenly break through into something completely different. The outer core. A gigantic ocean of liquid metal, mostly iron and nickel, more than 2,000 kilometers deep, and around 5,000 degrees.",
+   "bg": "outercore",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06,
+    "punch": [
+     {
+      "at": "@break",
+      "amt": 0.08
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@break",
+     "name": "thud",
+     "vol": 0.55
+    },
+    {
+     "at": "@outer",
+     "name": "magic",
+     "vol": 0.5
+    },
+    {
+     "at": "@liquid",
+     "name": "splash",
+     "vol": 0.45
+    },
+    {
+     "at": "@iron",
+     "name": "chime",
+     "vol": 0.4
+    },
+    {
+     "at": "@2,000",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@5,000",
+     "name": "alarm",
+     "vol": 0.3
+    }
+   ],
+   "items": [
+    {
+     "type": "text",
+     "text": "LAYER 3: OUTER CORE",
+     "font": "title",
+     "size": 54,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 72,
+     "in": 0
+    },
+    {
+     "type": "wind",
+     "x": 960,
+     "y": 600,
+     "n": 18,
+     "speed": 0.7,
+     "color": "#fff3c4",
+     "in": "@outer"
+    },
+    {
+     "type": "text",
+     "text": "LIQUID METAL",
+     "font": "title",
+     "size": 100,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 300,
+     "in": "@liquid",
+     "out": "@2,000"
+    },
+    {
+     "type": "text",
+     "text": "IRON + NICKEL",
+     "font": "title",
+     "size": 70,
+     "color": "#ffffff",
+     "x": 1350,
+     "y": 440,
+     "in": "@iron",
+     "box": "#78909c",
+     "out": "@2,000"
+    },
+    {
+     "type": "text",
+     "text": "2,000+ KM DEEP",
+     "font": "title",
+     "size": 90,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 330,
+     "in": "@2,000",
+     "out": "@5,000"
+    },
+    {
+     "type": "text",
+     "text": "~5,000°C",
+     "font": "title",
+     "size": 120,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 330,
+     "in": "@5,000"
+    },
+    {
+     "type": "guy",
+     "x": 600,
+     "y": 700,
+     "pose": "float",
+     "face": "wow",
+     "keys": [
+      {
+       "at": "@liquid",
+       "pose": "float",
+       "face": "wow",
+       "y": 700
+      },
+      {
+       "at": "@5,000",
+       "pose": "tired",
+       "face": "tired",
+       "y": 700
+      }
+     ],
+     "acc": [
+      "helmet"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "h16",
+   "say": "And this swirling metal does something amazing. As it churns, it works like a giant electric generator, and creates Earth's magnetic field. It's the reason a compass points north.",
+   "bg": "space",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@swirling",
+     "name": "whoosh",
+     "vol": 0.35
+    },
+    {
+     "at": "@generator",
+     "name": "zip",
+     "vol": 0.45
+    },
+    {
+     "at": "@magnetic",
+     "name": "magic",
+     "vol": 0.5
+    },
+    {
+     "at": "@compass",
+     "name": "ding",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "earthcut",
+     "x": 960,
+     "y": 540,
+     "r": 230,
+     "hi": "outer",
+     "in": 0
+    },
+    {
+     "type": "magfield",
+     "x": 960,
+     "y": 540,
+     "r": 230,
+     "n": 3,
+     "in": "@magnetic"
+    },
+    {
+     "type": "text",
+     "text": "MAGNETIC FIELD",
+     "font": "title",
+     "size": 80,
+     "color": "#90caf9",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 110,
+     "in": "@magnetic",
+     "out": "@compass"
+    },
+    {
+     "type": "text",
+     "text": "N",
+     "font": "title",
+     "size": 60,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 270,
+     "in": "@compass"
+    },
+    {
+     "type": "text",
+     "text": "COMPASS POINTS NORTH",
+     "font": "title",
+     "size": 72,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 110,
+     "in": "@compass"
+    }
+   ]
+  },
+  {
+   "id": "h17",
+   "say": "That invisible field protects us. It deflects much of the solar wind, a constant stream of charged particles blasting out from the Sun. Near the poles, some of those particles get through, and light up the sky. That's the northern lights.",
+   "bg": "space",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@protects",
+     "name": "chime",
+     "vol": 0.4
+    },
+    {
+     "at": "@solar",
+     "name": "whoosh",
+     "vol": 0.45
+    },
+    {
+     "at": "@poles",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@northern",
+     "name": "sparkle",
+     "vol": 0.5
+    }
+   ],
+   "items": [
+    {
+     "type": "sun",
+     "x": -60,
+     "y": 540,
+     "r": 200,
+     "out": "@northern"
+    },
+    {
+     "type": "wind",
+     "x": 520,
+     "y": 540,
+     "w": 600,
+     "h": 700,
+     "n": 14,
+     "speed": 2.0,
+     "color": "#ffcc80",
+     "in": "@solar",
+     "out": "@northern"
+    },
+    {
+     "type": "globe",
+     "x": 1350,
+     "y": 540,
+     "r": 170,
+     "speed": 8,
+     "out": "@northern"
+    },
+    {
+     "type": "magfield",
+     "x": 1350,
+     "y": 540,
+     "r": 170,
+     "n": 3,
+     "out": "@northern"
+    },
+    {
+     "type": "text",
+     "text": "SOLAR WIND",
+     "font": "title",
+     "size": 70,
+     "color": "#ffcc80",
+     "outline": "#1f1d1a",
+     "x": 520,
+     "y": 160,
+     "in": "@solar",
+     "out": "@northern"
+    },
+    {
+     "type": "shade",
+     "x": 960,
+     "y": 540,
+     "color": "#06101f",
+     "opacity": 0.5,
+     "in": "@northern"
+    },
+    {
+     "type": "aurora",
+     "x": 960,
+     "y": 480,
+     "w": 1900,
+     "h": 360,
+     "in": "@northern"
+    },
+    {
+     "type": "skyline",
+     "x": 960,
+     "y": 1080,
+     "in": "@northern"
+    },
+    {
+     "type": "text",
+     "text": "NORTHERN LIGHTS",
+     "font": "title",
+     "size": 90,
+     "color": "#b9f6ca",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 160,
+     "in": "@northern"
+    }
+   ]
+  },
+  {
+   "id": "h18",
+   "say": "Finally, about 5,150 kilometers down, you reach the inner core. A ball of iron and nickel around 2,400 kilometers wide. That's about two thirds the width of the Moon, hidden deep inside our planet.",
+   "bg": "space",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.08
+   },
+   "sfx": [
+    {
+     "at": "@Finally",
+     "name": "drumroll",
+     "vol": 0.3
+    },
+    {
+     "at": "@inner",
+     "name": "magic",
+     "vol": 0.5
+    },
+    {
+     "at": "@2,400",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@Moon",
+     "name": "chime",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "text",
+     "text": "LAYER 4: INNER CORE",
+     "font": "title",
+     "size": 54,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 72,
+     "in": 0
+    },
+    {
+     "type": "earthcut",
+     "x": 760,
+     "y": 560,
+     "r": 380,
+     "labels": false,
+     "hi": "inner",
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "5,150 KM DOWN",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 300,
+     "in": "@5,150",
+     "out": "@2,400"
+    },
+    {
+     "type": "text",
+     "text": "2,400 KM WIDE",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 300,
+     "in": "@2,400",
+     "out": "@Moon"
+    },
+    {
+     "type": "fullmoon",
+     "x": 1500,
+     "y": 560,
+     "r": 180,
+     "in": "@Moon"
+    },
+    {
+     "type": "text",
+     "text": "~2/3 OF\nTHE MOON",
+     "font": "title",
+     "size": 70,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1500,
+     "y": 850,
+     "in": "@Moon"
+    }
+   ]
+  },
+  {
+   "id": "h19",
+   "say": "It's around 5,200 degrees Celsius down here. That's roughly as hot as the surface of the Sun. So why isn't it melted? Because the pressure is so extreme, about 3.6 million times the pressure at the surface, that the iron is squeezed solid. It can't melt, even at that temperature.",
+   "bg": "innercore",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05,
+    "punch": [
+     {
+      "at": "@squeezed",
+      "amt": 0.06
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@5,200",
+     "name": "alarm",
+     "vol": 0.3
+    },
+    {
+     "at": "@Sun",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@melted",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@3.6",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@squeezed",
+     "name": "thud",
+     "vol": 0.5
+    }
+   ],
+   "items": [
+    {
+     "type": "text",
+     "text": "5,200°C",
+     "font": "title",
+     "size": 130,
+     "color": "#e65100",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 300,
+     "in": "@5,200",
+     "out": "@melted"
+    },
+    {
+     "type": "sun",
+     "x": 1350,
+     "y": 620,
+     "r": 120,
+     "in": "@Sun",
+     "out": "@melted"
+    },
+    {
+     "type": "text",
+     "text": "= SUN SURFACE",
+     "font": "title",
+     "size": 60,
+     "color": "#e65100",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 840,
+     "in": "@Sun",
+     "out": "@melted"
+    },
+    {
+     "type": "text",
+     "text": "WHY SOLID?",
+     "font": "title",
+     "size": 110,
+     "color": "#e65100",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 330,
+     "in": "@melted",
+     "out": "@3.6"
+    },
+    {
+     "type": "text",
+     "text": "3.6 MILLION ×\nPRESSURE",
+     "font": "title",
+     "size": 100,
+     "color": "#bf360c",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 330,
+     "in": "@3.6"
+    },
+    {
+     "type": "guy",
+     "x": 600,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@5,200",
+       "pose": "tired",
+       "face": "tired"
+      },
+      {
+       "at": "@melted",
+       "pose": "think",
+       "face": "think"
+      },
+      {
+       "at": "@squeezed",
+       "pose": "shock",
+       "face": "wow"
+      }
+     ],
+     "acc": [
+      "helmet"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "h20",
+   "say": "But wait. If nobody has ever been here, how do we know any of this? Earthquakes. When a big earthquake hits, its waves travel through the entire planet. Scientists measure how they bend, bounce and slow down, a bit like an ultrasound of the Earth.",
+   "bg": "space",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@wait",
+     "name": "scratch",
+     "vol": 0.4
+    },
+    {
+     "at": "@know",
+     "name": "ding",
+     "vol": 0.35
+    },
+    {
+     "at": "@Earthquakes",
+     "name": "rumble",
+     "vol": 0.55
+    },
+    {
+     "at": "@waves",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@ultrasound",
+     "name": "chime",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "text",
+     "text": "HOW DO WE\nKNOW?",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 400,
+     "in": "@know",
+     "out": "@Earthquakes"
+    },
+    {
+     "type": "earthcut",
+     "x": 760,
+     "y": 560,
+     "r": 380,
+     "quake": -30,
+     "in": "@Earthquakes"
+    },
+    {
+     "type": "text",
+     "text": "SEISMIC WAVES",
+     "font": "title",
+     "size": 90,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 400,
+     "in": "@waves",
+     "out": "@ultrasound"
+    },
+    {
+     "type": "text",
+     "text": "AN ULTRASOUND\nOF THE EARTH",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 400,
+     "in": "@ultrasound"
+    },
+    {
+     "type": "guy",
+     "x": 1450,
+     "y": 980,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@wait",
+       "pose": "think",
+       "face": "think"
+      }
+     ],
+     "s": 0.6,
+     "out": "@Earthquakes"
+    }
+   ]
+  },
+  {
+   "id": "h21",
+   "say": "In 1936, a Danish scientist named Inge Lehmann studied those waves and realized something nobody had noticed: the Earth has a solid inner core. Before her, people thought the whole core was liquid.",
+   "bg": "paper",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@1936",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@Lehmann",
+     "name": "chime",
+     "vol": 0.4
+    },
+    {
+     "at": "@solid",
+     "name": "sparkle",
+     "vol": 0.45
+    },
+    {
+     "at": "@liquid",
+     "name": "splash",
+     "vol": 0.35
+    }
+   ],
+   "items": [
+    {
+     "type": "text",
+     "text": "1936",
+     "font": "title",
+     "size": 110,
+     "color": "#2f7fb8",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 250,
+     "in": "@1936"
+    },
+    {
+     "type": "text",
+     "text": "INGE LEHMANN",
+     "font": "title",
+     "size": 80,
+     "color": "#ef6c00",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 380,
+     "in": "@Lehmann"
+    },
+    {
+     "type": "board",
+     "x": 1350,
+     "y": 760,
+     "lines": [
+      "WAVES ~~~>",
+      "CORE = ?"
+     ],
+     "in": "@studied"
+    },
+    {
+     "type": "text",
+     "text": "SOLID INNER CORE!",
+     "font": "title",
+     "size": 64,
+     "color": "#ffffff",
+     "x": 1350,
+     "y": 510,
+     "in": "@solid",
+     "box": "#43a047"
+    },
+    {
+     "type": "guy",
+     "x": 600,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@studied",
+       "pose": "read",
+       "face": "think",
+       "hold": "book"
+      },
+      {
+       "at": "@solid",
+       "pose": "cheer",
+       "face": "excited"
+      },
+      {
+       "at": "@liquid",
+       "pose": "shrug",
+       "face": "smirk"
+      }
+     ],
+     "acc": [
+      "glasses"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "h22",
+   "say": "OK. Your magic hole is finished, all the way from one side of the Earth to the other. You stand at the edge, look down into the darkness, take a deep breath, and jump.",
+   "bg": "sky",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.08,
+    "punch": [
+     {
+      "at": "@jump",
+      "amt": 0.08
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@finished",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@edge",
+     "name": "pop",
+     "vol": 0.3
+    },
+    {
+     "at": "@darkness",
+     "name": "rumble",
+     "vol": 0.35
+    },
+    {
+     "at": "@breath",
+     "name": "whoosh",
+     "vol": 0.3
+    },
+    {
+     "at": "@jump",
+     "name": "whoosh",
+     "vol": 0.55
+    }
+   ],
+   "items": [
+    {
+     "type": "strata",
+     "x": 960,
+     "y": 430,
+     "shaft": {
+      "x": 0,
+      "w": 260,
+      "depth": 700
+     },
+     "bands": [
+      [
+       60,
+       "#7a6a5c"
+      ],
+      [
+       200,
+       "#6d6158"
+      ],
+      [
+       200,
+       "#7c4a35"
+      ],
+      [
+       300,
+       "#9a3f22"
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "text": "THE HOLE IS DONE",
+     "font": "title",
+     "size": 80,
+     "color": "#2f7fb8",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 220,
+     "in": "@finished",
+     "out": "@jump"
+    },
+    {
+     "type": "guy",
+     "x": 760,
+     "y": 430,
+     "pose": "stand",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@edge",
+       "pose": "hips",
+       "face": "happy",
+       "x": 780
+      },
+      {
+       "at": "@darkness",
+       "pose": "scared",
+       "face": "worried",
+       "x": 800
+      },
+      {
+       "at": "@breath",
+       "pose": "stand",
+       "face": "determined",
+       "x": 820
+      },
+      {
+       "at": "@jump",
+       "pose": "jump",
+       "face": "excited",
+       "x": 920,
+       "y": 330
+      },
+      {
+       "at": "@jump+0.6",
+       "pose": "fall",
+       "face": "scared",
+       "x": 960,
+       "y": 1150
+      }
+     ],
+     "s": 0.7
+    }
+   ]
+  },
+  {
+   "id": "h23",
+   "say": "You speed up, faster and faster. And here's something strange: at first, gravity actually gets a little stronger as you fall, because the core is so heavy. But once you're inside the core, there's less and less Earth below you pulling you down, and gravity fades.",
+   "bg": "space",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@faster",
+     "name": "whoosh",
+     "vol": 0.45
+    },
+    {
+     "at": "@strange",
+     "name": "drumroll",
+     "vol": 0.3
+    },
+    {
+     "at": "@stronger",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@core",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@fades",
+     "name": "whoosh",
+     "vol": 0.35
+    }
+   ],
+   "items": [
+    {
+     "type": "earthcut",
+     "x": 700,
+     "y": 540,
+     "r": 400,
+     "hole": true,
+     "fall": true,
+     "fallFrom": 0,
+     "fallTo": 0.5,
+     "fallDur": 14
+    },
+    {
+     "type": "text",
+     "text": "GRAVITY:\nSTRONGER…",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 380,
+     "in": "@stronger",
+     "out": "@fades"
+    },
+    {
+     "type": "text",
+     "text": "…THEN WEAKER",
+     "font": "title",
+     "size": 90,
+     "color": "#90caf9",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 380,
+     "in": "@fades"
+    }
+   ]
+  },
+  {
+   "id": "h24",
+   "say": "By the time you reach the center, you're flying at close to 10 kilometers per second. That's faster than the International Space Station. And right at the very center, you'd feel completely weightless, with the whole Earth pulling on you equally from every side.",
+   "bg": "innercore",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "sfx": [
+    {
+     "at": "@center",
+     "name": "whoosh",
+     "vol": 0.45
+    },
+    {
+     "at": "@10",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@Space",
+     "name": "whooshup",
+     "vol": 0.4
+    },
+    {
+     "at": "@weightless",
+     "name": "magic",
+     "vol": 0.5
+    },
+    {
+     "at": "@every",
+     "name": "sparkle",
+     "vol": 0.35
+    }
+   ],
+   "items": [
+    {
+     "type": "text",
+     "text": "~10 KM\nPER SECOND",
+     "font": "title",
+     "size": 110,
+     "color": "#bf360c",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 330,
+     "in": "@10",
+     "out": "@weightless"
+    },
+    {
+     "type": "satellite",
+     "x": 1350,
+     "y": 650,
+     "s": 0.6,
+     "in": "@Space",
+     "out": "@weightless"
+    },
+    {
+     "type": "text",
+     "text": "WEIGHTLESS",
+     "font": "title",
+     "size": 120,
+     "color": "#bf360c",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 330,
+     "in": "@weightless"
+    },
+    {
+     "type": "arrow",
+     "x": 750,
+     "y": 560,
+     "x2": -70,
+     "y2": 0,
+     "in": "@every",
+     "color": "#bf360c"
+    },
+    {
+     "type": "arrow",
+     "x": 450,
+     "y": 560,
+     "x2": 70,
+     "y2": 0,
+     "in": "@every",
+     "color": "#bf360c"
+    },
+    {
+     "type": "arrow",
+     "x": 600,
+     "y": 710,
+     "x2": 0,
+     "y2": -70,
+     "in": "@every",
+     "color": "#bf360c"
+    },
+    {
+     "type": "arrow",
+     "x": 600,
+     "y": 410,
+     "x2": 0,
+     "y2": 70,
+     "in": "@every",
+     "color": "#bf360c"
+    },
+    {
+     "type": "guy",
+     "x": 600,
+     "y": 660,
+     "pose": "float",
+     "face": "excited",
+     "keys": [
+      {
+       "at": "@weightless",
+       "pose": "float",
+       "face": "love",
+       "y": 660
+      },
+      {
+       "at": "@every",
+       "pose": "float",
+       "face": "wow",
+       "y": 660
+      }
+     ],
+     "acc": [
+      "helmet"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "h25",
+   "say": "You zoom right past the center, and start slowing down as you climb toward the other side. And after about 38 minutes of falling, you arrive at the opposite surface, slowing to a gentle stop, right at the top.",
+   "bg": "space",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@zoom",
+     "name": "whoosh",
+     "vol": 0.5
+    },
+    {
+     "at": "@slowing",
+     "name": "swish",
+     "vol": 0.35
+    },
+    {
+     "at": "@38",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@stop",
+     "name": "pop",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "earthcut",
+     "x": 700,
+     "y": 540,
+     "r": 400,
+     "hole": true,
+     "fall": true,
+     "fallFrom": 0.5,
+     "fallTo": 1,
+     "fallDur": 11
+    },
+    {
+     "type": "clock",
+     "x": 1450,
+     "y": 600,
+     "r": 120,
+     "spin": 3,
+     "in": "@38"
+    },
+    {
+     "type": "text",
+     "text": "38 MINUTES",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 360,
+     "in": "@38"
+    }
+   ]
+  },
+  {
+   "id": "h26",
+   "say": "Grab the edge, quickly. Because if you miss it, you'd fall all the way back again. And again. Back and forth, forever, like a giant pendulum.",
+   "bg": "space",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@Grab",
+     "name": "pop",
+     "vol": 0.45
+    },
+    {
+     "at": "@miss",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@again",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@forever",
+     "name": "tick",
+     "vol": 0.4
+    },
+    {
+     "at": "@pendulum",
+     "name": "tock",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "earthcut",
+     "x": 700,
+     "y": 540,
+     "r": 400,
+     "hole": true,
+     "fall": true,
+     "fallLoop": true,
+     "fallDelay": 0,
+     "fallDur": 2.2,
+     "in": "@miss"
+    },
+    {
+     "type": "earthcut",
+     "x": 700,
+     "y": 540,
+     "r": 400,
+     "hole": true,
+     "out": "@miss",
+     "exit": "none"
+    },
+    {
+     "type": "text",
+     "text": "GRAB IT!",
+     "font": "title",
+     "size": 100,
+     "color": "#ffffff",
+     "x": 1450,
+     "y": 330,
+     "in": "@Grab",
+     "box": "#e53935",
+     "out": "@miss"
+    },
+    {
+     "type": "text",
+     "text": "FOREVER",
+     "font": "title",
+     "size": 110,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 380,
+     "in": "@forever"
+    }
+   ]
+  },
+  {
+   "id": "h27",
+   "say": "Now, that only works if the hole has no air. With air, you'd quickly reach a top speed of around 200 kilometers per hour, like a skydiver. The trip would take more than a day, and you'd slowly bob up and down until you settled at the center, stuck.",
+   "bg": "underground",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@air",
+     "name": "whoosh",
+     "vol": 0.45
+    },
+    {
+     "at": "@200",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@day",
+     "name": "clock",
+     "vol": 0.35
+    },
+    {
+     "at": "@stuck",
+     "name": "wrong",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "wind",
+     "x": 960,
+     "y": 540,
+     "n": 14,
+     "speed": 1.5,
+     "color": "#cfd8dc",
+     "in": "@air",
+     "out": "@stuck"
+    },
+    {
+     "type": "text",
+     "text": "~200 KM/H",
+     "font": "title",
+     "size": 110,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 330,
+     "in": "@200",
+     "out": "@day"
+    },
+    {
+     "type": "text",
+     "text": "MORE THAN\nA DAY",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 360,
+     "in": "@day",
+     "out": "@stuck"
+    },
+    {
+     "type": "text",
+     "text": "STUCK IN\nTHE MIDDLE",
+     "font": "title",
+     "size": 100,
+     "color": "#ffffff",
+     "x": 1400,
+     "y": 380,
+     "in": "@stuck",
+     "box": "#e53935"
+    },
+    {
+     "type": "guy",
+     "x": 620,
+     "y": 560,
+     "pose": "fall",
+     "face": "scared",
+     "keys": [
+      {
+       "at": "@air",
+       "pose": "fall",
+       "face": "worried",
+       "y": 560
+      },
+      {
+       "at": "@stuck",
+       "pose": "float",
+       "face": "sad",
+       "y": 560
+      }
+     ],
+     "acc": [
+      "helmet"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "h28",
+   "say": "There's another problem: the Earth spins. The surface at the equator moves at about 1,670 kilometers per hour, but the rock deeper down moves slower. So as you fell, you'd drift sideways and slam into the wall. The fix? Dig from the North Pole to the South Pole.",
+   "bg": "space",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05,
+    "punch": [
+     {
+      "at": "@slam",
+      "amt": 0.07
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@spins",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@1,670",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@drift",
+     "name": "swish",
+     "vol": 0.35
+    },
+    {
+     "at": "@slam",
+     "name": "thud",
+     "vol": 0.6
+    },
+    {
+     "at": "@North",
+     "name": "chime",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "globe",
+     "x": 700,
+     "y": 540,
+     "r": 260,
+     "speed": 30,
+     "out": "@North"
+    },
+    {
+     "type": "text",
+     "text": "1,670 KM/H",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 330,
+     "in": "@1,670",
+     "out": "@slam"
+    },
+    {
+     "type": "text",
+     "text": "SLAM!",
+     "font": "title",
+     "size": 130,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 330,
+     "in": "@slam",
+     "out": "@North",
+     "rot": -6
+    },
+    {
+     "type": "earthcut",
+     "x": 700,
+     "y": 540,
+     "r": 300,
+     "hole": true,
+     "in": "@North"
+    },
+    {
+     "type": "text",
+     "text": "N",
+     "font": "title",
+     "size": 70,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 700,
+     "y": 200,
+     "in": "@North"
+    },
+    {
+     "type": "text",
+     "text": "S",
+     "font": "title",
+     "size": 70,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 700,
+     "y": 890,
+     "in": "@North"
+    },
+    {
+     "type": "text",
+     "text": "POLE TO POLE",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 330,
+     "in": "@North"
+    }
+   ]
+  },
+  {
+   "id": "h29",
+   "say": "And of course, in real life, the hole would never stay open. At those temperatures and pressures, the rock would squeeze in and crush it shut. No material we know of could hold it open.",
+   "bg": "mantle",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05,
+    "punch": [
+     {
+      "at": "@crush",
+      "amt": 0.07
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@open",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@squeeze",
+     "name": "rumble",
+     "vol": 0.45
+    },
+    {
+     "at": "@crush",
+     "name": "thud",
+     "vol": 0.6
+    },
+    {
+     "at": "@material",
+     "name": "wrong",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "rock",
+     "x": 0,
+     "y": 540,
+     "w": 760,
+     "h": 1100,
+     "color": "#5d2a17",
+     "to": [
+      {
+       "at": 0,
+       "x": 380
+      },
+      {
+       "at": "@squeeze",
+       "x": 380
+      },
+      {
+       "at": "@crush",
+       "x": 770
+      }
+     ]
+    },
+    {
+     "type": "rock",
+     "x": 1920,
+     "y": 540,
+     "w": 760,
+     "h": 1100,
+     "color": "#5d2a17",
+     "to": [
+      {
+       "at": 0,
+       "x": 1540
+      },
+      {
+       "at": "@squeeze",
+       "x": 1540
+      },
+      {
+       "at": "@crush",
+       "x": 1150
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "CRUSHED SHUT",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@crush"
+    },
+    {
+     "type": "text",
+     "text": "NOTHING COULD\nHOLD IT",
+     "font": "title",
+     "size": 70,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 720,
+     "in": "@material"
+    }
+   ]
+  },
+  {
+   "id": "h30",
+   "say": "But the idea isn't completely crazy. Scientists have imagined gravity trains: straight tunnels between any two cities, not just through the center. With no friction and no air, gravity alone would power the ride. And on a perfectly even Earth, every trip would take the same 42 minutes, whether you went next door, or across the world.",
+   "bg": "space",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@crazy",
+     "name": "boing",
+     "vol": 0.35
+    },
+    {
+     "at": "@trains",
+     "name": "whoosh",
+     "vol": 0.45
+    },
+    {
+     "at": "@cities",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@power",
+     "name": "zip",
+     "vol": 0.4
+    },
+    {
+     "at": "@42",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@world",
+     "name": "sparkle",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "text",
+     "text": "GRAVITY TRAIN",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 200,
+     "in": "@trains"
+    },
+    {
+     "type": "earthcut",
+     "x": 700,
+     "y": 540,
+     "r": 400,
+     "chord": [
+      -55,
+      70
+     ],
+     "fall": true,
+     "fallDur": 6,
+     "in": "@cities",
+     "out": "@42"
+    },
+    {
+     "type": "earthcut",
+     "x": 700,
+     "y": 540,
+     "r": 400,
+     "chord": [
+      -25,
+      30
+     ],
+     "fall": true,
+     "fallDur": 6,
+     "in": "@42"
+    },
+    {
+     "type": "text",
+     "text": "ANY TRIP:\n42 MINUTES",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 520,
+     "in": "@42"
+    }
+   ]
+  },
+  {
+   "id": "h31",
+   "say": "So, to dig through the Earth, you'd pass a crust thinner than an eggshell, a mantle of slowly flowing rock, an ocean of liquid metal, and a solid iron ball as hot as the Sun's surface. Then you'd fall for 38 minutes, and pop out on the other side of the world.",
+   "bg": "space",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "sfx": [
+    {
+     "at": "@crust",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@mantle",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@ocean",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@ball",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@38",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@pop",
+     "name": "boing",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "earthcut",
+     "x": 700,
+     "y": 540,
+     "r": 400,
+     "labels": true,
+     "hi": "crust",
+     "out": "@mantle",
+     "exit": "none"
+    },
+    {
+     "type": "earthcut",
+     "x": 700,
+     "y": 540,
+     "r": 400,
+     "labels": true,
+     "hi": "mantle",
+     "in": "@mantle",
+     "enter": "none",
+     "out": "@ocean",
+     "exit": "none"
+    },
+    {
+     "type": "earthcut",
+     "x": 700,
+     "y": 540,
+     "r": 400,
+     "labels": true,
+     "hi": "outer",
+     "in": "@ocean",
+     "enter": "none",
+     "out": "@ball",
+     "exit": "none"
+    },
+    {
+     "type": "earthcut",
+     "x": 700,
+     "y": 540,
+     "r": 400,
+     "labels": true,
+     "hi": "inner",
+     "in": "@ball",
+     "enter": "none",
+     "out": "@38",
+     "exit": "none"
+    },
+    {
+     "type": "earthcut",
+     "x": 700,
+     "y": 540,
+     "r": 400,
+     "hole": true,
+     "fall": true,
+     "fallDur": 4,
+     "in": "@38",
+     "enter": "none"
+    },
+    {
+     "type": "text",
+     "text": "38 MIN",
+     "font": "title",
+     "size": 110,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 540,
+     "in": "@38"
+    }
+   ]
+  },
+  {
+   "id": "h32",
+   "say": "So, where would your hole come out? Tell me in the comments. And if you want more wild journeys like this one, you know what to do.",
+   "bg": "blue",
+   "ground": 900,
+   "hold": 0.8,
+   "cam": {
+    "z0": 1.06,
+    "z1": 1.0
+   },
+   "sfx": [
+    {
+     "at": "@where",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@comments",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@journeys",
+     "name": "whooshup",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "text",
+     "text": "WHERE WOULD\nYOURS COME OUT?",
+     "font": "title",
+     "size": 96,
+     "color": "#2f7fb8",
+     "outline": "#1f1d1a",
+     "x": 1250,
+     "y": 360,
+     "in": "@where"
+    },
+    {
+     "type": "guy",
+     "x": 560,
+     "y": 900,
+     "pose": "stand",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@where",
+       "pose": "point",
+       "face": "excited"
+      },
+      {
+       "at": "@comments",
+       "pose": "pointUp",
+       "face": "happy"
+      },
+      {
+       "at": "@journeys",
+       "pose": "wave",
+       "face": "grin"
+      }
+     ],
+     "hold": "broom"
+    }
+   ]
+  }
+ ],
+ "short": {
+  "header": "What if you jumped into a hole through the Earth?",
+  "scenes": [
+   {
+    "id": "jx1",
+    "say": "Imagine a hole straight through the Earth. Now jump in.",
+    "bg": "space",
+    "cam": {
+     "z0": 1.06,
+     "z1": 1.0
+    },
+    "sfx": [
+     {
+      "at": "@hole",
+      "name": "whoosh",
+      "vol": 0.4
+     },
+     {
+      "at": "@jump",
+      "name": "whoosh",
+      "vol": 0.5
+     }
+    ],
+    "items": [
+     {
+      "type": "earthcut",
+      "x": 960,
+      "y": 540,
+      "r": 360,
+      "hole": true
+     },
+     {
+      "type": "earthcut",
+      "x": 960,
+      "y": 540,
+      "r": 360,
+      "hole": true,
+      "fall": true,
+      "fallTo": 0.15,
+      "fallDur": 2,
+      "in": "@jump",
+      "enter": "none"
+     }
+    ]
+   },
+   "h23",
+   "h24",
+   "h25",
+   {
+    "id": "jo1",
+    "say": "Full video on the channel.",
+    "bg": "blue",
+    "ground": 900,
+    "hold": 0.6,
+    "items": [
+     {
+      "type": "guy",
+      "x": 600,
+      "y": 900,
+      "pose": "shrug",
+      "face": "smirk",
+      "keys": [
+       {
+        "at": "@full",
+        "pose": "pointUp",
+        "face": "excited"
+       }
+      ]
+     },
+     {
+      "type": "text",
+      "text": "FULL VIDEO\nON THE CHANNEL",
+      "font": "title",
+      "size": 96,
+      "color": "#2f7fb8",
+      "outline": "#1f1d1a",
+      "x": 1250,
+      "y": 450,
+      "in": "@full"
+     }
+    ]
+   }
+  ]
+ },
+ "extra_shorts": [
+  {
+   "header": "The deepest hole humans ever dug",
+   "title": "The deepest hole ever dug 🕳️ #whatif #earth",
+   "description": "We drilled for 20 years and barely scratched the surface. Full video on the channel! #whatif #earth #science #animation",
+   "scenes": [
+    "h07",
+    "h08",
+    "h10",
+    {
+     "id": "jo2",
+     "say": "So what is down there? Full video on the channel.",
+     "bg": "blue",
+     "ground": 900,
+     "hold": 0.6,
+     "items": [
+      {
+       "type": "guy",
+       "x": 600,
+       "y": 900,
+       "pose": "shrug",
+       "face": "smirk",
+       "keys": [
+        {
+         "at": "@full",
+         "pose": "pointUp",
+         "face": "excited"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "text": "FULL VIDEO\nON THE CHANNEL",
+       "font": "title",
+       "size": 96,
+       "color": "#2f7fb8",
+       "outline": "#1f1d1a",
+       "x": 1250,
+       "y": 450,
+       "in": "@full"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "thumb": {
+  "bg": "space",
+  "items": [
+   {
+    "type": "earthcut",
+    "x": 1350,
+    "y": 560,
+    "r": 430,
+    "hole": true
+   },
+   {
+    "type": "guy",
+    "x": 1350,
+    "y": 420,
+    "s": 0.9,
+    "pose": "fall",
+    "face": "scared"
+   },
+   {
+    "type": "text",
+    "text": "JUMP IN?",
+    "font": "title",
+    "size": 170,
+    "color": "#ffd54a",
+    "outline": "#1f1d1a",
+    "x": 520,
+    "y": 300
+   },
+   {
+    "type": "text",
+    "text": "38 MIN FALL",
+    "font": "title",
+    "size": 100,
+    "color": "#ffffff",
+    "outline": "#1f1d1a",
+    "x": 520,
+    "y": 520
+   }
+  ]
+ },
+ "meta": {
+  "titles": [
+   "What If You Dug a Hole Through the Earth?",
+   "I Jumped Into a Hole Through the Earth (38 Minute Fall)",
+   "What's Really at the Center of the Earth?"
+  ],
+  "description": "What if you dug a hole straight through the center of the Earth, and jumped in?\n\nIn this animated what-if, we dig past the deepest mines and the Kola Superdeep Borehole, through the crust, the slowly flowing mantle, an ocean of liquid metal that makes Earth's magnetic field, and an inner core as hot as the surface of the Sun. Then we jump in: a 38-minute fall to the other side of the world, and why air, Earth's spin and the crushing heat ruin the plan.\n\nChapters\n0:00 The challenge\nNumbers are rounded estimates.\n\nWhere would your hole come out? Tell me in the comments!\n\n#whatif #earth #science #animation #geology",
+  "tags": [
+   "what if",
+   "what if you dug a hole through the earth",
+   "hole through the earth",
+   "center of the earth",
+   "earth core",
+   "inner core",
+   "mantle",
+   "kola superdeep borehole",
+   "gravity train",
+   "antipodes",
+   "geology",
+   "science",
+   "stick figure animation",
+   "hypothetical",
+   "animated story",
+   "earth layers"
+  ],
+  "short_title": "What if you jumped into a hole through the Earth? 🕳️ #whatif",
+  "short_description": "A 38 minute fall to the other side of the world. Full video on the channel! #whatif #earth #physics #animation",
+  "pinned_comment": "Where would YOUR hole come out? 🌍👇 (Hint: probably the ocean)"
+ }
+}

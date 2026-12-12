@@ -324,7 +324,17 @@ def render(comp, props_path, out_path, still=False, frame=None):
         if comp == 'Episode':
             cmd.append('--scale=1.3333333333333333')
     t0 = time.time()
-    r = subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True)
+    # O Remotion copia public/ (todo o áudio) para um bundle em os.tmpdir() a cada render, e
+    # não o apaga: com dezenas de renders o disco enche. Cada render usa a sua pasta temporária,
+    # apagada no fim.
+    import shutil
+    import tempfile
+
+    tmp = tempfile.mkdtemp(prefix='remotion-run-', dir='/tmp')
+    try:
+        r = subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True, env={**os.environ, 'TMPDIR': tmp})
+    finally:
+        shutil.rmtree(tmp, ignore_errors=True)
     if r.returncode != 0:
         print(r.stdout[-3000:], r.stderr[-3000:])
         raise SystemExit(f'render falhou: {comp}')

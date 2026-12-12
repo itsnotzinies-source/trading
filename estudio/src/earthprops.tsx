@@ -75,7 +75,7 @@ export const EarthCut: PropFC = ({it, lt, k}) => {
                 key={`d${L.id}`}
                 d={`M ${-ro} 0 A ${ro} ${ro} 0 1 0 ${ro} 0 A ${ro} ${ro} 0 1 0 ${-ro} 0 Z ${inner ? `M ${-inner} 0 A ${inner} ${inner} 0 1 1 ${inner} 0 A ${inner} ${inner} 0 1 1 ${-inner} 0 Z` : ''}`}
                 fill="#1b130e"
-                opacity={0.5}
+                opacity={num(it.dim, 0.5)}
                 fillRule="evenodd"
               />
             );
@@ -118,6 +118,9 @@ export const EarthCut: PropFC = ({it, lt, k}) => {
         </g>
       ) : null}
       <RCircle cx={0} cy={0} d={2 * r} o={{strokeWidth: 6}} k={k} />
+      {it.glow && hi ? (
+        <circle cx={0} cy={0} r={r * (LAYERS.find((L) => L.id === hi)?.r ?? 1)} fill="none" stroke="#ffd54a" strokeWidth={10} opacity={0.6 + 0.4 * Math.sin(lt * 5)} />
+      ) : null}
       {it.labels
         ? LAYERS.map((L, i) => {
             const inner = LAYERS[i + 1] ? LAYERS[i + 1].r : 0;
@@ -140,8 +143,8 @@ export const EarthCut: PropFC = ({it, lt, k}) => {
         : null}
       {fallP !== null ? (
         <g transform={`translate(${fallXY(fallP)[0]} ${fallXY(fallP)[1]})`}>
-          <circle cx={0} cy={0} r={Math.max(12, r * 0.05)} fill={str(it.fallColor, '#ff8a3d')} stroke={INK} strokeWidth={4} />
-          <circle cx={0} cy={-Math.max(12, r * 0.05) * 0.2} r={Math.max(12, r * 0.05) * 0.55} fill="#fffaf0" stroke={INK} strokeWidth={3} />
+          <circle cx={0} cy={0} r={Math.max(14, r * 0.065)} fill={str(it.fallColor, '#ff8a3d')} stroke={INK} strokeWidth={4} />
+          <circle cx={0} cy={-Math.max(14, r * 0.065) * 0.2} r={Math.max(14, r * 0.065) * 0.55} fill="#fffaf0" stroke={INK} strokeWidth={3} />
         </g>
       ) : null}
     </g>
