@@ -12,6 +12,7 @@ MARGIN = 30
 
 # meia largura aproximada (a escala s=1) dos adereços mais comuns
 PROP_HALF = {
+    'polarbase': 380, 'southpole': 300, 'icecore': 360, 'icesheet': 760, 'greenhouse': 270, 'sauna': 190,
     'everest': 560, 'tent': 160, 'serac': 120, 'o2tank': 60, 'pot': 140, 'fossil': 200,
     'squid': 400, 'shrimp': 90, 'plasticbag': 90, 'gauge': 150, 'bathy': 170, 'vent': 200, 'telescope': 200, 'redcell': 80, 'bacteria': 150, 'mite': 170, 'alveoli': 260, 'heart': 210, 'platelet': 40, 'kidney': 190, 'liver': 300, 'streamer': 40, 'lichtenberg': 140, 'fulgurite': 60, 'tower': 130,
     'spacetoilet': 230, 'sleepbag': 100, 'treadmill': 180, 'tortilla': 110, 'bottle': 55, 'capsule': 120, 'flame': 50,

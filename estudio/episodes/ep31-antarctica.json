@@ -1,0 +1,4228 @@
+{
+ "id": "ep31-antarctica",
+ "title": "What If You Spent a Year in Antarctica?",
+ "voice": "am_michael",
+ "speed": 1.05,
+ "accent": "#81d4fa",
+ "captions": "long",
+ "music": {
+  "mood": "lonely",
+  "seed": 311,
+  "vol": 0.07
+ },
+ "scenes": [
+  {
+   "id": "p01",
+   "say": "Imagine stepping off a plane onto the coldest, windiest, driest place on Earth. Soon, the Sun will set, and it won't rise again for months. The nearest hospital is thousands of kilometers away, and once the last plane leaves, there's no way out until spring. So what would it really be like to spend a whole year in Antarctica?",
+   "bg": "snow",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.07
+   },
+   "sfx": [
+    {
+     "at": "@plane",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@coldest",
+     "name": "freeze",
+     "vol": 0.4
+    },
+    {
+     "at": "@windiest",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@driest",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@set",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@hospital",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@last",
+     "name": "whoosh",
+     "vol": 0.45
+    },
+    {
+     "at": "@year",
+     "name": "drumroll",
+     "vol": 0.35
+    }
+   ],
+   "items": [
+    {
+     "type": "sun",
+     "x": 1500,
+     "y": 300,
+     "in": 0,
+     "out": "@hospital",
+     "to": [
+      {
+       "at": "@set",
+       "y": 300
+      },
+      {
+       "at": "@months",
+       "y": 1000
+      }
+     ]
+    },
+    {
+     "type": "shade",
+     "color": "#0a1030",
+     "opacity": 0.45,
+     "in": "@months"
+    },
+    {
+     "type": "plane",
+     "x": 500,
+     "y": 760,
+     "s": 0.9,
+     "in": "@last",
+     "to": [
+      {
+       "at": "@last",
+       "x": 500,
+       "y": 760
+      },
+      {
+       "at": "@last+2.5",
+       "x": 2300,
+       "y": 120
+      }
+     ]
+    },
+    {
+     "type": "guy",
+     "x": 900,
+     "y": 900,
+     "pose": "stand",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@coldest",
+       "pose": "scared",
+       "face": "scared"
+      },
+      {
+       "at": "@hospital",
+       "pose": "stand",
+       "face": "worried"
+      },
+      {
+       "at": "@last",
+       "pose": "wave",
+       "face": "sad"
+      },
+      {
+       "at": "@year",
+       "pose": "shrug",
+       "face": "think"
+      }
+     ],
+     "acc": [
+      "beanie",
+      "goggles"
+     ],
+     "shirt": "#e53935"
+    },
+    {
+     "type": "text",
+     "text": "COLDEST",
+     "font": "title",
+     "size": 80,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 1500,
+     "y": 200,
+     "in": "@coldest",
+     "out": "@set"
+    },
+    {
+     "type": "text",
+     "text": "WINDIEST",
+     "font": "title",
+     "size": 80,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1500,
+     "y": 310,
+     "in": "@windiest",
+     "out": "@set"
+    },
+    {
+     "type": "text",
+     "text": "DRIEST",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1500,
+     "y": 420,
+     "in": "@driest",
+     "out": "@set"
+    },
+    {
+     "type": "text",
+     "text": "NO SUN\nFOR MONTHS",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 250,
+     "in": "@months",
+     "out": "@hospital"
+    },
+    {
+     "type": "text",
+     "text": "NEAREST HOSPITAL:\n1000s OF KM",
+     "font": "title",
+     "size": 70,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 250,
+     "in": "@hospital",
+     "out": "@way"
+    },
+    {
+     "type": "text",
+     "text": "NO WAY OUT",
+     "font": "title",
+     "size": 100,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 250,
+     "in": "@way",
+     "out": "@year"
+    },
+    {
+     "type": "text",
+     "text": "A YEAR IN\nANTARCTICA?",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 250,
+     "in": "@year"
+    }
+   ]
+  },
+  {
+   "id": "p02",
+   "say": "Here's the plan. We'll spend twelve months at a research station at the South Pole, through the endless summer day, the long polar night, and everything in between. Pack something warm.",
+   "bg": "snow",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@twelve",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@station",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@endless",
+     "name": "chime",
+     "vol": 0.4
+    },
+    {
+     "at": "@night",
+     "name": "magic",
+     "vol": 0.4
+    },
+    {
+     "at": "@Pack",
+     "name": "boing",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "polarbase",
+     "x": 620,
+     "y": 900,
+     "w": 760,
+     "lit": true,
+     "in": "@station",
+     "label": "SOUTH POLE STATION"
+    },
+    {
+     "type": "southpole",
+     "x": 1560,
+     "y": 900,
+     "in": "@South"
+    },
+    {
+     "type": "text",
+     "text": "12 MONTHS",
+     "font": "title",
+     "size": 110,
+     "color": "#2f7fb8",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 160,
+     "in": "@twelve"
+    },
+    {
+     "type": "shade",
+     "color": "#0a1030",
+     "opacity": 0.5,
+     "in": "@night",
+     "out": "@everything"
+    },
+    {
+     "type": "guy",
+     "x": 1180,
+     "y": 900,
+     "pose": "stand",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@Pack",
+       "pose": "wave",
+       "face": "grin"
+      }
+     ],
+     "s": 0.8,
+     "acc": [
+      "beanie",
+      "goggles"
+     ],
+     "shirt": "#e53935",
+     "in": "@Pack"
+    }
+   ]
+  },
+  {
+   "id": "p03",
+   "say": "First, the place itself. Antarctica is bigger than Europe, and almost twice the size of Australia. About ninety eight percent of it is buried under ice that's around two kilometers thick on average, and in some places, almost five.",
+   "bg": "blue",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@bigger",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@Australia",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@ninety",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@two",
+     "name": "whooshup",
+     "vol": 0.4
+    },
+    {
+     "at": "@five",
+     "name": "ding",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "text",
+     "text": "BIGGER THAN EUROPE",
+     "font": "title",
+     "size": 90,
+     "color": "#2f7fb8",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 260,
+     "in": "@bigger",
+     "out": "@ninety"
+    },
+    {
+     "type": "text",
+     "text": "~2× AUSTRALIA",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 400,
+     "in": "@Australia",
+     "out": "@ninety"
+    },
+    {
+     "type": "icesheet",
+     "x": 960,
+     "y": 820,
+     "w": 1600,
+     "h": 380,
+     "in": "@buried"
+    },
+    {
+     "type": "text",
+     "text": "98% UNDER ICE",
+     "font": "title",
+     "size": 100,
+     "color": "#2f7fb8",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 160,
+     "in": "@ninety"
+    },
+    {
+     "type": "text",
+     "text": "~2 KM THICK",
+     "font": "title",
+     "size": 64,
+     "color": "#1565c0",
+     "outline": "#1f1d1a",
+     "x": 1200,
+     "y": 520,
+     "in": "@two"
+    },
+    {
+     "type": "text",
+     "text": "UP TO ~5 KM",
+     "font": "title",
+     "size": 64,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1500,
+     "y": 300,
+     "in": "@five"
+    }
+   ]
+  },
+  {
+   "id": "p04",
+   "say": "That ice holds around two thirds of all the fresh water on Earth. And yet, much of Antarctica is a desert. The middle of the continent gets so little snow each year that it's actually the largest desert on the planet.",
+   "bg": "blue",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@two",
+     "name": "bubble",
+     "vol": 0.45
+    },
+    {
+     "at": "@desert",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@little",
+     "name": "pop",
+     "vol": 0.3
+    },
+    {
+     "at": "@largest",
+     "name": "ding",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "drop",
+     "x": 520,
+     "y": 470,
+     "r": 160,
+     "in": 0,
+     "out": "@desert"
+    },
+    {
+     "type": "text",
+     "text": "2/3 OF ALL THE\nFRESH WATER",
+     "font": "title",
+     "size": 80,
+     "color": "#2f7fb8",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 420,
+     "in": "@two",
+     "out": "@desert"
+    },
+    {
+     "type": "sun",
+     "x": 520,
+     "y": 400,
+     "in": "@desert"
+    },
+    {
+     "type": "snowfall",
+     "x": 960,
+     "y": 540,
+     "n": 6,
+     "wind": 30,
+     "speed": 60,
+     "in": "@little"
+    },
+    {
+     "type": "text",
+     "text": "A DESERT?!",
+     "font": "title",
+     "size": 110,
+     "color": "#e65100",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 300,
+     "in": "@desert"
+    },
+    {
+     "type": "text",
+     "text": "THE LARGEST\nDESERT ON EARTH",
+     "font": "title",
+     "size": 70,
+     "color": "#2f7fb8",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 520,
+     "in": "@largest"
+    }
+   ]
+  },
+  {
+   "id": "p04b",
+   "say": "And if all that ice ever melted, sea levels around the world would rise by nearly sixty meters, enough to swallow coastal cities everywhere. Luckily, melting all of it would take thousands of years.",
+   "bg": "blue",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@melted",
+     "name": "bubble",
+     "vol": 0.45
+    },
+    {
+     "at": "@sixty",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@swallow",
+     "name": "splash",
+     "vol": 0.45
+    },
+    {
+     "at": "@Luckily",
+     "name": "chime",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "skyline",
+     "x": 960,
+     "y": 900,
+     "w": 1500,
+     "in": 0
+    },
+    {
+     "type": "sea",
+     "x": 960,
+     "y": 1150,
+     "w": 2100,
+     "in": "@melted",
+     "to": [
+      {
+       "at": "@sea",
+       "y": 1150
+      },
+      {
+       "at": "@swallow",
+       "y": 640
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "+~60 M SEA LEVEL",
+     "font": "title",
+     "size": 100,
+     "color": "#2f7fb8",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 170,
+     "in": "@sixty"
+    },
+    {
+     "type": "text",
+     "text": "BUT IT'D TAKE\nTHOUSANDS OF YEARS",
+     "font": "title",
+     "size": 70,
+     "color": "#66bb6a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 330,
+     "in": "@Luckily"
+    }
+   ]
+  },
+  {
+   "id": "p05",
+   "say": "You arrive in summer, when the Sun never sets. It just circles around the sky, day and night, for months. It's still freezing, around minus thirty at the pole, but this is the busy season, with thousands of scientists spread across dozens of stations.",
+   "bg": "snow",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@never",
+     "name": "chime",
+     "vol": 0.45
+    },
+    {
+     "at": "@circles",
+     "name": "whoosh",
+     "vol": 0.35
+    },
+    {
+     "at": "@freezing",
+     "name": "freeze",
+     "vol": 0.45
+    },
+    {
+     "at": "@busy",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@thousands",
+     "name": "cheer",
+     "vol": 0.35
+    }
+   ],
+   "items": [
+    {
+     "type": "sun",
+     "x": 960,
+     "y": 160,
+     "in": 0,
+     "orbit": {
+      "cx": 960,
+      "cy": 170,
+      "rx": 760,
+      "ry": 60,
+      "speed": 45
+     }
+    },
+    {
+     "type": "guy",
+     "x": 460,
+     "y": 900,
+     "pose": "stand",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@freezing",
+       "pose": "scared",
+       "face": "scared"
+      },
+      {
+       "at": "@busy",
+       "pose": "stand",
+       "face": "happy"
+      }
+     ],
+     "acc": [
+      "beanie",
+      "goggles"
+     ],
+     "shirt": "#e53935"
+    },
+    {
+     "type": "thermo",
+     "x": 1000,
+     "y": 760,
+     "in": "@freezing",
+     "from": 0.35,
+     "to": 0.12
+    },
+    {
+     "type": "text",
+     "text": "-30°C IN SUMMER",
+     "font": "title",
+     "size": 70,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 400,
+     "in": "@minus"
+    },
+    {
+     "type": "guy",
+     "x": 1150,
+     "y": 900,
+     "pose": "stand",
+     "face": "happy",
+     "s": 0.55,
+     "shirt": "#e53935",
+     "in": "@thousands+0.00"
+    },
+    {
+     "type": "guy",
+     "x": 1270,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "s": 0.55,
+     "shirt": "#1e88e5",
+     "in": "@thousands+0.12"
+    },
+    {
+     "type": "guy",
+     "x": 1390,
+     "y": 900,
+     "pose": "stand",
+     "face": "grin",
+     "s": 0.55,
+     "shirt": "#fdd835",
+     "in": "@thousands+0.24"
+    },
+    {
+     "type": "guy",
+     "x": 1510,
+     "y": 900,
+     "pose": "stand",
+     "face": "smirk",
+     "s": 0.55,
+     "shirt": "#43a047",
+     "in": "@thousands+0.36"
+    },
+    {
+     "type": "guy",
+     "x": 1630,
+     "y": 900,
+     "pose": "stand",
+     "face": "happy",
+     "s": 0.55,
+     "shirt": "#8e24aa",
+     "in": "@thousands+0.48"
+    },
+    {
+     "type": "guy",
+     "x": 1750,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "s": 0.55,
+     "shirt": "#ff7043",
+     "in": "@thousands+0.60"
+    },
+    {
+     "type": "text",
+     "text": "1000s OF SCIENTISTS",
+     "font": "title",
+     "size": 64,
+     "color": "#2f7fb8",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 520,
+     "in": "@thousands"
+    }
+   ]
+  },
+  {
+   "id": "p05b",
+   "say": "Getting there is an adventure too. You fly to the coast first, then hop on a small plane with skis, and land nearly three thousand meters up, on top of the ice. Because the air is thinner near the poles, it can feel even higher, and lots of people are short of breath for days.",
+   "bg": "snow",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@coast",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@skis",
+     "name": "whoosh",
+     "vol": 0.45
+    },
+    {
+     "at": "@land",
+     "name": "thud",
+     "vol": 0.45
+    },
+    {
+     "at": "@three",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@higher",
+     "name": "whooshup",
+     "vol": 0.4
+    },
+    {
+     "at": "@breath",
+     "name": "wrong",
+     "vol": 0.35
+    }
+   ],
+   "items": [
+    {
+     "type": "plane",
+     "x": -200,
+     "y": 250,
+     "s": 0.8,
+     "in": "@small",
+     "to": [
+      {
+       "at": "@small",
+       "x": -200,
+       "y": 250
+      },
+      {
+       "at": "@land",
+       "x": 700,
+       "y": 820
+      }
+     ]
+    },
+    {
+     "type": "guy",
+     "x": 1150,
+     "y": 900,
+     "pose": "stand",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@higher",
+       "pose": "tired",
+       "face": "tired"
+      },
+      {
+       "at": "@breath",
+       "pose": "tired",
+       "face": "dizzy"
+      }
+     ],
+     "acc": [
+      "beanie",
+      "goggles"
+     ],
+     "shirt": "#e53935",
+     "s": 0.85,
+     "in": "@land+0.5"
+    },
+    {
+     "type": "text",
+     "text": "~2,800 M UP",
+     "font": "title",
+     "size": 100,
+     "color": "#2f7fb8",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 200,
+     "in": "@three"
+    },
+    {
+     "type": "text",
+     "text": "FEELS EVEN\nHIGHER",
+     "font": "title",
+     "size": 70,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 380,
+     "in": "@higher"
+    }
+   ]
+  },
+  {
+   "id": "p06",
+   "say": "So why come here? Scientists drill into the ice and pull out long cylinders called ice cores. Some hold ice that's hundreds of thousands of years old, with tiny bubbles of ancient air trapped inside. They tell us what Earth's climate was like long before humans.",
+   "bg": "blue",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@drill",
+     "name": "zip",
+     "vol": 0.4
+    },
+    {
+     "at": "@cores",
+     "name": "pop",
+     "vol": 0.45
+    },
+    {
+     "at": "@hundreds",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@bubbles",
+     "name": "bubble",
+     "vol": 0.45
+    },
+    {
+     "at": "@climate",
+     "name": "magic",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "icecore",
+     "x": 960,
+     "y": 380,
+     "w": 1100,
+     "d": 140,
+     "in": "@cores"
+    },
+    {
+     "type": "text",
+     "text": "ICE CORE",
+     "font": "title",
+     "size": 90,
+     "color": "#2f7fb8",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 190,
+     "in": "@cores"
+    },
+    {
+     "type": "text",
+     "text": "100,000s OF\nYEARS OLD",
+     "font": "title",
+     "size": 64,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 560,
+     "y": 640,
+     "in": "@hundreds",
+     "out": "@climate"
+    },
+    {
+     "type": "text",
+     "text": "ANCIENT AIR\nBUBBLES",
+     "font": "title",
+     "size": 64,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 1380,
+     "y": 640,
+     "in": "@bubbles",
+     "out": "@climate"
+    },
+    {
+     "type": "text",
+     "text": "A TIME MACHINE\nFOR CLIMATE",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 650,
+     "in": "@climate"
+    }
+   ]
+  },
+  {
+   "id": "p07",
+   "say": "Antarctica is also the best place on Earth to hunt for meteorites. Dark space rocks stand out against the white ice, and the slow flow of the ice piles them up in certain spots. Tens of thousands have been found here.",
+   "bg": "snow",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@meteorites",
+     "name": "whoosh",
+     "vol": 0.45
+    },
+    {
+     "at": "@rocks",
+     "name": "thud",
+     "vol": 0.4
+    },
+    {
+     "at": "@piles",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@Tens",
+     "name": "ding",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "meteors",
+     "x": 960,
+     "y": 250,
+     "in": "@meteorites",
+     "out": "@rocks"
+    },
+    {
+     "type": "rock",
+     "x": 760,
+     "y": 900,
+     "w": 90,
+     "h": 46,
+     "color": "#3e2723",
+     "in": "@rocks"
+    },
+    {
+     "type": "rock",
+     "x": 1050,
+     "y": 900,
+     "w": 90,
+     "h": 46,
+     "color": "#3e2723",
+     "in": "@rocks"
+    },
+    {
+     "type": "rock",
+     "x": 1420,
+     "y": 900,
+     "w": 90,
+     "h": 46,
+     "color": "#3e2723",
+     "in": "@rocks"
+    },
+    {
+     "type": "rock",
+     "x": 1720,
+     "y": 900,
+     "w": 90,
+     "h": 46,
+     "color": "#3e2723",
+     "in": "@rocks"
+    },
+    {
+     "type": "rock",
+     "x": 1150,
+     "y": 900,
+     "w": 70,
+     "h": 38,
+     "color": "#4e342e",
+     "in": "@piles+0.00"
+    },
+    {
+     "type": "rock",
+     "x": 1230,
+     "y": 900,
+     "w": 70,
+     "h": 38,
+     "color": "#4e342e",
+     "in": "@piles+0.15"
+    },
+    {
+     "type": "rock",
+     "x": 1310,
+     "y": 900,
+     "w": 70,
+     "h": 38,
+     "color": "#4e342e",
+     "in": "@piles+0.30"
+    },
+    {
+     "type": "rock",
+     "x": 1390,
+     "y": 900,
+     "w": 70,
+     "h": 38,
+     "color": "#4e342e",
+     "in": "@piles+0.45"
+    },
+    {
+     "type": "rock",
+     "x": 1190,
+     "y": 900,
+     "w": 70,
+     "h": 38,
+     "color": "#4e342e",
+     "in": "@piles+0.60"
+    },
+    {
+     "type": "rock",
+     "x": 1350,
+     "y": 900,
+     "w": 70,
+     "h": 38,
+     "color": "#4e342e",
+     "in": "@piles+0.75"
+    },
+    {
+     "type": "guy",
+     "x": 420,
+     "y": 900,
+     "pose": "point",
+     "face": "excited",
+     "keys": [
+      {
+       "at": "@piles",
+       "pose": "point",
+       "face": "wow"
+      }
+     ],
+     "acc": [
+      "beanie",
+      "goggles"
+     ],
+     "shirt": "#e53935"
+    },
+    {
+     "type": "text",
+     "text": "METEORITE HUNTING",
+     "font": "title",
+     "size": 80,
+     "color": "#2f7fb8",
+     "outline": "#1f1d1a",
+     "x": 1250,
+     "y": 200,
+     "in": "@meteorites"
+    },
+    {
+     "type": "text",
+     "text": "TENS OF\nTHOUSANDS FOUND",
+     "font": "title",
+     "size": 70,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1250,
+     "y": 420,
+     "in": "@Tens"
+    }
+   ]
+  },
+  {
+   "id": "p08",
+   "say": "Then, in February, the last plane leaves. After that, it's usually too cold for planes to land. It can get cold enough for jet fuel to start turning into jelly. You and a few dozen people are on your own until around October.",
+   "bg": "snow",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@last",
+     "name": "whoosh",
+     "vol": 0.5
+    },
+    {
+     "at": "@land",
+     "name": "wrong",
+     "vol": 0.35
+    },
+    {
+     "at": "@jelly",
+     "name": "boing",
+     "vol": 0.45
+    },
+    {
+     "at": "@dozen",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@October",
+     "name": "clock",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "plane",
+     "x": 600,
+     "y": 820,
+     "in": 0,
+     "to": [
+      {
+       "at": "@leaves",
+       "x": 600,
+       "y": 820
+      },
+      {
+       "at": "@leaves+2.8",
+       "x": 2300,
+       "y": 120
+      }
+     ]
+    },
+    {
+     "type": "guy",
+     "x": 380,
+     "y": 900,
+     "pose": "stand",
+     "face": "happy",
+     "s": 0.6,
+     "shirt": "#e53935",
+     "in": "@dozen+0.00"
+    },
+    {
+     "type": "guy",
+     "x": 495,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "s": 0.6,
+     "shirt": "#1e88e5",
+     "in": "@dozen+0.12"
+    },
+    {
+     "type": "guy",
+     "x": 610,
+     "y": 900,
+     "pose": "stand",
+     "face": "grin",
+     "s": 0.6,
+     "shirt": "#fdd835",
+     "in": "@dozen+0.24"
+    },
+    {
+     "type": "guy",
+     "x": 725,
+     "y": 900,
+     "pose": "stand",
+     "face": "smirk",
+     "s": 0.6,
+     "shirt": "#43a047",
+     "in": "@dozen+0.36"
+    },
+    {
+     "type": "guy",
+     "x": 840,
+     "y": 900,
+     "pose": "stand",
+     "face": "happy",
+     "s": 0.6,
+     "shirt": "#8e24aa",
+     "in": "@dozen+0.48"
+    },
+    {
+     "type": "guy",
+     "x": 955,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "s": 0.6,
+     "shirt": "#ff7043",
+     "in": "@dozen+0.60"
+    },
+    {
+     "type": "text",
+     "text": "LAST PLANE OUT",
+     "font": "title",
+     "size": 90,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 200,
+     "in": "@last",
+     "out": "@jelly"
+    },
+    {
+     "type": "text",
+     "text": "FUEL TURNS\nTO JELLY",
+     "font": "title",
+     "size": 90,
+     "color": "#ff9800",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 200,
+     "in": "@jelly",
+     "out": "@own"
+    },
+    {
+     "type": "text",
+     "text": "ON YOUR OWN\nUNTIL OCTOBER",
+     "font": "title",
+     "size": 90,
+     "color": "#2f7fb8",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 220,
+     "in": "@own"
+    }
+   ]
+  },
+  {
+   "id": "p09",
+   "say": "In March, the Sun finally sets. At the South Pole, that happens only once a year. And then comes the darkness. Not one night, but about six months of it.",
+   "bg": "snow",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "sfx": [
+    {
+     "at": "@sets",
+     "name": "whoosh",
+     "vol": 0.45
+    },
+    {
+     "at": "@once",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@darkness",
+     "name": "magic",
+     "vol": 0.45
+    },
+    {
+     "at": "@six",
+     "name": "clock",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "sun",
+     "x": 1500,
+     "y": 760,
+     "in": 0,
+     "to": [
+      {
+       "at": "@sets",
+       "y": 760
+      },
+      {
+       "at": "@sets+2",
+       "y": 1050
+      }
+     ]
+    },
+    {
+     "type": "polarbase",
+     "x": 700,
+     "y": 900,
+     "w": 700,
+     "lit": true
+    },
+    {
+     "type": "shade",
+     "color": "#0a1030",
+     "opacity": 0.7,
+     "in": "@darkness"
+    },
+    {
+     "type": "stars",
+     "x": 960,
+     "y": 300,
+     "in": "@darkness"
+    },
+    {
+     "type": "text",
+     "text": "SUNSET:\nONCE A YEAR",
+     "font": "title",
+     "size": 80,
+     "color": "#ff9800",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 260,
+     "in": "@once",
+     "out": "@darkness"
+    },
+    {
+     "type": "text",
+     "text": "~6 MONTHS\nOF NIGHT",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 260,
+     "in": "@six"
+    }
+   ]
+  },
+  {
+   "id": "p10",
+   "say": "Winter temperatures at the pole often drop below minus sixty. And the coldest temperature ever directly measured on Earth was recorded in Antarctica: minus eighty nine point two degrees Celsius, at a station called Vostok.",
+   "bg": "snownight",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.07,
+    "punch": [
+     {
+      "at": "@eighty",
+      "amt": 0.07
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@sixty",
+     "name": "freeze",
+     "vol": 0.45
+    },
+    {
+     "at": "@coldest",
+     "name": "drumroll",
+     "vol": 0.3
+    },
+    {
+     "at": "@eighty",
+     "name": "freeze",
+     "vol": 0.55
+    },
+    {
+     "at": "@Vostok",
+     "name": "ding",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "snowfall",
+     "x": 960,
+     "y": 540,
+     "in": 0,
+     "wind": 120
+    },
+    {
+     "type": "guy",
+     "x": 460,
+     "y": 900,
+     "pose": "scared",
+     "face": "scared",
+     "keys": [
+      {
+       "at": "@eighty",
+       "pose": "shock",
+       "face": "shock"
+      }
+     ],
+     "acc": [
+      "beanie",
+      "goggles"
+     ],
+     "shirt": "#e53935"
+    },
+    {
+     "type": "thermo",
+     "x": 900,
+     "y": 760,
+     "in": "@Winter",
+     "from": 0.3,
+     "to": 0.02,
+     "dur": 3
+    },
+    {
+     "type": "text",
+     "text": "BELOW -60°C",
+     "font": "title",
+     "size": 90,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 200,
+     "in": "@sixty",
+     "out": "@coldest"
+    },
+    {
+     "type": "text",
+     "text": "RECORD LOW",
+     "font": "title",
+     "size": 80,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 200,
+     "in": "@coldest"
+    },
+    {
+     "type": "bignum",
+     "x": 1450,
+     "y": 400,
+     "value": 89.2,
+     "decimals": 1,
+     "prefix": "-",
+     "suffix": "°C",
+     "size": 140,
+     "label": "VOSTOK STATION",
+     "labelColor": "#ffffff",
+     "color": "#4fc3f7",
+     "in": "@eighty"
+    }
+   ]
+  },
+  {
+   "id": "p11",
+   "say": "At those temperatures, bare skin can get frostbite within minutes. Your breath freezes onto your eyelashes. And if you throw a cup of boiling water into the air, it explodes into a cloud of snow before it hits the ground.",
+   "bg": "snownight",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "sfx": [
+    {
+     "at": "@frostbite",
+     "name": "wrong",
+     "vol": 0.45
+    },
+    {
+     "at": "@breath",
+     "name": "whoosh",
+     "vol": 0.35
+    },
+    {
+     "at": "@eyelashes",
+     "name": "freeze",
+     "vol": 0.4
+    },
+    {
+     "at": "@throw",
+     "name": "whooshup",
+     "vol": 0.45
+    },
+    {
+     "at": "@explodes",
+     "name": "sparkle",
+     "vol": 0.55
+    }
+   ],
+   "items": [
+    {
+     "type": "guy",
+     "x": 560,
+     "y": 900,
+     "pose": "stand",
+     "face": "worried",
+     "keys": [
+      {
+       "at": "@breath",
+       "pose": "stand",
+       "face": "blank"
+      },
+      {
+       "at": "@cup",
+       "pose": "hold",
+       "face": "grin",
+       "hold": "mug"
+      },
+      {
+       "at": "@throw",
+       "pose": "pointUp",
+       "face": "excited",
+       "hold": "mug"
+      },
+      {
+       "at": "@explodes",
+       "pose": "shock",
+       "face": "wow",
+       "hold": null
+      }
+     ],
+     "acc": [
+      "beanie",
+      "goggles"
+     ],
+     "shirt": "#e53935"
+    },
+    {
+     "type": "dust",
+     "x": 760,
+     "y": 330,
+     "w": 520,
+     "n": 30,
+     "color": "#ffffff",
+     "in": "@explodes"
+    },
+    {
+     "type": "snowfall",
+     "x": 960,
+     "y": 540,
+     "n": 30,
+     "wind": 20,
+     "speed": 90,
+     "in": "@explodes+0.3"
+    },
+    {
+     "type": "text",
+     "text": "FROSTBITE\nIN MINUTES",
+     "font": "title",
+     "size": 80,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 220,
+     "in": "@frostbite",
+     "out": "@throw"
+    },
+    {
+     "type": "text",
+     "text": "FROZEN EYELASHES",
+     "font": "title",
+     "size": 64,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 400,
+     "in": "@eyelashes",
+     "out": "@throw"
+    },
+    {
+     "type": "text",
+     "text": "BOILING WATER...",
+     "font": "title",
+     "size": 80,
+     "color": "#ff9800",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 220,
+     "in": "@boiling",
+     "out": "@explodes"
+    },
+    {
+     "type": "text",
+     "text": "...INSTANT SNOW!",
+     "font": "title",
+     "size": 90,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 220,
+     "in": "@explodes"
+    }
+   ]
+  },
+  {
+   "id": "p11b",
+   "say": "Even your stuff struggles in the cold. Batteries drain fast, plastic can snap, and your phone might simply die the moment you take it outside. So people keep their gadgets warm, tucked inside their jackets.",
+   "bg": "snownight",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@Batteries",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@snap",
+     "name": "snap",
+     "vol": 0.5
+    },
+    {
+     "at": "@die",
+     "name": "glitch",
+     "vol": 0.45
+    },
+    {
+     "at": "@jackets",
+     "name": "chime",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "guy",
+     "x": 560,
+     "y": 900,
+     "pose": "phone",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@die",
+       "pose": "phone",
+       "face": "sad"
+      },
+      {
+       "at": "@jackets",
+       "pose": "hips",
+       "face": "smirk",
+       "hold": null
+      }
+     ],
+     "acc": [
+      "beanie",
+      "goggles"
+     ],
+     "shirt": "#e53935"
+    },
+    {
+     "type": "battery",
+     "x": 1450,
+     "y": 470,
+     "in": "@Batteries",
+     "from": 1,
+     "to": 0.05,
+     "dur": 3
+    },
+    {
+     "type": "text",
+     "text": "BATTERIES DRAIN",
+     "font": "title",
+     "size": 80,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 200,
+     "in": "@Batteries",
+     "out": "@jackets"
+    },
+    {
+     "type": "text",
+     "text": "PLASTIC SNAPS",
+     "font": "title",
+     "size": 64,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 700,
+     "in": "@snap",
+     "out": "@jackets"
+    },
+    {
+     "type": "text",
+     "text": "KEEP IT WARM\nIN YOUR JACKET",
+     "font": "title",
+     "size": 80,
+     "color": "#66bb6a",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 220,
+     "in": "@jackets"
+    }
+   ]
+  },
+  {
+   "id": "p12",
+   "say": "Then there's the wind. Cold, heavy air pours down from the high middle of the continent toward the coast, and near the edge, gusts can top two hundred kilometers an hour.",
+   "bg": "snow",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05,
+    "shake": [
+     {
+      "at": "@gusts",
+      "dur": 1.4,
+      "amt": 8
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@wind",
+     "name": "whoosh",
+     "vol": 0.5
+    },
+    {
+     "at": "@pours",
+     "name": "whoosh",
+     "vol": 0.45
+    },
+    {
+     "at": "@gusts",
+     "name": "whoosh",
+     "vol": 0.6
+    },
+    {
+     "at": "@two",
+     "name": "ding",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "icesheet",
+     "x": 960,
+     "y": 860,
+     "w": 1700,
+     "h": 360,
+     "in": 0,
+     "arrow": false,
+     "grow": false
+    },
+    {
+     "type": "snowfall",
+     "x": 960,
+     "y": 540,
+     "n": 70,
+     "wind": 700,
+     "speed": 120,
+     "in": "@pours"
+    },
+    {
+     "type": "wind",
+     "x": 960,
+     "y": 520,
+     "in": "@pours"
+    },
+    {
+     "type": "text",
+     "text": "HIGH MIDDLE",
+     "font": "title",
+     "size": 64,
+     "color": "#2f7fb8",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 400,
+     "in": "@high"
+    },
+    {
+     "type": "text",
+     "text": "200+ KM/H",
+     "font": "title",
+     "size": 110,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1500,
+     "y": 200,
+     "in": "@two"
+    }
+   ]
+  },
+  {
+   "id": "p13",
+   "say": "So most of your life happens indoors. The station is like a spaceship on ice: heated, sealed, and stocked with everything you need for the winter. Your water comes from melted snow and ice, so nothing gets wasted.",
+   "bg": "room",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@indoors",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@spaceship",
+     "name": "magic",
+     "vol": 0.45
+    },
+    {
+     "at": "@stocked",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@water",
+     "name": "bubble",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "window",
+     "x": 1450,
+     "y": 420,
+     "w": 360,
+     "h": 300,
+     "sky": "night",
+     "in": 0
+    },
+    {
+     "type": "snowfall",
+     "x": 1450,
+     "y": 420,
+     "w": 340,
+     "h": 280,
+     "n": 12,
+     "wind": 80,
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 600,
+     "y": 900,
+     "pose": "stand",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@water",
+       "pose": "hold",
+       "face": "grin",
+       "hold": "mug"
+      }
+     ],
+     "shirt": "#1e88e5"
+    },
+    {
+     "type": "text",
+     "text": "A SPACESHIP\nON ICE",
+     "font": "title",
+     "size": 90,
+     "color": "#2f7fb8",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@spaceship",
+     "out": "@water"
+    },
+    {
+     "type": "text",
+     "text": "WATER =\nMELTED SNOW",
+     "font": "title",
+     "size": 80,
+     "color": "#2f7fb8",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 220,
+     "in": "@water"
+    }
+   ]
+  },
+  {
+   "id": "p13b",
+   "say": "So what do people actually do all winter? They keep the station running, fix machines, launch weather balloons and run experiments. In their free time, there are movie nights, games and a gym. And in June, everyone celebrates Midwinter, the longest night of the year, with a big feast.",
+   "bg": "room",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@fix",
+     "name": "snap",
+     "vol": 0.4
+    },
+    {
+     "at": "@balloons",
+     "name": "whooshup",
+     "vol": 0.4
+    },
+    {
+     "at": "@experiments",
+     "name": "magic",
+     "vol": 0.35
+    },
+    {
+     "at": "@movie",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@Midwinter",
+     "name": "cheer",
+     "vol": 0.45
+    },
+    {
+     "at": "@feast",
+     "name": "ding",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "guy",
+     "x": 560,
+     "y": 900,
+     "pose": "stand",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@balloons",
+       "pose": "holdUp",
+       "face": "happy",
+       "hold": "balloon"
+      },
+      {
+       "at": "@movie",
+       "pose": "sit",
+       "face": "grin",
+       "hold": null
+      },
+      {
+       "at": "@Midwinter",
+       "pose": "cheer",
+       "face": "excited",
+       "hold": "pizza"
+      }
+     ],
+     "shirt": "#1e88e5"
+    },
+    {
+     "type": "text",
+     "text": "FIX MACHINES",
+     "font": "title",
+     "size": 64,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 170,
+     "in": "@fix",
+     "out": "@movie"
+    },
+    {
+     "type": "text",
+     "text": "WEATHER BALLOONS",
+     "font": "title",
+     "size": 64,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 280,
+     "in": "@balloons",
+     "out": "@movie"
+    },
+    {
+     "type": "text",
+     "text": "EXPERIMENTS",
+     "font": "title",
+     "size": 64,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 390,
+     "in": "@experiments",
+     "out": "@movie"
+    },
+    {
+     "type": "tv",
+     "x": 1400,
+     "y": 520,
+     "in": "@movie",
+     "out": "@Midwinter"
+    },
+    {
+     "type": "text",
+     "text": "MOVIE NIGHTS",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 200,
+     "in": "@movie",
+     "out": "@Midwinter"
+    },
+    {
+     "type": "text",
+     "text": "MIDWINTER FEAST!",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 300,
+     "in": "@Midwinter"
+    }
+   ]
+  },
+  {
+   "id": "p14",
+   "say": "Fresh fruit and vegetables run out fast. After that, it's mostly frozen and canned food, unless your station has a little greenhouse, where you can grow lettuce and herbs under special lamps. A fresh tomato in the middle of winter is a big deal.",
+   "bg": "room",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@Fresh",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@run",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@canned",
+     "name": "snap",
+     "vol": 0.35
+    },
+    {
+     "at": "@greenhouse",
+     "name": "chime",
+     "vol": 0.45
+    },
+    {
+     "at": "@tomato",
+     "name": "cheer",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "fruit",
+     "x": 1150,
+     "y": 860,
+     "kind": "avocado",
+     "in": "@Fresh",
+     "out": "@run+0.0"
+    },
+    {
+     "type": "fruit",
+     "x": 1300,
+     "y": 860,
+     "kind": "blueberry",
+     "in": "@Fresh",
+     "out": "@run+0.2"
+    },
+    {
+     "type": "fruit",
+     "x": 1450,
+     "y": 860,
+     "kind": "avocado",
+     "in": "@Fresh",
+     "out": "@run+0.4"
+    },
+    {
+     "type": "can",
+     "x": 1120,
+     "y": 900,
+     "text": "FOOD",
+     "color": "#b0bec5",
+     "in": "@canned+0.00",
+     "out": "@greenhouse"
+    },
+    {
+     "type": "can",
+     "x": 1250,
+     "y": 900,
+     "text": "FOOD",
+     "color": "#ef9a9a",
+     "in": "@canned+0.12",
+     "out": "@greenhouse"
+    },
+    {
+     "type": "can",
+     "x": 1380,
+     "y": 900,
+     "text": "FOOD",
+     "color": "#a5d6a7",
+     "in": "@canned+0.24",
+     "out": "@greenhouse"
+    },
+    {
+     "type": "can",
+     "x": 1510,
+     "y": 900,
+     "text": "FOOD",
+     "color": "#fff59d",
+     "in": "@canned+0.36",
+     "out": "@greenhouse"
+    },
+    {
+     "type": "greenhouse",
+     "x": 1320,
+     "y": 900,
+     "in": "@greenhouse"
+    },
+    {
+     "type": "guy",
+     "x": 520,
+     "y": 900,
+     "pose": "stand",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@run",
+       "pose": "sad",
+       "face": "sad"
+      },
+      {
+       "at": "@greenhouse",
+       "pose": "stand",
+       "face": "happy"
+      },
+      {
+       "at": "@tomato",
+       "pose": "cheer",
+       "face": "excited"
+      }
+     ],
+     "shirt": "#1e88e5"
+    },
+    {
+     "type": "text",
+     "text": "FRESH FOOD\nRUNS OUT",
+     "font": "title",
+     "size": 80,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1320,
+     "y": 260,
+     "in": "@run",
+     "out": "@greenhouse"
+    },
+    {
+     "type": "text",
+     "text": "GROWN UNDER LAMPS",
+     "font": "title",
+     "size": 70,
+     "color": "#8e24aa",
+     "outline": "#1f1d1a",
+     "x": 1320,
+     "y": 200,
+     "in": "@lamps",
+     "out": "@tomato"
+    },
+    {
+     "type": "text",
+     "text": "A TOMATO = A PARTY",
+     "font": "title",
+     "size": 70,
+     "color": "#66bb6a",
+     "outline": "#1f1d1a",
+     "x": 1320,
+     "y": 200,
+     "in": "@tomato"
+    }
+   ]
+  },
+  {
+   "id": "p15",
+   "say": "Without sunrise or sunset, your body clock gets confused, and lots of people struggle to sleep. It's so common in Antarctica that there's even a name for it: big eye.",
+   "bg": "bedroom",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06,
+    "punch": [
+     {
+      "at": "@big",
+      "amt": 0.07
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@clock",
+     "name": "tick",
+     "vol": 0.4
+    },
+    {
+     "at": "@confused",
+     "name": "glitch",
+     "vol": 0.35
+    },
+    {
+     "at": "@struggle",
+     "name": "clock",
+     "vol": 0.4
+    },
+    {
+     "at": "@big",
+     "name": "boing",
+     "vol": 0.5
+    }
+   ],
+   "items": [
+    {
+     "type": "window",
+     "x": 1450,
+     "y": 380,
+     "w": 300,
+     "h": 240,
+     "sky": "night",
+     "in": 0
+    },
+    {
+     "type": "bed",
+     "x": 760,
+     "y": 900,
+     "blanket": false,
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 770,
+     "y": 900,
+     "pose": "lieAwake",
+     "face": "blank",
+     "keys": [
+      {
+       "at": "@confused",
+       "pose": "lieAwake",
+       "face": "dizzy"
+      },
+      {
+       "at": "@struggle",
+       "pose": "lieAwake",
+       "face": "tired"
+      },
+      {
+       "at": "@big",
+       "pose": "lieAwake",
+       "face": "wow"
+      }
+     ]
+    },
+    {
+     "type": "clock",
+     "x": 760,
+     "y": 340,
+     "r": 110,
+     "spin": 4,
+     "in": "@clock"
+    },
+    {
+     "type": "text",
+     "text": "\"BIG EYE\"",
+     "font": "title",
+     "size": 110,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 680,
+     "in": "@big"
+    }
+   ]
+  },
+  {
+   "id": "p16",
+   "say": "Spending months in the dark with the same few dozen people can be tough. Some people get forgetful, moody, or spaced out. In fact, one European research station is so remote that space scientists use it to study how astronauts might cope on a trip to Mars.",
+   "bg": "snownight",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@same",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@forgetful",
+     "name": "think",
+     "vol": 0.4
+    },
+    {
+     "at": "@moody",
+     "name": "wrong",
+     "vol": 0.35
+    },
+    {
+     "at": "@spaced",
+     "name": "glitch",
+     "vol": 0.35
+    },
+    {
+     "at": "@Mars",
+     "name": "magic",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "guy",
+     "x": 300,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@forgetful",
+       "pose": "shrug",
+       "face": "dizzy"
+      }
+     ],
+     "s": 0.7,
+     "shirt": "#e53935",
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 460,
+     "y": 900,
+     "pose": "stand",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@forgetful",
+       "pose": "think",
+       "face": "angry"
+      }
+     ],
+     "s": 0.7,
+     "shirt": "#1e88e5",
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 620,
+     "y": 900,
+     "pose": "stand",
+     "face": "smirk",
+     "keys": [
+      {
+       "at": "@forgetful",
+       "pose": "shrug",
+       "face": "blank"
+      }
+     ],
+     "s": 0.7,
+     "shirt": "#fdd835",
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 780,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@forgetful",
+       "pose": "think",
+       "face": "tired"
+      }
+     ],
+     "s": 0.7,
+     "shirt": "#43a047",
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 940,
+     "y": 900,
+     "pose": "stand",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@forgetful",
+       "pose": "shrug",
+       "face": "sad"
+      }
+     ],
+     "s": 0.7,
+     "shirt": "#8e24aa",
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "SAME FACES\nFOR MONTHS",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 230,
+     "in": "@same",
+     "out": "@Mars"
+    },
+    {
+     "type": "planet",
+     "x": 1450,
+     "y": 260,
+     "r": 120,
+     "color": "#e57345",
+     "in": "@Mars"
+    },
+    {
+     "type": "text",
+     "text": "TRAINING\nFOR MARS",
+     "font": "title",
+     "size": 80,
+     "color": "#ff8a65",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 520,
+     "in": "@Mars"
+    }
+   ]
+  },
+  {
+   "id": "p16b",
+   "say": "And you can't just video call home whenever you like. At the South Pole, the satellites that can reach you are only in view for part of each day, so the internet comes and goes.",
+   "bg": "room",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@video",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@satellites",
+     "name": "zip",
+     "vol": 0.4
+    },
+    {
+     "at": "@internet",
+     "name": "glitch",
+     "vol": 0.45
+    },
+    {
+     "at": "@goes",
+     "name": "wrong",
+     "vol": 0.35
+    }
+   ],
+   "items": [
+    {
+     "type": "guy",
+     "x": 560,
+     "y": 900,
+     "pose": "phone",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@satellites",
+       "pose": "phone",
+       "face": "neutral"
+      },
+      {
+       "at": "@internet",
+       "pose": "phone",
+       "face": "sad"
+      }
+     ],
+     "shirt": "#1e88e5"
+    },
+    {
+     "type": "satellite",
+     "x": 300,
+     "y": 200,
+     "in": "@satellites",
+     "to": [
+      {
+       "at": "@satellites",
+       "x": 300
+      },
+      {
+       "at": "end",
+       "x": 1700
+      }
+     ]
+    },
+    {
+     "type": "wifi",
+     "x": 1400,
+     "y": 460,
+     "in": "@video",
+     "out": "@internet"
+    },
+    {
+     "type": "wifi",
+     "x": 1400,
+     "y": 460,
+     "off": true,
+     "enter": "none",
+     "in": "@internet"
+    },
+    {
+     "type": "text",
+     "text": "INTERNET COMES\nAND GOES",
+     "font": "title",
+     "size": 70,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 720,
+     "in": "@comes"
+    }
+   ]
+  },
+  {
+   "id": "p17",
+   "say": "And if something goes wrong, help can't fly in. In nineteen sixty one, a young Soviet doctor at an Antarctic station got appendicitis, and he was the only doctor there. So he operated on himself, using a mirror, while his colleagues handed him the tools.",
+   "bg": "office",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.07,
+    "punch": [
+     {
+      "at": "@himself",
+      "amt": 0.08
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@wrong",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@nineteen",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@appendicitis",
+     "name": "thud",
+     "vol": 0.45
+    },
+    {
+     "at": "@only",
+     "name": "drumroll",
+     "vol": 0.3
+    },
+    {
+     "at": "@himself",
+     "name": "thud",
+     "vol": 0.55
+    },
+    {
+     "at": "@mirror",
+     "name": "sparkle",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "guy",
+     "x": 560,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@appendicitis",
+       "pose": "sad",
+       "face": "worried"
+      },
+      {
+       "at": "@only",
+       "pose": "think",
+       "face": "worried"
+      },
+      {
+       "at": "@himself",
+       "pose": "shock",
+       "face": "determined"
+      }
+     ],
+     "acc": [
+      "glasses"
+     ],
+     "shirt": "#ffffff"
+    },
+    {
+     "type": "guy",
+     "x": 1000,
+     "y": 900,
+     "pose": "stand",
+     "face": "happy",
+     "s": 0.85,
+     "shirt": "#e53935",
+     "in": "@colleagues+0.00"
+    },
+    {
+     "type": "guy",
+     "x": 1170,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "s": 0.85,
+     "shirt": "#1e88e5",
+     "in": "@colleagues+0.12"
+    },
+    {
+     "type": "text",
+     "text": "1961",
+     "font": "title",
+     "size": 120,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 170,
+     "in": "@nineteen"
+    },
+    {
+     "type": "text",
+     "text": "THE ONLY DOCTOR",
+     "font": "title",
+     "size": 70,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 320,
+     "in": "@only"
+    },
+    {
+     "type": "text",
+     "text": "HE OPERATED\nON HIMSELF!",
+     "font": "title",
+     "size": 90,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 500,
+     "in": "@himself"
+    }
+   ]
+  },
+  {
+   "id": "p18",
+   "say": "But winter isn't all gloom. At the South Pole, when it drops below minus seventy three, some people join the three hundred club. They sit in a sauna heated to about ninety degrees Celsius, then run outside, wearing little more than boots, to the pole and back. That's a swing of three hundred degrees Fahrenheit.",
+   "bg": "snownight",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@gloom",
+     "name": "think",
+     "vol": 0.35
+    },
+    {
+     "at": "@seventy",
+     "name": "freeze",
+     "vol": 0.45
+    },
+    {
+     "at": "@club",
+     "name": "drumroll",
+     "vol": 0.35
+    },
+    {
+     "at": "@sauna",
+     "name": "fire",
+     "vol": 0.4
+    },
+    {
+     "at": "@run",
+     "name": "whoosh",
+     "vol": 0.45
+    },
+    {
+     "at": "@swing",
+     "name": "ding",
+     "vol": 0.5
+    }
+   ],
+   "items": [
+    {
+     "type": "sauna",
+     "x": 420,
+     "y": 900,
+     "text": "+90°C",
+     "in": "@sauna"
+    },
+    {
+     "type": "southpole",
+     "x": 1560,
+     "y": 900,
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "-73°C OUTSIDE",
+     "font": "title",
+     "size": 80,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 180,
+     "in": "@seventy",
+     "out": "@club"
+    },
+    {
+     "type": "text",
+     "text": "THE 300 CLUB",
+     "font": "title",
+     "size": 110,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 170,
+     "in": "@club",
+     "out": "@swing"
+    },
+    {
+     "type": "guy",
+     "x": 700,
+     "y": 900,
+     "pose": "stand",
+     "face": "grin",
+     "keys": [
+      {
+       "at": "@run",
+       "pose": "run",
+       "face": "excited",
+       "x": 1330
+      },
+      {
+       "at": "@back",
+       "pose": "run",
+       "face": "scared",
+       "x": 700,
+       "dir": -1
+      }
+     ],
+     "acc": [
+      "beanie"
+     ],
+     "shirt": false,
+     "in": "@outside"
+    },
+    {
+     "type": "text",
+     "text": "300°F SWING!",
+     "font": "title",
+     "size": 110,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 170,
+     "in": "@swing"
+    }
+   ]
+  },
+  {
+   "id": "p19",
+   "say": "And the sky puts on a show. The southern lights ripple across the dark sky in green and pink, and the stars shine brighter than almost anywhere else on Earth.",
+   "bg": "snownight",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "sfx": [
+    {
+     "at": "@show",
+     "name": "magic",
+     "vol": 0.45
+    },
+    {
+     "at": "@southern",
+     "name": "sparkle",
+     "vol": 0.5
+    },
+    {
+     "at": "@stars",
+     "name": "sparkle",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "aurora",
+     "x": 960,
+     "y": 220,
+     "w": 2300,
+     "in": "@southern"
+    },
+    {
+     "type": "polarbase",
+     "x": 1500,
+     "y": 900,
+     "w": 600,
+     "lit": true
+    },
+    {
+     "type": "guy",
+     "x": 600,
+     "y": 900,
+     "pose": "stand",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@southern",
+       "pose": "present",
+       "face": "wow"
+      },
+      {
+       "at": "@stars",
+       "pose": "pointUp",
+       "face": "excited"
+      }
+     ],
+     "acc": [
+      "beanie",
+      "goggles"
+     ],
+     "shirt": "#e53935"
+    },
+    {
+     "type": "text",
+     "text": "SOUTHERN LIGHTS",
+     "font": "title",
+     "size": 80,
+     "color": "#b9f6ca",
+     "outline": "#1f1d1a",
+     "x": 1000,
+     "y": 520,
+     "in": "@southern"
+    }
+   ]
+  },
+  {
+   "id": "p20",
+   "say": "Outside, some of the toughest animals on the planet are facing winter too. Emperor penguins breed in the dark. The fathers balance their eggs on their feet for about two months, huddling together against the wind, and they don't eat the whole time.",
+   "bg": "snownight",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "sfx": [
+    {
+     "at": "@toughest",
+     "name": "drumroll",
+     "vol": 0.3
+    },
+    {
+     "at": "@Emperor",
+     "name": "pop",
+     "vol": 0.45
+    },
+    {
+     "at": "@eggs",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@huddling",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@eat",
+     "name": "wrong",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "snowfall",
+     "x": 960,
+     "y": 540,
+     "n": 60,
+     "wind": 300,
+     "in": 0
+    },
+    {
+     "type": "penguin",
+     "x": 640,
+     "y": 900,
+     "s": 0.85,
+     "in": "@Emperor+0.0",
+     "to": [
+      {
+       "at": "@huddling",
+       "x": 640
+      },
+      {
+       "at": "@huddling+1.2",
+       "x": 700
+      }
+     ]
+    },
+    {
+     "type": "penguin",
+     "x": 745,
+     "y": 882,
+     "s": 0.85,
+     "in": "@Emperor+0.1",
+     "to": [
+      {
+       "at": "@huddling",
+       "x": 745
+      },
+      {
+       "at": "@huddling+1.2",
+       "x": 788
+      }
+     ]
+    },
+    {
+     "type": "penguin",
+     "x": 850,
+     "y": 900,
+     "s": 0.85,
+     "in": "@Emperor+0.2",
+     "to": [
+      {
+       "at": "@huddling",
+       "x": 850
+      },
+      {
+       "at": "@huddling+1.2",
+       "x": 876
+      }
+     ]
+    },
+    {
+     "type": "penguin",
+     "x": 955,
+     "y": 882,
+     "s": 0.85,
+     "in": "@Emperor+0.3",
+     "to": [
+      {
+       "at": "@huddling",
+       "x": 955
+      },
+      {
+       "at": "@huddling+1.2",
+       "x": 964
+      }
+     ]
+    },
+    {
+     "type": "penguin",
+     "x": 1060,
+     "y": 900,
+     "s": 0.85,
+     "in": "@Emperor+0.4",
+     "to": [
+      {
+       "at": "@huddling",
+       "x": 1060
+      },
+      {
+       "at": "@huddling+1.2",
+       "x": 1052
+      }
+     ]
+    },
+    {
+     "type": "penguin",
+     "x": 1165,
+     "y": 882,
+     "s": 0.85,
+     "in": "@Emperor+0.5",
+     "to": [
+      {
+       "at": "@huddling",
+       "x": 1165
+      },
+      {
+       "at": "@huddling+1.2",
+       "x": 1140
+      }
+     ]
+    },
+    {
+     "type": "penguin",
+     "x": 1270,
+     "y": 900,
+     "s": 0.85,
+     "in": "@Emperor+0.6",
+     "to": [
+      {
+       "at": "@huddling",
+       "x": 1270
+      },
+      {
+       "at": "@huddling+1.2",
+       "x": 1228
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "EMPEROR PENGUINS",
+     "font": "title",
+     "size": 90,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 170,
+     "in": "@Emperor",
+     "out": "@fathers"
+    },
+    {
+     "type": "text",
+     "text": "EGG ON FEET:\n~2 MONTHS",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@two",
+     "out": "@eat"
+    },
+    {
+     "type": "text",
+     "text": "NO FOOD!",
+     "font": "title",
+     "size": 120,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@eat"
+    }
+   ]
+  },
+  {
+   "id": "p21",
+   "say": "Here's a weird one. At the South Pole, all the time zones meet. You could walk around the pole and pass through every one of them in a few seconds. So the station just picks one: New Zealand time.",
+   "bg": "snow",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@weird",
+     "name": "think",
+     "vol": 0.4
+    },
+    {
+     "at": "@time",
+     "name": "tick",
+     "vol": 0.4
+    },
+    {
+     "at": "@walk",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@seconds",
+     "name": "clock",
+     "vol": 0.4
+    },
+    {
+     "at": "@New",
+     "name": "ding",
+     "vol": 0.5
+    }
+   ],
+   "items": [
+    {
+     "type": "southpole",
+     "x": 960,
+     "y": 900,
+     "in": 0,
+     "flags": false
+    },
+    {
+     "type": "clock",
+     "x": 360,
+     "y": 200,
+     "r": 70,
+     "h": 0,
+     "m": 0,
+     "in": "@time+0.00",
+     "out": "@New"
+    },
+    {
+     "type": "clock",
+     "x": 660,
+     "y": 200,
+     "r": 70,
+     "h": 5,
+     "m": 0,
+     "in": "@time+0.12",
+     "out": "@New"
+    },
+    {
+     "type": "clock",
+     "x": 960,
+     "y": 200,
+     "r": 70,
+     "h": 10,
+     "m": 0,
+     "in": "@time+0.24",
+     "out": "@New"
+    },
+    {
+     "type": "clock",
+     "x": 1260,
+     "y": 200,
+     "r": 70,
+     "h": 3,
+     "m": 0,
+     "in": "@time+0.36",
+     "out": "@New"
+    },
+    {
+     "type": "clock",
+     "x": 1560,
+     "y": 200,
+     "r": 70,
+     "h": 8,
+     "m": 0,
+     "in": "@time+0.48",
+     "out": "@New"
+    },
+    {
+     "type": "guy",
+     "x": 700,
+     "y": 900,
+     "pose": "walk",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@walk",
+       "pose": "walk",
+       "face": "happy",
+       "x": 1230
+      },
+      {
+       "at": "@pass",
+       "pose": "walk",
+       "face": "grin",
+       "x": 700,
+       "dir": -1
+      },
+      {
+       "at": "@seconds",
+       "pose": "stand",
+       "face": "excited"
+      }
+     ],
+     "acc": [
+      "beanie",
+      "goggles"
+     ],
+     "shirt": "#e53935",
+     "s": 0.8
+    },
+    {
+     "type": "text",
+     "text": "NEW ZEALAND TIME",
+     "font": "title",
+     "size": 90,
+     "color": "#2f7fb8",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@New"
+    }
+   ]
+  },
+  {
+   "id": "p21b",
+   "say": "And the pole itself won't stay put. The ice it sits on slides about ten meters every year, so each New Year's Day, the marker for the exact South Pole is moved to its new spot. And every year, it gets a brand new design.",
+   "bg": "snow",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@slides",
+     "name": "scratch",
+     "vol": 0.4
+    },
+    {
+     "at": "@ten",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@New",
+     "name": "cheer",
+     "vol": 0.4
+    },
+    {
+     "at": "@moved",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@design",
+     "name": "sparkle",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "southpole",
+     "x": 700,
+     "y": 900,
+     "flags": false,
+     "in": 0,
+     "to": [
+      {
+       "at": "@slides",
+       "x": 700
+      },
+      {
+       "at": "@year",
+       "x": 900
+      }
+     ]
+    },
+    {
+     "type": "mark",
+     "kind": "star",
+     "x": 500,
+     "y": 860,
+     "in": "@moved",
+     "to": [
+      {
+       "at": "@moved",
+       "x": 500
+      },
+      {
+       "at": "@moved+1",
+       "x": 1100
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "ICE SLIDES\n~10 M A YEAR",
+     "font": "title",
+     "size": 80,
+     "color": "#2f7fb8",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 230,
+     "in": "@ten",
+     "out": "@New"
+    },
+    {
+     "type": "text",
+     "text": "NEW MARKER\nEVERY JAN 1",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 230,
+     "in": "@New",
+     "out": "@design"
+    },
+    {
+     "type": "text",
+     "text": "NEW DESIGN\nEVERY YEAR",
+     "font": "title",
+     "size": 80,
+     "color": "#66bb6a",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 230,
+     "in": "@design"
+    }
+   ]
+  },
+  {
+   "id": "p22",
+   "say": "And who owns all this? Nobody, exactly. Under the Antarctic Treaty, first signed in nineteen fifty nine, and later agreements, the continent is set aside for peace and science. No military bases, no mining, just research.",
+   "bg": "blue",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@owns",
+     "name": "think",
+     "vol": 0.4
+    },
+    {
+     "at": "@Nobody",
+     "name": "boing",
+     "vol": 0.4
+    },
+    {
+     "at": "@nineteen",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@peace",
+     "name": "chime",
+     "vol": 0.45
+    },
+    {
+     "at": "@military",
+     "name": "wrong",
+     "vol": 0.35
+    },
+    {
+     "at": "@mining",
+     "name": "wrong",
+     "vol": 0.35
+    },
+    {
+     "at": "@research",
+     "name": "sparkle",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "text",
+     "text": "WHO OWNS IT?",
+     "font": "title",
+     "size": 110,
+     "color": "#2f7fb8",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 300,
+     "in": "@owns",
+     "out": "@Antarctic"
+    },
+    {
+     "type": "text",
+     "text": "1959",
+     "font": "title",
+     "size": 130,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 190,
+     "in": "@nineteen"
+    },
+    {
+     "type": "text",
+     "text": "PEACE & SCIENCE",
+     "font": "title",
+     "size": 90,
+     "color": "#66bb6a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 360,
+     "in": "@peace"
+    },
+    {
+     "type": "text",
+     "text": "MILITARY",
+     "font": "title",
+     "size": 70,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 600,
+     "y": 560,
+     "in": "@military"
+    },
+    {
+     "type": "mark",
+     "kind": "x",
+     "x": 600,
+     "y": 690,
+     "in": "@military"
+    },
+    {
+     "type": "text",
+     "text": "MINING",
+     "font": "title",
+     "size": 70,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1320,
+     "y": 560,
+     "in": "@mining"
+    },
+    {
+     "type": "mark",
+     "kind": "x",
+     "x": 1320,
+     "y": 690,
+     "in": "@mining"
+    },
+    {
+     "type": "icecore",
+     "x": 960,
+     "y": 760,
+     "w": 360,
+     "d": 70,
+     "in": "@research"
+    }
+   ]
+  },
+  {
+   "id": "p23",
+   "say": "Then, in September, after months of darkness, the Sun creeps back over the horizon. People gather outside to watch the first sunrise in half a year. A few weeks later, the first plane arrives, with fresh food, mail, and new faces.",
+   "bg": "snow",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@creeps",
+     "name": "chime",
+     "vol": 0.45
+    },
+    {
+     "at": "@gather",
+     "name": "cheer",
+     "vol": 0.45
+    },
+    {
+     "at": "@plane",
+     "name": "whoosh",
+     "vol": 0.5
+    },
+    {
+     "at": "@fresh",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@mail",
+     "name": "pop",
+     "vol": 0.35
+    }
+   ],
+   "items": [
+    {
+     "type": "sun",
+     "x": 1450,
+     "y": 1050,
+     "in": 0,
+     "to": [
+      {
+       "at": "@creeps",
+       "y": 1050
+      },
+      {
+       "at": "@horizon",
+       "y": 820
+      }
+     ]
+    },
+    {
+     "type": "shade",
+     "color": "#0a1030",
+     "opacity": 0.7,
+     "in": 0,
+     "out": "@creeps"
+    },
+    {
+     "type": "guy",
+     "x": 380,
+     "y": 900,
+     "pose": "stand",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@sunrise",
+       "pose": "cheer",
+       "face": "excited"
+      }
+     ],
+     "s": 0.65,
+     "shirt": "#e53935",
+     "in": "@gather+0.00"
+    },
+    {
+     "type": "guy",
+     "x": 510,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@sunrise",
+       "pose": "cheer",
+       "face": "excited"
+      }
+     ],
+     "s": 0.65,
+     "shirt": "#1e88e5",
+     "in": "@gather+0.12"
+    },
+    {
+     "type": "guy",
+     "x": 640,
+     "y": 900,
+     "pose": "stand",
+     "face": "grin",
+     "keys": [
+      {
+       "at": "@sunrise",
+       "pose": "cheer",
+       "face": "excited"
+      }
+     ],
+     "s": 0.65,
+     "shirt": "#fdd835",
+     "in": "@gather+0.24"
+    },
+    {
+     "type": "guy",
+     "x": 770,
+     "y": 900,
+     "pose": "stand",
+     "face": "smirk",
+     "keys": [
+      {
+       "at": "@sunrise",
+       "pose": "cheer",
+       "face": "excited"
+      }
+     ],
+     "s": 0.65,
+     "shirt": "#43a047",
+     "in": "@gather+0.36"
+    },
+    {
+     "type": "guy",
+     "x": 900,
+     "y": 900,
+     "pose": "stand",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@sunrise",
+       "pose": "cheer",
+       "face": "excited"
+      }
+     ],
+     "s": 0.65,
+     "shirt": "#8e24aa",
+     "in": "@gather+0.48"
+    },
+    {
+     "type": "text",
+     "text": "FIRST SUNRISE\nIN 6 MONTHS",
+     "font": "title",
+     "size": 80,
+     "color": "#ff9800",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 260,
+     "in": "@first",
+     "out": "@plane"
+    },
+    {
+     "type": "plane",
+     "x": 2200,
+     "y": 150,
+     "in": "@plane",
+     "to": [
+      {
+       "at": "@plane",
+       "x": 2200,
+       "y": 150
+      },
+      {
+       "at": "@plane+2.5",
+       "x": 1400,
+       "y": 520
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "FRESH FOOD! MAIL!",
+     "font": "title",
+     "size": 80,
+     "color": "#66bb6a",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 200,
+     "in": "@fresh"
+    }
+   ]
+  },
+  {
+   "id": "p24",
+   "say": "When you finally fly home, the world feels loud and bright. Trees, rain and crowds can feel strangely overwhelming at first. Many people who spend a winter there say it changed them, and lots of them go back.",
+   "bg": "street",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@loud",
+     "name": "honk",
+     "vol": 0.4
+    },
+    {
+     "at": "@Trees",
+     "name": "chirp",
+     "vol": 0.4
+    },
+    {
+     "at": "@rain",
+     "name": "splash",
+     "vol": 0.35
+    },
+    {
+     "at": "@crowds",
+     "name": "cheer",
+     "vol": 0.35
+    },
+    {
+     "at": "@back",
+     "name": "chime",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "tree",
+     "x": 300,
+     "y": 900,
+     "in": "@Trees"
+    },
+    {
+     "type": "rain",
+     "x": 960,
+     "y": 540,
+     "in": "@rain",
+     "out": "@Many"
+    },
+    {
+     "type": "crowd",
+     "x": 1450,
+     "y": 900,
+     "in": "@crowds"
+    },
+    {
+     "type": "guy",
+     "x": 780,
+     "y": 900,
+     "pose": "stand",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@loud",
+       "pose": "shock",
+       "face": "shock"
+      },
+      {
+       "at": "@overwhelming",
+       "pose": "scared",
+       "face": "dizzy"
+      },
+      {
+       "at": "@changed",
+       "pose": "stand",
+       "face": "happy"
+      },
+      {
+       "at": "@back",
+       "pose": "pointBack",
+       "face": "grin"
+      }
+     ],
+     "acc": [
+      "beanie"
+     ]
+    },
+    {
+     "type": "text",
+     "text": "LOUD & BRIGHT",
+     "font": "title",
+     "size": 90,
+     "color": "#e65100",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 180,
+     "in": "@loud",
+     "out": "@Many"
+    },
+    {
+     "type": "text",
+     "text": "MANY GO BACK",
+     "font": "title",
+     "size": 90,
+     "color": "#2f7fb8",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 200,
+     "in": "@back"
+    }
+   ]
+  },
+  {
+   "id": "p25",
+   "say": "So, could you survive a year in Antarctica? With the right gear, your body probably could. The real test is your mind: the dark, the isolation, and the same small group of people, month after month.",
+   "bg": "snownight",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@survive",
+     "name": "think",
+     "vol": 0.4
+    },
+    {
+     "at": "@body",
+     "name": "chime",
+     "vol": 0.4
+    },
+    {
+     "at": "@mind",
+     "name": "magic",
+     "vol": 0.45
+    },
+    {
+     "at": "@dark",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@isolation",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@same",
+     "name": "pop",
+     "vol": 0.35
+    }
+   ],
+   "items": [
+    {
+     "type": "polarbase",
+     "x": 420,
+     "y": 900,
+     "w": 600,
+     "lit": true
+    },
+    {
+     "type": "guy",
+     "x": 960,
+     "y": 900,
+     "pose": "think",
+     "face": "think",
+     "keys": [
+      {
+       "at": "@body",
+       "pose": "hips",
+       "face": "proud"
+      },
+      {
+       "at": "@mind",
+       "pose": "think",
+       "face": "worried"
+      }
+     ],
+     "acc": [
+      "beanie",
+      "goggles"
+     ],
+     "shirt": "#e53935",
+     "s": 0.9
+    },
+    {
+     "type": "text",
+     "text": "BODY: OK",
+     "font": "title",
+     "size": 80,
+     "color": "#66bb6a",
+     "outline": "#1f1d1a",
+     "x": 1480,
+     "y": 180,
+     "in": "@body"
+    },
+    {
+     "type": "text",
+     "text": "MIND: THE REAL TEST",
+     "font": "title",
+     "size": 64,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1480,
+     "y": 300,
+     "in": "@mind"
+    },
+    {
+     "type": "text",
+     "text": "DARKNESS",
+     "font": "title",
+     "size": 60,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1480,
+     "y": 420,
+     "in": "@dark"
+    },
+    {
+     "type": "text",
+     "text": "ISOLATION",
+     "font": "title",
+     "size": 60,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1480,
+     "y": 510,
+     "in": "@isolation"
+    },
+    {
+     "type": "text",
+     "text": "SAME FACES",
+     "font": "title",
+     "size": 60,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1480,
+     "y": 600,
+     "in": "@same"
+    }
+   ]
+  },
+  {
+   "id": "p26",
+   "say": "Would you spend a winter at the South Pole? And which job would you want there: scientist, cook, or the person who fixes everything? Tell me in the comments, and I'll see you in the next what-if.",
+   "bg": "blue",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.04
+   },
+   "sfx": [
+    {
+     "at": "@winter",
+     "name": "freeze",
+     "vol": 0.4
+    },
+    {
+     "at": "@comments",
+     "name": "chime",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "text",
+     "text": "A WINTER AT\nTHE SOUTH POLE?",
+     "font": "title",
+     "size": 90,
+     "color": "#2f7fb8",
+     "outline": "#1f1d1a",
+     "x": 620,
+     "y": 330,
+     "in": "@winter"
+    },
+    {
+     "type": "guy",
+     "x": 1300,
+     "y": 900,
+     "pose": "stand",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@comments",
+       "pose": "pointUp",
+       "face": "excited"
+      },
+      {
+       "at": "@next",
+       "pose": "wave",
+       "face": "grin"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "chapters": [
+  [
+   "p01",
+   "The challenge"
+  ],
+  [
+   "p03",
+   "Meet Antarctica"
+  ],
+  [
+   "p05",
+   "Summer: the endless day"
+  ],
+  [
+   "p08",
+   "The last plane"
+  ],
+  [
+   "p09",
+   "The polar night"
+  ],
+  [
+   "p13",
+   "Life inside the station"
+  ],
+  [
+   "p17",
+   "When things go wrong"
+  ],
+  [
+   "p18",
+   "The 300 Club"
+  ],
+  [
+   "p20",
+   "Emperor penguins"
+  ],
+  [
+   "p21",
+   "Weird facts"
+  ],
+  [
+   "p23",
+   "The first sunrise"
+  ],
+  [
+   "p25",
+   "Could you do it?"
+  ]
+ ],
+ "short": {
+  "header": "What if you lived in Antarctica?",
+  "scenes": [
+   {
+    "id": "px1",
+    "say": "At the South Pole, the Sun sets once a year, and doesn't come back for six months. Here's what that's like.",
+    "bg": "snownight",
+    "ground": 900,
+    "cam": {
+     "z0": 1.06,
+     "z1": 1.0
+    },
+    "sfx": [
+     {
+      "at": "@sets",
+      "name": "whoosh",
+      "vol": 0.4
+     },
+     {
+      "at": "@six",
+      "name": "clock",
+      "vol": 0.45
+     }
+    ],
+    "items": [
+     {
+      "type": "polarbase",
+      "x": 960,
+      "y": 900,
+      "w": 700,
+      "lit": true,
+      "in": 0
+     },
+     {
+      "type": "stars",
+      "x": 960,
+      "y": 300,
+      "in": 0
+     },
+     {
+      "type": "text",
+      "text": "6 MONTHS\nOF NIGHT",
+      "font": "title",
+      "size": 100,
+      "color": "#ffd54a",
+      "outline": "#1f1d1a",
+      "x": 960,
+      "y": 230,
+      "in": "@six"
+     }
+    ]
+   },
+   "p10",
+   "p11",
+   "p15",
+   {
+    "id": "po1",
+    "say": "Full video on the channel.",
+    "bg": "blue",
+    "ground": 900,
+    "hold": 0.6,
+    "items": [
+     {
+      "type": "guy",
+      "x": 600,
+      "y": 900,
+      "pose": "shrug",
+      "face": "smirk",
+      "keys": [
+       {
+        "at": "@full",
+        "pose": "pointUp",
+        "face": "excited"
+       }
+      ]
+     },
+     {
+      "type": "text",
+      "text": "FULL VIDEO\nON THE CHANNEL",
+      "font": "title",
+      "size": 96,
+      "color": "#2f7fb8",
+      "outline": "#1f1d1a",
+      "x": 1250,
+      "y": 450,
+      "in": "@full"
+     }
+    ]
+   }
+  ]
+ },
+ "extra_shorts": [
+  {
+   "header": "He operated on himself 😱",
+   "title": "The doctor who operated on himself in Antarctica 😱 #whatif #antarctica",
+   "description": "Stuck in Antarctica with appendicitis and no other doctor. Plus the South Pole's craziest winter tradition. Full video on the channel! #whatif #antarctica #science #animation",
+   "scenes": [
+    "p17",
+    "p18",
+    {
+     "id": "po2",
+     "say": "Full video on the channel.",
+     "bg": "blue",
+     "ground": 900,
+     "hold": 0.6,
+     "items": [
+      {
+       "type": "guy",
+       "x": 600,
+       "y": 900,
+       "pose": "shrug",
+       "face": "smirk",
+       "keys": [
+        {
+         "at": "@full",
+         "pose": "pointUp",
+         "face": "excited"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "text": "FULL VIDEO\nON THE CHANNEL",
+       "font": "title",
+       "size": 96,
+       "color": "#2f7fb8",
+       "outline": "#1f1d1a",
+       "x": 1250,
+       "y": 450,
+       "in": "@full"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "thumb": {
+  "bg": "snownight",
+  "ground": 900,
+  "items": [
+   {
+    "type": "aurora",
+    "x": 960,
+    "y": 200,
+    "w": 2300
+   },
+   {
+    "type": "polarbase",
+    "x": 1540,
+    "y": 900,
+    "w": 620,
+    "lit": true
+   },
+   {
+    "type": "snowfall",
+    "x": 960,
+    "y": 540,
+    "n": 50,
+    "wind": 200
+   },
+   {
+    "type": "guy",
+    "x": 560,
+    "y": 900,
+    "s": 1.05,
+    "pose": "scared",
+    "face": "scared",
+    "acc": [
+     "beanie",
+     "goggles"
+    ],
+    "shirt": "#e53935"
+   },
+   {
+    "type": "text",
+    "text": "-89°C",
+    "font": "title",
+    "size": 190,
+    "color": "#81d4fa",
+    "outline": "#1f1d1a",
+    "x": 1300,
+    "y": 330
+   },
+   {
+    "type": "text",
+    "text": "6 MONTHS OF NIGHT",
+    "font": "title",
+    "size": 70,
+    "color": "#ffffff",
+    "outline": "#1f1d1a",
+    "x": 1300,
+    "y": 520
+   }
+  ]
+ },
+ "meta": {
+  "titles": [
+   "What If You Spent a Year in Antarctica?",
+   "What Living a Year at the South Pole Is Really Like (Animated)",
+   "6 Months of Night: Could You Survive a Year in Antarctica?"
+  ],
+  "description": "What would it really be like to spend a whole year in Antarctica?\n\nIn this animated what-if, we live through twelve months at the South Pole: the endless summer day, ancient ice cores and meteorite hunting, the last plane out, six months of darkness, the coldest temperature ever measured, boiling water that turns to snow, life inside the station, a doctor who had to operate on himself, the famous 300 Club, emperor penguins and the first sunrise in half a year.\n\nChapters\n0:00 The challenge\nNumbers are rounded estimates. Conditions vary between stations and from year to year.\n\nWould you spend a winter at the South Pole? Tell me in the comments!\n\n#whatif #antarctica #science #southpole #animation",
+  "tags": [
+   "what if",
+   "antarctica",
+   "south pole",
+   "a year in antarctica",
+   "what if you lived in antarctica",
+   "polar night",
+   "coldest place on earth",
+   "emperor penguins",
+   "ice cores",
+   "300 club",
+   "research station",
+   "science",
+   "stick figure animation",
+   "hypothetical",
+   "winter over"
+  ],
+  "short_title": "Six months of night at the South Pole 🥶 #whatif #antarctica",
+  "short_description": "At the South Pole, the Sun sets once a year and doesn't come back for six months. Here's what that's like. Full video on the channel! #whatif #antarctica #science #animation",
+  "pinned_comment": "At the South Pole every time zone meets, so the station just uses New Zealand time. Would you survive a winter there? 🥶👇"
+ }
+}
