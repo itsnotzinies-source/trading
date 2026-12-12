@@ -2747,6 +2747,165 @@
    ]
   },
   {
+   "id": "e19b",
+   "say": "If you get here around sunrise, look away from the sun. Everest casts a giant shadow shaped like a perfect triangle, stretching across the clouds below. And here's a strange twist: this isn't the spot on Earth farthest from its center. That's a volcano in Ecuador called Chimborazo, because our planet bulges at the equator.",
+   "bg": "dusk",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@sunrise",
+     "name": "chime",
+     "vol": 0.4
+    },
+    {
+     "at": "@shadow",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@triangle",
+     "name": "sparkle",
+     "vol": 0.4
+    },
+    {
+     "at": "@twist",
+     "name": "think",
+     "vol": 0.4
+    },
+    {
+     "at": "@Chimborazo",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@bulges",
+     "name": "boing",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "sun",
+     "x": 230,
+     "y": 620,
+     "r": 90,
+     "out": "@twist"
+    },
+    {
+     "type": "mountain",
+     "x": 1500,
+     "y": 960,
+     "h": 430,
+     "w": 820,
+     "color": "#2b3556",
+     "in": "@shadow",
+     "out": "@twist"
+    },
+    {
+     "type": "ridge",
+     "kind": "knife",
+     "x": 960,
+     "y": 560,
+     "w": 1800,
+     "h": 520
+    },
+    {
+     "type": "guy",
+     "x": 930,
+     "y": 560,
+     "pose": "stand",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@shadow",
+       "pose": "point",
+       "face": "wow"
+      },
+      {
+       "at": "@twist",
+       "pose": "think",
+       "face": "neutral"
+      },
+      {
+       "at": "@bulges",
+       "pose": "shrug",
+       "face": "grin"
+      }
+     ],
+     "acc": [
+      "beanie",
+      "goggles",
+      "mask"
+     ],
+     "pack": "#e53935",
+     "shirt": "#e53935",
+     "s": 0.62
+    },
+    {
+     "type": "text",
+     "text": "TRIANGLE\nSHADOW",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1500,
+     "y": 200,
+     "in": "@triangle",
+     "out": "@twist"
+    },
+    {
+     "type": "shade",
+     "color": "#06122e",
+     "opacity": 0.4,
+     "in": "@twist"
+    },
+    {
+     "type": "globe",
+     "x": 1480,
+     "y": 430,
+     "r": 160,
+     "in": "@farthest"
+    },
+    {
+     "type": "text",
+     "text": "FARTHEST FROM\nEARTH'S CENTER?",
+     "font": "title",
+     "size": 60,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1480,
+     "y": 140,
+     "in": "@farthest",
+     "out": "@bulges"
+    },
+    {
+     "type": "text",
+     "text": "EARTH BULGES\nAT THE EQUATOR",
+     "font": "title",
+     "size": 60,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 1480,
+     "y": 140,
+     "in": "@bulges"
+    },
+    {
+     "type": "text",
+     "text": "CHIMBORAZO,\nECUADOR",
+     "font": "title",
+     "size": 70,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1480,
+     "y": 700,
+     "in": "@Chimborazo"
+    }
+   ]
+  },
+  {
    "id": "e20",
    "say": "The first people known to stand here were Edmund Hillary and Tenzing Norgay, in nineteen fifty three. Since then, climbers have reached the top more than ten thousand times. But here's the thing: the summit is only halfway.",
    "bg": "sky",
@@ -3404,6 +3563,142 @@
      "x": 960,
      "y": 300,
      "in": "@forty"
+    }
+   ]
+  },
+  {
+   "id": "e24b",
+   "say": "And there's one more cost: trash. For decades, climbers left behind empty oxygen bottles, torn tents and food wrappers. Today, Nepal requires climbers to bring their garbage back down, and cleanup teams haul tons of it off the mountain every year.",
+   "bg": "snow",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@trash",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@oxygen",
+     "name": "thud",
+     "vol": 0.35
+    },
+    {
+     "at": "@tents",
+     "name": "thud",
+     "vol": 0.35
+    },
+    {
+     "at": "@wrappers",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@Today",
+     "name": "chime",
+     "vol": 0.4
+    },
+    {
+     "at": "@tons",
+     "name": "cash",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "guy",
+     "x": 520,
+     "y": 900,
+     "pose": "stand",
+     "face": "worried",
+     "keys": [
+      {
+       "at": "@trash",
+       "pose": "facepalm",
+       "face": "sad"
+      },
+      {
+       "at": "@Today",
+       "pose": "walk",
+       "face": "determined"
+      },
+      {
+       "at": "@tons",
+       "pose": "hips",
+       "face": "proud"
+      }
+     ],
+     "acc": [
+      "beanie",
+      "goggles"
+     ],
+     "pack": "#e53935",
+     "shirt": "#e53935"
+    },
+    {
+     "type": "text",
+     "text": "TRASH ON EVEREST",
+     "font": "title",
+     "size": 80,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 180,
+     "in": "@trash",
+     "out": "@Today"
+    },
+    {
+     "type": "o2tank",
+     "x": 1150,
+     "y": 880,
+     "h": 130,
+     "rot": 80,
+     "in": "@oxygen",
+     "out": "@tons"
+    },
+    {
+     "type": "o2tank",
+     "x": 1330,
+     "y": 885,
+     "h": 130,
+     "rot": -75,
+     "in": "@oxygen",
+     "out": "@tons"
+    },
+    {
+     "type": "tent",
+     "x": 1660,
+     "y": 900,
+     "w": 240,
+     "color": "#9e9e9e",
+     "rot": 12,
+     "in": "@tents",
+     "out": "@tons"
+    },
+    {
+     "type": "text",
+     "text": "BRING IT\nBACK DOWN",
+     "font": "title",
+     "size": 80,
+     "color": "#66bb6a",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 230,
+     "in": "@Today"
+    },
+    {
+     "type": "text",
+     "text": "TONS REMOVED\nEVERY YEAR",
+     "font": "title",
+     "size": 70,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 520,
+     "in": "@tons"
     }
    ]
   },
