@@ -377,6 +377,41 @@ def sfx_bark():
     return _norm(out, 0.9)
 
 
+def sfx_think():
+    # três notas suaves a subir, como um "hmm?"
+    out = np.zeros(int(0.9 * SR))
+    for i, f in enumerate([523.3, 587.3, 698.5]):
+        d = 0.28
+        t = _t(d)
+        b = (np.sin(2 * np.pi * f * t) + 0.25 * np.sin(4 * np.pi * f * t)) * np.minimum(1, t / 0.01) * np.exp(-t / 0.09)
+        o = int(i * 0.16 * SR)
+        out[o:o + len(b)] += b[:len(out) - o]
+    return _norm(out, 0.45)
+
+
+def sfx_fire():
+    # chama a acender: sopro grave com estalidos
+    d = 1.1
+    r = np.random.default_rng(11)
+    t = _t(d)
+    x = _bp(_noise(d, r), 150, 1400) * np.minimum(1, t / 0.12) * np.exp(-t / 0.6)
+    for _ in range(14):
+        o = int(r.uniform(0.05, d - 0.06) * SR)
+        c = _hp(_noise(0.012, r), 2500) * np.exp(-_t(0.012) / 0.003)
+        x[o:o + len(c)] += c * r.uniform(0.6, 1.4)
+    return _norm(x, 0.7)
+
+
+def sfx_cheer():
+    # fanfarra curta "ta-da!"
+    out = np.zeros(int(1.6 * SR))
+    for i, f in enumerate([523.3, 659.3, 784.0, 1046.5]):
+        b = _bell(f, 1.0, 0.7) + _bell(f * 1.5, 1.0, 0.2)
+        o = int((0 if i < 1 else 0.12 + (i - 1) * 0.05) * SR)
+        out[o:o + len(b)] += b[:len(out) - o]
+    return _norm(out, 0.6)
+
+
 SFX = {
     'snap': sfx_snap, 'freeze': sfx_freeze, 'unfreeze': sfx_unfreeze,
     'pop': sfx_pop, 'whoosh': sfx_whoosh, 'swish': sfx_swish, 'ding': sfx_ding, 'chime': sfx_chime,
@@ -387,6 +422,7 @@ SFX = {
     'chirp': sfx_chirp, 'scratch': sfx_scratch, 'drumroll': sfx_drumroll,
     'whooshup': lambda: sfx_whoosh(0.5, up=True),
     'knock': sfx_knock, 'bark': sfx_bark,
+    'think': sfx_think, 'fire': sfx_fire, 'cheer': sfx_cheer,
 }
 
 _cache: dict[str, np.ndarray] = {}

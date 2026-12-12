@@ -40,6 +40,8 @@ export const BG: Record<string, {top: string; bottom?: string; floor?: string; s
   sky: {top: '#a9d8f2', bottom: '#e8f6fd', floor: '#b5d98f'},
   dusk: {top: '#f6b98f', bottom: '#cdb2e0', floor: '#8f9a6a'},
   night: {top: '#5a679a', bottom: '#7d8abb', floor: '#46507a', stars: true},
+  storm: {top: '#2e3b46', bottom: '#56687a', floor: '#3f5a3a'},
+  beach: {top: '#9fc4d8', bottom: '#d6e4ea', floor: '#e3cf9a'},
   ocean: {top: '#a9d8f2', bottom: '#e8f6fd'},
   space: {top: '#252c4d', bottom: '#3b4370', stars: true},
   street: {top: '#cfe8f5', bottom: '#eef7fb', floor: '#bdbdbd'},
@@ -77,7 +79,7 @@ export const BG: Record<string, {top: string; bottom?: string; floor?: string; s
   brain: {top: '#3b1061', bottom: '#6a1b9a'},
 };
 
-const DARK = new Set(['night', 'space', 'underground', 'tdark', 'bluesunset', 'deep', 'abyss', 'moon', 'mercury', 'jupiterdeep', 'neptune', 'pluto', 'mantle', 'outercore', 'blood', 'brain']);
+const DARK = new Set(['night', 'space', 'underground', 'tdark', 'bluesunset', 'deep', 'abyss', 'moon', 'mercury', 'jupiterdeep', 'neptune', 'pluto', 'mantle', 'outercore', 'blood', 'brain', 'storm']);
 
 function hash(s: string) {
   let h = 7;
