@@ -1,0 +1,1135 @@
+{
+ "id": "ep06-no-moon",
+ "title": "What If the Moon Disappeared?",
+ "voice": "am_michael",
+ "speed": 1.05,
+ "accent": "#f2a541",
+ "captions": "long",
+ "music": {
+  "mood": "space",
+  "seed": 31,
+  "vol": 0.09
+ },
+ "scenes": [
+  {
+   "id": "m01",
+   "say": "Tonight, look up. The Moon is right there, like it has been for billions of years. Now imagine that tomorrow night, it's just... gone.",
+   "bg": "night",
+   "ground": 900,
+   "cam": {
+    "z0": 1.15,
+    "z1": 1.0,
+    "x0": 1100,
+    "y0": 420,
+    "punch": [
+     {
+      "at": "@gone",
+      "amt": 0.12
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@gone",
+     "name": "magic",
+     "vol": 0.55
+    }
+   ],
+   "items": [
+    {
+     "type": "fullmoon",
+     "x": 1300,
+     "y": 280,
+     "r": 130,
+     "out": "@gone",
+     "exit": "none"
+    },
+    {
+     "type": "burst",
+     "x": 1300,
+     "y": 280,
+     "r": 200,
+     "color": "#fff59d",
+     "in": "@gone",
+     "out": "@gone+0.6",
+     "sfx": false
+    },
+    {
+     "type": "text",
+     "text": "POOF!",
+     "font": "title",
+     "size": 130,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 280,
+     "in": "@gone",
+     "enter": "zoom"
+    },
+    {
+     "type": "house",
+     "x": 1650,
+     "y": 900,
+     "lit": true
+    },
+    {
+     "type": "guy",
+     "x": 600,
+     "y": 900,
+     "pose": "pointUp",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@billions",
+       "pose": "stand",
+       "face": "neutral"
+      },
+      {
+       "at": "@imagine",
+       "pose": "think",
+       "face": "think"
+      },
+      {
+       "at": "@gone",
+       "pose": "shock",
+       "face": "shock"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "4.5 BILLION YEARS",
+     "font": "title",
+     "size": 64,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 520,
+     "in": "@billions",
+     "out": "@imagine"
+    }
+   ]
+  },
+  {
+   "id": "m02",
+   "say": "No explosion. No pieces raining down. It simply vanishes. So, what would actually change?",
+   "bg": "lavender",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "items": [
+    {
+     "type": "guy",
+     "x": 450,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@explosion",
+       "pose": "present",
+       "face": "neutral"
+      },
+      {
+       "at": "@vanishes",
+       "pose": "shrug",
+       "face": "wow"
+      },
+      {
+       "at": "@change",
+       "pose": "think",
+       "face": "think"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "BOOM",
+     "font": "title",
+     "size": 100,
+     "x": 1100,
+     "y": 300,
+     "in": "@explosion"
+    },
+    {
+     "type": "mark",
+     "kind": "x",
+     "x": 1100,
+     "y": 300,
+     "s": 1.1,
+     "in": "@explosion+0.3"
+    },
+    {
+     "type": "text",
+     "text": "DEBRIS",
+     "font": "title",
+     "size": 100,
+     "x": 1550,
+     "y": 300,
+     "in": "@pieces"
+    },
+    {
+     "type": "mark",
+     "kind": "x",
+     "x": 1550,
+     "y": 300,
+     "s": 1.1,
+     "in": "@pieces+0.3"
+    },
+    {
+     "type": "text",
+     "text": "WHAT\nCHANGES?",
+     "font": "title",
+     "size": 120,
+     "color": "#f2a541",
+     "outline": "#1f1d1a",
+     "x": 1320,
+     "y": 620,
+     "in": "@change",
+     "enter": "zoom"
+    }
+   ]
+  },
+  {
+   "id": "m03",
+   "say": "First, the nights get a lot darker. A full moon can make the night many times brighter than starlight alone. Without it, every night is a moonless night.",
+   "bg": "night",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "items": [
+    {
+     "type": "fullmoon",
+     "x": 1500,
+     "y": 230,
+     "r": 100,
+     "out": "@without",
+     "exit": "fade"
+    },
+    {
+     "type": "shade",
+     "in": "@without",
+     "opacity": 0.55,
+     "fadeDur": 1.0,
+     "enter": "none"
+    },
+    {
+     "type": "tree",
+     "x": 1200,
+     "y": 900
+    },
+    {
+     "type": "guy",
+     "x": 500,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@darker",
+       "pose": "scared",
+       "face": "worried"
+      },
+      {
+       "at": "@full",
+       "pose": "pointUp",
+       "face": "happy"
+      },
+      {
+       "at": "@without",
+       "pose": "scared",
+       "face": "scared"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "MOONLIGHT",
+     "font": "title",
+     "size": 80,
+     "color": "#fff59d",
+     "outline": "#1f1d1a",
+     "x": 1500,
+     "y": 420,
+     "in": "@full",
+     "out": "@without"
+    },
+    {
+     "type": "text",
+     "text": "PITCH\nBLACK",
+     "font": "title",
+     "size": 120,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 330,
+     "in": "@moonless",
+     "enter": "zoom"
+    }
+   ]
+  },
+  {
+   "id": "m04",
+   "say": "Animals would notice. Many creatures time their lives by the Moon. Corals on the Great Barrier Reef release their eggs all at once, just a few nights after a full moon.",
+   "bg": "ocean",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.08,
+    "y1": 620
+   },
+   "sfx": [
+    {
+     "at": "@eggs",
+     "name": "bubble",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "sea",
+     "x": 960,
+     "y": 300,
+     "color": "#4f9fe0"
+    },
+    {
+     "type": "sea",
+     "x": 960,
+     "y": 650,
+     "color": "#2f78bd"
+    },
+    {
+     "type": "coral",
+     "x": 700,
+     "y": 1040,
+     "s": 1.2
+    },
+    {
+     "type": "coral",
+     "x": 1000,
+     "y": 1040,
+     "s": 0.9,
+     "color": "#ffb74d"
+    },
+    {
+     "type": "coral",
+     "x": 1300,
+     "y": 1040,
+     "s": 1.1,
+     "color": "#ba68c8"
+    },
+    {
+     "type": "confetti",
+     "in": "@eggs",
+     "sfx": false,
+     "colors": [
+      "#ffffff",
+      "#ffe0b2",
+      "#f8bbd0"
+     ],
+     "rise": true,
+     "n": 70,
+     "x": 1000,
+     "y": 700,
+     "w": 900
+    },
+    {
+     "type": "fullmoon",
+     "x": 1650,
+     "y": 170,
+     "r": 70,
+     "in": "@moon"
+    },
+    {
+     "type": "text",
+     "text": "GREAT BARRIER REEF",
+     "font": "title",
+     "size": 70,
+     "marker": "#ffffff",
+     "x": 960,
+     "y": 480,
+     "in": "@great"
+    },
+    {
+     "type": "calendar",
+     "x": 1650,
+     "y": 560,
+     "s": 0.7,
+     "top": "AFTER FULL MOON",
+     "text": "+4",
+     "in": "@few"
+    }
+   ]
+  },
+  {
+   "id": "m05",
+   "say": "Night hunters like owls would be hunting in a darker world. And some of the animals they hunt might actually find it easier to hide.",
+   "bg": "night",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "items": [
+    {
+     "type": "tree",
+     "x": 600,
+     "y": 900,
+     "size": 1.4
+    },
+    {
+     "type": "owl",
+     "x": 560,
+     "y": 640,
+     "s": 0.9,
+     "in": "@owls"
+    },
+    {
+     "type": "text",
+     "text": "?",
+     "font": "title",
+     "size": 110,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 700,
+     "y": 380,
+     "in": "@darker"
+    },
+    {
+     "type": "rock",
+     "x": 1300,
+     "y": 900,
+     "w": 300,
+     "h": 110,
+     "in": "@hide"
+    },
+    {
+     "type": "text",
+     "text": "HIDE & SEEK:\nEASY MODE",
+     "font": "title",
+     "size": 70,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 450,
+     "in": "@easier"
+    },
+    {
+     "type": "mark",
+     "kind": "check",
+     "x": 1600,
+     "y": 720,
+     "s": 0.8,
+     "in": "@hide"
+    }
+   ]
+  },
+  {
+   "id": "m06",
+   "say": "Next, the oceans. The Moon's gravity is the main reason we have tides. Without it, the Sun would still pull on the seas, but tides would shrink to less than half their size.",
+   "bg": "sky",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "items": [
+    {
+     "type": "wave",
+     "x": 960,
+     "y": 640,
+     "amp": 70,
+     "period": 3.2,
+     "color": "#4f9fe0",
+     "out": "@without",
+     "exit": "none"
+    },
+    {
+     "type": "wave",
+     "x": 960,
+     "y": 640,
+     "amp": 25,
+     "period": 3.2,
+     "color": "#4f9fe0",
+     "in": "@without",
+     "enter": "none"
+    },
+    {
+     "type": "hill",
+     "x": 360,
+     "y": 760,
+     "w": 1100,
+     "h": 170,
+     "color": "#f3d9a4"
+    },
+    {
+     "type": "guy",
+     "x": 300,
+     "y": 600,
+     "s": 0.8,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@gravity",
+       "pose": "present",
+       "face": "happy"
+      },
+      {
+       "at": "@shrink",
+       "pose": "shock",
+       "face": "wow"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "HIGH TIDE",
+     "font": "title",
+     "size": 56,
+     "x": 1500,
+     "y": 470,
+     "in": "@tides",
+     "out": "@without"
+    },
+    {
+     "type": "text",
+     "text": "LOW TIDE",
+     "font": "title",
+     "size": 56,
+     "x": 1500,
+     "y": 790,
+     "in": "@tides",
+     "out": "@without"
+    },
+    {
+     "type": "sun",
+     "x": 1650,
+     "y": 160,
+     "r": 60,
+     "in": "@sun"
+    },
+    {
+     "type": "text",
+     "text": "TIDES < HALF",
+     "font": "title",
+     "size": 90,
+     "color": "#ffffff",
+     "box": "#1e88e5",
+     "x": 1150,
+     "y": 250,
+     "in": "@shrink",
+     "rot": -3
+    }
+   ]
+  },
+  {
+   "id": "m07",
+   "say": "That's a big deal for tide pools, crabs, and all the life that lives between high and low tide. Coastlines would slowly reshape themselves.",
+   "bg": "sky",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.08,
+    "x1": 900
+   },
+   "items": [
+    {
+     "type": "wave",
+     "x": 960,
+     "y": 720,
+     "amp": 15,
+     "period": 4,
+     "color": "#4f9fe0"
+    },
+    {
+     "type": "hill",
+     "x": 500,
+     "y": 800,
+     "w": 1500,
+     "h": 120,
+     "color": "#f3d9a4"
+    },
+    {
+     "type": "turtle",
+     "x": 700,
+     "y": 700,
+     "s": 0.8,
+     "in": "@crabs"
+    },
+    {
+     "type": "rock",
+     "x": 1000,
+     "y": 720,
+     "w": 200,
+     "h": 70,
+     "in": "@tide"
+    },
+    {
+     "type": "text",
+     "text": "TIDE POOLS",
+     "font": "title",
+     "size": 70,
+     "x": 1000,
+     "y": 520,
+     "in": "@pools"
+    },
+    {
+     "type": "guy",
+     "x": 350,
+     "y": 690,
+     "s": 0.8,
+     "pose": "think",
+     "face": "worried",
+     "keys": [
+      {
+       "at": "@coastlines",
+       "pose": "point",
+       "face": "think"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m08",
+   "say": "Then there's the wobble. Earth spins on a tilt of about 23 and a half degrees. That tilt is what gives us seasons. And the Moon helps keep it steady.",
+   "bg": "space",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "items": [
+    {
+     "type": "axis",
+     "x": 1150,
+     "y": 520,
+     "len": 560,
+     "rot": 23.5,
+     "in": "@tilt"
+    },
+    {
+     "type": "globe",
+     "x": 1150,
+     "y": 520,
+     "r": 200,
+     "speed": 40
+    },
+    {
+     "type": "fullmoon",
+     "x": 1650,
+     "y": 300,
+     "r": 60,
+     "glow": false,
+     "in": "@moon"
+    },
+    {
+     "type": "text",
+     "text": "23.5°",
+     "font": "title",
+     "size": 110,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1550,
+     "y": 760,
+     "in": "@23"
+    },
+    {
+     "type": "text",
+     "text": "SEASONS",
+     "font": "title",
+     "size": 80,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 500,
+     "y": 250,
+     "in": "@seasons"
+    },
+    {
+     "type": "sun",
+     "x": 330,
+     "y": 560,
+     "r": 90,
+     "in": "@seasons"
+    },
+    {
+     "type": "text",
+     "text": "STEADY",
+     "font": "title",
+     "size": 70,
+     "color": "#ffffff",
+     "box": "#43a047",
+     "x": 1650,
+     "y": 160,
+     "in": "@steady"
+    }
+   ]
+  },
+  {
+   "id": "m09",
+   "say": "Without the Moon, over millions of years, that tilt could swing a lot more. Some studies suggest it could vary by tens of degrees. That means wilder seasons and big climate swings.",
+   "bg": "space",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05,
+    "shake": [
+     {
+      "at": "@wilder",
+      "dur": 0.8,
+      "amt": 10
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@swing",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@wilder",
+     "name": "rumble",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "axis",
+     "x": 1150,
+     "y": 520,
+     "len": 560,
+     "rot": 23.5,
+     "to": [
+      {
+       "at": "@swing",
+       "rot": 23.5
+      },
+      {
+       "at": "@tens",
+       "rot": 50
+      },
+      {
+       "at": "@degrees",
+       "rot": 8
+      },
+      {
+       "at": "@wilder",
+       "rot": 42
+      },
+      {
+       "at": "end",
+       "rot": 15
+      }
+     ]
+    },
+    {
+     "type": "globe",
+     "x": 1150,
+     "y": 520,
+     "r": 200,
+     "speed": 40
+    },
+    {
+     "type": "text",
+     "text": "TENS OF\nDEGREES?",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 450,
+     "y": 300,
+     "in": "@tens"
+    },
+    {
+     "type": "sun",
+     "x": 400,
+     "y": 720,
+     "r": 70,
+     "in": "@wilder"
+    },
+    {
+     "type": "text",
+     "text": "WILD\nSEASONS",
+     "font": "title",
+     "size": 90,
+     "color": "#ffffff",
+     "box": "#e53935",
+     "x": 1620,
+     "y": 780,
+     "in": "@wilder",
+     "rot": 4
+    }
+   ]
+  },
+  {
+   "id": "m10",
+   "say": "The Moon has also been slowly braking Earth's spin. About 70 million years ago, a day was only about 23 and a half hours long. Without the Moon, that braking would mostly stop.",
+   "bg": "peach",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "items": [
+    {
+     "type": "guy",
+     "x": 400,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@braking",
+       "pose": "push",
+       "face": "determined"
+      },
+      {
+       "at": "@70",
+       "pose": "present",
+       "face": "wow"
+      },
+      {
+       "at": "@without",
+       "pose": "shrug",
+       "face": "think"
+      }
+     ]
+    },
+    {
+     "type": "clock",
+     "x": 1100,
+     "y": 430,
+     "r": 150,
+     "h": 23,
+     "m": 30,
+     "in": "@day"
+    },
+    {
+     "type": "text",
+     "text": "23.5 HOURS",
+     "font": "title",
+     "size": 80,
+     "color": "#f2a541",
+     "outline": "#1f1d1a",
+     "x": 1100,
+     "y": 680,
+     "in": "@23"
+    },
+    {
+     "type": "text",
+     "text": "70 MILLION\nYEARS AGO",
+     "font": "title",
+     "size": 64,
+     "x": 1600,
+     "y": 300,
+     "in": "@70"
+    }
+   ]
+  },
+  {
+   "id": "m11",
+   "say": "And we would lose something too. The Moon gave us calendars, legends, and even the word month. It's the only other world people have ever walked on. Twelve astronauts left their footprints there.",
+   "bg": "space",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "items": [
+    {
+     "type": "calendar",
+     "x": 450,
+     "y": 450,
+     "s": 0.8,
+     "top": "MONTH",
+     "text": "1",
+     "in": "@calendars",
+     "out": "@only"
+    },
+    {
+     "type": "text",
+     "text": "\"month\" comes\nfrom \"moon\"",
+     "font": "hand",
+     "size": 80,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1150,
+     "y": 420,
+     "in": "@month",
+     "out": "@only"
+    },
+    {
+     "type": "fullmoon",
+     "x": 1250,
+     "y": 1450,
+     "r": 650,
+     "glow": false,
+     "in": "@only",
+     "enter": "slideU"
+    },
+    {
+     "type": "guy",
+     "x": 1100,
+     "y": 820,
+     "pose": "wave",
+     "face": "happy",
+     "acc": [
+      "helmet"
+     ],
+     "shirt": "#eceff1",
+     "in": "@walked",
+     "enter": "drop"
+    },
+    {
+     "type": "flag",
+     "x": 1400,
+     "y": 640,
+     "s": 0.7,
+     "color": "#ffffff",
+     "cross": "#ffffff",
+     "in": "@walked+0.3"
+    },
+    {
+     "type": "bignum",
+     "value": 12,
+     "label": "PEOPLE HAVE WALKED ON THE MOON",
+     "size": 170,
+     "x": 1350,
+     "y": 220,
+     "in": "@twelve",
+     "color": "#ffd54a"
+    }
+   ]
+  },
+  {
+   "id": "m12",
+   "say": "So the next time you see the Moon, maybe say thanks. It's doing a lot more for us than just lighting up the night.",
+   "bg": "night",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.1,
+    "x1": 1000,
+    "y1": 480
+   },
+   "items": [
+    {
+     "type": "fullmoon",
+     "x": 1400,
+     "y": 260,
+     "r": 120,
+     "face": true
+    },
+    {
+     "type": "guy",
+     "x": 650,
+     "y": 900,
+     "pose": "pointUp",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@thanks",
+       "pose": "wave",
+       "face": "grin"
+      },
+      {
+       "at": "@lighting",
+       "pose": "hips",
+       "face": "proud"
+      }
+     ]
+    },
+    {
+     "type": "bubble",
+     "text": "thanks, Moon!",
+     "x": 950,
+     "y": 450,
+     "tail": "bl",
+     "in": "@thanks"
+    },
+    {
+     "type": "mark",
+     "kind": "heart",
+     "x": 1400,
+     "y": 500,
+     "s": 0.8,
+     "in": "@lighting"
+    }
+   ]
+  },
+  {
+   "id": "m13",
+   "say": "Would you miss the Moon? Tell me in the comments. And subscribe for more what-ifs.",
+   "bg": "blue",
+   "ground": 900,
+   "hold": 0.8,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "items": [
+    {
+     "type": "guy",
+     "x": 600,
+     "y": 900,
+     "pose": "think",
+     "face": "think",
+     "keys": [
+      {
+       "at": "@comments",
+       "pose": "point",
+       "face": "happy"
+      },
+      {
+       "at": "@subscribe",
+       "pose": "wave",
+       "face": "grin"
+      }
+     ]
+    },
+    {
+     "type": "fullmoon",
+     "x": 1300,
+     "y": 400,
+     "r": 110,
+     "face": true,
+     "glow": false
+    },
+    {
+     "type": "arrow",
+     "x": 900,
+     "y": 260,
+     "x2": 300,
+     "y2": -100,
+     "in": "@comments"
+    },
+    {
+     "type": "text",
+     "text": "SUBSCRIBE",
+     "font": "title",
+     "size": 80,
+     "color": "#ffffff",
+     "box": "#e53935",
+     "x": 1300,
+     "y": 700,
+     "in": "@subscribe"
+    }
+   ]
+  }
+ ],
+ "short": {
+  "header": "What if the Moon disappeared?",
+  "scenes": [
+   "m01",
+   "m03",
+   "m06",
+   "m09",
+   {
+    "id": "mo1",
+    "say": "And that's just the beginning. Full video on the channel.",
+    "bg": "night",
+    "ground": 900,
+    "hold": 0.6,
+    "items": [
+     {
+      "type": "guy",
+      "x": 600,
+      "y": 900,
+      "pose": "shrug",
+      "face": "smirk",
+      "keys": [
+       {
+        "at": "@full",
+        "pose": "pointUp",
+        "face": "excited"
+       }
+      ]
+     },
+     {
+      "type": "text",
+      "text": "FULL VIDEO\nON THE CHANNEL",
+      "font": "title",
+      "size": 96,
+      "color": "#f2a541",
+      "outline": "#1f1d1a",
+      "x": 1250,
+      "y": 450,
+      "in": "@full"
+     }
+    ]
+   }
+  ]
+ },
+ "thumb": {
+  "bg": "tdark",
+  "ground": 1000,
+  "items": [
+   {
+    "type": "stars",
+    "x": 640,
+    "y": 300,
+    "w": 1280,
+    "h": 600,
+    "n": 50
+   },
+   {
+    "type": "globe",
+    "x": 380,
+    "y": 430,
+    "r": 220,
+    "speed": 0
+   },
+   {
+    "type": "fullmoon",
+    "x": 980,
+    "y": 260,
+    "r": 130,
+    "glow": false,
+    "color": "#f1ecd2"
+   },
+   {
+    "type": "mark",
+    "kind": "x",
+    "x": 980,
+    "y": 260,
+    "s": 2.0
+   },
+   {
+    "type": "text",
+    "text": "MOON\nGONE?!",
+    "font": "title",
+    "size": 150,
+    "color": "#ffd54a",
+    "outline": "#1f1d1a",
+    "x": 960,
+    "y": 560
+   }
+  ]
+ },
+ "meta": {
+  "titles": [
+   "What If the Moon Disappeared?",
+   "What If the Moon Vanished Tomorrow Night?",
+   "The Moon Is Gone. Here's What Happens to Earth"
+  ],
+  "description": "What if you looked up tomorrow night and the Moon was simply... gone?\n\nIn this animated what-if, we look at what would really change: darker nights, confused animals (like the corals of the Great Barrier Reef that spawn a few nights after a full moon), much smaller tides, a wobblier Earth with wilder seasons over millions of years, and why the Moon has been slowly making our days longer. Plus: the 12 people who have walked on it.\n\nWould you miss the Moon? Tell me in the comments!\n\n#whatif #animation #moon #space #science",
+  "tags": [
+   "what if",
+   "what if the moon disappeared",
+   "moon",
+   "space",
+   "earth",
+   "tides",
+   "science",
+   "animation",
+   "stick figure animation",
+   "what if scenario",
+   "hypothetical",
+   "astronomy",
+   "animated explainer"
+  ],
+  "short_title": "What if the Moon disappeared tomorrow? 🌙 #whatif #space",
+  "short_description": "Nights, tides and seasons would all change... Full video on the channel! #whatif #moon #animation",
+  "pinned_comment": "What would you miss most: moonlit nights, big tides, or werewolf movies? 🌕"
+ }
+}

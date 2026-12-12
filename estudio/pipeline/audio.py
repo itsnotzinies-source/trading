@@ -320,7 +320,9 @@ def sfx_drumroll(d=1.4):
         o = int(tt * SR)
         out[o:o + len(h)] += h
         tt += 0.035
-    c = _bp(_noise(0.4, r), 300, 6000) * expdec(0.4, 0.12) + sfx_thud()[:int(0.4 * SR)]
+    c = _bp(_noise(0.4, r), 300, 6000) * expdec(0.4, 0.12)
+    th = sfx_thud()[:len(c)]
+    c[:len(th)] += th
     o = int(d * SR)
     out[o:o + len(c)] += c[:len(out) - o]
     return _norm(out, 0.7)
@@ -346,6 +348,35 @@ def sfx_unfreeze():
     return _norm(sfx_freeze()[::-1].copy(), 0.7)
 
 
+def sfx_knock(n=3, gap=0.22):
+    d = gap * n + 0.3
+    out = np.zeros(int(SR * d))
+    rng = np.random.default_rng(7)
+    for i in range(n):
+        dd = 0.18
+        hit = _bp(_noise(dd, rng), 120, 900) * expdec(dd, 0.025)
+        hit += np.sin(2 * np.pi * 165 * _t(dd)) * expdec(dd, 0.04) * 0.8
+        hit += np.sin(2 * np.pi * 330 * _t(dd)) * expdec(dd, 0.02) * 0.3
+        st = int(SR * i * gap)
+        out[st:st + len(hit)] += hit * (1.0 if i < n - 1 else 1.1)
+    return _norm(out, 0.95)
+
+
+def sfx_bark():
+    out = np.zeros(int(SR * 0.7))
+    for j, st in enumerate((0.0, 0.28)):
+        d = 0.16
+        f = _sweep(520, 300, d)
+        ph = 2 * np.pi * np.cumsum(f) / SR
+        x = sum(np.sin(ph * h) / h for h in range(1, 7))
+        x = x * env(len(x), a=0.004, d=0.06, s=0.4, r=0.06)
+        x += _bp(_noise(d), 600, 2500) * expdec(d, 0.03) * 0.5
+        x = _bp(x, 250, 3000)
+        i0 = int(SR * st)
+        out[i0:i0 + len(x)] += x * (1.0 if j == 0 else 0.85)
+    return _norm(out, 0.9)
+
+
 SFX = {
     'snap': sfx_snap, 'freeze': sfx_freeze, 'unfreeze': sfx_unfreeze,
     'pop': sfx_pop, 'whoosh': sfx_whoosh, 'swish': sfx_swish, 'ding': sfx_ding, 'chime': sfx_chime,
@@ -355,6 +386,7 @@ SFX = {
     'cash': sfx_cash, 'zip': sfx_zip, 'magic': sfx_magic, 'glitch': sfx_glitch, 'honk': sfx_honk,
     'chirp': sfx_chirp, 'scratch': sfx_scratch, 'drumroll': sfx_drumroll,
     'whooshup': lambda: sfx_whoosh(0.5, up=True),
+    'knock': sfx_knock, 'bark': sfx_bark,
 }
 
 _cache: dict[str, np.ndarray] = {}
@@ -441,6 +473,8 @@ MOODS = {
     'tense': dict(bpm=92, key='A', prog=[(0, 'min'), (8, 'maj'), (3, 'maj'), (10, 'maj')], inst='pulse', drums='tick', mel=False, minor=True),
     'upbeat': dict(bpm=116, key='G', prog=[(0, 'maj'), (7, 'maj'), (9, 'min'), (5, 'maj')], inst='pluck', drums='full', mel=True),
     'wonder': dict(bpm=90, key='C', prog=[(0, 'maj'), (7, 'sus'), (9, 'min'), (5, 'maj')], inst='epiano', drums='light', mel=True),
+    'lonely': dict(bpm=76, key='E', prog=[(0, 'min'), (8, 'maj'), (3, 'maj'), (10, 'maj')], inst='epiano', drums='lofi', mel=True, minor=True),
+    'space': dict(bpm=80, key='D', prog=[(0, 'maj7'), (5, 'maj7'), (9, 'min7'), (7, 'sus')], inst='epiano', drums='light', mel=True),
     'quirky': dict(bpm=110, key='C', prog=[(0, 'maj'), (5, 'maj'), (7, 'dom7'), (0, 'maj')], inst='pluck', drums='full', mel=True),
 }
 

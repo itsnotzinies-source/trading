@@ -282,6 +282,14 @@ const Accessory: React.FC<{kind: string; color: string; k: number}> = ({kind, co
           <path d="M 40 -34 q 14 -8 14 6" stroke="#bdbdbd" strokeWidth={9} fill="none" strokeLinecap="round" />
         </g>
       );
+    case 'helmet':
+      return (
+        <g>
+          <circle cx={4} cy={0} r={68} fill="rgba(200,230,255,0.28)" stroke={INK} strokeWidth={5} />
+          <path d="M 30 -44 Q 48 -30 52 -8" stroke="#ffffff" strokeWidth={7} fill="none" strokeLinecap="round" opacity={0.8} />
+          <RRect x={-46} y={56} w={100} h={22} o={{fill: '#eceff1', fillStyle: 'solid', strokeWidth: 4, roughness: 0.6}} k={k + 1} />
+        </g>
+      );
     case 'crown':
       return <RPath d="M -34 -40 L -40 -84 L -18 -62 L 0 -92 L 18 -62 L 40 -84 L 34 -40 Z" o={{fill: '#f6c945', fillStyle: 'solid', strokeWidth: 4, roughness: 0.7}} k={k + 1} />;
     case 'tophat':
@@ -298,7 +306,7 @@ const Accessory: React.FC<{kind: string; color: string; k: number}> = ({kind, co
 
 // Objeto na mão da frente. Desenhado direito, com a mão em (0,0) e a frente para +x.
 // Só a vassoura acompanha o antebraço (+y = ao longo do antebraço).
-const Held: React.FC<{kind: string; color: string; k: number}> = ({kind, color, k}) => {
+const Held: React.FC<{kind: string; color: string; k: number; text?: string}> = ({kind, color, k, text}) => {
   switch (kind) {
     case 'phone':
       return (
@@ -341,6 +349,11 @@ const Held: React.FC<{kind: string; color: string; k: number}> = ({kind, color, 
         <g>
           <RLine x1={0} y1={40} x2={0} y2={-160} o={{strokeWidth: 6, roughness: 0.5}} k={k} />
           <RRect x={-90} y={-250} w={180} h={96} o={{fill: '#fff', fillStyle: 'solid', strokeWidth: 4.5, roughness: 0.8}} k={k + 1} />
+          {text ? (
+            <text x={0} y={-200} fontFamily="Luckiest Guy" fontSize={text.length > 7 ? 26 : 36} textAnchor="middle" dominantBaseline="middle" fill="#e53935">
+              {text}
+            </text>
+          ) : null}
         </g>
       );
     case 'money':
@@ -536,7 +549,7 @@ export const Guy: React.FC<{it: Item; t: number; seed: number}> = ({it, t, seed}
                 : `translate(${haR[0]} ${haR[1]}) scale(${dir} 1)`
             }
           >
-            <Held kind={st.hold} color={(it.holdColor as string) ?? '#5b8def'} k={k + 40} />
+            <Held kind={st.hold} color={(it.holdColor as string) ?? '#5b8def'} k={k + 40} text={it.holdText as string | undefined} />
           </g>
         ) : null}
         <circle cx={haR[0]} cy={haR[1]} r={6} fill={INK} />

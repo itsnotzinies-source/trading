@@ -1,0 +1,1394 @@
+{
+ "id": "ep05-last-person",
+ "title": "What If You Were the Last Person on Earth?",
+ "voice": "am_michael",
+ "speed": 1.05,
+ "accent": "#f2a541",
+ "captions": "long",
+ "music": {
+  "mood": "lonely",
+  "seed": 21,
+  "vol": 0.09
+ },
+ "scenes": [
+  {
+   "id": "w01",
+   "say": "You wake up. It's quiet. Too quiet. No cars. No neighbors. Not a single notification. You are the last person on Earth.",
+   "bg": "bedroom",
+   "ground": 900,
+   "cam": {
+    "z0": 1.3,
+    "z1": 1.0,
+    "x0": 820,
+    "y0": 700,
+    "x1": 960,
+    "y1": 540,
+    "punch": [
+     {
+      "at": "@last",
+      "amt": 0.12
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@last",
+     "name": "rumble",
+     "vol": 0.35
+    }
+   ],
+   "items": [
+    {
+     "type": "window",
+     "x": 1550,
+     "y": 380,
+     "sky": "day"
+    },
+    {
+     "type": "nightstand",
+     "x": 1220,
+     "y": 900
+    },
+    {
+     "type": "phone",
+     "x": 1220,
+     "y": 720,
+     "s": 0.22,
+     "head": "0 new",
+     "in": 0
+    },
+    {
+     "type": "bed",
+     "x": 780,
+     "y": 900,
+     "blanket": false
+    },
+    {
+     "type": "guy",
+     "x": 790,
+     "y": 900,
+     "pose": "lieAwake",
+     "face": "sleepy",
+     "keys": [
+      {
+       "at": "@quiet",
+       "face": "think"
+      },
+      {
+       "at": "@cars",
+       "pose": "stand",
+       "x": 1000,
+       "face": "worried"
+      },
+      {
+       "at": "@notification",
+       "pose": "shrug",
+       "face": "worried"
+      },
+      {
+       "at": "@last",
+       "pose": "shock",
+       "face": "shock"
+      }
+     ]
+    },
+    {
+     "type": "blanket",
+     "x": 750,
+     "y": 790,
+     "w": 270,
+     "out": "@cars"
+    },
+    {
+     "type": "text",
+     "text": "...hello?",
+     "size": 70,
+     "x": 1250,
+     "y": 560,
+     "in": "@too",
+     "out": "@last"
+    },
+    {
+     "type": "text",
+     "text": "LAST HUMAN\nON EARTH",
+     "font": "title",
+     "size": 120,
+     "color": "#f2a541",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 340,
+     "in": "@last",
+     "enter": "zoom"
+    }
+   ]
+  },
+  {
+   "id": "w02",
+   "say": "At first, it's kind of amazing. No traffic. No waiting in line. Every store, every house, every pizza oven in the world is yours.",
+   "bg": "street",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "items": [
+    {
+     "type": "skyline",
+     "x": 960,
+     "y": 900,
+     "w": 2000,
+     "n": 10,
+     "seed": 4
+    },
+    {
+     "type": "car",
+     "x": 1550,
+     "y": 900,
+     "color": "#5b8def"
+    },
+    {
+     "type": "car",
+     "x": 1800,
+     "y": 900,
+     "color": "#e57373"
+    },
+    {
+     "type": "guy",
+     "x": 500,
+     "y": 900,
+     "pose": "stand",
+     "face": "think",
+     "keys": [
+      {
+       "at": "@amazing",
+       "pose": "celebrate",
+       "face": "excited"
+      },
+      {
+       "at": "@traffic",
+       "pose": "dance",
+       "face": "grin"
+      },
+      {
+       "at": "@every",
+       "pose": "present",
+       "face": "happy"
+      },
+      {
+       "at": "@yours",
+       "pose": "cheer",
+       "face": "excited"
+      }
+     ]
+    },
+    {
+     "type": "sign",
+     "x": 1100,
+     "y": 900,
+     "text": "ALL FREE",
+     "in": "@store"
+    },
+    {
+     "type": "text",
+     "text": "TRAFFIC",
+     "font": "title",
+     "size": 80,
+     "x": 1550,
+     "y": 300,
+     "in": "@traffic"
+    },
+    {
+     "type": "mark",
+     "kind": "x",
+     "x": 1550,
+     "y": 300,
+     "s": 1.0,
+     "in": "@traffic+0.3"
+    },
+    {
+     "type": "text",
+     "text": "LINES",
+     "font": "title",
+     "size": 80,
+     "x": 1550,
+     "y": 440,
+     "in": "@line"
+    },
+    {
+     "type": "mark",
+     "kind": "x",
+     "x": 1550,
+     "y": 440,
+     "s": 1.0,
+     "in": "@line+0.3"
+    },
+    {
+     "type": "text",
+     "text": "PIZZA: MINE!",
+     "font": "title",
+     "size": 90,
+     "color": "#f2a541",
+     "outline": "#1f1d1a",
+     "x": 1100,
+     "y": 220,
+     "in": "@pizza",
+     "enter": "zoom"
+    }
+   ]
+  },
+  {
+   "id": "w03",
+   "say": "But the world was built to be run by people. And without anyone at the controls, things start shutting down.",
+   "bg": "sky",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.08,
+    "x1": 1050
+   },
+   "items": [
+    {
+     "type": "powerplant",
+     "x": 1150,
+     "y": 900,
+     "s": 1.1
+    },
+    {
+     "type": "guy",
+     "x": 450,
+     "y": 900,
+     "pose": "point",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@without",
+       "pose": "think",
+       "face": "worried"
+      },
+      {
+       "at": "@shutting",
+       "pose": "scared",
+       "face": "scared"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "NOBODY AT\nTHE CONTROLS",
+     "font": "title",
+     "size": 80,
+     "color": "#ffffff",
+     "box": "#e53935",
+     "x": 1520,
+     "y": 250,
+     "in": "@controls",
+     "rot": -4
+    }
+   ]
+  },
+  {
+   "id": "w04",
+   "say": "Most power plants need people to keep them running. Within a day or so, many would shut themselves down for safety. And the lights go out, city by city.",
+   "bg": "night",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "sfx": [
+    {
+     "at": "@out",
+     "name": "glitch",
+     "vol": 0.35
+    }
+   ],
+   "items": [
+    {
+     "type": "skyline",
+     "x": 960,
+     "y": 900,
+     "w": 2000,
+     "n": 10,
+     "seed": 7,
+     "night": true,
+     "lit": 0.6,
+     "out": "@out",
+     "exit": "none"
+    },
+    {
+     "type": "skyline",
+     "x": 960,
+     "y": 900,
+     "w": 2000,
+     "n": 10,
+     "seed": 7,
+     "night": true,
+     "lit": 0.0,
+     "in": "@out",
+     "enter": "none"
+    },
+    {
+     "type": "fullmoon",
+     "x": 1650,
+     "y": 170,
+     "r": 70
+    },
+    {
+     "type": "guy",
+     "x": 420,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@shut",
+       "pose": "think",
+       "face": "worried"
+      },
+      {
+       "at": "@out",
+       "pose": "scared",
+       "face": "shock"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "~1 DAY",
+     "font": "title",
+     "size": 110,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1000,
+     "y": 220,
+     "in": "@day",
+     "out": "@out"
+    },
+    {
+     "type": "text",
+     "text": "LIGHTS OUT",
+     "font": "title",
+     "size": 120,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1000,
+     "y": 220,
+     "in": "@out",
+     "enter": "zoom"
+    }
+   ]
+  },
+  {
+   "id": "w05",
+   "say": "Your phone still works, at least until the battery dies. And the internet slowly goes dark, one server at a time.",
+   "bg": "blue",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "items": [
+    {
+     "type": "guy",
+     "x": 420,
+     "y": 900,
+     "pose": "phone",
+     "hold": "phone",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@battery",
+       "face": "worried"
+      },
+      {
+       "at": "@dies",
+       "pose": "sad",
+       "face": "sad",
+       "hold": null
+      },
+      {
+       "at": "@internet",
+       "pose": "shrug",
+       "face": "worried"
+      }
+     ]
+    },
+    {
+     "type": "battery",
+     "x": 1000,
+     "y": 380,
+     "from": 0.8,
+     "to": 0.0,
+     "dur": 2.4,
+     "in": "@battery"
+    },
+    {
+     "type": "server",
+     "x": 1350,
+     "y": 900,
+     "n": 6,
+     "in": "@internet",
+     "out": "@one",
+     "exit": "none"
+    },
+    {
+     "type": "server",
+     "x": 1350,
+     "y": 900,
+     "n": 6,
+     "off": true,
+     "in": "@one",
+     "enter": "none"
+    },
+    {
+     "type": "server",
+     "x": 1650,
+     "y": 900,
+     "n": 5,
+     "in": "@internet",
+     "out": "@time",
+     "exit": "none"
+    },
+    {
+     "type": "server",
+     "x": 1650,
+     "y": 900,
+     "n": 5,
+     "off": true,
+     "in": "@time",
+     "enter": "none"
+    },
+    {
+     "type": "text",
+     "text": "OFFLINE",
+     "font": "title",
+     "size": 80,
+     "color": "#ffffff",
+     "box": "#1f1d1a",
+     "x": 1500,
+     "y": 330,
+     "in": "@time"
+    }
+   ]
+  },
+  {
+   "id": "w06",
+   "say": "Underground, things get wet. New York pumps millions of gallons of water out of its subway tunnels every single day. Without those pumps, parts of the subway could start flooding within days.",
+   "bg": "underground",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.1,
+    "y1": 600
+   },
+   "sfx": [
+    {
+     "at": "@flooding",
+     "name": "splash",
+     "vol": 0.5
+    },
+    {
+     "at": "@wet",
+     "name": "bubble",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "tunnel",
+     "x": 1150,
+     "y": 900,
+     "level": 0.15,
+     "fillDur": 1.0,
+     "in": 0,
+     "out": "@flooding",
+     "exit": "none"
+    },
+    {
+     "type": "tunnel",
+     "x": 1150,
+     "y": 900,
+     "level": 0.6,
+     "fillDur": 2.5,
+     "in": "@flooding",
+     "enter": "none"
+    },
+    {
+     "type": "guy",
+     "x": 420,
+     "y": 900,
+     "pose": "stand",
+     "face": "worried",
+     "keys": [
+      {
+       "at": "@pumps",
+       "pose": "present",
+       "face": "wow"
+      },
+      {
+       "at": "@without",
+       "pose": "scared",
+       "face": "scared"
+      }
+     ]
+    },
+    {
+     "type": "bignum",
+     "value": 13,
+     "suffix": "M",
+     "label": "GALLONS PUMPED A DAY (APPROX.)",
+     "size": 130,
+     "x": 1150,
+     "y": 170,
+     "in": "@millions",
+     "color": "#ffffff",
+     "labelSize": 40
+    },
+    {
+     "type": "text",
+     "text": "FLOODING",
+     "font": "title",
+     "size": 100,
+     "color": "#ffffff",
+     "box": "#1e88e5",
+     "x": 1150,
+     "y": 470,
+     "in": "@flooding",
+     "rot": -4
+    }
+   ]
+  },
+  {
+   "id": "w07",
+   "say": "Food isn't a problem at first. But fresh food goes bad within days. So you live on cans. Lots and lots of cans. Many canned foods stay safe to eat for years.",
+   "bg": "peach",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "items": [
+    {
+     "type": "fridge",
+     "x": 1500,
+     "y": 900,
+     "in": 0.1
+    },
+    {
+     "type": "text",
+     "text": "PEE-YEW",
+     "font": "title",
+     "size": 70,
+     "color": "#7cb342",
+     "outline": "#1f1d1a",
+     "x": 1500,
+     "y": 300,
+     "in": "@bad",
+     "out": "@cans",
+     "rot": 6
+    },
+    {
+     "type": "guy",
+     "x": 450,
+     "y": 900,
+     "pose": "hips",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@fresh",
+       "pose": "facepalm",
+       "face": "worried"
+      },
+      {
+       "at": "@cans",
+       "pose": "present",
+       "face": "grin"
+      },
+      {
+       "at": "@lots",
+       "pose": "shrug",
+       "face": "smirk"
+      },
+      {
+       "at": "@safe",
+       "pose": "present",
+       "face": "happy"
+      }
+     ]
+    },
+    {
+     "type": "can",
+     "x": 950,
+     "y": 820,
+     "text": "BEANS",
+     "in": "@cans"
+    },
+    {
+     "type": "can",
+     "x": 1100,
+     "y": 820,
+     "text": "SOUP",
+     "color": "#ef9a9a",
+     "in": "@lots"
+    },
+    {
+     "type": "can",
+     "x": 1250,
+     "y": 820,
+     "text": "CORN",
+     "color": "#ffe082",
+     "in": "@lots#2"
+    },
+    {
+     "type": "can",
+     "x": 1025,
+     "y": 660,
+     "text": "PEAS",
+     "color": "#a5d6a7",
+     "in": "@canned"
+    },
+    {
+     "type": "can",
+     "x": 1175,
+     "y": 660,
+     "text": "BEANS",
+     "in": "@canned+0.2"
+    },
+    {
+     "type": "text",
+     "text": "SAFE FOR YEARS",
+     "font": "title",
+     "size": 80,
+     "color": "#43a047",
+     "outline": "#1f1d1a",
+     "x": 1100,
+     "y": 420,
+     "in": "@years",
+     "enter": "zoom"
+    }
+   ]
+  },
+  {
+   "id": "w08",
+   "say": "Then there are the pets. Millions of dogs suddenly have no one to feed them. Some would go wild. But one of them might just choose you.",
+   "bg": "mint",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.12,
+    "x1": 900,
+    "y1": 640
+   },
+   "sfx": [
+    {
+     "at": "@choose",
+     "name": "bark",
+     "vol": 0.5
+    }
+   ],
+   "items": [
+    {
+     "type": "guy",
+     "x": 600,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@feed",
+       "face": "sad"
+      },
+      {
+       "at": "@wild",
+       "pose": "scared",
+       "face": "worried"
+      },
+      {
+       "at": "@one#2",
+       "pose": "kneel",
+       "face": "wow"
+      },
+      {
+       "at": "@choose",
+       "pose": "kneel",
+       "face": "love"
+      }
+     ]
+    },
+    {
+     "type": "dog",
+     "x": 1700,
+     "y": 900,
+     "dir": -1,
+     "flip": true,
+     "color": "#bdbdbd",
+     "in": "@dogs",
+     "out": "@wild",
+     "s": 0.7
+    },
+    {
+     "type": "dog",
+     "x": 1500,
+     "y": 900,
+     "flip": true,
+     "color": "#8d6e63",
+     "in": "@dogs+0.2",
+     "out": "@wild",
+     "s": 0.7
+    },
+    {
+     "type": "text",
+     "text": "GRRR",
+     "font": "title",
+     "size": 80,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1550,
+     "y": 520,
+     "in": "@wild",
+     "out": "@one#2"
+    },
+    {
+     "type": "dog",
+     "x": 1600,
+     "y": 900,
+     "flip": true,
+     "walk": true,
+     "tongue": true,
+     "in": "@one#2",
+     "enter": "slideR",
+     "to": [
+      {
+       "at": "@one#2",
+       "x": 1600
+      },
+      {
+       "at": "@choose",
+       "x": 900
+      }
+     ]
+    },
+    {
+     "type": "mark",
+     "kind": "heart",
+     "x": 820,
+     "y": 520,
+     "s": 0.9,
+     "in": "@you"
+    }
+   ]
+  },
+  {
+   "id": "w09",
+   "say": "Nature moves back in faster than you'd think. Weeds push up through the sidewalks. Vines climb the buildings. And deer wander down Main Street like they own the place.",
+   "bg": "wild",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "items": [
+    {
+     "type": "skyline",
+     "x": 960,
+     "y": 900,
+     "w": 2000,
+     "n": 8,
+     "seed": 11
+    },
+    {
+     "type": "vines",
+     "x": 300,
+     "y": 900,
+     "w": 300,
+     "h": 480,
+     "n": 4,
+     "in": "@vines",
+     "growDur": 2.5
+    },
+    {
+     "type": "vines",
+     "x": 1300,
+     "y": 900,
+     "w": 420,
+     "h": 380,
+     "n": 5,
+     "in": "@climb",
+     "growDur": 2.5
+    },
+    {
+     "type": "crack",
+     "x": 900,
+     "y": 925,
+     "w": 600,
+     "in": "@weeds"
+    },
+    {
+     "type": "grass",
+     "x": 960,
+     "y": 900,
+     "w": 1900,
+     "n": 34,
+     "h": 70,
+     "grow": true,
+     "in": "@weeds",
+     "enter": "none"
+    },
+    {
+     "type": "deer",
+     "x": 1600,
+     "y": 900,
+     "flip": true,
+     "in": "@deer",
+     "enter": "slideR",
+     "graze": true
+    },
+    {
+     "type": "guy",
+     "x": 700,
+     "y": 900,
+     "pose": "stand",
+     "face": "wow",
+     "keys": [
+      {
+       "at": "@weeds",
+       "pose": "point",
+       "face": "wow"
+      },
+      {
+       "at": "@deer",
+       "pose": "shock",
+       "face": "excited"
+      },
+      {
+       "at": "@own",
+       "pose": "shrug",
+       "face": "smirk"
+      }
+     ]
+    },
+    {
+     "type": "sign",
+     "x": 1100,
+     "y": 900,
+     "text": "MAIN ST",
+     "in": "@main"
+    }
+   ]
+  },
+  {
+   "id": "w10",
+   "say": "Gasoline goes stale in about a year, so cars eventually stop being an option. You're back to walking. A lot of walking.",
+   "bg": "street",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "items": [
+    {
+     "type": "road",
+     "x": 960,
+     "y": 930,
+     "w": 2400
+    },
+    {
+     "type": "car",
+     "x": 1350,
+     "y": 900,
+     "color": "#90a4ae",
+     "in": 0.1
+    },
+    {
+     "type": "text",
+     "text": "GAS: STALE",
+     "font": "title",
+     "size": 70,
+     "color": "#ffffff",
+     "box": "#8d6e63",
+     "x": 1350,
+     "y": 560,
+     "in": "@stale"
+    },
+    {
+     "type": "mark",
+     "kind": "x",
+     "x": 1350,
+     "y": 780,
+     "s": 1.2,
+     "in": "@option"
+    },
+    {
+     "type": "calendar",
+     "x": 1750,
+     "y": 520,
+     "s": 0.7,
+     "top": "MONTHS",
+     "text": "12",
+     "in": "@year"
+    },
+    {
+     "type": "guy",
+     "x": 450,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@cars",
+       "face": "worried"
+      },
+      {
+       "at": "@walking",
+       "pose": "walk",
+       "face": "tired",
+       "x": 450
+      },
+      {
+       "at": "end",
+       "x": 900
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w11",
+   "say": "But the hardest part isn't food or power. It's the silence. Humans are social animals. Long stretches of loneliness can be really hard on both the mind and the body.",
+   "bg": "dusk",
+   "ground": 900,
+   "cam": {
+    "z0": 1.05,
+    "z1": 1.15,
+    "x1": 760,
+    "y1": 620
+   },
+   "items": [
+    {
+     "type": "rock",
+     "x": 700,
+     "y": 900,
+     "w": 240,
+     "h": 92
+    },
+    {
+     "type": "guy",
+     "x": 700,
+     "y": 900,
+     "pose": "sitSad",
+     "face": "sad",
+     "keys": [
+      {
+       "at": "@silence",
+       "face": "blank"
+      },
+      {
+       "at": "@social",
+       "pose": "sitThink",
+       "face": "think"
+      },
+      {
+       "at": "@mind",
+       "pose": "sitSad",
+       "face": "sad"
+      }
+     ]
+    },
+    {
+     "type": "dog",
+     "x": 980,
+     "y": 900,
+     "s": 0.6,
+     "flip": true,
+     "happy": false
+    },
+    {
+     "type": "thought",
+     "x": 1350,
+     "y": 330,
+     "text": "I miss\npeople...",
+     "in": "@social"
+    },
+    {
+     "type": "mark",
+     "kind": "heart",
+     "x": 1350,
+     "y": 640,
+     "s": 0.8,
+     "in": "@mind",
+     "color": "#90a4ae"
+    }
+   ]
+  },
+  {
+   "id": "w12",
+   "say": "So you talk to your dog. You talk to the moon. And you leave giant messages on the rooftops, just in case someone else is out there.",
+   "bg": "night",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "items": [
+    {
+     "type": "fullmoon",
+     "x": 1550,
+     "y": 200,
+     "r": 90,
+     "face": true,
+     "in": "@moon"
+    },
+    {
+     "type": "guy",
+     "x": 500,
+     "y": 900,
+     "pose": "stand",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@dog",
+       "pose": "point",
+       "face": "happy"
+      },
+      {
+       "at": "@moon",
+       "pose": "wave",
+       "face": "grin"
+      },
+      {
+       "at": "@messages",
+       "pose": "hold",
+       "hold": "sign",
+       "face": "determined"
+      },
+      {
+       "at": "@someone",
+       "pose": "cheer",
+       "face": "excited"
+      }
+     ],
+     "holdText": "HELLO?"
+    },
+    {
+     "type": "dog",
+     "x": 800,
+     "y": 900,
+     "s": 0.6,
+     "flip": true,
+     "tongue": true
+    },
+    {
+     "type": "house",
+     "x": 1250,
+     "y": 900,
+     "lit": true,
+     "in": "@messages"
+    },
+    {
+     "type": "text",
+     "text": "HELLO?\nI'M HERE!",
+     "font": "title",
+     "size": 70,
+     "color": "#ffffff",
+     "box": "#e53935",
+     "x": 1250,
+     "y": 480,
+     "in": "@rooftops",
+     "rot": -3
+    }
+   ]
+  },
+  {
+   "id": "w13",
+   "say": "And then, one quiet morning, you hear something you haven't heard in a very long time. A knock at the door.",
+   "bg": "room",
+   "ground": 900,
+   "hold": 0.6,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.25,
+    "x1": 1250,
+    "y1": 650,
+    "shake": [
+     {
+      "at": "@knock",
+      "dur": 0.5,
+      "amt": 8
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@knock",
+     "name": "knock",
+     "vol": 0.8
+    }
+   ],
+   "items": [
+    {
+     "type": "door",
+     "x": 1300,
+     "y": 900
+    },
+    {
+     "type": "guy",
+     "x": 650,
+     "y": 900,
+     "pose": "read",
+     "hold": "book",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@something",
+       "face": "think"
+      },
+      {
+       "at": "@knock",
+       "pose": "shock",
+       "face": "shock",
+       "hold": null
+      }
+     ]
+    },
+    {
+     "type": "dog",
+     "x": 950,
+     "y": 900,
+     "s": 0.6,
+     "flip": true,
+     "in": 0.1
+    },
+    {
+     "type": "text",
+     "text": "KNOCK\nKNOCK",
+     "font": "title",
+     "size": 110,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1550,
+     "y": 350,
+     "in": "@knock",
+     "enter": "zoom"
+    },
+    {
+     "type": "text",
+     "text": "?!",
+     "font": "title",
+     "size": 140,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 650,
+     "y": 400,
+     "in": "@door"
+    }
+   ]
+  },
+  {
+   "id": "w14",
+   "say": "Who's at the door? Tell me your best guess in the comments. And subscribe, so you're never the last one to see the next video.",
+   "bg": "yellow",
+   "ground": 900,
+   "hold": 0.8,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "items": [
+    {
+     "type": "door",
+     "x": 1450,
+     "y": 900
+    },
+    {
+     "type": "text",
+     "text": "?",
+     "font": "title",
+     "size": 160,
+     "color": "#f2a541",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 470,
+     "in": 0.2
+    },
+    {
+     "type": "guy",
+     "x": 650,
+     "y": 900,
+     "pose": "think",
+     "face": "think",
+     "keys": [
+      {
+       "at": "@comments",
+       "pose": "point",
+       "face": "happy"
+      },
+      {
+       "at": "@subscribe",
+       "pose": "wave",
+       "face": "grin"
+      }
+     ]
+    },
+    {
+     "type": "arrow",
+     "x": 950,
+     "y": 300,
+     "x2": 300,
+     "y2": -100,
+     "in": "@comments"
+    },
+    {
+     "type": "text",
+     "text": "SUBSCRIBE",
+     "font": "title",
+     "size": 80,
+     "color": "#ffffff",
+     "box": "#e53935",
+     "x": 1000,
+     "y": 180,
+     "in": "@subscribe"
+    }
+   ]
+  }
+ ],
+ "short": {
+  "header": "What if you were the last person on Earth?",
+  "scenes": [
+   "w01",
+   "w04",
+   "w06",
+   "w08",
+   {
+    "id": "wo1",
+    "say": "And then, one morning... someone knocks. Full story on the channel.",
+    "bg": "room",
+    "ground": 900,
+    "hold": 0.6,
+    "sfx": [
+     {
+      "at": "@knocks",
+      "name": "knock",
+      "vol": 0.8
+     }
+    ],
+    "items": [
+     {
+      "type": "door",
+      "x": 1350,
+      "y": 900
+     },
+     {
+      "type": "guy",
+      "x": 650,
+      "y": 900,
+      "pose": "stand",
+      "face": "neutral",
+      "keys": [
+       {
+        "at": "@knocks",
+        "pose": "shock",
+        "face": "shock"
+       },
+       {
+        "at": "@full",
+        "pose": "pointUp",
+        "face": "excited"
+       }
+      ]
+     },
+     {
+      "type": "text",
+      "text": "FULL STORY\nON THE CHANNEL",
+      "font": "title",
+      "size": 90,
+      "color": "#f2a541",
+      "outline": "#1f1d1a",
+      "x": 1250,
+      "y": 300,
+      "in": "@full"
+     }
+    ]
+   }
+  ]
+ },
+ "thumb": {
+  "bg": "tdark",
+  "ground": 1000,
+  "items": [
+   {
+    "type": "skyline",
+    "x": 640,
+    "y": 1000,
+    "w": 2200,
+    "n": 11,
+    "seed": 7,
+    "night": true,
+    "lit": 0.0
+   },
+   {
+    "type": "fullmoon",
+    "x": 1100,
+    "y": 170,
+    "r": 90
+   },
+   {
+    "type": "burst",
+    "x": 450,
+    "y": 560,
+    "r": 380,
+    "color": "#f2a541"
+   },
+   {
+    "type": "guy",
+    "x": 450,
+    "y": 1040,
+    "s": 1.7,
+    "pose": "shock",
+    "face": "shock"
+   },
+   {
+    "type": "dog",
+    "x": 800,
+    "y": 1040,
+    "s": 0.9,
+    "flip": true,
+    "tongue": true
+   },
+   {
+    "type": "text",
+    "text": "ONLY\nHUMAN\nLEFT",
+    "font": "title",
+    "size": 150,
+    "color": "#ffd54a",
+    "outline": "#1f1d1a",
+    "x": 1300,
+    "y": 480
+   }
+  ]
+ },
+ "meta": {
+  "titles": [
+   "What If You Were the Last Person on Earth?",
+   "You're the Last Human Alive. Here's What Happens Next",
+   "Last Person on Earth: What Would Actually Happen?"
+  ],
+  "description": "What if you woke up tomorrow and everyone else was simply... gone?\n\nIn this animated what-if, we look at what would really happen to the world around you: why most power plants would shut down within a day or so, why the internet slowly goes dark, why New York's subway tunnels would start flooding without their pumps, how long food and gasoline actually last, how fast nature moves back into cities, and why the hardest part might be the silence.\n\nAnd then... someone knocks on your door. Who do you think it is? Tell me in the comments!\n\n#whatif #animation #lastmanonearth #hypothetical #storytime",
+  "tags": [
+   "what if",
+   "last person on earth",
+   "last man on earth",
+   "what if you were alone",
+   "world without people",
+   "animation",
+   "stick figure animation",
+   "what if scenario",
+   "hypothetical",
+   "animated story",
+   "science",
+   "survival"
+  ],
+  "short_title": "What if you were the last person on Earth? 🌍 #whatif #animation",
+  "short_description": "The lights go out first... Full story on the channel! #whatif #animation",
+  "pinned_comment": "Okay, who's knocking? Wrong answers only 👇"
+ }
+}

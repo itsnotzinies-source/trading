@@ -928,7 +928,21 @@ const Confetti: PropFC = ({it, lt, k}) => {
   const n = num(it.n, 60);
   const w = num(it.w, 1600);
   const r = rng(31 + k);
-  const cols = ['#e53935', '#fdd835', '#43a047', '#1e88e5', '#8e24aa', '#fb8c00'];
+  const cols = Array.isArray(it.colors) ? (it.colors as string[]) : ['#e53935', '#fdd835', '#43a047', '#1e88e5', '#8e24aa', '#fb8c00'];
+  if (it.rise) {
+    return (
+      <g>
+        {Array.from({length: n}).map((_, i) => {
+          const x0 = (r() - 0.5) * w;
+          const sp = 60 + r() * 90;
+          const ph = r() * 6;
+          const y = 500 - ((lt * sp + r() * 900) % 1000);
+          const x = x0 + Math.sin(lt * 1.5 + ph) * 20;
+          return <circle key={i} cx={x} cy={y} r={6 + (i % 3) * 2} fill={cols[i % cols.length]} stroke={INK} strokeWidth={2} opacity={0.9} />;
+        })}
+      </g>
+    );
+  }
   return (
     <g>
       {Array.from({length: n}).map((_, i) => {
@@ -1142,7 +1156,7 @@ const StormCloud: PropFC = ({it, t, k}) => {
     <g transform={`translate(${dx} 0)`}>
       <RPath d="M -170 30 Q -180 -40 -110 -40 Q -90 -110 -10 -90 Q 50 -140 110 -70 Q 190 -60 170 30 Z" o={SOLID(str(it.fill, '#90a4ae'), {strokeWidth: 5})} k={k} />
       {it.text ? <InkText x={0} y={-20} text={str(it.text, '')} size={64} font="Luckiest Guy" fill={str(it.textColor, '#ffd54a')} stroke={INK} sw={6} weight={400} /> : null}
-      {[-90, -20, 50, 120].map((x, i) => {
+      {it.rain !== false && [-90, -20, 50, 120].map((x, i) => {
         const y = 50 + ((t * 300 + i * 40) % 160);
         return <line key={i} x1={x} y1={y} x2={x - 8} y2={y + 30} stroke="#5c8fd6" strokeWidth={5} strokeLinecap="round" />;
       })}
@@ -1171,7 +1185,340 @@ const Bolt: PropFC = ({it, t, k}) => {
   );
 };
 
+
+// ---------------- mundo sem pessoas / espaço ----------------
+const Dog: PropFC = ({it, t, k}) => {
+  const col = str(it.color, '#d7a86e');
+  const walk = Boolean(it.walk);
+  const sw = walk ? Math.sin(t * 12) * 16 : 0;
+  const wag = Math.sin(t * (it.happy === false ? 3 : 16)) * 22;
+  const leg = (x: number, ph: number, kk: number) => {
+    const a = walk ? Math.sin(t * 12 + ph) * 0.35 : 0;
+    return <RLine x1={x} y1={-60} x2={x + Math.sin(a) * 50} y2={-60 + Math.cos(a) * 60} o={{strokeWidth: 7}} k={kk} />;
+  };
+  return (
+    <g>
+      {leg(-50, 0, k)}
+      {leg(-30, Math.PI, k + 1)}
+      {leg(40, Math.PI, k + 2)}
+      {leg(60, 0, k + 3)}
+      <g transform={`translate(-78 -92) rotate(${-40 + wag})`}>
+        <RLine x1={0} y1={0} x2={0} y2={-50} o={{strokeWidth: 8}} k={k + 4} />
+      </g>
+      <REllipse cx={0} cy={-88} w={180} h={70} o={SOLID(col, {strokeWidth: 5})} k={k + 5} />
+      <g transform={`translate(96 ${-128 + sw * 0.1})`}>
+        <RCircle cx={0} cy={0} d={74} o={SOLID(col, {strokeWidth: 5})} k={k + 6} />
+        <REllipse cx={30} cy={12} w={44} h={30} o={SOLID(col, {strokeWidth: 4})} k={k + 7} />
+        <circle cx={50} cy={6} r={7} fill={INK} />
+        <circle cx={10} cy={-8} r={5} fill={INK} />
+        <RPath d="M -24 -24 Q -44 -10 -34 26 Q -18 6 -12 -18 Z" o={SOLID('#8d6e63', {strokeWidth: 4})} k={k + 8} />
+        {it.tongue ? <path d="M 34 26 q 4 18 14 4" fill="#f48fb1" stroke={INK} strokeWidth={3} /> : null}
+      </g>
+    </g>
+  );
+};
+
+const Vines: PropFC = ({it, lt, k}) => {
+  const w = num(it.w, 400);
+  const h = num(it.h, 400);
+  const n = num(it.n, 5);
+  const g = it.grow === false ? 1 : easeOut(lt / num(it.growDur, 2.5));
+  const r = rng(51 + k);
+  const out: React.ReactNode[] = [];
+  for (let i = 0; i < n; i++) {
+    const x0 = -w / 2 + (i + 0.5) * (w / n) + (r() - 0.5) * 30;
+    const len = h * (0.55 + r() * 0.45) * g;
+    const amp = 18 + r() * 22;
+    const ph = r() * 6;
+    const pts: [number, number][] = [];
+    const steps = Math.max(2, Math.round(len / 25));
+    for (let j = 0; j <= steps; j++) {
+      const y = -(j / steps) * len;
+      pts.push([x0 + Math.sin(j * 0.7 + ph) * amp, y]);
+    }
+    out.push(<RCurve key={`v${i}`} pts={pts} o={{stroke: '#2e7d32', strokeWidth: 6}} k={k + i} />);
+    pts.forEach((p, j) => {
+      if (j % 2 === 1) {
+        const side = j % 4 === 1 ? 1 : -1;
+        out.push(
+          <ellipse key={`l${i}-${j}`} cx={p[0] + side * 16} cy={p[1]} rx={16} ry={9} fill="#66bb6a" stroke={INK} strokeWidth={3} transform={`rotate(${side * -30} ${p[0] + side * 16} ${p[1]})`} />,
+        );
+      }
+    });
+  }
+  return <g>{out}</g>;
+};
+
+const Grass: PropFC = ({it, lt, k}) => {
+  const w = num(it.w, 1800);
+  const n = num(it.n, 26);
+  const h = num(it.h, 60);
+  const g = it.grow ? easeOut(lt / num(it.growDur, 2)) : 1;
+  const r = rng(71 + k);
+  const out: React.ReactNode[] = [];
+  for (let i = 0; i < n; i++) {
+    const x = -w / 2 + r() * w;
+    const hh = h * (0.6 + r() * 0.8) * g;
+    out.push(
+      <path key={i} d={`M ${x - 14} 0 L ${x - 18} ${-hh * 0.7} M ${x} 0 L ${x + 2} ${-hh} M ${x + 14} 0 L ${x + 20} ${-hh * 0.6}`} stroke={str(it.color, '#43a047')} strokeWidth={6} strokeLinecap="round" fill="none" />,
+    );
+  }
+  return <g>{out}</g>;
+};
+
+const Can: PropFC = ({it, k, accent}) => (
+  <g>
+    <RRect x={-60} y={-80} w={120} h={160} o={SOLID('#cfd8dc', {strokeWidth: 5})} k={k} />
+    <RRect x={-60} y={-46} w={120} h={92} o={SOLID(str(it.color, accent), {strokeWidth: 4})} k={k + 1} />
+    <InkText x={0} y={14} text={str(it.text, 'BEANS')} size={30} font="Luckiest Guy" weight={400} fill={INK} />
+    <REllipse cx={0} cy={-80} w={120} h={26} o={SOLID('#eceff1', {strokeWidth: 4})} k={k + 2} />
+  </g>
+);
+
+const PowerPlant: PropFC = ({it, t, k}) => {
+  const off = Boolean(it.off);
+  return (
+    <g>
+      <RPath d="M -60 0 Q -30 -150 -70 -300 L 110 -300 Q 70 -150 100 0 Z" o={SOLID('#cfd8dc', {strokeWidth: 5})} k={k} />
+      <RRect x={120} y={-160} w={240} h={160} o={SOLID('#b0bec5', {strokeWidth: 5})} k={k + 1} />
+      <RRect x={300} y={-300} w={34} h={140} o={SOLID('#90a4ae', {strokeWidth: 4})} k={k + 2} />
+      {[0, 1, 2].map((i) => (
+        <rect key={i} x={150 + i * 70} y={-120} width={40} height={40} fill={off ? '#546e7a' : '#ffe57f'} stroke={INK} strokeWidth={3} />
+      ))}
+      {!off &&
+        [0, 1, 2, 3].map((i) => {
+          const ph = ((t * 0.5 + i / 4) % 1);
+          return <circle key={`s${i}`} cx={20 + Math.sin(ph * 6 + i) * 20} cy={-320 - ph * 200} r={30 + ph * 40} fill="#eceff1" opacity={0.85 - ph * 0.8} stroke={INK} strokeWidth={3} strokeOpacity={0.6 - ph * 0.5} />;
+        })}
+    </g>
+  );
+};
+
+const StreetLight: PropFC = ({it, t, k}) => {
+  const on = Boolean(it.on);
+  return (
+    <g>
+      {on && <ellipse cx={60} cy={-10} rx={110} ry={22} fill="#fff59d" opacity={0.35} />}
+      {on && <polygon points="40,-330 80,-330 170,-6 -50,-6" fill="#fff59d" opacity={0.18 + Math.sin(t * 3) * 0.02} />}
+      <RLine x1={0} y1={0} x2={0} y2={-360} o={{strokeWidth: 9}} k={k} />
+      <RPath d="M 0 -360 Q 0 -390 40 -390 L 70 -390" o={{strokeWidth: 8}} k={k + 1} />
+      <RPath d="M 36 -392 L 84 -392 L 76 -340 L 44 -340 Z" o={SOLID(on ? '#fff176' : '#78909c', {strokeWidth: 5})} k={k + 2} />
+    </g>
+  );
+};
+
+const Deer: PropFC = ({it, t, k}) => {
+  const col = str(it.color, '#bc8a5f');
+  const graze = Boolean(it.graze);
+  const hy = graze ? 40 + Math.sin(t * 2) * 8 : 0;
+  return (
+    <g>
+      {[-60, -36, 46, 70].map((x, i) => (
+        <RLine key={i} x1={x} y1={-110} x2={x + (i % 2 ? 4 : -4)} y2={0} o={{strokeWidth: 6}} k={k + i} />
+      ))}
+      <REllipse cx={0} cy={-130} w={200} h={80} o={SOLID(col, {strokeWidth: 5})} k={k + 5} />
+      <RLine x1={80} y1={-150} x2={110} y2={-210 + hy} o={{strokeWidth: 16, stroke: col}} k={k + 6} />
+      <g transform={`translate(120 ${-224 + hy})`}>
+        <REllipse cx={10} cy={0} w={70} h={44} o={SOLID(col, {strokeWidth: 5})} k={k + 7} />
+        <circle cx={18} cy={-6} r={5} fill={INK} />
+        <circle cx={44} cy={4} r={6} fill={INK} />
+        <path d="M -6 -18 L -16 -60 L -30 -78 M -16 -60 L -2 -80 M 10 -18 L 18 -58 L 6 -76 M 18 -58 L 34 -74" stroke={INK} strokeWidth={5} fill="none" strokeLinecap="round" />
+      </g>
+      <path d="M -100 -140 q -16 -6 -18 10" stroke={INK} strokeWidth={5} fill="#fff" />
+    </g>
+  );
+};
+
+const Tunnel: PropFC = ({it, t, lt, k}) => {
+  const lvl = num(it.level, 0) * easeOut(lt / num(it.fillDur, 3));
+  const id = `tun${k}`;
+  return (
+    <g>
+      <defs>
+        <clipPath id={id}>
+          <path d="M -360 0 L -360 -260 Q 0 -560 360 -260 L 360 0 Z" />
+        </clipPath>
+      </defs>
+      <RPath d="M -420 0 L -420 -280 Q 0 -640 420 -280 L 420 0 Z" o={SOLID('#8d8d8d', {strokeWidth: 6})} k={k} />
+      <RPath d="M -360 0 L -360 -260 Q 0 -560 360 -260 L 360 0 Z" o={SOLID('#3b3b46', {strokeWidth: 5})} k={k + 1} />
+      <g clipPath={`url(#${id})`}>
+        <RLine x1={-200} y1={0} x2={-60} y2={-200} o={{strokeWidth: 6, stroke: '#9e9e9e'}} k={k + 2} />
+        <RLine x1={200} y1={0} x2={60} y2={-200} o={{strokeWidth: 6, stroke: '#9e9e9e'}} k={k + 3} />
+        {[0, 1, 2, 3].map((i) => (
+          <line key={i} x1={-150 + i * 30} y1={-40 - i * 45} x2={150 - i * 30} y2={-40 - i * 45} stroke="#757575" strokeWidth={5} />
+        ))}
+        {lvl > 0 && <rect x={-400} y={-lvl * 480 + Math.sin(t * 3) * 4} width={800} height={lvl * 480 + 20} fill="#4f83cc" opacity={0.85} />}
+        {lvl > 0 && <path d={`M -400 ${-lvl * 480 + Math.sin(t * 3) * 4} Q -200 ${-lvl * 480 - 10} 0 ${-lvl * 480 + 6} T 400 ${-lvl * 480}`} stroke="#bbdefb" strokeWidth={5} fill="none" />}
+      </g>
+    </g>
+  );
+};
+
+const Crack: PropFC = ({it, lt, k}) => {
+  const w = num(it.w, 500);
+  const g = easeOut(lt / num(it.growDur, 1.2));
+  const r = rng(29 + k);
+  const pts: [number, number][] = [];
+  const steps = 9;
+  for (let i = 0; i <= steps; i++) pts.push([-w / 2 + (i / steps) * w * g, (r() - 0.5) * 40]);
+  return (
+    <g>
+      <RLinear pts={pts} o={{strokeWidth: 5}} k={k} />
+      {pts.slice(2, -1).map((p, i) => (i % 2 === 0 ? <RLine key={i} x1={p[0]} y1={p[1]} x2={p[0] + 30} y2={p[1] + (i % 4 === 0 ? 36 : -36)} o={{strokeWidth: 4}} k={k + 10 + i} /> : null))}
+    </g>
+  );
+};
+
+const FullMoon: PropFC = ({it, t, k}) => {
+  const r = num(it.r, 120);
+  const glow = it.glow === false ? 0 : 0.22 + Math.sin(t * 1.5) * 0.03;
+  return (
+    <g>
+      {glow > 0 && <circle cx={0} cy={0} r={r * 1.45} fill="#fffde7" opacity={glow} />}
+      <RCircle cx={0} cy={0} d={r * 2} o={SOLID(str(it.color, '#f1ecd2'), {strokeWidth: 5})} k={k} />
+      <RCircle cx={-r * 0.35} cy={-r * 0.25} d={r * 0.5} o={SOLID('#d9d2b0', {strokeWidth: 3})} k={k + 1} />
+      <RCircle cx={r * 0.3} cy={r * 0.3} d={r * 0.36} o={SOLID('#d9d2b0', {strokeWidth: 3})} k={k + 2} />
+      <RCircle cx={r * 0.38} cy={-r * 0.42} d={r * 0.22} o={SOLID('#d9d2b0', {strokeWidth: 3})} k={k + 3} />
+      <RCircle cx={-r * 0.2} cy={r * 0.52} d={r * 0.2} o={SOLID('#d9d2b0', {strokeWidth: 3})} k={k + 4} />
+      {it.face ? (
+        <g>
+          <circle cx={-r * 0.28} cy={-r * 0.05} r={r * 0.07} fill={INK} />
+          <circle cx={r * 0.24} cy={-r * 0.05} r={r * 0.07} fill={INK} />
+          <path d={`M ${-r * 0.22} ${r * 0.25} Q 0 ${r * 0.4} ${r * 0.22} ${r * 0.25}`} stroke={INK} strokeWidth={5} fill="none" strokeLinecap="round" />
+        </g>
+      ) : null}
+    </g>
+  );
+};
+
+const Turtle: PropFC = ({it, t, k}) => {
+  const crawl = it.crawl === false ? 0 : Math.sin(t * 8) * 10;
+  return (
+    <g>
+      <RPath d={`M -70 0 L -86 ${10 + crawl} M 60 0 L 76 ${10 - crawl}`} o={{strokeWidth: 8}} k={k} />
+      <RArc cx={0} cy={0} w={150} h={110} a0={Math.PI} a1={Math.PI * 2} closed o={HACH(str(it.color, '#7cb342'), {strokeWidth: 5, hachureGap: 8})} k={k + 1} />
+      <RCircle cx={90} cy={-14} d={40} o={SOLID('#9ccc65', {strokeWidth: 4})} k={k + 2} />
+      <circle cx={98} cy={-18} r={4} fill={INK} />
+    </g>
+  );
+};
+
+const Coral: PropFC = ({it, t, k}) => {
+  const col = str(it.color, '#ff8a80');
+  const sw = Math.sin(t * 1.5) * 4;
+  return (
+    <g>
+      {[[-60, -180], [0, -240], [60, -170], [-30, -120], [40, -110]].map(([x, y], i) => (
+        <RPath key={i} d={`M ${x * 0.3} 0 Q ${x * 0.6 + sw} ${y * 0.5} ${x + sw} ${y}`} o={{strokeWidth: 16, stroke: col}} k={k + i} />
+      ))}
+      {[[-60, -180], [0, -240], [60, -170]].map(([x, y], i) => (
+        <circle key={`c${i}`} cx={x + sw} cy={y} r={14} fill={col} stroke={INK} strokeWidth={3} />
+      ))}
+    </g>
+  );
+};
+
+const Wave: PropFC = ({it, t, k}) => {
+  const w = num(it.w, 2400);
+  const amp = num(it.amp, 0);
+  const per = num(it.period, 4);
+  const dy = Math.sin((t / per) * Math.PI * 2) * amp;
+  const pts: [number, number][] = [];
+  for (let x = -w / 2; x <= w / 2; x += 60) pts.push([x, dy + Math.sin(x / 90 + t * 2) * 10]);
+  const d = `M ${-w / 2} 700 L ${pts.map((p) => p.join(' ')).join(' L ')} L ${w / 2} 700 Z`;
+  return (
+    <g>
+      <path d={d} fill={str(it.color, '#64b5f6')} opacity={0.92} />
+      <RLinear pts={pts} o={{strokeWidth: 5}} k={k} />
+    </g>
+  );
+};
+
+const Axis: PropFC = ({it, k}) => {
+  const len = num(it.len, 520);
+  return (
+    <g>
+      <RLine x1={0} y1={-len / 2} x2={0} y2={len / 2} o={{strokeWidth: 6, stroke: str(it.color, '#e53935')}} k={k} />
+      <circle cx={0} cy={-len / 2} r={9} fill={str(it.color, '#e53935')} stroke={INK} strokeWidth={3} />
+    </g>
+  );
+};
+
+const Owl: PropFC = ({it, t, k}) => {
+  const blink = Math.sin(t * 1.3) > 0.97;
+  return (
+    <g>
+      <REllipse cx={0} cy={-70} w={110} h={140} o={SOLID(str(it.color, '#8d6e63'), {strokeWidth: 5})} k={k} />
+      <RPath d="M -46 -120 L -40 -160 L -16 -130 M 46 -120 L 40 -160 L 16 -130" o={{strokeWidth: 5}} k={k + 1} />
+      {[-22, 22].map((x, i) => (
+        <g key={i}>
+          <circle cx={x} cy={-100} r={20} fill="#fff8e1" stroke={INK} strokeWidth={4} />
+          {blink ? <line x1={x - 12} y1={-100} x2={x + 12} y2={-100} stroke={INK} strokeWidth={4} /> : <circle cx={x} cy={-100} r={8} fill={INK} />}
+        </g>
+      ))}
+      <path d="M -8 -80 L 0 -64 L 8 -80 Z" fill="#ffb300" stroke={INK} strokeWidth={3} />
+    </g>
+  );
+};
+
+const Rock: PropFC = ({it, k}) => {
+  const w = num(it.w, 220);
+  const h = num(it.h, 90);
+  return (
+    <g>
+      <RPath d={`M ${-w / 2} 0 Q ${-w / 2} ${-h} ${-w / 6} ${-h} Q ${w / 4} ${-h * 1.1} ${w / 2} ${-h * 0.4} L ${w / 2} 0 Z`} o={SOLID(str(it.color, '#a1a1a8'), {strokeWidth: 5})} k={k} />
+      <RLine x1={-w / 5} y1={-h * 0.6} x2={0} y2={-h * 0.45} o={{strokeWidth: 3}} k={k + 1} />
+    </g>
+  );
+};
+
+const Mountain: PropFC = ({it, k}) => {
+  const h = num(it.h, 400);
+  const w = num(it.w, h * 1.6);
+  const col = str(it.color, '#8d8d99');
+  const snow = it.snow !== false;
+  return (
+    <g>
+      <RPoly pts={[[-w / 2, 0], [-w * 0.08, -h], [w * 0.06, -h * 0.94], [w / 2, 0]]} o={SOLID(col, {strokeWidth: 5})} k={k} />
+      {snow && <RPoly pts={[[-w * 0.08 - w * 0.09, -h * 0.78], [-w * 0.08, -h], [w * 0.06, -h * 0.94], [w * 0.06 + w * 0.08, -h * 0.76], [0, -h * 0.82]]} o={SOLID('#ffffff', {strokeWidth: 4})} k={k + 1} />}
+      {it.label ? <InkText x={0} y={-h - 50} text={str(it.label, '')} size={num(it.labelSize, 54)} font="Luckiest Guy" weight={400} fill={str(it.labelColor, '#ffffff')} stroke={INK} sw={6} /> : null}
+    </g>
+  );
+};
+
+const Thermo: PropFC = ({it, lt, k}) => {
+  const lv = clamp(num(it.from, 0.6) + (num(it.to, 0.1) - num(it.from, 0.6)) * easeOut(lt / num(it.dur, 1.5)));
+  return (
+    <g>
+      <RRect x={-30} y={-300} w={60} h={300} o={SOLID('#ffffff', {strokeWidth: 5})} k={k} />
+      <rect x={-14} y={-286 + 270 * (1 - lv)} width={28} height={270 * lv + 10} fill={lv < 0.3 ? '#4fc3f7' : '#e53935'} />
+      <RCircle cx={0} cy={20} d={90} o={SOLID(lv < 0.3 ? '#4fc3f7' : '#e53935', {strokeWidth: 5})} k={k + 1} />
+      {[0, 1, 2, 3, 4].map((i) => (
+        <line key={i} x1={14} y1={-260 + i * 55} x2={30} y2={-260 + i * 55} stroke={INK} strokeWidth={3} />
+      ))}
+    </g>
+  );
+};
+
 export const PROPS: Record<string, PropFC> = {
+  mountain: Mountain,
+  thermo: Thermo,
+  rock: Rock,
+  dog: Dog,
+  vines: Vines,
+  grass: Grass,
+  can: Can,
+  powerplant: PowerPlant,
+  streetlight: StreetLight,
+  deer: Deer,
+  tunnel: Tunnel,
+  crack: Crack,
+  fullmoon: FullMoon,
+  turtle: Turtle,
+  coral: Coral,
+  wave: Wave,
+  axis: Axis,
+  owl: Owl,
   shade: Shade,
   flag: Flag,
   castle: Castle,

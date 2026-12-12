@@ -68,8 +68,8 @@
           "keys": [{"at": "@500", "pose": "celebrate", "face": "excited"}, {"at": "@slowly", "pose": "shrug", "face": "think"}]},
         {"type": "bignum", "value": 500000000, "prefix": "$", "label": "THE HEADLINE JACKPOT", "size": 150, "x": 1200, "y": 330, "in": "@500"},
         {"type": "money", "x": 1200, "y": 860, "n": 8, "in": "@dollars", "sfx": "cash"},
-        {"type": "calendar", "x": 1650, "y": 650, "s": 0.8, "top": "YEARS", "text": "29", "in": "@29"},
-        {"type": "text", "text": "30 payments", "size": 60, "x": 1650, "y": 880, "in": "@30"}
+        {"type": "calendar", "x": 1650, "y": 580, "s": 0.8, "top": "YEARS", "text": "29", "in": "@29"},
+        {"type": "text", "text": "30 payments", "size": 60, "x": 1650, "y": 790, "in": "@30"}
       ]
     },
     {

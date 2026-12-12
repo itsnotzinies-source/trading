@@ -43,6 +43,11 @@ export const BG: Record<string, {top: string; bottom?: string; floor?: string; s
   ocean: {top: '#a9d8f2', bottom: '#e8f6fd'},
   space: {top: '#252c4d', bottom: '#3b4370', stars: true},
   street: {top: '#cfe8f5', bottom: '#eef7fb', floor: '#bdbdbd'},
+  wild: {top: '#bfe3c8', bottom: '#eef7e6', floor: '#8fbf6a'},
+  underground: {top: '#5b5b68', bottom: '#787886', floor: '#45454f'},
+  mars: {top: '#e9a27a', bottom: '#f6cfae', floor: '#c4623a'},
+  bluesunset: {top: '#2f3b5e', bottom: '#9cc3e6', floor: '#6e3f2c'},
+  tdark: {top: '#3a4374', bottom: '#232a52', floor: '#171c3a'},
   tblue: {top: '#6a9cf0', bottom: '#3f6fd1', floor: '#2f58ad'},
   tred: {top: '#f07a6a', bottom: '#d64c3c', floor: '#a83a2e'},
   tgreen: {top: '#7fd18a', bottom: '#43a35a', floor: '#2f7d43'},
@@ -51,7 +56,7 @@ export const BG: Record<string, {top: string; bottom?: string; floor?: string; s
   torange: {top: '#ffb562', bottom: '#f08a24', floor: '#c46a14'},
 };
 
-const DARK = new Set(['night', 'space']);
+const DARK = new Set(['night', 'space', 'underground', 'tdark', 'bluesunset']);
 
 function hash(s: string) {
   let h = 7;
