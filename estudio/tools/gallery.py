@@ -63,6 +63,9 @@ for p in sorted(glob.glob(os.path.join(ROOT, 'episodes', '*.json'))):
     if not os.path.exists(long):
         continue
     meta = ep.get('meta', {})
+    mp = os.path.join(OUT, eid, f'{eid}_meta.json')
+    if os.path.exists(mp):
+        meta = {**meta, **json.load(open(mp))}
     e = {'id': eid, 'title': ep['title'], 'dur': round(duration(long)), 'titles': meta.get('titles', [ep['title']]),
          'description': meta.get('description', ''), 'tags': meta.get('tags', []), 'pinned': meta.get('pinned_comment', ''), 'shorts': []}
     video(long, os.path.join(M, f'{eid}.mp4'), 1280, 720, '1100k')

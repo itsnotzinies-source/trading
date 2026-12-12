@@ -424,8 +424,9 @@ def main():
         for sid, name in ep['chapters']:
             t = 0 if not lines else st[sid]
             lines.append(f'{int(t // 60)}:{int(t % 60):02d} {name}')
-        md['description'] = re.sub(r'Chapters\n(?:\d+:\d\d [^\n]*\n)+', lambda m: 'Chapters\n' + '\n'.join(lines) + '\n', md['description'])
+        md['description'] = re.sub(r'Chapters\n(?:\d+:\d\d [^\n]*\n)+', lambda m: 'Chapters\n' + '\n'.join(lines) + '\n\n', md['description'])
     if md:
+        json.dump(md, open(os.path.join(outdir, f'{eid}_meta.json'), 'w'), ensure_ascii=False, indent=1)
         with open(os.path.join(outdir, f'{eid}_upload.md'), 'w') as f:
             f.write(f"# {ep['title']}\n\n**Duração:** {int(total // 60)}:{int(total % 60):02d}\n\n")
             for k in ('titles', 'description', 'tags', 'short_title', 'short_description', 'pinned_comment'):

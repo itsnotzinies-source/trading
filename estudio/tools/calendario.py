@@ -47,6 +47,10 @@ def load():
     for p in sorted(glob.glob(os.path.join(ROOT, 'episodes', '*.json'))):
         ep = json.load(open(p))
         if os.path.exists(os.path.join(ROOT, 'out', ep['id'], f"{ep['id']}.mp4")):
+            # a descrição final (com capítulos) é escrita pelo build em out/<id>/<id>_meta.json
+            mp = os.path.join(ROOT, 'out', ep['id'], f"{ep['id']}_meta.json")
+            if os.path.exists(mp):
+                ep['meta'] = {**ep.get('meta', {}), **json.load(open(mp))}
             eps.append(ep)
     eps.sort(key=lambda e: e['id'] in LAST)
     return eps
