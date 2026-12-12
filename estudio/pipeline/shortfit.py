@@ -12,7 +12,7 @@ MARGIN = 30
 
 # meia largura aproximada (a escala s=1) dos adereços mais comuns
 PROP_HALF = {
-    'squid': 400, 'shrimp': 90, 'plasticbag': 90, 'gauge': 150, 'bathy': 170, 'vent': 200, 'telescope': 200,
+    'squid': 400, 'shrimp': 90, 'plasticbag': 90, 'gauge': 150, 'bathy': 170, 'vent': 200, 'telescope': 200, 'redcell': 80, 'bacteria': 150, 'mite': 170, 'alveoli': 260, 'heart': 210, 'platelet': 40, 'kidney': 190, 'liver': 300,
     'spacetoilet': 230, 'sleepbag': 100, 'treadmill': 180, 'tortilla': 110, 'bottle': 55, 'capsule': 120, 'flame': 50,
     'tub': 280, 'crater': 130, 'dome': 210, 'ball': 50, 'scale': 120, 'eye': 135, 'shirt': 110, 'frog': 150, 'penguin': 70, 'hourglass': 80, 'chart': 280, 'tree': 160, 'house': 180, 'car': 150, 'rocket': 80, 'phone': 90, 'calendar': 150, 'window': 150,
     'dog': 100, 'ant': 70, 'shoe': 250, 'whale': 350, 'fish': 80, 'angler': 220, 'jelly': 70, 'turtle': 120,
@@ -29,7 +29,7 @@ PROP_HALF = {
 # elementos de cenário que podem (e devem) sair das margens
 DECOR = {'diamonds', 'wind', 'shade', 'confetti', 'stars', 'rain', 'sea', 'wave', 'road', 'skyline', 'zzz', 'burst', 'bubbles',
          'vines', 'tunnel', 'crack', 'axis', 'cable', 'frame', 'hill', 'arrow', 'grass', 'skyring', 'meteors', 'dust',
-         'strata', 'warp', 'aurora', 'cabin', 'marinesnow', 'shock', 'fallen'}
+         'strata', 'warp', 'aurora', 'cabin', 'marinesnow', 'shock', 'fallen', 'villi', 'acid', 'capillary'}
 
 
 def item_half(it):
@@ -61,6 +61,14 @@ def item_half(it):
     if t == 'blackhole':
         r = float(it.get('r', 110))
         return None if r > 300 else r * 2.4
+    if t == 'whitecell':
+        return float(it.get('r', 120)) * 1.15 * s
+    if t == 'virus':
+        return float(it.get('r', 60)) * 1.5 * s
+    if t == 'neuron':
+        return None
+    if t == 'eyeball':
+        return None if it.get('rays') else float(it.get('r', 230)) * 1.1 * s
     if t == 'asteroid':
         r = float(it.get('r', 120))
         return None if r > 400 or it.get('entry') is not None else r * 1.2 * s

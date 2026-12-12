@@ -416,7 +416,15 @@ def main():
             render('Thumb', pp, os.path.join(outdir, f'{eid}_thumb.png'), still=True)
 
     # metadados para o upload
-    md = ep.get('meta', {})
+    md = dict(ep.get('meta', {}))
+    if ep.get('chapters') and 'description' in md:
+        # capítulos do YouTube: [[id da cena, título], ...] com os tempos reais do vídeo longo
+        st = {s['id']: s['start'] for s in scenes}
+        lines = []
+        for sid, name in ep['chapters']:
+            t = 0 if not lines else st[sid]
+            lines.append(f'{int(t // 60)}:{int(t % 60):02d} {name}')
+        md['description'] = re.sub(r'Chapters\n(?:\d+:\d\d [^\n]*\n)+', lambda m: 'Chapters\n' + '\n'.join(lines) + '\n', md['description'])
     if md:
         with open(os.path.join(outdir, f'{eid}_upload.md'), 'w') as f:
             f.write(f"# {ep['title']}\n\n**Duração:** {int(total // 60)}:{int(total % 60):02d}\n\n")

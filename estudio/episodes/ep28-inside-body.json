@@ -1,0 +1,5101 @@
+{
+ "id": "ep28-inside-body",
+ "title": "What If You Shrank and Traveled Inside Your Body?",
+ "voice": "am_michael",
+ "speed": 1.05,
+ "accent": "#e53935",
+ "captions": "long",
+ "music": {
+  "mood": "space",
+  "seed": 281,
+  "vol": 0.08
+ },
+ "scenes": [
+  {
+   "id": "b01",
+   "say": "You're about to shrink down to the size of a single cell, and take a ride inside your own body. You'll surf through blood vessels long enough to wrap around the Earth twice, get hunted by your own immune system, and nearly melt in stomach acid. So, what would really happen?",
+   "bg": "blood",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06,
+    "punch": [
+     {
+      "at": "@melt",
+      "amt": 0.07
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@shrink",
+     "name": "whooshup",
+     "vol": 0.45
+    },
+    {
+     "at": "@ride",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@surf",
+     "name": "splash",
+     "vol": 0.4
+    },
+    {
+     "at": "@twice",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@hunted",
+     "name": "wrong",
+     "vol": 0.45
+    },
+    {
+     "at": "@melt",
+     "name": "bubble",
+     "vol": 0.5
+    }
+   ],
+   "items": [
+    {
+     "type": "redcell",
+     "x": 150,
+     "y": 180,
+     "r": 55,
+     "tilt": 0.2,
+     "in": 0,
+     "to": [
+      {
+       "at": 0,
+       "x": 150
+      },
+      {
+       "at": "end",
+       "x": -110
+      }
+     ]
+    },
+    {
+     "type": "redcell",
+     "x": 547,
+     "y": 413,
+     "r": 67,
+     "tilt": 0.35,
+     "in": 0,
+     "to": [
+      {
+       "at": 0,
+       "x": 547
+      },
+      {
+       "at": "end",
+       "x": 207
+      }
+     ]
+    },
+    {
+     "type": "redcell",
+     "x": 944,
+     "y": 646,
+     "r": 79,
+     "tilt": 0.5,
+     "in": 0,
+     "to": [
+      {
+       "at": 0,
+       "x": 944
+      },
+      {
+       "at": "end",
+       "x": 524
+      }
+     ]
+    },
+    {
+     "type": "redcell",
+     "x": 1341,
+     "y": 879,
+     "r": 55,
+     "tilt": 0.6499999999999999,
+     "in": 0,
+     "to": [
+      {
+       "at": 0,
+       "x": 1341
+      },
+      {
+       "at": "end",
+       "x": 1081
+      }
+     ]
+    },
+    {
+     "type": "redcell",
+     "x": 1738,
+     "y": 352,
+     "r": 67,
+     "tilt": 0.2,
+     "in": 0,
+     "to": [
+      {
+       "at": 0,
+       "x": 1738
+      },
+      {
+       "at": "end",
+       "x": 1398
+      }
+     ]
+    },
+    {
+     "type": "redcell",
+     "x": 485,
+     "y": 585,
+     "r": 79,
+     "tilt": 0.35,
+     "in": 0,
+     "to": [
+      {
+       "at": 0,
+       "x": 485
+      },
+      {
+       "at": "end",
+       "x": 65
+      }
+     ]
+    },
+    {
+     "type": "redcell",
+     "x": 882,
+     "y": 818,
+     "r": 55,
+     "tilt": 0.5,
+     "in": 0,
+     "to": [
+      {
+       "at": 0,
+       "x": 882
+      },
+      {
+       "at": "end",
+       "x": 622
+      }
+     ]
+    },
+    {
+     "type": "redcell",
+     "x": 1279,
+     "y": 291,
+     "r": 67,
+     "tilt": 0.6499999999999999,
+     "in": 0,
+     "to": [
+      {
+       "at": 0,
+       "x": 1279
+      },
+      {
+       "at": "end",
+       "x": 939
+      }
+     ]
+    },
+    {
+     "type": "redcell",
+     "x": 1676,
+     "y": 524,
+     "r": 79,
+     "tilt": 0.2,
+     "in": 0,
+     "to": [
+      {
+       "at": 0,
+       "x": 1676
+      },
+      {
+       "at": "end",
+       "x": 1256
+      }
+     ]
+    },
+    {
+     "type": "guy",
+     "x": 700,
+     "y": 740,
+     "pose": "float",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@surf",
+       "pose": "cheer",
+       "face": "excited",
+       "y": 740
+      },
+      {
+       "at": "@hunted",
+       "pose": "scared",
+       "face": "scared",
+       "y": 740
+      },
+      {
+       "at": "@melt",
+       "pose": "shock",
+       "face": "wow",
+       "y": 740
+      }
+     ],
+     "acc": [
+      "helmet"
+     ],
+     "shirt": "#4fc3f7",
+     "s": 0.8
+    },
+    {
+     "type": "whitecell",
+     "x": 1500,
+     "y": 520,
+     "r": 150,
+     "angry": true,
+     "in": "@hunted",
+     "out": "@melt"
+    },
+    {
+     "type": "text",
+     "text": "IMMUNE SYSTEM",
+     "font": "title",
+     "size": 70,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1500,
+     "y": 220,
+     "in": "@hunted",
+     "out": "@melt"
+    },
+    {
+     "type": "acid",
+     "x": 960,
+     "y": 820,
+     "w": 2200,
+     "in": "@melt"
+    },
+    {
+     "type": "text",
+     "text": "STOMACH ACID",
+     "font": "title",
+     "size": 80,
+     "color": "#e6ee9c",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 300,
+     "in": "@melt"
+    }
+   ]
+  },
+  {
+   "id": "b02",
+   "say": "Here's the deal. You're shrunk to about a hundredth of a millimeter, roughly the size of a red blood cell, and you get a tiny suit that keeps you safe. You go in through a small cut on a finger.",
+   "bg": "flesh",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "sfx": [
+    {
+     "at": "@shrunk",
+     "name": "whooshup",
+     "vol": 0.45
+    },
+    {
+     "at": "@hundredth",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@suit",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@cut",
+     "name": "zip",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "guy",
+     "x": 500,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@shrunk",
+       "pose": "shock",
+       "face": "wow"
+      }
+     ],
+     "out": "@shrunk+0.5",
+     "stretch": {
+      "at": "@shrunk",
+      "dur": 0.5,
+      "amt": 0.05,
+      "dir": "y",
+      "feet": true
+     }
+    },
+    {
+     "type": "text",
+     "text": "0.01 MM",
+     "font": "title",
+     "size": 120,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 300,
+     "in": "@hundredth"
+    },
+    {
+     "type": "redcell",
+     "x": 1300,
+     "y": 560,
+     "r": 90,
+     "in": "@red"
+    },
+    {
+     "type": "guy",
+     "x": 500,
+     "y": 900,
+     "pose": "stand",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@suit",
+       "pose": "hips",
+       "face": "proud"
+      },
+      {
+       "at": "@cut",
+       "pose": "point",
+       "face": "excited"
+      }
+     ],
+     "acc": [
+      "helmet"
+     ],
+     "shirt": "#4fc3f7",
+     "in": "@suit"
+    },
+    {
+     "type": "text",
+     "text": "IN THROUGH A CUT",
+     "font": "title",
+     "size": 70,
+     "color": "#2f7fb8",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 820,
+     "in": "@cut"
+    }
+   ]
+  },
+  {
+   "id": "b02b",
+   "say": "As you slip inside, something else is rushing to the cut. Tiny cell fragments called platelets. They turn sticky, clump together, and plug the hole. That's how a scab gets started. Behind you, the door is already closing.",
+   "bg": "blood",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "sfx": [
+    {
+     "at": "@rushing",
+     "name": "whoosh",
+     "vol": 0.45
+    },
+    {
+     "at": "@platelets",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@sticky",
+     "name": "boing",
+     "vol": 0.45
+    },
+    {
+     "at": "@plug",
+     "name": "thud",
+     "vol": 0.45
+    },
+    {
+     "at": "@closing",
+     "name": "snap",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "box",
+     "x": 1350,
+     "y": 230,
+     "w": 130,
+     "h": 420,
+     "color": "#f48fb1",
+     "in": 0
+    },
+    {
+     "type": "box",
+     "x": 1350,
+     "y": 850,
+     "w": 130,
+     "h": 420,
+     "color": "#f48fb1",
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "THE CUT",
+     "font": "title",
+     "size": 70,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1650,
+     "y": 540,
+     "in": 0,
+     "out": "@platelets"
+    },
+    {
+     "type": "platelet",
+     "x": 200,
+     "y": 380,
+     "in": "@platelets",
+     "out": "@sticky",
+     "to": [
+      {
+       "at": "@platelets",
+       "x": 200
+      },
+      {
+       "at": "@sticky",
+       "x": 900
+      }
+     ]
+    },
+    {
+     "type": "platelet",
+     "x": 320,
+     "y": 477,
+     "in": "@platelets",
+     "out": "@sticky",
+     "to": [
+      {
+       "at": "@platelets",
+       "x": 320
+      },
+      {
+       "at": "@sticky",
+       "x": 950
+      }
+     ]
+    },
+    {
+     "type": "platelet",
+     "x": 440,
+     "y": 574,
+     "in": "@platelets",
+     "out": "@sticky",
+     "to": [
+      {
+       "at": "@platelets",
+       "x": 440
+      },
+      {
+       "at": "@sticky",
+       "x": 1000
+      }
+     ]
+    },
+    {
+     "type": "platelet",
+     "x": 560,
+     "y": 671,
+     "in": "@platelets",
+     "out": "@sticky",
+     "to": [
+      {
+       "at": "@platelets",
+       "x": 560
+      },
+      {
+       "at": "@sticky",
+       "x": 1050
+      }
+     ]
+    },
+    {
+     "type": "platelet",
+     "x": 680,
+     "y": 448,
+     "in": "@platelets",
+     "out": "@sticky",
+     "to": [
+      {
+       "at": "@platelets",
+       "x": 680
+      },
+      {
+       "at": "@sticky",
+       "x": 1100
+      }
+     ]
+    },
+    {
+     "type": "platelet",
+     "x": 800,
+     "y": 545,
+     "in": "@platelets",
+     "out": "@sticky",
+     "to": [
+      {
+       "at": "@platelets",
+       "x": 800
+      },
+      {
+       "at": "@sticky",
+       "x": 1150
+      }
+     ]
+    },
+    {
+     "type": "platelet",
+     "x": 920,
+     "y": 642,
+     "in": "@platelets",
+     "out": "@sticky",
+     "to": [
+      {
+       "at": "@platelets",
+       "x": 920
+      },
+      {
+       "at": "@sticky",
+       "x": 1200
+      }
+     ]
+    },
+    {
+     "type": "platelet",
+     "x": 1040,
+     "y": 419,
+     "in": "@platelets",
+     "out": "@sticky",
+     "to": [
+      {
+       "at": "@platelets",
+       "x": 1040
+      },
+      {
+       "at": "@sticky",
+       "x": 1250
+      }
+     ]
+    },
+    {
+     "type": "platelet",
+     "x": 1328,
+     "y": 460,
+     "sticky": true,
+     "in": "@sticky"
+    },
+    {
+     "type": "platelet",
+     "x": 1372,
+     "y": 486,
+     "sticky": true,
+     "in": "@sticky"
+    },
+    {
+     "type": "platelet",
+     "x": 1328,
+     "y": 512,
+     "sticky": true,
+     "in": "@sticky"
+    },
+    {
+     "type": "platelet",
+     "x": 1372,
+     "y": 538,
+     "sticky": true,
+     "in": "@sticky"
+    },
+    {
+     "type": "platelet",
+     "x": 1328,
+     "y": 564,
+     "sticky": true,
+     "in": "@sticky"
+    },
+    {
+     "type": "platelet",
+     "x": 1372,
+     "y": 590,
+     "sticky": true,
+     "in": "@sticky"
+    },
+    {
+     "type": "platelet",
+     "x": 1328,
+     "y": 616,
+     "sticky": true,
+     "in": "@sticky"
+    },
+    {
+     "type": "text",
+     "text": "PLATELETS",
+     "font": "title",
+     "size": 90,
+     "color": "#ffe082",
+     "outline": "#1f1d1a",
+     "x": 700,
+     "y": 180,
+     "in": "@platelets",
+     "out": "@scab"
+    },
+    {
+     "type": "text",
+     "text": "SCAB STARTS HERE",
+     "font": "title",
+     "size": 80,
+     "color": "#ffe082",
+     "outline": "#1f1d1a",
+     "x": 700,
+     "y": 180,
+     "in": "@scab"
+    },
+    {
+     "type": "guy",
+     "x": 450,
+     "y": 860,
+     "pose": "float",
+     "face": "wow",
+     "keys": [
+      {
+       "at": "@closing",
+       "pose": "float",
+       "face": "worried",
+       "y": 860
+      }
+     ],
+     "acc": [
+      "helmet"
+     ],
+     "shirt": "#4fc3f7",
+     "s": 0.7
+    }
+   ]
+  },
+  {
+   "id": "b03",
+   "say": "Suddenly, you're in a river of red. But up close, blood isn't just red liquid. It's a clear, yellowish fluid called plasma, packed with billions of tiny red discs. Those are red blood cells, and they're what make blood look red.",
+   "bg": "blood",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "sfx": [
+    {
+     "at": "@river",
+     "name": "splash",
+     "vol": 0.45
+    },
+    {
+     "at": "@plasma",
+     "name": "bubble",
+     "vol": 0.4
+    },
+    {
+     "at": "@billions",
+     "name": "sparkle",
+     "vol": 0.4
+    },
+    {
+     "at": "@cells",
+     "name": "pop",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "shade",
+     "color": "#ffe082",
+     "opacity": 0.55,
+     "in": "@plasma",
+     "fadeDur": 1.0
+    },
+    {
+     "type": "redcell",
+     "x": 150,
+     "y": 180,
+     "r": 55,
+     "tilt": 0.2,
+     "in": "@billions",
+     "to": [
+      {
+       "at": "@billions",
+       "x": 150
+      },
+      {
+       "at": "end",
+       "x": -110
+      }
+     ]
+    },
+    {
+     "type": "redcell",
+     "x": 547,
+     "y": 413,
+     "r": 67,
+     "tilt": 0.35,
+     "in": "@billions",
+     "to": [
+      {
+       "at": "@billions",
+       "x": 547
+      },
+      {
+       "at": "end",
+       "x": 207
+      }
+     ]
+    },
+    {
+     "type": "redcell",
+     "x": 944,
+     "y": 646,
+     "r": 79,
+     "tilt": 0.5,
+     "in": "@billions",
+     "to": [
+      {
+       "at": "@billions",
+       "x": 944
+      },
+      {
+       "at": "end",
+       "x": 524
+      }
+     ]
+    },
+    {
+     "type": "redcell",
+     "x": 1341,
+     "y": 879,
+     "r": 55,
+     "tilt": 0.6499999999999999,
+     "in": "@billions",
+     "to": [
+      {
+       "at": "@billions",
+       "x": 1341
+      },
+      {
+       "at": "end",
+       "x": 1081
+      }
+     ]
+    },
+    {
+     "type": "redcell",
+     "x": 1738,
+     "y": 352,
+     "r": 67,
+     "tilt": 0.2,
+     "in": "@billions",
+     "to": [
+      {
+       "at": "@billions",
+       "x": 1738
+      },
+      {
+       "at": "end",
+       "x": 1398
+      }
+     ]
+    },
+    {
+     "type": "redcell",
+     "x": 485,
+     "y": 585,
+     "r": 79,
+     "tilt": 0.35,
+     "in": "@billions",
+     "to": [
+      {
+       "at": "@billions",
+       "x": 485
+      },
+      {
+       "at": "end",
+       "x": 65
+      }
+     ]
+    },
+    {
+     "type": "redcell",
+     "x": 882,
+     "y": 818,
+     "r": 55,
+     "tilt": 0.5,
+     "in": "@billions",
+     "to": [
+      {
+       "at": "@billions",
+       "x": 882
+      },
+      {
+       "at": "end",
+       "x": 622
+      }
+     ]
+    },
+    {
+     "type": "redcell",
+     "x": 1279,
+     "y": 291,
+     "r": 67,
+     "tilt": 0.6499999999999999,
+     "in": "@billions",
+     "to": [
+      {
+       "at": "@billions",
+       "x": 1279
+      },
+      {
+       "at": "end",
+       "x": 939
+      }
+     ]
+    },
+    {
+     "type": "redcell",
+     "x": 1676,
+     "y": 524,
+     "r": 79,
+     "tilt": 0.2,
+     "in": "@billions",
+     "to": [
+      {
+       "at": "@billions",
+       "x": 1676
+      },
+      {
+       "at": "end",
+       "x": 1256
+      }
+     ]
+    },
+    {
+     "type": "redcell",
+     "x": 423,
+     "y": 757,
+     "r": 55,
+     "tilt": 0.35,
+     "in": "@billions",
+     "to": [
+      {
+       "at": "@billions",
+       "x": 423
+      },
+      {
+       "at": "end",
+       "x": 163
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "PLASMA",
+     "font": "title",
+     "size": 90,
+     "color": "#ff8f00",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 160,
+     "in": "@plasma",
+     "out": "@billions"
+    },
+    {
+     "type": "text",
+     "text": "RED BLOOD CELLS",
+     "font": "title",
+     "size": 90,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 160,
+     "in": "@cells"
+    },
+    {
+     "type": "guy",
+     "x": 400,
+     "y": 760,
+     "pose": "float",
+     "face": "wow",
+     "acc": [
+      "helmet"
+     ],
+     "shirt": "#4fc3f7",
+     "s": 0.8
+    }
+   ]
+  },
+  {
+   "id": "b04",
+   "say": "There are about twenty five trillion of them in your body, more than any other kind of cell. Each one carries oxygen, and lives for about four months before it's recycled.",
+   "bg": "blood",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@twenty",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@oxygen",
+     "name": "bubble",
+     "vol": 0.4
+    },
+    {
+     "at": "@four",
+     "name": "clock",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "bignum",
+     "x": 960,
+     "y": 280,
+     "value": 25,
+     "suffix": " TRILLION",
+     "size": 120,
+     "label": "RED BLOOD CELLS",
+     "labelColor": "#ffffff",
+     "color": "#ffd54a",
+     "in": "@twenty",
+     "out": "@oxygen"
+    },
+    {
+     "type": "redcell",
+     "x": 960,
+     "y": 560,
+     "r": 150,
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "O₂",
+     "font": "title",
+     "size": 80,
+     "color": "#90caf9",
+     "outline": "#1f1d1a",
+     "x": 1180,
+     "y": 440,
+     "in": "@oxygen"
+    },
+    {
+     "type": "text",
+     "text": "LIVES ~4 MONTHS",
+     "font": "title",
+     "size": 80,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 820,
+     "in": "@four"
+    }
+   ]
+  },
+  {
+   "id": "b04b",
+   "say": "So where do all these cells come from? Deep inside your bones, there's a soft, spongy tissue called bone marrow. It's a nonstop factory, pumping out around two million new red blood cells every single second.",
+   "bg": "flesh",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@come",
+     "name": "think",
+     "vol": 0.35
+    },
+    {
+     "at": "@bones",
+     "name": "thud",
+     "vol": 0.4
+    },
+    {
+     "at": "@marrow",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@factory",
+     "name": "clock",
+     "vol": 0.4
+    },
+    {
+     "at": "@two",
+     "name": "ding",
+     "vol": 0.5
+    }
+   ],
+   "items": [
+    {
+     "type": "bone",
+     "x": 960,
+     "y": 330,
+     "w": 1100,
+     "in": "@bones"
+    },
+    {
+     "type": "box",
+     "x": 960,
+     "y": 330,
+     "w": 640,
+     "h": 70,
+     "color": "#e57373",
+     "in": "@marrow"
+    },
+    {
+     "type": "text",
+     "text": "BONE MARROW",
+     "font": "title",
+     "size": 80,
+     "color": "#c62828",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 160,
+     "in": "@marrow"
+    },
+    {
+     "type": "redcell",
+     "x": 700,
+     "y": 340,
+     "r": 40,
+     "in": "@factory",
+     "to": [
+      {
+       "at": "@factory",
+       "y": 340
+      },
+      {
+       "at": "end",
+       "y": 680
+      }
+     ]
+    },
+    {
+     "type": "redcell",
+     "x": 830,
+     "y": 340,
+     "r": 40,
+     "in": "@factory",
+     "to": [
+      {
+       "at": "@factory",
+       "y": 340
+      },
+      {
+       "at": "end",
+       "y": 740
+      }
+     ]
+    },
+    {
+     "type": "redcell",
+     "x": 960,
+     "y": 340,
+     "r": 40,
+     "in": "@factory",
+     "to": [
+      {
+       "at": "@factory",
+       "y": 340
+      },
+      {
+       "at": "end",
+       "y": 680
+      }
+     ]
+    },
+    {
+     "type": "redcell",
+     "x": 1090,
+     "y": 340,
+     "r": 40,
+     "in": "@factory",
+     "to": [
+      {
+       "at": "@factory",
+       "y": 340
+      },
+      {
+       "at": "end",
+       "y": 740
+      }
+     ]
+    },
+    {
+     "type": "redcell",
+     "x": 1220,
+     "y": 340,
+     "r": 40,
+     "in": "@factory",
+     "to": [
+      {
+       "at": "@factory",
+       "y": 340
+      },
+      {
+       "at": "end",
+       "y": 680
+      }
+     ]
+    },
+    {
+     "type": "bignum",
+     "x": 960,
+     "y": 860,
+     "value": 2,
+     "suffix": " MILLION",
+     "size": 110,
+     "label": "NEW CELLS EVERY SECOND",
+     "labelColor": "#c62828",
+     "color": "#e53935",
+     "in": "@two"
+    }
+   ]
+  },
+  {
+   "id": "b05",
+   "say": "The current is fast. Your heart pushes all your blood, about five liters, around your body roughly once a minute. So you get swept along, from big arteries into smaller and smaller tubes.",
+   "bg": "blood",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "sfx": [
+    {
+     "at": "@current",
+     "name": "whoosh",
+     "vol": 0.5
+    },
+    {
+     "at": "@five",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@minute",
+     "name": "clock",
+     "vol": 0.4
+    },
+    {
+     "at": "@swept",
+     "name": "whoosh",
+     "vol": 0.5
+    }
+   ],
+   "items": [
+    {
+     "type": "redcell",
+     "x": 2000,
+     "y": 200,
+     "r": 60,
+     "in": 0,
+     "to": [
+      {
+       "at": 0,
+       "x": 2000
+      },
+      {
+       "at": "end",
+       "x": -600
+      }
+     ]
+    },
+    {
+     "type": "redcell",
+     "x": 2210,
+     "y": 373,
+     "r": 60,
+     "in": 0,
+     "to": [
+      {
+       "at": 0,
+       "x": 2210
+      },
+      {
+       "at": "end",
+       "x": -480
+      }
+     ]
+    },
+    {
+     "type": "redcell",
+     "x": 2420,
+     "y": 546,
+     "r": 60,
+     "in": 0,
+     "to": [
+      {
+       "at": 0,
+       "x": 2420
+      },
+      {
+       "at": "end",
+       "x": -360
+      }
+     ]
+    },
+    {
+     "type": "redcell",
+     "x": 2630,
+     "y": 719,
+     "r": 60,
+     "in": 0,
+     "to": [
+      {
+       "at": 0,
+       "x": 2630
+      },
+      {
+       "at": "end",
+       "x": -240
+      }
+     ]
+    },
+    {
+     "type": "redcell",
+     "x": 2840,
+     "y": 892,
+     "r": 60,
+     "in": 0,
+     "to": [
+      {
+       "at": 0,
+       "x": 2840
+      },
+      {
+       "at": "end",
+       "x": -120
+      }
+     ]
+    },
+    {
+     "type": "redcell",
+     "x": 3050,
+     "y": 365,
+     "r": 60,
+     "in": 0,
+     "to": [
+      {
+       "at": 0,
+       "x": 3050
+      },
+      {
+       "at": "end",
+       "x": 0
+      }
+     ]
+    },
+    {
+     "type": "redcell",
+     "x": 3260,
+     "y": 538,
+     "r": 60,
+     "in": 0,
+     "to": [
+      {
+       "at": 0,
+       "x": 3260
+      },
+      {
+       "at": "end",
+       "x": 120
+      }
+     ]
+    },
+    {
+     "type": "redcell",
+     "x": 3470,
+     "y": 711,
+     "r": 60,
+     "in": 0,
+     "to": [
+      {
+       "at": 0,
+       "x": 3470
+      },
+      {
+       "at": "end",
+       "x": 240
+      }
+     ]
+    },
+    {
+     "type": "redcell",
+     "x": 3680,
+     "y": 884,
+     "r": 60,
+     "in": 0,
+     "to": [
+      {
+       "at": 0,
+       "x": 3680
+      },
+      {
+       "at": "end",
+       "x": 360
+      }
+     ]
+    },
+    {
+     "type": "redcell",
+     "x": 3890,
+     "y": 357,
+     "r": 60,
+     "in": 0,
+     "to": [
+      {
+       "at": 0,
+       "x": 3890
+      },
+      {
+       "at": "end",
+       "x": 480
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "5 LITERS",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 220,
+     "in": "@five",
+     "out": "@minute"
+    },
+    {
+     "type": "text",
+     "text": "ONCE A MINUTE",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 220,
+     "in": "@minute"
+    },
+    {
+     "type": "guy",
+     "x": 960,
+     "y": 720,
+     "pose": "float",
+     "face": "scared",
+     "keys": [
+      {
+       "at": "@swept",
+       "pose": "fall",
+       "face": "wow",
+       "y": 720
+      }
+     ],
+     "acc": [
+      "helmet"
+     ],
+     "shirt": "#4fc3f7",
+     "s": 0.8,
+     "to": [
+      {
+       "at": "@swept",
+       "x": 960
+      },
+      {
+       "at": "end",
+       "x": 500
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b06",
+   "say": "Then you reach the capillaries, the tiniest blood vessels of all. They're so narrow that red blood cells have to squeeze through in single file. If you lined up all your blood vessels, they'd stretch about one hundred thousand kilometers. That's more than twice around the Earth.",
+   "bg": "flesh",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "sfx": [
+    {
+     "at": "@capillaries",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@squeeze",
+     "name": "boing",
+     "vol": 0.45
+    },
+    {
+     "at": "@single",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@hundred",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@twice",
+     "name": "whoosh",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "capillary",
+     "x": 960,
+     "y": 540,
+     "in": "@capillaries",
+     "out": "@lined"
+    },
+    {
+     "type": "redcell",
+     "x": 300,
+     "y": 540,
+     "r": 60,
+     "tilt": 0.75,
+     "in": "@single",
+     "out": "@lined",
+     "to": [
+      {
+       "at": "@single",
+       "x": 300
+      },
+      {
+       "at": "@lined",
+       "x": 100
+      }
+     ]
+    },
+    {
+     "type": "redcell",
+     "x": 560,
+     "y": 540,
+     "r": 60,
+     "tilt": 0.75,
+     "in": "@single",
+     "out": "@lined",
+     "to": [
+      {
+       "at": "@single",
+       "x": 560
+      },
+      {
+       "at": "@lined",
+       "x": 360
+      }
+     ]
+    },
+    {
+     "type": "redcell",
+     "x": 820,
+     "y": 540,
+     "r": 60,
+     "tilt": 0.75,
+     "in": "@single",
+     "out": "@lined",
+     "to": [
+      {
+       "at": "@single",
+       "x": 820
+      },
+      {
+       "at": "@lined",
+       "x": 620
+      }
+     ]
+    },
+    {
+     "type": "redcell",
+     "x": 1080,
+     "y": 540,
+     "r": 60,
+     "tilt": 0.75,
+     "in": "@single",
+     "out": "@lined",
+     "to": [
+      {
+       "at": "@single",
+       "x": 1080
+      },
+      {
+       "at": "@lined",
+       "x": 880
+      }
+     ]
+    },
+    {
+     "type": "redcell",
+     "x": 1340,
+     "y": 540,
+     "r": 60,
+     "tilt": 0.75,
+     "in": "@single",
+     "out": "@lined",
+     "to": [
+      {
+       "at": "@single",
+       "x": 1340
+      },
+      {
+       "at": "@lined",
+       "x": 1140
+      }
+     ]
+    },
+    {
+     "type": "redcell",
+     "x": 1600,
+     "y": 540,
+     "r": 60,
+     "tilt": 0.75,
+     "in": "@single",
+     "out": "@lined",
+     "to": [
+      {
+       "at": "@single",
+       "x": 1600
+      },
+      {
+       "at": "@lined",
+       "x": 1400
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "SINGLE FILE",
+     "font": "title",
+     "size": 90,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 280,
+     "in": "@single",
+     "out": "@lined"
+    },
+    {
+     "type": "globe",
+     "x": 960,
+     "y": 560,
+     "r": 200,
+     "speed": 8,
+     "in": "@lined"
+    },
+    {
+     "type": "redcell",
+     "x": 960,
+     "y": 560,
+     "r": 22,
+     "in": "@twice",
+     "orbit": {
+      "cx": 960,
+      "cy": 560,
+      "rx": 270,
+      "ry": 270,
+      "speed": 400
+     }
+    },
+    {
+     "type": "text",
+     "text": "~100,000 KM",
+     "font": "title",
+     "size": 100,
+     "color": "#2f7fb8",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 180,
+     "in": "@hundred"
+    },
+    {
+     "type": "text",
+     "text": "2.5× AROUND EARTH",
+     "font": "title",
+     "size": 80,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 880,
+     "in": "@twice"
+    }
+   ]
+  },
+  {
+   "id": "b07",
+   "say": "But wait. Something big is coming toward you. A big, blobby white blood cell. Its job is to find anything that doesn't belong in your body. And right now, that's you.",
+   "bg": "blood",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.07,
+    "punch": [
+     {
+      "at": "@you#3",
+      "amt": 0.08
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@wait",
+     "name": "drumroll",
+     "vol": 0.3
+    },
+    {
+     "at": "@white",
+     "name": "wrong",
+     "vol": 0.45
+    },
+    {
+     "at": "@belong",
+     "name": "think",
+     "vol": 0.35
+    },
+    {
+     "at": "@you#3",
+     "name": "thud",
+     "vol": 0.55
+    }
+   ],
+   "items": [
+    {
+     "type": "redcell",
+     "x": 150,
+     "y": 180,
+     "r": 55,
+     "tilt": 0.2,
+     "in": 0,
+     "to": [
+      {
+       "at": 0,
+       "x": 150
+      },
+      {
+       "at": "end",
+       "x": -110
+      }
+     ]
+    },
+    {
+     "type": "redcell",
+     "x": 547,
+     "y": 413,
+     "r": 67,
+     "tilt": 0.35,
+     "in": 0,
+     "to": [
+      {
+       "at": 0,
+       "x": 547
+      },
+      {
+       "at": "end",
+       "x": 207
+      }
+     ]
+    },
+    {
+     "type": "redcell",
+     "x": 944,
+     "y": 646,
+     "r": 79,
+     "tilt": 0.5,
+     "in": 0,
+     "to": [
+      {
+       "at": 0,
+       "x": 944
+      },
+      {
+       "at": "end",
+       "x": 524
+      }
+     ]
+    },
+    {
+     "type": "redcell",
+     "x": 1341,
+     "y": 879,
+     "r": 55,
+     "tilt": 0.6499999999999999,
+     "in": 0,
+     "to": [
+      {
+       "at": 0,
+       "x": 1341
+      },
+      {
+       "at": "end",
+       "x": 1081
+      }
+     ]
+    },
+    {
+     "type": "redcell",
+     "x": 1738,
+     "y": 352,
+     "r": 67,
+     "tilt": 0.2,
+     "in": 0,
+     "to": [
+      {
+       "at": 0,
+       "x": 1738
+      },
+      {
+       "at": "end",
+       "x": 1398
+      }
+     ]
+    },
+    {
+     "type": "redcell",
+     "x": 485,
+     "y": 585,
+     "r": 79,
+     "tilt": 0.35,
+     "in": 0,
+     "to": [
+      {
+       "at": 0,
+       "x": 485
+      },
+      {
+       "at": "end",
+       "x": 65
+      }
+     ]
+    },
+    {
+     "type": "whitecell",
+     "x": 2100,
+     "y": 520,
+     "r": 200,
+     "in": "@Something",
+     "to": [
+      {
+       "at": "@Something",
+       "x": 2100
+      },
+      {
+       "at": "@you#3",
+       "x": 1350
+      }
+     ],
+     "angry": false,
+     "out": "@you#3"
+    },
+    {
+     "type": "whitecell",
+     "x": 1350,
+     "y": 520,
+     "r": 200,
+     "in": "@you#3",
+     "angry": true,
+     "enter": "none"
+    },
+    {
+     "type": "text",
+     "text": "WHITE BLOOD CELL",
+     "font": "title",
+     "size": 80,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 160,
+     "in": "@white",
+     "out": "@you#3"
+    },
+    {
+     "type": "text",
+     "text": "THAT'S YOU!",
+     "font": "title",
+     "size": 100,
+     "color": "#ffffff",
+     "x": 1350,
+     "y": 160,
+     "in": "@you#3",
+     "box": "#e53935"
+    },
+    {
+     "type": "guy",
+     "x": 500,
+     "y": 760,
+     "pose": "float",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@white",
+       "pose": "float",
+       "face": "worried",
+       "y": 760
+      },
+      {
+       "at": "@you#3",
+       "pose": "scared",
+       "face": "scared",
+       "y": 760
+      }
+     ],
+     "acc": [
+      "helmet"
+     ],
+     "shirt": "#4fc3f7",
+     "s": 0.8
+    }
+   ]
+  },
+  {
+   "id": "b08",
+   "say": "It crawls along, sniffing out invaders. And when it finds one, it wraps around it and swallows it whole. That's how your body fights off germs every single day, without you even noticing.",
+   "bg": "blood",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@crawls",
+     "name": "boing",
+     "vol": 0.35
+    },
+    {
+     "at": "@sniffing",
+     "name": "think",
+     "vol": 0.35
+    },
+    {
+     "at": "@wraps",
+     "name": "whoosh",
+     "vol": 0.45
+    },
+    {
+     "at": "@swallows",
+     "name": "pop",
+     "vol": 0.55
+    },
+    {
+     "at": "@noticing",
+     "name": "chime",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "redcell",
+     "x": 150,
+     "y": 150,
+     "r": 55,
+     "tilt": 0.2,
+     "in": 0
+    },
+    {
+     "type": "redcell",
+     "x": 547,
+     "y": 383,
+     "r": 67,
+     "tilt": 0.35,
+     "in": 0
+    },
+    {
+     "type": "redcell",
+     "x": 944,
+     "y": 616,
+     "r": 79,
+     "tilt": 0.5,
+     "in": 0
+    },
+    {
+     "type": "redcell",
+     "x": 1341,
+     "y": 849,
+     "r": 55,
+     "tilt": 0.6499999999999999,
+     "in": 0
+    },
+    {
+     "type": "redcell",
+     "x": 1738,
+     "y": 322,
+     "r": 67,
+     "tilt": 0.2,
+     "in": 0
+    },
+    {
+     "type": "bacteria",
+     "x": 1200,
+     "y": 560,
+     "w": 150,
+     "out": "@swallows",
+     "to": [
+      {
+       "at": 0,
+       "x": 1200
+      },
+      {
+       "at": "@swallows",
+       "x": 960,
+       "s": 0.5
+      }
+     ]
+    },
+    {
+     "type": "whitecell",
+     "x": 700,
+     "y": 560,
+     "r": 170,
+     "to": [
+      {
+       "at": 0,
+       "x": 650
+      },
+      {
+       "at": "@swallows",
+       "x": 900
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "GULP!",
+     "font": "title",
+     "size": 110,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 300,
+     "in": "@swallows",
+     "out": "@noticing"
+    },
+    {
+     "type": "text",
+     "text": "EVERY DAY",
+     "font": "title",
+     "size": 90,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 300,
+     "in": "@every"
+    }
+   ]
+  },
+  {
+   "id": "b09",
+   "say": "Luckily, it gets distracted by a real target: a bacterium that sneaked in through the same cut. Bacteria are much smaller than your own cells. The white cell gobbles it up, and goes off to hunt for more.",
+   "bg": "blood",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@Luckily",
+     "name": "chime",
+     "vol": 0.4
+    },
+    {
+     "at": "@bacterium",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@smaller",
+     "name": "ding",
+     "vol": 0.35
+    },
+    {
+     "at": "@gobbles",
+     "name": "pop",
+     "vol": 0.55
+    },
+    {
+     "at": "@hunt",
+     "name": "whoosh",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "bacteria",
+     "x": 1300,
+     "y": 640,
+     "w": 130,
+     "in": "@bacterium",
+     "out": "@gobbles"
+    },
+    {
+     "type": "whitecell",
+     "x": 900,
+     "y": 600,
+     "r": 170,
+     "angry": true,
+     "to": [
+      {
+       "at": "@bacterium",
+       "x": 900
+      },
+      {
+       "at": "@gobbles",
+       "x": 1250
+      },
+      {
+       "at": "end",
+       "x": 2200
+      }
+     ]
+    },
+    {
+     "type": "redcell",
+     "x": 1600,
+     "y": 300,
+     "r": 70,
+     "in": "@smaller"
+    },
+    {
+     "type": "text",
+     "text": "BACTERIUM: SMALLER",
+     "font": "title",
+     "size": 70,
+     "color": "#c5e1a5",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 160,
+     "in": "@smaller",
+     "out": "@gobbles"
+    },
+    {
+     "type": "guy",
+     "x": 400,
+     "y": 760,
+     "pose": "float",
+     "face": "worried",
+     "keys": [
+      {
+       "at": "@Luckily",
+       "pose": "float",
+       "face": "happy",
+       "y": 760
+      },
+      {
+       "at": "@hunt",
+       "pose": "wave",
+       "face": "grin",
+       "y": 760
+      }
+     ],
+     "acc": [
+      "helmet"
+     ],
+     "shirt": "#4fc3f7",
+     "s": 0.8
+    }
+   ]
+  },
+  {
+   "id": "b10",
+   "say": "Viruses are even smaller, often about a hundred times smaller than a bacterium. They can't survive on their own. They sneak into your cells, and turn them into factories that build more viruses.",
+   "bg": "blood",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@Viruses",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@hundred",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@sneak",
+     "name": "whoosh",
+     "vol": 0.35
+    },
+    {
+     "at": "@factories",
+     "name": "glitch",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "bacteria",
+     "x": 600,
+     "y": 540,
+     "w": 360,
+     "in": "@hundred"
+    },
+    {
+     "type": "text",
+     "text": "BACTERIUM",
+     "font": "title",
+     "size": 64,
+     "color": "#c5e1a5",
+     "outline": "#1f1d1a",
+     "x": 600,
+     "y": 330,
+     "in": "@hundred"
+    },
+    {
+     "type": "virus",
+     "x": 1300,
+     "y": 540,
+     "r": 30,
+     "in": "@Viruses"
+    },
+    {
+     "type": "text",
+     "text": "VIRUS",
+     "font": "title",
+     "size": 64,
+     "color": "#ef9a9a",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 330,
+     "in": "@Viruses"
+    },
+    {
+     "type": "text",
+     "text": "~100× SMALLER",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 160,
+     "in": "@hundred",
+     "out": "@factories"
+    },
+    {
+     "type": "virus",
+     "x": 1150,
+     "y": 420,
+     "r": 26,
+     "in": "@factories"
+    },
+    {
+     "type": "virus",
+     "x": 1460,
+     "y": 440,
+     "r": 26,
+     "in": "@factories"
+    },
+    {
+     "type": "virus",
+     "x": 1180,
+     "y": 680,
+     "r": 26,
+     "in": "@factories"
+    },
+    {
+     "type": "virus",
+     "x": 1470,
+     "y": 670,
+     "r": 26,
+     "in": "@factories"
+    },
+    {
+     "type": "virus",
+     "x": 1300,
+     "y": 350,
+     "r": 26,
+     "in": "@factories"
+    },
+    {
+     "type": "text",
+     "text": "VIRUS FACTORY",
+     "font": "title",
+     "size": 80,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 160,
+     "in": "@factories"
+    }
+   ]
+  },
+  {
+   "id": "b11",
+   "say": "Now the current pulls you toward the heart. It's a muscle about the size of your fist, and it beats around a hundred thousand times a day, without ever taking a break.",
+   "bg": "flesh",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "sfx": [
+    {
+     "at": "@heart",
+     "name": "heartbeat",
+     "vol": 0.55
+    },
+    {
+     "at": "@fist",
+     "name": "thud",
+     "vol": 0.4
+    },
+    {
+     "at": "@hundred",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@break",
+     "name": "heartbeat",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "heart",
+     "x": 1250,
+     "y": 520,
+     "bpm": 70,
+     "in": "@heart"
+    },
+    {
+     "type": "text",
+     "text": "SIZE OF A FIST",
+     "font": "title",
+     "size": 70,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1250,
+     "y": 860,
+     "in": "@fist",
+     "out": "@hundred"
+    },
+    {
+     "type": "text",
+     "text": "100,000 BEATS\nA DAY",
+     "font": "title",
+     "size": 70,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1250,
+     "y": 860,
+     "in": "@hundred"
+    },
+    {
+     "type": "guy",
+     "x": 450,
+     "y": 800,
+     "pose": "float",
+     "face": "wow",
+     "keys": [
+      {
+       "at": "@break",
+       "pose": "point",
+       "face": "happy",
+       "y": 800
+      }
+     ],
+     "acc": [
+      "helmet"
+     ],
+     "shirt": "#4fc3f7",
+     "s": 0.8
+    }
+   ]
+  },
+  {
+   "id": "b11b",
+   "say": "All that pumping adds up. Your heart moves more than seven thousand liters of blood every single day. That's enough to fill about fifty bathtubs.",
+   "bg": "flesh",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@pumping",
+     "name": "heartbeat",
+     "vol": 0.5
+    },
+    {
+     "at": "@seven",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@fifty",
+     "name": "splash",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "heart",
+     "x": 450,
+     "y": 480,
+     "bpm": 80,
+     "s": 0.7
+    },
+    {
+     "type": "bignum",
+     "x": 1300,
+     "y": 330,
+     "value": 7000,
+     "suffix": "+ L",
+     "size": 120,
+     "label": "BLOOD PUMPED EVERY DAY",
+     "labelColor": "#e53935",
+     "color": "#e53935",
+     "in": "@seven"
+    },
+    {
+     "type": "tub",
+     "x": 1300,
+     "y": 880,
+     "w": 460,
+     "in": "@fifty"
+    },
+    {
+     "type": "text",
+     "text": "× 50",
+     "font": "title",
+     "size": 110,
+     "color": "#2f7fb8",
+     "outline": "#1f1d1a",
+     "x": 1650,
+     "y": 760,
+     "in": "@fifty"
+    }
+   ]
+  },
+  {
+   "id": "b12",
+   "say": "Inside, it's like a water park with four rooms and one-way doors called valves. And that thump-thump sound a doctor hears through a stethoscope? That's the sound of those valves slamming shut.",
+   "bg": "blood",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "sfx": [
+    {
+     "at": "@water",
+     "name": "splash",
+     "vol": 0.4
+    },
+    {
+     "at": "@four",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@valves",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@thump-thump",
+     "name": "heartbeat",
+     "vol": 0.6
+    },
+    {
+     "at": "@slamming",
+     "name": "thud",
+     "vol": 0.55
+    }
+   ],
+   "items": [
+    {
+     "type": "box",
+     "x": 650,
+     "y": 470,
+     "w": 520,
+     "h": 280,
+     "color": "#c62828",
+     "text": "ROOM 1",
+     "size": 40,
+     "textColor": "#ffffff",
+     "in": "@four"
+    },
+    {
+     "type": "box",
+     "x": 1270,
+     "y": 470,
+     "w": 520,
+     "h": 280,
+     "color": "#c62828",
+     "text": "ROOM 2",
+     "size": 40,
+     "textColor": "#ffffff",
+     "in": "@four"
+    },
+    {
+     "type": "box",
+     "x": 650,
+     "y": 830,
+     "w": 520,
+     "h": 280,
+     "color": "#c62828",
+     "text": "ROOM 3",
+     "size": 40,
+     "textColor": "#ffffff",
+     "in": "@four"
+    },
+    {
+     "type": "box",
+     "x": 1270,
+     "y": 830,
+     "w": 520,
+     "h": 280,
+     "color": "#c62828",
+     "text": "ROOM 4",
+     "size": 40,
+     "textColor": "#ffffff",
+     "in": "@four"
+    },
+    {
+     "type": "text",
+     "text": "ONE-WAY VALVES",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 120,
+     "in": "@valves",
+     "out": "@thump-thump"
+    },
+    {
+     "type": "text",
+     "text": "THUMP-THUMP!",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 120,
+     "in": "@thump-thump"
+    }
+   ]
+  },
+  {
+   "id": "b13",
+   "say": "Over a whole lifetime, your heart will beat about three billion times.",
+   "bg": "flesh",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "sfx": [
+    {
+     "at": "@lifetime",
+     "name": "heartbeat",
+     "vol": 0.5
+    },
+    {
+     "at": "@three",
+     "name": "ding",
+     "vol": 0.5
+    }
+   ],
+   "items": [
+    {
+     "type": "heart",
+     "x": 960,
+     "y": 420,
+     "bpm": 90,
+     "s": 0.8
+    },
+    {
+     "type": "bignum",
+     "x": 960,
+     "y": 820,
+     "value": 3,
+     "suffix": " BILLION",
+     "size": 130,
+     "label": "HEARTBEATS IN A LIFETIME",
+     "labelColor": "#e53935",
+     "color": "#e53935",
+     "in": "@three"
+    }
+   ]
+  },
+  {
+   "id": "b14",
+   "say": "From the heart, you're pumped into the lungs. Here, the blood vessels wrap around hundreds of millions of tiny air sacs, called alveoli, that look like bunches of grapes.",
+   "bg": "flesh",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@pumped",
+     "name": "whoosh",
+     "vol": 0.45
+    },
+    {
+     "at": "@lungs",
+     "name": "magic",
+     "vol": 0.4
+    },
+    {
+     "at": "@hundreds",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@alveoli",
+     "name": "pop",
+     "vol": 0.45
+    },
+    {
+     "at": "@grapes",
+     "name": "pop",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "alveoli",
+     "x": 1250,
+     "y": 150,
+     "in": "@alveoli"
+    },
+    {
+     "type": "text",
+     "text": "LUNGS",
+     "font": "title",
+     "size": 100,
+     "color": "#d81b60",
+     "outline": "#1f1d1a",
+     "x": 600,
+     "y": 220,
+     "in": "@lungs",
+     "out": "@alveoli"
+    },
+    {
+     "type": "text",
+     "text": "ALVEOLI",
+     "font": "title",
+     "size": 100,
+     "color": "#d81b60",
+     "outline": "#1f1d1a",
+     "x": 600,
+     "y": 220,
+     "in": "@alveoli"
+    },
+    {
+     "type": "text",
+     "text": "~480 MILLION",
+     "font": "title",
+     "size": 70,
+     "color": "#2f7fb8",
+     "outline": "#1f1d1a",
+     "x": 600,
+     "y": 380,
+     "in": "@hundreds+0.6"
+    },
+    {
+     "type": "guy",
+     "x": 600,
+     "y": 880,
+     "pose": "float",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@grapes",
+       "pose": "point",
+       "face": "excited",
+       "y": 880
+      }
+     ],
+     "acc": [
+      "helmet"
+     ],
+     "shirt": "#4fc3f7",
+     "s": 0.8
+    }
+   ]
+  },
+  {
+   "id": "b15",
+   "say": "If you could flatten them all out, they'd cover about seventy square meters, the size of a small apartment. That huge surface is how oxygen gets into your blood so quickly. With every breath, your red blood cells load up, and head back to the heart.",
+   "bg": "flesh",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@flatten",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@seventy",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@apartment",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@oxygen",
+     "name": "bubble",
+     "vol": 0.45
+    },
+    {
+     "at": "@breath",
+     "name": "whoosh",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "house",
+     "x": 600,
+     "y": 760,
+     "size": 1.0,
+     "in": "@apartment"
+    },
+    {
+     "type": "text",
+     "text": "~70 M²",
+     "font": "title",
+     "size": 120,
+     "color": "#2f7fb8",
+     "outline": "#1f1d1a",
+     "x": 600,
+     "y": 300,
+     "in": "@seventy"
+    },
+    {
+     "type": "redcell",
+     "x": 1100,
+     "y": 600,
+     "r": 55,
+     "in": "@load",
+     "to": [
+      {
+       "at": "@load",
+       "x": 1100
+      },
+      {
+       "at": "end",
+       "x": 2100
+      }
+     ]
+    },
+    {
+     "type": "redcell",
+     "x": 1270,
+     "y": 720,
+     "r": 55,
+     "in": "@load",
+     "to": [
+      {
+       "at": "@load",
+       "x": 1270
+      },
+      {
+       "at": "end",
+       "x": 2270
+      }
+     ]
+    },
+    {
+     "type": "redcell",
+     "x": 1440,
+     "y": 600,
+     "r": 55,
+     "in": "@load",
+     "to": [
+      {
+       "at": "@load",
+       "x": 1440
+      },
+      {
+       "at": "end",
+       "x": 2440
+      }
+     ]
+    },
+    {
+     "type": "redcell",
+     "x": 1610,
+     "y": 720,
+     "r": 55,
+     "in": "@load",
+     "to": [
+      {
+       "at": "@load",
+       "x": 1610
+      },
+      {
+       "at": "end",
+       "x": 2610
+      }
+     ]
+    },
+    {
+     "type": "redcell",
+     "x": 1780,
+     "y": 600,
+     "r": 55,
+     "in": "@load",
+     "to": [
+      {
+       "at": "@load",
+       "x": 1780
+      },
+      {
+       "at": "end",
+       "x": 2780
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "O₂ LOADED",
+     "font": "title",
+     "size": 80,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 330,
+     "in": "@load"
+    }
+   ]
+  },
+  {
+   "id": "b16",
+   "say": "Next stop, the brain. It only weighs about one and a half kilograms, around two percent of your body weight. But it uses about twenty percent of your energy.",
+   "bg": "brain",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@brain",
+     "name": "magic",
+     "vol": 0.45
+    },
+    {
+     "at": "@one",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@two",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@twenty",
+     "name": "ding",
+     "vol": 0.5
+    }
+   ],
+   "items": [
+    {
+     "type": "brain",
+     "x": 960,
+     "y": 480,
+     "s": 1.4,
+     "in": "@brain"
+    },
+    {
+     "type": "text",
+     "text": "~1.5 KG",
+     "font": "title",
+     "size": 90,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 450,
+     "y": 300,
+     "in": "@one"
+    },
+    {
+     "type": "text",
+     "text": "2% OF YOUR WEIGHT",
+     "font": "title",
+     "size": 64,
+     "color": "#e1bee7",
+     "outline": "#1f1d1a",
+     "x": 450,
+     "y": 450,
+     "in": "@two"
+    },
+    {
+     "type": "text",
+     "text": "20% OF\nYOUR ENERGY",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1500,
+     "y": 380,
+     "in": "@twenty"
+    }
+   ]
+  },
+  {
+   "id": "b17",
+   "say": "It's packed with about eighty six billion nerve cells, called neurons. Each one can connect to thousands of others, making trillions of connections. It's one of the most complicated things we know of in the universe.",
+   "bg": "brain",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "sfx": [
+    {
+     "at": "@eighty",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@neurons",
+     "name": "zip",
+     "vol": 0.4
+    },
+    {
+     "at": "@thousands",
+     "name": "sparkle",
+     "vol": 0.4
+    },
+    {
+     "at": "@trillions",
+     "name": "sparkle",
+     "vol": 0.45
+    },
+    {
+     "at": "@universe",
+     "name": "magic",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "neuron",
+     "x": 260,
+     "y": 620,
+     "len": 1200,
+     "speed": 0.8,
+     "in": "@neurons"
+    },
+    {
+     "type": "neuron",
+     "x": 500,
+     "y": 300,
+     "len": 1100,
+     "speed": 1.1,
+     "color": "#f48fb1",
+     "in": "@thousands"
+    },
+    {
+     "type": "bignum",
+     "x": 960,
+     "y": 880,
+     "value": 86,
+     "suffix": " BILLION",
+     "size": 100,
+     "label": "NEURONS",
+     "labelColor": "#ffffff",
+     "color": "#ffd54a",
+     "in": "@eighty",
+     "out": "@trillions"
+    },
+    {
+     "type": "text",
+     "text": "TRILLIONS OF\nCONNECTIONS",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 860,
+     "in": "@trillions"
+    }
+   ]
+  },
+  {
+   "id": "b18",
+   "say": "Neurons talk using tiny electrical signals, and the fastest ones race along at over four hundred kilometers an hour. That's why you can pull your hand away from something hot before you even feel the pain.",
+   "bg": "brain",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@electrical",
+     "name": "zip",
+     "vol": 0.5
+    },
+    {
+     "at": "@four",
+     "name": "whoosh",
+     "vol": 0.5
+    },
+    {
+     "at": "@hot",
+     "name": "fire",
+     "vol": 0.4
+    },
+    {
+     "at": "@pain",
+     "name": "wrong",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "neuron",
+     "x": 200,
+     "y": 420,
+     "len": 1400,
+     "speed": 2.2,
+     "in": "@electrical"
+    },
+    {
+     "type": "text",
+     "text": "400+ KM/H",
+     "font": "title",
+     "size": 110,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 180,
+     "in": "@four"
+    },
+    {
+     "type": "fire",
+     "x": 1500,
+     "y": 900,
+     "in": "@hot"
+    },
+    {
+     "type": "guy",
+     "x": 1100,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@hot",
+       "pose": "scared",
+       "face": "scared"
+      }
+     ],
+     "s": 0.8,
+     "in": "@hot"
+    },
+    {
+     "type": "text",
+     "text": "PULL AWAY FIRST,\nFEEL PAIN LATER",
+     "font": "title",
+     "size": 64,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 600,
+     "y": 780,
+     "in": "@pain"
+    }
+   ]
+  },
+  {
+   "id": "b18b",
+   "say": "Right next door are your eyes. Light comes in through the front, and a lens focuses it onto the back of the eye. And here's the weird part. The image lands upside down. Your brain flips it the right way up, so you never notice.",
+   "bg": "brain",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@eyes",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@Light",
+     "name": "sparkle",
+     "vol": 0.4
+    },
+    {
+     "at": "@lens",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@upside",
+     "name": "boing",
+     "vol": 0.5
+    },
+    {
+     "at": "@flips",
+     "name": "whoosh",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "tree",
+     "x": 330,
+     "y": 640,
+     "s": 0.8,
+     "in": "@Light"
+    },
+    {
+     "type": "eyeball",
+     "x": 1250,
+     "y": 520,
+     "r": 260,
+     "in": "@eyes",
+     "tree": false,
+     "out": "@upside"
+    },
+    {
+     "type": "eyeball",
+     "x": 1250,
+     "y": 520,
+     "r": 260,
+     "in": "@upside",
+     "rays": true,
+     "enter": "none"
+    },
+    {
+     "type": "text",
+     "text": "LENS",
+     "font": "title",
+     "size": 70,
+     "color": "#bbdefb",
+     "outline": "#1f1d1a",
+     "x": 1060,
+     "y": 170,
+     "in": "@lens",
+     "out": "@upside"
+    },
+    {
+     "type": "text",
+     "text": "UPSIDE DOWN!",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1250,
+     "y": 160,
+     "in": "@upside",
+     "out": "@flips"
+    },
+    {
+     "type": "text",
+     "text": "BRAIN FLIPS IT",
+     "font": "title",
+     "size": 90,
+     "color": "#e1bee7",
+     "outline": "#1f1d1a",
+     "x": 1250,
+     "y": 160,
+     "in": "@flips"
+    }
+   ]
+  },
+  {
+   "id": "b19",
+   "say": "But the brain is guarded by a special barrier, a wall of tightly packed cells that blocks most things in the blood from getting in. So, we'll just wave from outside.",
+   "bg": "brain",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@guarded",
+     "name": "thud",
+     "vol": 0.45
+    },
+    {
+     "at": "@barrier",
+     "name": "thud",
+     "vol": 0.45
+    },
+    {
+     "at": "@blocks",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@wave",
+     "name": "pop",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "box",
+     "x": 1150,
+     "y": 200,
+     "w": 140,
+     "h": 140,
+     "color": "#ba68c8",
+     "in": "@wall"
+    },
+    {
+     "type": "box",
+     "x": 1150,
+     "y": 350,
+     "w": 140,
+     "h": 140,
+     "color": "#ba68c8",
+     "in": "@wall"
+    },
+    {
+     "type": "box",
+     "x": 1150,
+     "y": 500,
+     "w": 140,
+     "h": 140,
+     "color": "#ba68c8",
+     "in": "@wall"
+    },
+    {
+     "type": "box",
+     "x": 1150,
+     "y": 650,
+     "w": 140,
+     "h": 140,
+     "color": "#ba68c8",
+     "in": "@wall"
+    },
+    {
+     "type": "box",
+     "x": 1150,
+     "y": 800,
+     "w": 140,
+     "h": 140,
+     "color": "#ba68c8",
+     "in": "@wall"
+    },
+    {
+     "type": "box",
+     "x": 1150,
+     "y": 950,
+     "w": 140,
+     "h": 140,
+     "color": "#ba68c8",
+     "in": "@wall"
+    },
+    {
+     "type": "text",
+     "text": "BLOOD-BRAIN\nBARRIER",
+     "font": "title",
+     "size": 70,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1600,
+     "y": 330,
+     "in": "@barrier"
+    },
+    {
+     "type": "mark",
+     "kind": "x",
+     "x": 950,
+     "y": 500,
+     "in": "@blocks"
+    },
+    {
+     "type": "guy",
+     "x": 600,
+     "y": 800,
+     "pose": "float",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@blocks",
+       "pose": "shrug",
+       "face": "smirk",
+       "y": 800
+      },
+      {
+       "at": "@wave",
+       "pose": "wave",
+       "face": "grin",
+       "y": 800
+      }
+     ],
+     "acc": [
+      "helmet"
+     ],
+     "shirt": "#4fc3f7",
+     "s": 0.8
+    }
+   ]
+  },
+  {
+   "id": "b19c",
+   "say": "On the way back down, the blood carries you through the kidneys. You have two of them, each about the size of a fist. Every day, they filter around one hundred and eighty liters of fluid, and turn the waste into about a liter and a half of pee.",
+   "bg": "flesh",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@kidneys",
+     "name": "pop",
+     "vol": 0.45
+    },
+    {
+     "at": "@two",
+     "name": "ding",
+     "vol": 0.35
+    },
+    {
+     "at": "@filter",
+     "name": "bubble",
+     "vol": 0.45
+    },
+    {
+     "at": "@eighty",
+     "name": "ding",
+     "vol": 0.5
+    },
+    {
+     "at": "@pee",
+     "name": "boing",
+     "vol": 0.5
+    }
+   ],
+   "items": [
+    {
+     "type": "kidney",
+     "x": 500,
+     "y": 470,
+     "in": "@kidneys",
+     "drip": false,
+     "out": "@waste"
+    },
+    {
+     "type": "kidney",
+     "x": 500,
+     "y": 470,
+     "in": "@waste",
+     "drip": true,
+     "enter": "none"
+    },
+    {
+     "type": "text",
+     "text": "2 KIDNEYS",
+     "font": "title",
+     "size": 80,
+     "color": "#b5533c",
+     "outline": "#1f1d1a",
+     "x": 500,
+     "y": 160,
+     "in": "@two"
+    },
+    {
+     "type": "bignum",
+     "x": 1300,
+     "y": 380,
+     "value": 180,
+     "suffix": " L",
+     "size": 130,
+     "label": "FILTERED EVERY DAY",
+     "labelColor": "#2f7fb8",
+     "color": "#2f7fb8",
+     "in": "@eighty"
+    },
+    {
+     "type": "text",
+     "text": "~1.5 L OF PEE",
+     "font": "title",
+     "size": 90,
+     "color": "#f9a825",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 760,
+     "in": "@pee"
+    }
+   ]
+  },
+  {
+   "id": "b19d",
+   "say": "Just above them sits your liver, the biggest organ inside your body. It does hundreds of jobs, from storing energy to cleaning toxins out of your blood. And it can even grow back after part of it is removed.",
+   "bg": "flesh",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@liver",
+     "name": "pop",
+     "vol": 0.45
+    },
+    {
+     "at": "@biggest",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@hundreds",
+     "name": "sparkle",
+     "vol": 0.4
+    },
+    {
+     "at": "@toxins",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@grow",
+     "name": "whooshup",
+     "vol": 0.5
+    }
+   ],
+   "items": [
+    {
+     "type": "liver",
+     "x": 960,
+     "y": 540,
+     "in": "@liver",
+     "to": [
+      {
+       "at": "@grow",
+       "s": 1
+      },
+      {
+       "at": "@grow+0.4",
+       "s": 0.6
+      },
+      {
+       "at": "end",
+       "s": 1
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "BIGGEST ORGAN INSIDE YOU",
+     "font": "title",
+     "size": 80,
+     "color": "#9c3d2c",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 170,
+     "in": "@biggest",
+     "out": "@hundreds"
+    },
+    {
+     "type": "text",
+     "text": "500+ JOBS",
+     "font": "title",
+     "size": 90,
+     "color": "#9c3d2c",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 170,
+     "in": "@hundreds",
+     "out": "@grow"
+    },
+    {
+     "type": "text",
+     "text": "IT CAN GROW BACK",
+     "font": "title",
+     "size": 90,
+     "color": "#2e7d32",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 170,
+     "in": "@grow"
+    }
+   ]
+  },
+  {
+   "id": "b20",
+   "say": "Now for the scariest part. Let's take a shortcut, and slide down into the stomach: a stretchy bag that can hold more than a liter of food. And it's full of acid.",
+   "bg": "gut",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06,
+    "punch": [
+     {
+      "at": "@acid",
+      "amt": 0.07
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@scariest",
+     "name": "drumroll",
+     "vol": 0.3
+    },
+    {
+     "at": "@slide",
+     "name": "whoosh",
+     "vol": 0.5
+    },
+    {
+     "at": "@stretchy",
+     "name": "boing",
+     "vol": 0.4
+    },
+    {
+     "at": "@liter",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@acid",
+     "name": "bubble",
+     "vol": 0.6
+    }
+   ],
+   "items": [
+    {
+     "type": "guy",
+     "x": 960,
+     "y": 200,
+     "pose": "fall",
+     "face": "scared",
+     "keys": [
+      {
+       "at": "@stretchy",
+       "pose": "float",
+       "face": "wow",
+       "y": 520
+      }
+     ],
+     "acc": [
+      "helmet"
+     ],
+     "shirt": "#4fc3f7",
+     "s": 0.8,
+     "in": "@slide",
+     "to": [
+      {
+       "at": "@slide",
+       "y": 200
+      },
+      {
+       "at": "@stretchy",
+       "y": 520
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "1+ LITER",
+     "font": "title",
+     "size": 90,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 450,
+     "y": 260,
+     "in": "@liter"
+    },
+    {
+     "type": "acid",
+     "x": 960,
+     "y": 760,
+     "w": 2200,
+     "in": "@acid"
+    },
+    {
+     "type": "text",
+     "text": "ACID!",
+     "font": "title",
+     "size": 120,
+     "color": "#689f38",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 260,
+     "in": "@acid"
+    }
+   ]
+  },
+  {
+   "id": "b21",
+   "say": "Stomach acid is strong enough to dissolve some metals. So why doesn't your stomach digest itself? Because it coats its walls in a thick layer of slime, and it keeps replacing its lining. Some of those cells only last a few days.",
+   "bg": "gut",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@dissolve",
+     "name": "bubble",
+     "vol": 0.45
+    },
+    {
+     "at": "@metals",
+     "name": "snap",
+     "vol": 0.35
+    },
+    {
+     "at": "@itself",
+     "name": "think",
+     "vol": 0.35
+    },
+    {
+     "at": "@slime",
+     "name": "boing",
+     "vol": 0.45
+    },
+    {
+     "at": "@days",
+     "name": "clock",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "acid",
+     "x": 960,
+     "y": 760,
+     "w": 2200
+    },
+    {
+     "type": "can",
+     "x": 960,
+     "y": 820,
+     "text": "METAL",
+     "color": "#b0bec5",
+     "in": "@dissolve",
+     "out": "@itself"
+    },
+    {
+     "type": "text",
+     "text": "DISSOLVES METAL",
+     "font": "title",
+     "size": 90,
+     "color": "#33691e",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 300,
+     "in": "@metals",
+     "out": "@itself"
+    },
+    {
+     "type": "shade",
+     "color": "#c5e1a5",
+     "opacity": 0.0,
+     "in": "@itself"
+    },
+    {
+     "type": "text",
+     "text": "A LAYER OF SLIME",
+     "font": "title",
+     "size": 90,
+     "color": "#33691e",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 300,
+     "in": "@slime",
+     "out": "@days"
+    },
+    {
+     "type": "text",
+     "text": "NEW LINING\nEVERY FEW DAYS",
+     "font": "title",
+     "size": 90,
+     "color": "#2f7fb8",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 300,
+     "in": "@days"
+    }
+   ]
+  },
+  {
+   "id": "b22",
+   "say": "Without your suit, you'd be broken down right along with lunch. So let's keep moving.",
+   "bg": "gut",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@suit",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@lunch",
+     "name": "bubble",
+     "vol": 0.45
+    },
+    {
+     "at": "@moving",
+     "name": "whoosh",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "acid",
+     "x": 960,
+     "y": 760,
+     "w": 2200
+    },
+    {
+     "type": "box",
+     "x": 1350,
+     "y": 760,
+     "w": 200,
+     "h": 120,
+     "text": "LUNCH",
+     "size": 34,
+     "in": "@lunch"
+    },
+    {
+     "type": "guy",
+     "x": 700,
+     "y": 600,
+     "pose": "float",
+     "face": "scared",
+     "keys": [
+      {
+       "at": "@moving",
+       "pose": "point",
+       "face": "grin",
+       "y": 600
+      }
+     ],
+     "acc": [
+      "helmet"
+     ],
+     "shirt": "#4fc3f7",
+     "s": 0.8
+    }
+   ]
+  },
+  {
+   "id": "b23",
+   "say": "Next, you slip into the small intestine. Despite the name, it's about six meters long, all coiled up inside your belly. And its walls are covered in millions of tiny finger-like bumps, called villi.",
+   "bg": "gut",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@slip",
+     "name": "whoosh",
+     "vol": 0.45
+    },
+    {
+     "at": "@six",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@coiled",
+     "name": "boing",
+     "vol": 0.4
+    },
+    {
+     "at": "@villi",
+     "name": "pop",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "text",
+     "text": "~6 METERS LONG",
+     "font": "title",
+     "size": 100,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 220,
+     "in": "@six",
+     "out": "@villi"
+    },
+    {
+     "type": "villi",
+     "x": 960,
+     "y": 900,
+     "in": "@millions"
+    },
+    {
+     "type": "text",
+     "text": "VILLI",
+     "font": "title",
+     "size": 110,
+     "color": "#c62828",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 220,
+     "in": "@villi"
+    },
+    {
+     "type": "guy",
+     "x": 400,
+     "y": 520,
+     "pose": "float",
+     "face": "wow",
+     "acc": [
+      "helmet"
+     ],
+     "shirt": "#4fc3f7",
+     "s": 0.7
+    }
+   ]
+  },
+  {
+   "id": "b24",
+   "say": "They grab nutrients from your food and pass them into your blood. That's where most of the good stuff from your meals actually gets into your body.",
+   "bg": "gut",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@grab",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@blood",
+     "name": "bubble",
+     "vol": 0.4
+    },
+    {
+     "at": "@good",
+     "name": "chime",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "villi",
+     "x": 960,
+     "y": 900
+    },
+    {
+     "type": "blob",
+     "x": 400,
+     "y": 350,
+     "r": 26,
+     "color": "#ffca28",
+     "in": "@grab",
+     "to": [
+      {
+       "at": "@grab",
+       "y": 350
+      },
+      {
+       "at": "@blood",
+       "y": 760
+      }
+     ]
+    },
+    {
+     "type": "blob",
+     "x": 680,
+     "y": 350,
+     "r": 26,
+     "color": "#ffca28",
+     "in": "@grab",
+     "to": [
+      {
+       "at": "@grab",
+       "y": 350
+      },
+      {
+       "at": "@blood",
+       "y": 760
+      }
+     ]
+    },
+    {
+     "type": "blob",
+     "x": 960,
+     "y": 350,
+     "r": 26,
+     "color": "#ffca28",
+     "in": "@grab",
+     "to": [
+      {
+       "at": "@grab",
+       "y": 350
+      },
+      {
+       "at": "@blood",
+       "y": 760
+      }
+     ]
+    },
+    {
+     "type": "blob",
+     "x": 1240,
+     "y": 350,
+     "r": 26,
+     "color": "#ffca28",
+     "in": "@grab",
+     "to": [
+      {
+       "at": "@grab",
+       "y": 350
+      },
+      {
+       "at": "@blood",
+       "y": 760
+      }
+     ]
+    },
+    {
+     "type": "blob",
+     "x": 1520,
+     "y": 350,
+     "r": 26,
+     "color": "#ffca28",
+     "in": "@grab",
+     "to": [
+      {
+       "at": "@grab",
+       "y": 350
+      },
+      {
+       "at": "@blood",
+       "y": 760
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "NUTRIENTS → BLOOD",
+     "font": "title",
+     "size": 90,
+     "color": "#c62828",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 180,
+     "in": "@blood"
+    }
+   ]
+  },
+  {
+   "id": "b24b",
+   "say": "Oh, and that rumbling sound your stomach makes when you're hungry? It's mostly gas and liquid being squeezed along by the muscles of your gut.",
+   "bg": "gut",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05,
+    "shake": [
+     {
+      "at": "@rumbling",
+      "dur": 1.2,
+      "amt": 10
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@rumbling",
+     "name": "thud",
+     "vol": 0.5
+    },
+    {
+     "at": "@hungry",
+     "name": "boing",
+     "vol": 0.4
+    },
+    {
+     "at": "@gas",
+     "name": "bubble",
+     "vol": 0.5
+    },
+    {
+     "at": "@squeezed",
+     "name": "whoosh",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "text",
+     "text": "RUMBLE!",
+     "font": "title",
+     "size": 130,
+     "color": "#c62828",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@rumbling",
+     "out": "@gas"
+    },
+    {
+     "type": "bubbles",
+     "x": 960,
+     "y": 900,
+     "w": 1400,
+     "h": 700,
+     "n": 16,
+     "in": "@gas"
+    },
+    {
+     "type": "text",
+     "text": "GAS + LIQUID",
+     "font": "title",
+     "size": 100,
+     "color": "#c62828",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@gas",
+     "out": "@squeezed"
+    },
+    {
+     "type": "text",
+     "text": "SQUEEZED BY MUSCLES",
+     "font": "title",
+     "size": 90,
+     "color": "#2f7fb8",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@squeezed"
+    },
+    {
+     "type": "guy",
+     "x": 960,
+     "y": 700,
+     "pose": "float",
+     "face": "wow",
+     "keys": [
+      {
+       "at": "@squeezed",
+       "pose": "shrug",
+       "face": "grin",
+       "y": 700
+      }
+     ],
+     "acc": [
+      "helmet"
+     ],
+     "shirt": "#4fc3f7",
+     "s": 0.8
+    }
+   ]
+  },
+  {
+   "id": "b25",
+   "say": "And then, the big one: the large intestine. This is where your microbes live. Around thirty eight trillion bacteria, a bit more than the number of human cells in your whole body.",
+   "bg": "gut",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "sfx": [
+    {
+     "at": "@large",
+     "name": "thud",
+     "vol": 0.4
+    },
+    {
+     "at": "@microbes",
+     "name": "sparkle",
+     "vol": 0.45
+    },
+    {
+     "at": "@thirty",
+     "name": "ding",
+     "vol": 0.5
+    },
+    {
+     "at": "@human",
+     "name": "pop",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "bacteria",
+     "x": 200,
+     "y": 250,
+     "w": 110,
+     "color": "#9ccc65",
+     "in": "@microbes"
+    },
+    {
+     "type": "bacteria",
+     "x": 531,
+     "y": 447,
+     "w": 140,
+     "color": "#4dd0e1",
+     "in": "@microbes"
+    },
+    {
+     "type": "bacteria",
+     "x": 862,
+     "y": 644,
+     "w": 170,
+     "color": "#ffb74d",
+     "in": "@microbes"
+    },
+    {
+     "type": "bacteria",
+     "x": 1193,
+     "y": 841,
+     "w": 110,
+     "color": "#ba68c8",
+     "in": "@microbes"
+    },
+    {
+     "type": "bacteria",
+     "x": 1524,
+     "y": 388,
+     "w": 140,
+     "color": "#9ccc65",
+     "in": "@microbes"
+    },
+    {
+     "type": "bacteria",
+     "x": 305,
+     "y": 585,
+     "w": 170,
+     "color": "#4dd0e1",
+     "in": "@microbes"
+    },
+    {
+     "type": "bacteria",
+     "x": 636,
+     "y": 782,
+     "w": 110,
+     "color": "#ffb74d",
+     "in": "@microbes"
+    },
+    {
+     "type": "bacteria",
+     "x": 967,
+     "y": 329,
+     "w": 140,
+     "color": "#ba68c8",
+     "in": "@microbes"
+    },
+    {
+     "type": "bacteria",
+     "x": 1298,
+     "y": 526,
+     "w": 170,
+     "color": "#9ccc65",
+     "in": "@microbes"
+    },
+    {
+     "type": "bacteria",
+     "x": 1629,
+     "y": 723,
+     "w": 110,
+     "color": "#4dd0e1",
+     "in": "@microbes"
+    },
+    {
+     "type": "bacteria",
+     "x": 410,
+     "y": 270,
+     "w": 140,
+     "color": "#ffb74d",
+     "in": "@microbes"
+    },
+    {
+     "type": "bacteria",
+     "x": 741,
+     "y": 467,
+     "w": 170,
+     "color": "#ba68c8",
+     "in": "@microbes"
+    },
+    {
+     "type": "bacteria",
+     "x": 1072,
+     "y": 664,
+     "w": 110,
+     "color": "#9ccc65",
+     "in": "@microbes"
+    },
+    {
+     "type": "bacteria",
+     "x": 1403,
+     "y": 861,
+     "w": 140,
+     "color": "#4dd0e1",
+     "in": "@microbes"
+    },
+    {
+     "type": "bignum",
+     "x": 960,
+     "y": 520,
+     "value": 38,
+     "suffix": " TRILLION",
+     "size": 120,
+     "label": "BACTERIA",
+     "labelColor": "#ffffff",
+     "color": "#ffd54a",
+     "in": "@thirty"
+    }
+   ]
+  },
+  {
+   "id": "b26",
+   "say": "Most of them are the good guys. They help digest fiber, make some vitamins, and even help train your immune system. Some scientists call them a hidden organ.",
+   "bg": "gut",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@good",
+     "name": "chime",
+     "vol": 0.45
+    },
+    {
+     "at": "@fiber",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@vitamins",
+     "name": "sparkle",
+     "vol": 0.4
+    },
+    {
+     "at": "@immune",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@hidden",
+     "name": "magic",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "bacteria",
+     "x": 1300,
+     "y": 560,
+     "w": 340,
+     "color": "#9ccc65",
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "GOOD GUYS",
+     "font": "title",
+     "size": 90,
+     "color": "#2e7d32",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 260,
+     "in": "@good",
+     "out": "@hidden"
+    },
+    {
+     "type": "text",
+     "text": "A HIDDEN ORGAN",
+     "font": "title",
+     "size": 90,
+     "color": "#7b1fa2",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 260,
+     "in": "@hidden"
+    },
+    {
+     "type": "guy",
+     "x": 500,
+     "y": 800,
+     "pose": "float",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@good",
+       "pose": "wave",
+       "face": "grin",
+       "y": 800
+      },
+      {
+       "at": "@hidden",
+       "pose": "shock",
+       "face": "wow",
+       "y": 800
+      }
+     ],
+     "acc": [
+      "helmet"
+     ],
+     "shirt": "#4fc3f7",
+     "s": 0.8
+    }
+   ]
+  },
+  {
+   "id": "b27",
+   "say": "Finally, let's head back out through the skin. Skin is your biggest organ, and it's always shedding. You lose tens of thousands of dead skin cells every minute. Some of the dust in your house? That's partly old you.",
+   "bg": "flesh",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06,
+    "punch": [
+     {
+      "at": "@old",
+      "amt": 0.07
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@skin",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@biggest",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@shedding",
+     "name": "sparkle",
+     "vol": 0.4
+    },
+    {
+     "at": "@minute",
+     "name": "clock",
+     "vol": 0.4
+    },
+    {
+     "at": "@old",
+     "name": "boing",
+     "vol": 0.5
+    }
+   ],
+   "items": [
+    {
+     "type": "dust",
+     "x": 960,
+     "y": 540,
+     "in": "@shedding"
+    },
+    {
+     "type": "text",
+     "text": "BIGGEST ORGAN",
+     "font": "title",
+     "size": 90,
+     "color": "#ad1457",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@biggest",
+     "out": "@thousands"
+    },
+    {
+     "type": "text",
+     "text": "TENS OF THOUSANDS\nOF CELLS A MINUTE",
+     "font": "title",
+     "size": 80,
+     "color": "#ad1457",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 220,
+     "in": "@thousands",
+     "out": "@dust"
+    },
+    {
+     "type": "text",
+     "text": "DUST = PARTLY YOU",
+     "font": "title",
+     "size": 90,
+     "color": "#2f7fb8",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 220,
+     "in": "@dust"
+    },
+    {
+     "type": "guy",
+     "x": 600,
+     "y": 850,
+     "pose": "float",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@old",
+       "pose": "shock",
+       "face": "scared",
+       "y": 850
+      }
+     ],
+     "acc": [
+      "helmet"
+     ],
+     "shirt": "#4fc3f7",
+     "s": 0.8
+    }
+   ]
+  },
+  {
+   "id": "b28",
+   "say": "And on the way out, you might meet some tiny roommates. Most adults have microscopic mites living in the hair follicles on their face. They come out at night to crawl around. And don't worry, for almost everyone, they're completely harmless.",
+   "bg": "flesh",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "sfx": [
+    {
+     "at": "@roommates",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@mites",
+     "name": "wrong",
+     "vol": 0.45
+    },
+    {
+     "at": "@night",
+     "name": "magic",
+     "vol": 0.4
+    },
+    {
+     "at": "@harmless",
+     "name": "chime",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "mite",
+     "x": 1250,
+     "y": 520,
+     "s": 1.6,
+     "in": "@mites",
+     "to": [
+      {
+       "at": "@mites",
+       "x": 1250
+      },
+      {
+       "at": "end",
+       "x": 1150
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "FACE MITES",
+     "font": "title",
+     "size": 100,
+     "color": "#e65100",
+     "outline": "#1f1d1a",
+     "x": 1250,
+     "y": 250,
+     "in": "@mites",
+     "out": "@night"
+    },
+    {
+     "type": "shade",
+     "color": "#1a1a2e",
+     "opacity": 0.5,
+     "in": "@night",
+     "out": "@harmless"
+    },
+    {
+     "type": "text",
+     "text": "OUT AT NIGHT",
+     "font": "title",
+     "size": 90,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1250,
+     "y": 250,
+     "in": "@night",
+     "out": "@harmless"
+    },
+    {
+     "type": "text",
+     "text": "HARMLESS",
+     "font": "title",
+     "size": 100,
+     "color": "#2e7d32",
+     "outline": "#1f1d1a",
+     "x": 1250,
+     "y": 250,
+     "in": "@harmless"
+    },
+    {
+     "type": "guy",
+     "x": 500,
+     "y": 850,
+     "pose": "float",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@mites",
+       "pose": "scared",
+       "face": "scared",
+       "y": 850
+      },
+      {
+       "at": "@harmless",
+       "pose": "shrug",
+       "face": "smirk",
+       "y": 850
+      }
+     ],
+     "acc": [
+      "helmet"
+     ],
+     "shirt": "#4fc3f7",
+     "s": 0.8
+    }
+   ]
+  },
+  {
+   "id": "b29",
+   "say": "You climb out through a pore, the shrinking wears off, and you're back to normal size. And the whole time you were in there, your body kept doing millions of jobs at once, without you ever having to think about it.",
+   "bg": "blue",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@climb",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@normal",
+     "name": "whooshup",
+     "vol": 0.5
+    },
+    {
+     "at": "@millions",
+     "name": "sparkle",
+     "vol": 0.45
+    },
+    {
+     "at": "@think",
+     "name": "chime",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "guy",
+     "x": 960,
+     "y": 900,
+     "pose": "stand",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@normal",
+       "pose": "cheer",
+       "face": "excited"
+      },
+      {
+       "at": "@think",
+       "pose": "think",
+       "face": "think"
+      }
+     ],
+     "in": "@normal"
+    },
+    {
+     "type": "guy",
+     "x": 960,
+     "y": 880,
+     "pose": "float",
+     "face": "happy",
+     "acc": [
+      "helmet"
+     ],
+     "shirt": "#4fc3f7",
+     "s": 0.2,
+     "out": "@normal"
+    },
+    {
+     "type": "text",
+     "text": "MILLIONS OF JOBS\nAT ONCE",
+     "font": "title",
+     "size": 80,
+     "color": "#2f7fb8",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 330,
+     "in": "@millions"
+    }
+   ]
+  },
+  {
+   "id": "b30",
+   "say": "So inside your body, you'd surf a hundred thousand kilometers of blood vessels, dodge white blood cells, dive past acid, and meet trillions of bacteria, and a few face mites. And all of that is happening inside you, right now.",
+   "bg": "flesh",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06,
+    "punch": [
+     {
+      "at": "@now",
+      "amt": 0.07
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@surf",
+     "name": "splash",
+     "vol": 0.4
+    },
+    {
+     "at": "@dodge",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@acid",
+     "name": "bubble",
+     "vol": 0.4
+    },
+    {
+     "at": "@trillions",
+     "name": "sparkle",
+     "vol": 0.4
+    },
+    {
+     "at": "@mites",
+     "name": "boing",
+     "vol": 0.4
+    },
+    {
+     "at": "@now",
+     "name": "chime",
+     "vol": 0.5
+    }
+   ],
+   "items": [
+    {
+     "type": "redcell",
+     "x": 300,
+     "y": 300,
+     "r": 70,
+     "in": "@surf"
+    },
+    {
+     "type": "whitecell",
+     "x": 700,
+     "y": 330,
+     "r": 100,
+     "in": "@dodge"
+    },
+    {
+     "type": "bacteria",
+     "x": 1200,
+     "y": 300,
+     "in": "@trillions"
+    },
+    {
+     "type": "mite",
+     "x": 1600,
+     "y": 320,
+     "in": "@mites"
+    },
+    {
+     "type": "text",
+     "text": "RIGHT NOW!",
+     "font": "title",
+     "size": 120,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 640,
+     "in": "@now"
+    }
+   ]
+  },
+  {
+   "id": "b31",
+   "say": "So, which part of your body would you visit first? Tell me in the comments. And if you want more trips like this one, you know what to do.",
+   "bg": "blood",
+   "hold": 0.8,
+   "cam": {
+    "z0": 1.06,
+    "z1": 1.0
+   },
+   "sfx": [
+    {
+     "at": "@visit",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@comments",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@trips",
+     "name": "whooshup",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "redcell",
+     "x": 150,
+     "y": 120,
+     "r": 55,
+     "tilt": 0.2,
+     "in": 0
+    },
+    {
+     "type": "redcell",
+     "x": 547,
+     "y": 353,
+     "r": 67,
+     "tilt": 0.35,
+     "in": 0
+    },
+    {
+     "type": "redcell",
+     "x": 944,
+     "y": 586,
+     "r": 79,
+     "tilt": 0.5,
+     "in": 0
+    },
+    {
+     "type": "redcell",
+     "x": 1341,
+     "y": 819,
+     "r": 55,
+     "tilt": 0.6499999999999999,
+     "in": 0
+    },
+    {
+     "type": "redcell",
+     "x": 1738,
+     "y": 292,
+     "r": 67,
+     "tilt": 0.2,
+     "in": 0
+    },
+    {
+     "type": "redcell",
+     "x": 485,
+     "y": 525,
+     "r": 79,
+     "tilt": 0.35,
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "WHERE WOULD\nYOU GO FIRST?",
+     "font": "title",
+     "size": 110,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 380,
+     "in": "@visit"
+    },
+    {
+     "type": "guy",
+     "x": 960,
+     "y": 900,
+     "pose": "float",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@visit",
+       "pose": "point",
+       "face": "excited",
+       "y": 900
+      },
+      {
+       "at": "@comments",
+       "pose": "pointUp",
+       "face": "happy",
+       "y": 900
+      },
+      {
+       "at": "@trips",
+       "pose": "wave",
+       "face": "grin",
+       "y": 900
+      }
+     ],
+     "acc": [
+      "helmet"
+     ],
+     "shirt": "#4fc3f7"
+    }
+   ]
+  }
+ ],
+ "chapters": [
+  [
+   "b01",
+   "Shrinking down"
+  ],
+  [
+   "b03",
+   "A river of blood"
+  ],
+  [
+   "b07",
+   "Hunted by your immune system"
+  ],
+  [
+   "b11",
+   "Inside the heart"
+  ],
+  [
+   "b14",
+   "The lungs"
+  ],
+  [
+   "b16",
+   "The brain"
+  ],
+  [
+   "b19c",
+   "Kidneys and liver"
+  ],
+  [
+   "b20",
+   "Stomach acid"
+  ],
+  [
+   "b23",
+   "The guts and their bacteria"
+  ],
+  [
+   "b27",
+   "Skin and face mites"
+  ],
+  [
+   "b29",
+   "Back to normal size"
+  ]
+ ],
+ "short": {
+  "header": "What if you shrank inside your own body?",
+  "scenes": [
+   {
+    "id": "bx1",
+    "say": "Shrink down inside your own body, and your own immune system comes after you.",
+    "bg": "blood",
+    "cam": {
+     "z0": 1.06,
+     "z1": 1.0
+    },
+    "sfx": [
+     {
+      "at": "@Shrink",
+      "name": "whooshup",
+      "vol": 0.5
+     },
+     {
+      "at": "@immune",
+      "name": "wrong",
+      "vol": 0.45
+     }
+    ],
+    "items": [
+     {
+      "type": "redcell",
+      "x": 150,
+      "y": 150,
+      "r": 55,
+      "tilt": 0.2,
+      "in": 0
+     },
+     {
+      "type": "redcell",
+      "x": 547,
+      "y": 383,
+      "r": 67,
+      "tilt": 0.35,
+      "in": 0
+     },
+     {
+      "type": "redcell",
+      "x": 944,
+      "y": 616,
+      "r": 79,
+      "tilt": 0.5,
+      "in": 0
+     },
+     {
+      "type": "redcell",
+      "x": 1341,
+      "y": 849,
+      "r": 55,
+      "tilt": 0.6499999999999999,
+      "in": 0
+     },
+     {
+      "type": "redcell",
+      "x": 1738,
+      "y": 322,
+      "r": 67,
+      "tilt": 0.2,
+      "in": 0
+     },
+     {
+      "type": "whitecell",
+      "x": 960,
+      "y": 560,
+      "r": 200,
+      "angry": true,
+      "in": "@immune"
+     }
+    ]
+   },
+   "b07",
+   "b08",
+   "b09",
+   {
+    "id": "bo1",
+    "say": "Full video on the channel.",
+    "bg": "blue",
+    "ground": 900,
+    "hold": 0.6,
+    "items": [
+     {
+      "type": "guy",
+      "x": 600,
+      "y": 900,
+      "pose": "shrug",
+      "face": "smirk",
+      "keys": [
+       {
+        "at": "@full",
+        "pose": "pointUp",
+        "face": "excited"
+       }
+      ]
+     },
+     {
+      "type": "text",
+      "text": "FULL VIDEO\nON THE CHANNEL",
+      "font": "title",
+      "size": 96,
+      "color": "#2f7fb8",
+      "outline": "#1f1d1a",
+      "x": 1250,
+      "y": 450,
+      "in": "@full"
+     }
+    ]
+   }
+  ]
+ },
+ "extra_shorts": [
+  {
+   "header": "What is inside your stomach?",
+   "title": "Why doesn't your stomach digest itself? 🤢 #whatif #body",
+   "description": "Stomach acid can dissolve metal. So why are you still here? Full video on the channel! #whatif #humanbody #science #animation",
+   "scenes": [
+    "b20",
+    "b21",
+    "b25",
+    {
+     "id": "bo2",
+     "say": "And it gets weirder. Full video on the channel.",
+     "bg": "blue",
+     "ground": 900,
+     "hold": 0.6,
+     "items": [
+      {
+       "type": "guy",
+       "x": 600,
+       "y": 900,
+       "pose": "shrug",
+       "face": "smirk",
+       "keys": [
+        {
+         "at": "@full",
+         "pose": "pointUp",
+         "face": "excited"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "text": "FULL VIDEO\nON THE CHANNEL",
+       "font": "title",
+       "size": 96,
+       "color": "#2f7fb8",
+       "outline": "#1f1d1a",
+       "x": 1250,
+       "y": 450,
+       "in": "@full"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "thumb": {
+  "bg": "blood",
+  "items": [
+   {
+    "type": "redcell",
+    "x": 150,
+    "y": 120,
+    "r": 55,
+    "tilt": 0.2,
+    "in": 0
+   },
+   {
+    "type": "redcell",
+    "x": 547,
+    "y": 353,
+    "r": 67,
+    "tilt": 0.35,
+    "in": 0
+   },
+   {
+    "type": "redcell",
+    "x": 944,
+    "y": 586,
+    "r": 79,
+    "tilt": 0.5,
+    "in": 0
+   },
+   {
+    "type": "redcell",
+    "x": 1341,
+    "y": 819,
+    "r": 55,
+    "tilt": 0.6499999999999999,
+    "in": 0
+   },
+   {
+    "type": "redcell",
+    "x": 1738,
+    "y": 292,
+    "r": 67,
+    "tilt": 0.2,
+    "in": 0
+   },
+   {
+    "type": "redcell",
+    "x": 485,
+    "y": 525,
+    "r": 79,
+    "tilt": 0.35,
+    "in": 0
+   },
+   {
+    "type": "whitecell",
+    "x": 1350,
+    "y": 560,
+    "r": 300,
+    "angry": true
+   },
+   {
+    "type": "guy",
+    "x": 470,
+    "y": 900,
+    "s": 1.1,
+    "pose": "scared",
+    "face": "scared",
+    "acc": [
+     "helmet"
+    ],
+    "shirt": "#4fc3f7"
+   },
+   {
+    "type": "text",
+    "text": "IT'S\nHUNTING\nME",
+    "font": "title",
+    "size": 130,
+    "color": "#ffd54a",
+    "outline": "#1f1d1a",
+    "x": 520,
+    "y": 300
+   }
+  ]
+ },
+ "meta": {
+  "titles": [
+   "What If You Shrank and Traveled Inside Your Body?",
+   "I Shrank Down and Traveled Inside the Human Body (Animated)",
+   "A Journey Inside Your Own Body"
+  ],
+  "description": "What if you shrank to the size of a cell and took a trip through your own body?\n\nIn this animated what-if, we surf through blood with 25 trillion red blood cells, squeeze through capillaries, get chased by a white blood cell, ride through the heart's valves, visit the lungs' 480 million air sacs and the brain's 86 billion neurons, dodge stomach acid, explore the villi of the small intestine, meet 38 trillion gut bacteria, and run into the mites living on your face.\n\nChapters\n0:00 The challenge\nNumbers are rounded estimates.\n\nWhich part of your body would you visit first? Tell me in the comments!\n\n#whatif #humanbody #science #biology #animation",
+  "tags": [
+   "what if",
+   "inside the human body",
+   "journey through the body",
+   "human body",
+   "red blood cells",
+   "white blood cells",
+   "immune system",
+   "heart",
+   "lungs",
+   "brain",
+   "neurons",
+   "gut bacteria",
+   "biology",
+   "science",
+   "stick figure animation",
+   "hypothetical"
+  ],
+  "short_title": "Your immune system would hunt you 😱 #whatif #body",
+  "short_description": "Shrink down inside your body and a white blood cell comes for you. Full video on the channel! #whatif #immunesystem #biology #animation",
+  "pinned_comment": "Somewhere inside you right now, a white blood cell is eating a bacterium. Which part of your body would you visit first? 🔬👇"
+ }
+}
