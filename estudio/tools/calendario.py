@@ -26,7 +26,9 @@ CHANNEL = 'Beanie Ponders'
 START = dt.date(2026, 12, 12)  # dia 1: o longo e o Short 1 do episódio 1 saíram neste dia
 LONG_TIME = '18:00'   # hora de Portugal; 13:00 em Nova Iorque
 SHORT_TIME = '20:00'  # 15:00 em Nova Iorque; depois do longo
-LAST = ['ep05-last-person']  # tema parecido com um texto conhecido: fica para o fim
+# tema parecido com um texto conhecido: vai mais para o fim, mas fica fixo depois do ep26
+# (os ficheiros HD dele já foram entregues como D51/D52; os episódios novos vão para depois)
+AFTER = {'ep05-last-person': 'ep26-deep-dive'}
 WEEKDAYS = ['segunda', 'terça', 'quarta', 'quinta', 'sexta', 'sábado', 'domingo']
 
 HASHTAG = re.compile(r'#\w+')
@@ -57,7 +59,12 @@ def load():
             if os.path.exists(mp):
                 ep['meta'] = {**ep.get('meta', {}), **json.load(open(mp))}
             eps.append(ep)
-    eps.sort(key=lambda e: e['id'] in LAST)
+    for eid, anchor in AFTER.items():
+        moved = [e for e in eps if e['id'] == eid]
+        ids = [e['id'] for e in eps]
+        if moved and anchor in ids:
+            eps.remove(moved[0])
+            eps.insert([e['id'] for e in eps].index(anchor) + 1, moved[0])
     return eps
 
 

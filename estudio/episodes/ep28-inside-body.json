@@ -5061,11 +5061,11 @@
     "type": "text",
     "text": "IT'S\nHUNTING\nME",
     "font": "title",
-    "size": 130,
+    "size": 120,
     "color": "#ffd54a",
     "outline": "#1f1d1a",
-    "x": 520,
-    "y": 300
+    "x": 540,
+    "y": 235
    }
   ]
  },
