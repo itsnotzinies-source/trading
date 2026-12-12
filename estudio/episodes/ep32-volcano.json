@@ -397,13 +397,13 @@
     },
     {
      "type": "text",
-     "text": "PIZZA OVEN × SEVERAL",
+     "text": "SEVERAL TIMES\nA PIZZA OVEN",
      "font": "title",
      "size": 60,
      "color": "#ffd54a",
      "outline": "#1f1d1a",
      "x": 1400,
-     "y": 380,
+     "y": 400,
      "in": "@pizza"
     }
    ]
@@ -903,11 +903,11 @@
      "type": "text",
      "text": "YOU WOULDN'T SINK",
      "font": "title",
-     "size": 90,
+     "size": 80,
      "color": "#ffd54a",
      "outline": "#1f1d1a",
-     "x": 960,
-     "y": 160,
+     "x": 1450,
+     "y": 200,
      "in": "@sink",
      "out": "@three"
     },
@@ -915,23 +915,23 @@
      "type": "text",
      "text": "LAVA ≈ 3× DENSER\nTHAN WATER",
      "font": "title",
-     "size": 80,
+     "size": 76,
      "color": "#ff7043",
      "outline": "#1f1d1a",
-     "x": 960,
-     "y": 190,
+     "x": 1450,
+     "y": 220,
      "in": "@three",
      "out": "@mud"
     },
     {
      "type": "text",
-     "text": "LIKE HOT, THICK MUD",
+     "text": "LIKE HOT,\nTHICK MUD",
      "font": "title",
      "size": 80,
      "color": "#ffd54a",
      "outline": "#1f1d1a",
-     "x": 960,
-     "y": 190,
+     "x": 1450,
+     "y": 220,
      "in": "@mud"
     }
    ]
@@ -1347,7 +1347,7 @@
      "x": 1250,
      "y": 320,
      "in": "@hundreds",
-     "out": "@car"
+     "out": "@five"
     },
     {
      "type": "text",
@@ -2946,44 +2946,44 @@
      "type": "text",
      "text": "NO SINKING",
      "font": "title",
-     "size": 70,
+     "size": 64,
      "color": "#ffd54a",
      "outline": "#1f1d1a",
      "x": 600,
-     "y": 200,
+     "y": 160,
      "in": "@sink"
     },
     {
      "type": "text",
      "text": "FURNACE-HOT CRUST",
      "font": "title",
-     "size": 70,
+     "size": 64,
      "color": "#ff7043",
      "outline": "#1f1d1a",
      "x": 600,
-     "y": 300,
+     "y": 250,
      "in": "@furnace"
     },
     {
      "type": "text",
      "text": "TOXIC GAS",
      "font": "title",
-     "size": 70,
+     "size": 64,
      "color": "#c5e1a5",
      "outline": "#1f1d1a",
      "x": 600,
-     "y": 400,
+     "y": 340,
      "in": "@toxic"
     },
     {
      "type": "text",
      "text": "ASH · GAS · CLOUDS OF FIRE",
      "font": "title",
-     "size": 70,
+     "size": 64,
      "color": "#e53935",
      "outline": "#1f1d1a",
-     "x": 960,
-     "y": 560,
+     "x": 640,
+     "y": 430,
      "in": "@ash"
     }
    ]
