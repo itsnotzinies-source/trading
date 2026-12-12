@@ -47,7 +47,7 @@
    },
    {
     "type": "guy",
-    "x": 600,
+    "x": 560,
     "y": 935,
     "s": 0.85,
     "pose": "wave",
@@ -55,7 +55,7 @@
    },
    {
     "type": "dog",
-    "x": 760,
+    "x": 715,
     "y": 935,
     "s": 0.5,
     "flip": true,
@@ -63,24 +63,24 @@
    },
    {
     "type": "text",
-    "text": "WHAT IF DOODLES",
+    "text": "BEANIE PONDERS",
     "font": "title",
     "size": 150,
     "color": "#f2a541",
     "outline": "#1f1d1a",
-    "x": 1340,
+    "x": 1290,
     "y": 650
    },
    {
     "type": "text",
-    "text": "new animated what-ifs every week",
-    "size": 62,
-    "x": 1340,
+    "text": "hand-drawn what-ifs, explained with real science",
+    "size": 54,
+    "x": 1290,
     "y": 790
    },
    {
     "type": "fullmoon",
-    "x": 1995,
+    "x": 2010,
     "y": 560,
     "r": 48,
     "glow": false,
@@ -88,14 +88,14 @@
    },
    {
     "type": "rocket",
-    "x": 2000,
-    "y": 770,
+    "x": 2050,
+    "y": 760,
     "s": 0.55,
     "rot": 25
    },
    {
     "type": "planet",
-    "x": 1900,
+    "x": 1930,
     "y": 870,
     "r": 45,
     "color": "#e07040",
