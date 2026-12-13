@@ -196,7 +196,7 @@
      "size": 80,
      "color": "#ffd54a",
      "outline": "#1f1d1a",
-     "x": 960,
+     "x": 640,
      "y": 170,
      "in": "@actually",
      "out": "@2021"
@@ -236,7 +236,7 @@
      "size": 70,
      "color": "#ffffff",
      "outline": "#1f1d1a",
-     "x": 960,
+     "x": 640,
      "y": 170,
      "in": "@2021",
      "out": "@scooped"
@@ -836,7 +836,7 @@
      "size": 100,
      "color": "#66bb6a",
      "outline": "#1f1d1a",
-     "x": 1400,
+     "x": 1300,
      "y": 260,
      "in": "@good"
     },
@@ -844,10 +844,10 @@
      "type": "text",
      "text": "IT CAN'T SWALLOW YOU",
      "font": "title",
-     "size": 64,
+     "size": 60,
      "color": "#ffd54a",
      "outline": "#1f1d1a",
-     "x": 1400,
+     "x": 1300,
      "y": 420,
      "in": "@swallow"
     }
