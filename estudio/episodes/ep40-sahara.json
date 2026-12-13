@@ -1,0 +1,3351 @@
+{
+ "id": "ep40-sahara",
+ "title": "What If You Got Lost in the Sahara Desert?",
+ "voice": "am_michael",
+ "speed": 1.05,
+ "accent": "#e8a33d",
+ "captions": "long",
+ "music": {
+  "mood": "tense",
+  "seed": 340,
+  "vol": 0.07
+ },
+ "scenes": [
+  {
+   "id": "s01",
+   "bg": "desert",
+   "ground": 900,
+   "say": "You wake up next to a broken-down car. In every direction, there's nothing but sand, all the way to the horizon. The sun is barely up, and it's already hot. You have one bottle of water, and no phone signal. What if you got lost in the Sahara Desert?",
+   "cam": {
+    "z0": 1.1,
+    "z1": 1.0
+   },
+   "sfx": [
+    {
+     "at": "@broken",
+     "name": "thud",
+     "vol": 0.45
+    },
+    {
+     "at": "@sand",
+     "name": "whoosh",
+     "vol": 0.35
+    },
+    {
+     "at": "@hot",
+     "name": "fire",
+     "vol": 0.4
+    },
+    {
+     "at": "@bottle",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@signal",
+     "name": "wrong",
+     "vol": 0.45
+    },
+    {
+     "at": "@Sahara",
+     "name": "drumroll",
+     "vol": 0.35
+    }
+   ],
+   "items": [
+    {
+     "type": "dunes",
+     "x": 0,
+     "y": 640,
+     "h": 300,
+     "in": 0
+    },
+    {
+     "type": "sun",
+     "x": 1650,
+     "y": 170,
+     "in": 0
+    },
+    {
+     "type": "car",
+     "x": 1250,
+     "y": 900,
+     "s": 1.5,
+     "color": "#90a4ae",
+     "in": 0
+    },
+    {
+     "type": "bottle",
+     "x": 820,
+     "y": 800,
+     "s": 0.5,
+     "color": "#4fc3f7",
+     "in": "@bottle"
+    },
+    {
+     "type": "guy",
+     "x": 650,
+     "y": 900,
+     "pose": "lie",
+     "face": "sleepy",
+     "keys": [
+      {
+       "at": "@sand",
+       "pose": "stand",
+       "face": "worried"
+      },
+      {
+       "at": "@hot",
+       "pose": "facepalm",
+       "face": "tired"
+      },
+      {
+       "at": "@signal",
+       "pose": "phone",
+       "face": "worried"
+      },
+      {
+       "at": "@Sahara",
+       "pose": "shock",
+       "face": "shock"
+      }
+     ],
+     "shirt": "#f5f5f5"
+    },
+    {
+     "type": "text",
+     "text": "NO SIGNAL",
+     "font": "title",
+     "size": 90,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 330,
+     "in": "@signal",
+     "out": "@Sahara"
+    },
+    {
+     "type": "text",
+     "text": "LOST IN THE SAHARA",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 330,
+     "in": "@Sahara"
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "bg": "desert",
+   "ground": 900,
+   "say": "We'll find out how long you could actually last, what the people who survive out here do differently, and meet a man who was lost in the Sahara for nine days. And we'll see why this desert used to be green, with lakes full of hippos.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@long",
+     "name": "tick",
+     "vol": 0.4
+    },
+    {
+     "at": "@survive",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@nine",
+     "name": "drumroll",
+     "vol": 0.4
+    },
+    {
+     "at": "@green",
+     "name": "sparkle",
+     "vol": 0.45
+    },
+    {
+     "at": "@hippos",
+     "name": "boing",
+     "vol": 0.5
+    }
+   ],
+   "items": [
+    {
+     "type": "dunes",
+     "x": 0,
+     "y": 640,
+     "h": 300,
+     "in": 0
+    },
+    {
+     "type": "sun",
+     "x": 1650,
+     "y": 170,
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "HOW LONG COULD YOU LAST?",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 330,
+     "in": "@long",
+     "out": "@nine"
+    },
+    {
+     "type": "text",
+     "text": "LOST FOR 9 DAYS",
+     "font": "title",
+     "size": 100,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 330,
+     "in": "@nine",
+     "out": "@green"
+    },
+    {
+     "type": "hippo",
+     "x": 1300,
+     "y": 900,
+     "in": "@hippos"
+    },
+    {
+     "type": "text",
+     "text": "A GREEN SAHARA?",
+     "font": "title",
+     "size": 100,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 330,
+     "in": "@green"
+    },
+    {
+     "type": "guy",
+     "x": 600,
+     "y": 900,
+     "pose": "think",
+     "face": "think",
+     "keys": [
+      {
+       "at": "@hippos",
+       "pose": "shock",
+       "face": "wow"
+      }
+     ],
+     "shirt": "#f5f5f5"
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "bg": "paper",
+   "say": "First, how big is it? The Sahara is the largest hot desert on Earth. It covers around nine million square kilometers, roughly the size of the United States, and stretches across parts of about eleven countries in North Africa.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@big",
+     "name": "boing",
+     "vol": 0.4
+    },
+    {
+     "at": "@largest",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@nine",
+     "name": "ding",
+     "vol": 0.5
+    },
+    {
+     "at": "@United",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@eleven",
+     "name": "ding",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "globe",
+     "x": 650,
+     "y": 520,
+     "r": 260,
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "LARGEST HOT DESERT",
+     "font": "title",
+     "size": 80,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 260,
+     "in": "@largest",
+     "out": "@nine"
+    },
+    {
+     "type": "bignum",
+     "x": 1350,
+     "y": 480,
+     "value": 9,
+     "prefix": "~",
+     "suffix": " million km²",
+     "size": 110,
+     "color": "#ff7043",
+     "in": "@nine"
+    },
+    {
+     "type": "text",
+     "text": "≈ THE SIZE OF THE USA",
+     "font": "title",
+     "size": 70,
+     "color": "#1f1d1a",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 660,
+     "in": "@United",
+     "out": "@eleven"
+    },
+    {
+     "type": "text",
+     "text": "~11 COUNTRIES",
+     "font": "title",
+     "size": 80,
+     "color": "#1f1d1a",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 660,
+     "in": "@eleven"
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "bg": "desert",
+   "ground": 900,
+   "say": "And here's a surprise: most of the Sahara isn't sand dunes at all. Only about a quarter of it is sand. The rest is rocky plateaus, gravel plains and even mountains. But where there are dunes, some tower more than one hundred and fifty meters high.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "sfx": [
+    {
+     "at": "@surprise",
+     "name": "magic",
+     "vol": 0.4
+    },
+    {
+     "at": "@quarter",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@rocky",
+     "name": "thud",
+     "vol": 0.4
+    },
+    {
+     "at": "@mountains",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@hundred",
+     "name": "boing",
+     "vol": 0.5
+    }
+   ],
+   "items": [
+    {
+     "type": "sun",
+     "x": 1650,
+     "y": 170,
+     "in": 0
+    },
+    {
+     "type": "rock",
+     "x": 500,
+     "y": 900,
+     "in": "@rocky"
+    },
+    {
+     "type": "rock",
+     "x": 700,
+     "y": 900,
+     "s": 0.7,
+     "in": "@rocky"
+    },
+    {
+     "type": "mountain",
+     "x": 1500,
+     "y": 900,
+     "in": "@mountains",
+     "out": "@hundred"
+    },
+    {
+     "type": "text",
+     "text": "ONLY ~1/4 IS SAND",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 300,
+     "in": "@quarter",
+     "out": "@hundred"
+    },
+    {
+     "type": "dunes",
+     "x": 0,
+     "y": 520,
+     "h": 380,
+     "in": "@hundred"
+    },
+    {
+     "type": "text",
+     "text": "150+ M TALL DUNES",
+     "font": "title",
+     "size": 100,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 300,
+     "in": "@hundred"
+    },
+    {
+     "type": "guy",
+     "x": 380,
+     "y": 900,
+     "pose": "stand",
+     "face": "wow",
+     "shirt": "#f5f5f5",
+     "s": 0.7
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "bg": "desert",
+   "ground": 900,
+   "say": "Then there's the heat. On a summer afternoon, the air can climb past forty degrees Celsius, and sometimes above fifty. The sand itself gets even hotter, over seventy degrees, hot enough to burn bare feet in seconds.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06,
+    "shake": 0.2
+   },
+   "sfx": [
+    {
+     "at": "@heat",
+     "name": "fire",
+     "vol": 0.45
+    },
+    {
+     "at": "@forty",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@fifty",
+     "name": "alarm",
+     "vol": 0.4
+    },
+    {
+     "at": "@sand",
+     "name": "fire",
+     "vol": 0.45
+    },
+    {
+     "at": "@seventy",
+     "name": "alarm",
+     "vol": 0.45
+    },
+    {
+     "at": "@burn",
+     "name": "boing",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "dunes",
+     "x": 0,
+     "y": 640,
+     "h": 300,
+     "in": 0
+    },
+    {
+     "type": "sun",
+     "x": 1650,
+     "y": 170,
+     "in": 0,
+     "r": 110
+    },
+    {
+     "type": "thermo",
+     "x": 1350,
+     "y": 700,
+     "from": 0.4,
+     "to": 0.85,
+     "dur": 2.5,
+     "in": "@heat"
+    },
+    {
+     "type": "text",
+     "text": "40–50 °C AIR",
+     "font": "title",
+     "size": 90,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 260,
+     "in": "@forty",
+     "out": "@sand"
+    },
+    {
+     "type": "text",
+     "text": "70+ °C SAND",
+     "font": "title",
+     "size": 100,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 260,
+     "in": "@seventy"
+    },
+    {
+     "type": "guy",
+     "x": 650,
+     "y": 900,
+     "pose": "tired",
+     "face": "tired",
+     "keys": [
+      {
+       "at": "@burn",
+       "pose": "jump",
+       "face": "shock"
+      }
+     ],
+     "shirt": "#f5f5f5"
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "bg": "desert",
+   "ground": 900,
+   "say": "Your body fights back the only way it can: by sweating. Walking in that heat, you could lose around a liter of sweat every hour. And because the air is so dry, the sweat evaporates almost instantly, so you might not even realize how much water you're losing.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@sweating",
+     "name": "bubble",
+     "vol": 0.4
+    },
+    {
+     "at": "@liter",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@dry",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@instantly",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@losing",
+     "name": "wrong",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "dunes",
+     "x": 0,
+     "y": 640,
+     "h": 300,
+     "in": 0
+    },
+    {
+     "type": "sun",
+     "x": 1650,
+     "y": 170,
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 700,
+     "y": 900,
+     "pose": "walk",
+     "face": "tired",
+     "shirt": "#f5f5f5"
+    },
+    {
+     "type": "drop",
+     "x": 760,
+     "y": 560,
+     "r": 22,
+     "in": "@sweating",
+     "out": "@dry"
+    },
+    {
+     "type": "bignum",
+     "x": 1350,
+     "y": 450,
+     "value": 1,
+     "prefix": "~",
+     "suffix": " L / hour",
+     "size": 110,
+     "color": "#4fc3f7",
+     "label": "OF SWEAT",
+     "in": "@liter",
+     "out": "@dry"
+    },
+    {
+     "type": "text",
+     "text": "DRY AIR = INVISIBLE SWEAT",
+     "font": "title",
+     "size": 70,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1250,
+     "y": 300,
+     "in": "@dry"
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "bg": "desert",
+   "ground": 900,
+   "say": "Lose just two percent of your body's water and you'll feel thirsty and weaker. Lose more, and headaches, dizziness and confusion set in. If your body temperature climbs past about forty degrees, you can get heatstroke, which is a medical emergency.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "sfx": [
+    {
+     "at": "@two",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@thirsty",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@headaches",
+     "name": "thud",
+     "vol": 0.4
+    },
+    {
+     "at": "@dizziness",
+     "name": "glitch",
+     "vol": 0.4
+    },
+    {
+     "at": "@confusion",
+     "name": "glitch",
+     "vol": 0.4
+    },
+    {
+     "at": "@heatstroke",
+     "name": "alarm",
+     "vol": 0.5
+    }
+   ],
+   "items": [
+    {
+     "type": "dunes",
+     "x": 0,
+     "y": 640,
+     "h": 300,
+     "in": 0
+    },
+    {
+     "type": "sun",
+     "x": 1650,
+     "y": 170,
+     "in": 0
+    },
+    {
+     "type": "checklist",
+     "x": 1350,
+     "y": 480,
+     "w": 520,
+     "items": [
+      "2%: thirsty, weaker",
+      "More: headache",
+      "Dizziness",
+      "Confusion"
+     ],
+     "step": 1.6,
+     "in": "@two",
+     "out": "@heatstroke"
+    },
+    {
+     "type": "guy",
+     "x": 650,
+     "y": 900,
+     "pose": "tired",
+     "face": "tired",
+     "keys": [
+      {
+       "at": "@dizziness",
+       "pose": "stand",
+       "face": "dizzy"
+      },
+      {
+       "at": "@heatstroke",
+       "pose": "sitSad",
+       "face": "dizzy"
+      }
+     ],
+     "shirt": "#f5f5f5"
+    },
+    {
+     "type": "text",
+     "text": "HEATSTROKE",
+     "font": "title",
+     "size": 110,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 400,
+     "in": "@heatstroke"
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "bg": "desert",
+   "ground": 900,
+   "say": "So how long would you last without water? Resting in the shade, maybe a couple of days. Walking under the midday sun, far less. That's why the choices you make in the first few hours matter more than anything else.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@long",
+     "name": "tick",
+     "vol": 0.4
+    },
+    {
+     "at": "@shade",
+     "name": "whoosh",
+     "vol": 0.35
+    },
+    {
+     "at": "@couple",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@less",
+     "name": "wrong",
+     "vol": 0.45
+    },
+    {
+     "at": "@choices",
+     "name": "chime",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "dunes",
+     "x": 0,
+     "y": 640,
+     "h": 300,
+     "in": 0
+    },
+    {
+     "type": "sun",
+     "x": 1650,
+     "y": 170,
+     "in": 0
+    },
+    {
+     "type": "car",
+     "x": 1350,
+     "y": 900,
+     "s": 1.5,
+     "color": "#90a4ae",
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 1250,
+     "y": 900,
+     "pose": "sit",
+     "face": "tired",
+     "keys": [
+      {
+       "at": "@Walking",
+       "pose": "walk",
+       "face": "tired"
+      }
+     ],
+     "shirt": "#f5f5f5"
+    },
+    {
+     "type": "text",
+     "text": "IN THE SHADE: ~2 DAYS",
+     "font": "title",
+     "size": 80,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 800,
+     "y": 300,
+     "in": "@couple",
+     "out": "@less"
+    },
+    {
+     "type": "text",
+     "text": "WALKING IN THE SUN: FAR LESS",
+     "font": "title",
+     "size": 70,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 800,
+     "y": 300,
+     "in": "@less",
+     "out": "@choices"
+    },
+    {
+     "type": "text",
+     "text": "THE FIRST HOURS MATTER",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 800,
+     "y": 300,
+     "in": "@choices"
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "bg": "desert",
+   "ground": 900,
+   "say": "Rule number one: stay with your vehicle. A car is much easier to spot from the air than a person, it gives you shade, and it holds your supplies. Many people who walk off alone, trying to find help, are never found.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@one",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@stay",
+     "name": "chime",
+     "vol": 0.45
+    },
+    {
+     "at": "@spot",
+     "name": "whooshup",
+     "vol": 0.4
+    },
+    {
+     "at": "@shade",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@supplies",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@never",
+     "name": "wrong",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "dunes",
+     "x": 0,
+     "y": 640,
+     "h": 300,
+     "in": 0
+    },
+    {
+     "type": "sun",
+     "x": 1650,
+     "y": 170,
+     "in": 0
+    },
+    {
+     "type": "car",
+     "x": 1100,
+     "y": 900,
+     "s": 1.5,
+     "color": "#90a4ae",
+     "in": 0
+    },
+    {
+     "type": "plane",
+     "x": 1500,
+     "y": 200,
+     "in": "@spot",
+     "to": [
+      {
+       "at": "@spot",
+       "x": 1700
+      },
+      {
+       "at": "@supplies",
+       "x": 400
+      }
+     ]
+    },
+    {
+     "type": "guy",
+     "x": 850,
+     "y": 900,
+     "pose": "point",
+     "face": "determined",
+     "keys": [
+      {
+       "at": "@never",
+       "pose": "shrug",
+       "face": "worried"
+      }
+     ],
+     "shirt": "#f5f5f5"
+    },
+    {
+     "type": "text",
+     "text": "RULE 1: STAY WITH THE CAR",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 380,
+     "in": "@one"
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "bg": "desert",
+   "ground": 900,
+   "say": "Rule two: never move in the middle of the day. Rest in the shade from late morning until late afternoon, and save any walking or digging for the cool hours, around dawn and after sunset. Even sitting on the ground can cook you, so sit on something.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@two",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@never",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@shade",
+     "name": "whoosh",
+     "vol": 0.35
+    },
+    {
+     "at": "@dawn",
+     "name": "chime",
+     "vol": 0.4
+    },
+    {
+     "at": "@sunset",
+     "name": "chime",
+     "vol": 0.4
+    },
+    {
+     "at": "@cook",
+     "name": "fire",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "dunes",
+     "x": 0,
+     "y": 640,
+     "h": 300,
+     "in": 0
+    },
+    {
+     "type": "sun",
+     "x": 1650,
+     "y": 170,
+     "in": 0
+    },
+    {
+     "type": "car",
+     "x": 1300,
+     "y": 900,
+     "s": 1.5,
+     "color": "#90a4ae",
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 1150,
+     "y": 900,
+     "pose": "sit",
+     "face": "tired",
+     "shirt": "#f5f5f5"
+    },
+    {
+     "type": "text",
+     "text": "RULE 2: NO MIDDAY WALKING",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 800,
+     "y": 330,
+     "in": "@two",
+     "out": "@dawn"
+    },
+    {
+     "type": "text",
+     "text": "MOVE AT DAWN & DUSK",
+     "font": "title",
+     "size": 90,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 800,
+     "y": 330,
+     "in": "@dawn",
+     "out": "@cook"
+    },
+    {
+     "type": "text",
+     "text": "DON'T SIT ON HOT SAND",
+     "font": "title",
+     "size": 80,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 800,
+     "y": 330,
+     "in": "@cook"
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "bg": "desert",
+   "ground": 900,
+   "say": "Rule three: cover up. It sounds backwards, but loose, light-colored clothing keeps the sun off your skin and slows down how fast you lose sweat. That's why the Tuareg, nomads who have lived in the Sahara for centuries, wear long robes and wrap their heads in cloth.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@three",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@backwards",
+     "name": "boing",
+     "vol": 0.4
+    },
+    {
+     "at": "@loose",
+     "name": "whoosh",
+     "vol": 0.35
+    },
+    {
+     "at": "@slows",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@Tuareg",
+     "name": "chime",
+     "vol": 0.45
+    },
+    {
+     "at": "@robes",
+     "name": "whoosh",
+     "vol": 0.35
+    }
+   ],
+   "items": [
+    {
+     "type": "dunes",
+     "x": 0,
+     "y": 640,
+     "h": 300,
+     "in": 0
+    },
+    {
+     "type": "sun",
+     "x": 1650,
+     "y": 170,
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "RULE 3: COVER UP",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 300,
+     "in": "@three",
+     "out": "@Tuareg"
+    },
+    {
+     "type": "guy",
+     "x": 700,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@loose",
+       "pose": "present",
+       "face": "proud"
+      }
+     ],
+     "shirt": "#eceff1"
+    },
+    {
+     "type": "camel",
+     "x": 1300,
+     "y": 900,
+     "in": "@Tuareg"
+    },
+    {
+     "type": "guy",
+     "x": 1150,
+     "y": 900,
+     "pose": "stand",
+     "face": "happy",
+     "shirt": "#1e3a8a",
+     "in": "@Tuareg"
+    },
+    {
+     "type": "text",
+     "text": "LIKE DESERT NOMADS",
+     "font": "title",
+     "size": 90,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 300,
+     "in": "@Tuareg"
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "bg": "desert",
+   "ground": 900,
+   "say": "Rule four might surprise you: drink your water. People have died with water still in their bottles, because they were saving it. Your body can't store water for later, so survival experts say: ration your sweat, not your water.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@four",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@surprise",
+     "name": "magic",
+     "vol": 0.4
+    },
+    {
+     "at": "@drink",
+     "name": "bubble",
+     "vol": 0.45
+    },
+    {
+     "at": "@died",
+     "name": "thud",
+     "vol": 0.4
+    },
+    {
+     "at": "@store",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@ration",
+     "name": "chime",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "dunes",
+     "x": 0,
+     "y": 640,
+     "h": 300,
+     "in": 0
+    },
+    {
+     "type": "sun",
+     "x": 1650,
+     "y": 170,
+     "in": 0
+    },
+    {
+     "type": "bottle",
+     "x": 1300,
+     "y": 760,
+     "s": 0.8,
+     "color": "#4fc3f7",
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 700,
+     "y": 900,
+     "pose": "hold",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@died",
+       "pose": "stand",
+       "face": "worried"
+      },
+      {
+       "at": "@ration",
+       "pose": "point",
+       "face": "determined"
+      }
+     ],
+     "shirt": "#f5f5f5"
+    },
+    {
+     "type": "text",
+     "text": "RULE 4: DRINK IT",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 300,
+     "in": "@four",
+     "out": "@ration"
+    },
+    {
+     "type": "text",
+     "text": "RATION SWEAT, NOT WATER",
+     "font": "title",
+     "size": 80,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 300,
+     "in": "@ration"
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "bg": "desertnight",
+   "ground": 900,
+   "say": "When night falls, things change fast. With dry air and no clouds to trap the heat, the temperature can plunge. In winter, some desert nights drop close to freezing. After a scorching day, you could find yourself shivering.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@night",
+     "name": "chime",
+     "vol": 0.4
+    },
+    {
+     "at": "@fast",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@plunge",
+     "name": "whoosh",
+     "vol": 0.45
+    },
+    {
+     "at": "@freezing",
+     "name": "freeze",
+     "vol": 0.45
+    },
+    {
+     "at": "@shivering",
+     "name": "freeze",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "dunes",
+     "x": 0,
+     "y": 640,
+     "h": 300,
+     "in": 0,
+     "color": "#a88a5c"
+    },
+    {
+     "type": "moon",
+     "x": 1600,
+     "y": 180,
+     "in": 0
+    },
+    {
+     "type": "thermo",
+     "x": 1350,
+     "y": 700,
+     "from": 0.8,
+     "to": 0.15,
+     "dur": 3,
+     "in": "@plunge"
+    },
+    {
+     "type": "text",
+     "text": "TEMPERATURE PLUNGES",
+     "font": "title",
+     "size": 80,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 260,
+     "in": "@plunge",
+     "out": "@freezing"
+    },
+    {
+     "type": "text",
+     "text": "CLOSE TO FREEZING",
+     "font": "title",
+     "size": 90,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 260,
+     "in": "@freezing"
+    },
+    {
+     "type": "guy",
+     "x": 650,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@shivering",
+       "pose": "shiver",
+       "face": "worried"
+      }
+     ],
+     "shirt": "#f5f5f5"
+    }
+   ]
+  },
+  {
+   "id": "s14",
+   "bg": "desert",
+   "ground": 900,
+   "say": "During the day, you might see a shimmering lake on the horizon. It isn't there. That's a mirage. Air near the hot ground bends light coming from the sky, so what looks like water is actually a reflection of the blue sky itself.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "sfx": [
+    {
+     "at": "@lake",
+     "name": "bubble",
+     "vol": 0.45
+    },
+    {
+     "at": "@there",
+     "name": "wrong",
+     "vol": 0.45
+    },
+    {
+     "at": "@mirage",
+     "name": "magic",
+     "vol": 0.5
+    },
+    {
+     "at": "@bends",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@reflection",
+     "name": "sparkle",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "dunes",
+     "x": 0,
+     "y": 700,
+     "h": 220,
+     "in": 0
+    },
+    {
+     "type": "sun",
+     "x": 1650,
+     "y": 170,
+     "in": 0
+    },
+    {
+     "type": "mirage",
+     "x": 1250,
+     "y": 700,
+     "w": 700,
+     "h": 70,
+     "in": "@lake"
+    },
+    {
+     "type": "guy",
+     "x": 500,
+     "y": 900,
+     "pose": "pointBack",
+     "face": "wow",
+     "keys": [
+      {
+       "at": "@there",
+       "pose": "shock",
+       "face": "shock"
+      },
+      {
+       "at": "@bends",
+       "pose": "think",
+       "face": "think"
+      }
+     ],
+     "dir": 1,
+     "shirt": "#f5f5f5"
+    },
+    {
+     "type": "text",
+     "text": "MIRAGE",
+     "font": "title",
+     "size": 120,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 1250,
+     "y": 320,
+     "in": "@mirage",
+     "out": "@reflection"
+    },
+    {
+     "type": "text",
+     "text": "IT'S THE SKY",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1250,
+     "y": 320,
+     "in": "@reflection"
+    }
+   ]
+  },
+  {
+   "id": "s15",
+   "bg": "desert",
+   "ground": 900,
+   "say": "And then there are sandstorms. Strong winds can lift a wall of dust hundreds of meters high, sometimes more than a kilometer, and turn day into night. If one hits, cover your mouth and nose, protect your eyes, and stay put until it passes.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05,
+    "shake": 0.3
+   },
+   "sfx": [
+    {
+     "at": "@sandstorms",
+     "name": "swish",
+     "vol": 0.5
+    },
+    {
+     "at": "@wall",
+     "name": "rumble",
+     "vol": 0.5
+    },
+    {
+     "at": "@kilometer",
+     "name": "boing",
+     "vol": 0.45
+    },
+    {
+     "at": "@night",
+     "name": "whoosh",
+     "vol": 0.45
+    },
+    {
+     "at": "@cover",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@passes",
+     "name": "chime",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "dunes",
+     "x": 0,
+     "y": 640,
+     "h": 300,
+     "in": 0
+    },
+    {
+     "type": "sandstorm",
+     "x": 2000,
+     "y": 900,
+     "w": 1400,
+     "h": 800,
+     "in": "@sandstorms",
+     "to": [
+      {
+       "at": "@sandstorms",
+       "x": 2000
+      },
+      {
+       "at": "@night",
+       "x": 900
+      }
+     ]
+    },
+    {
+     "type": "guy",
+     "x": 500,
+     "y": 900,
+     "pose": "run",
+     "face": "scared",
+     "keys": [
+      {
+       "at": "@cover",
+       "pose": "sit",
+       "face": "scared"
+      }
+     ],
+     "shirt": "#f5f5f5"
+    },
+    {
+     "type": "text",
+     "text": "SANDSTORM!",
+     "font": "title",
+     "size": 110,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 700,
+     "y": 300,
+     "in": "@wall",
+     "out": "@cover"
+    },
+    {
+     "type": "text",
+     "text": "COVER UP · STAY PUT",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 700,
+     "y": 300,
+     "in": "@cover"
+    }
+   ]
+  },
+  {
+   "id": "s16",
+   "bg": "desert",
+   "ground": 900,
+   "say": "In 1994, an Italian police officer named Mauro Prosperi was running the Marathon des Sables, a grueling multi-day race across the Sahara in Morocco. Then a sandstorm hit. When it cleared, the course markers were gone, and so was he.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@1994",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@Prosperi",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@race",
+     "name": "chime",
+     "vol": 0.3
+    },
+    {
+     "at": "@sandstorm",
+     "name": "swish",
+     "vol": 0.5
+    },
+    {
+     "at": "@gone",
+     "name": "wrong",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "dunes",
+     "x": 0,
+     "y": 640,
+     "h": 300,
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "1994",
+     "font": "title",
+     "size": 110,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 300,
+     "in": "@1994",
+     "out": "@race"
+    },
+    {
+     "type": "text",
+     "text": "A RACE ACROSS THE SAHARA",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 300,
+     "in": "@race",
+     "out": "@sandstorm"
+    },
+    {
+     "type": "guy",
+     "x": 700,
+     "y": 900,
+     "pose": "run",
+     "face": "determined",
+     "keys": [
+      {
+       "at": "@gone",
+       "pose": "stand",
+       "face": "shock"
+      }
+     ],
+     "shirt": "#ef5350"
+    },
+    {
+     "type": "flag",
+     "x": 1200,
+     "y": 900,
+     "in": 0,
+     "out": "@gone"
+    },
+    {
+     "type": "sandstorm",
+     "x": 2000,
+     "y": 900,
+     "w": 1400,
+     "h": 800,
+     "in": "@sandstorm",
+     "out": "@gone",
+     "to": [
+      {
+       "at": "@sandstorm",
+       "x": 2000
+      },
+      {
+       "at": "@gone",
+       "x": 300
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "LOST",
+     "font": "title",
+     "size": 130,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 300,
+     "in": "@gone"
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "bg": "desert",
+   "ground": 900,
+   "say": "For days he wandered, rationing his last supplies. He sheltered from the sun in an abandoned shrine, and survived on whatever he could find, including bats he caught there. After nine days, a nomad family found him, in Algeria, more than two hundred kilometers off course.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@wandered",
+     "name": "whoosh",
+     "vol": 0.35
+    },
+    {
+     "at": "@shrine",
+     "name": "chime",
+     "vol": 0.4
+    },
+    {
+     "at": "@bats",
+     "name": "chirp",
+     "vol": 0.45
+    },
+    {
+     "at": "@nine",
+     "name": "ding",
+     "vol": 0.5
+    },
+    {
+     "at": "@nomad",
+     "name": "cheer",
+     "vol": 0.4
+    },
+    {
+     "at": "@hundred",
+     "name": "boing",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "dunes",
+     "x": 0,
+     "y": 640,
+     "h": 300,
+     "in": 0
+    },
+    {
+     "type": "sun",
+     "x": 1650,
+     "y": 170,
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 600,
+     "y": 900,
+     "pose": "walk",
+     "face": "tired",
+     "keys": [
+      {
+       "at": "@shrine",
+       "pose": "sit",
+       "face": "tired"
+      },
+      {
+       "at": "@nomad",
+       "pose": "cheer",
+       "face": "happy"
+      }
+     ],
+     "shirt": "#ef5350"
+    },
+    {
+     "type": "house",
+     "x": 900,
+     "y": 900,
+     "s": 0.6,
+     "in": "@shrine",
+     "out": "@nine"
+    },
+    {
+     "type": "bat",
+     "x": 1050,
+     "y": 450,
+     "in": "@bats",
+     "out": "@nine"
+    },
+    {
+     "type": "text",
+     "text": "DAY 9: FOUND!",
+     "font": "title",
+     "size": 100,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 300,
+     "in": "@nine",
+     "out": "@hundred"
+    },
+    {
+     "type": "camel",
+     "x": 1400,
+     "y": 900,
+     "in": "@nomad"
+    },
+    {
+     "type": "text",
+     "text": "200+ KM OFF COURSE",
+     "font": "title",
+     "size": 80,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1250,
+     "y": 300,
+     "in": "@hundred"
+    }
+   ]
+  },
+  {
+   "id": "s18",
+   "bg": "desert",
+   "ground": 900,
+   "say": "Some animals are built for this. A camel's hump doesn't hold water. It's a store of fat. But a thirsty camel can gulp down around a hundred liters of water in about ten minutes, and survive losing a quarter of its body's water, which would kill a human.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@camel",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@water",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@fat",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@gulp",
+     "name": "bubble",
+     "vol": 0.5
+    },
+    {
+     "at": "@hundred",
+     "name": "ding",
+     "vol": 0.5
+    },
+    {
+     "at": "@quarter",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@kill",
+     "name": "thud",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "dunes",
+     "x": 0,
+     "y": 640,
+     "h": 300,
+     "in": 0
+    },
+    {
+     "type": "sun",
+     "x": 1650,
+     "y": 170,
+     "in": 0
+    },
+    {
+     "type": "camel",
+     "x": 800,
+     "y": 900,
+     "s": 1.3,
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "HUMP = FAT, NOT WATER",
+     "font": "title",
+     "size": 70,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 300,
+     "in": "@fat",
+     "out": "@gulp"
+    },
+    {
+     "type": "bignum",
+     "x": 1400,
+     "y": 450,
+     "value": 100,
+     "prefix": "~",
+     "suffix": " L",
+     "size": 120,
+     "color": "#4fc3f7",
+     "count": true,
+     "label": "IN ~10 MINUTES",
+     "in": "@hundred",
+     "out": "@quarter"
+    },
+    {
+     "type": "text",
+     "text": "CAN LOSE 1/4 OF ITS WATER",
+     "font": "title",
+     "size": 64,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 300,
+     "in": "@quarter"
+    }
+   ]
+  },
+  {
+   "id": "s19",
+   "bg": "desert",
+   "ground": 900,
+   "say": "Camels can close their nostrils against blowing sand, and have two rows of long eyelashes. Their wide feet stop them sinking into the dunes. And instead of sweating all day, they let their body temperature rise by several degrees, saving precious water.",
+   "cam": {
+    "z0": 1.05,
+    "z1": 1.15
+   },
+   "sfx": [
+    {
+     "at": "@nostrils",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@eyelashes",
+     "name": "sparkle",
+     "vol": 0.4
+    },
+    {
+     "at": "@feet",
+     "name": "thud",
+     "vol": 0.4
+    },
+    {
+     "at": "@sweating",
+     "name": "bubble",
+     "vol": 0.35
+    },
+    {
+     "at": "@rise",
+     "name": "whooshup",
+     "vol": 0.4
+    },
+    {
+     "at": "@saving",
+     "name": "ding",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "dunes",
+     "x": 0,
+     "y": 640,
+     "h": 300,
+     "in": 0
+    },
+    {
+     "type": "sun",
+     "x": 1650,
+     "y": 170,
+     "in": 0
+    },
+    {
+     "type": "camel",
+     "x": 700,
+     "y": 900,
+     "s": 1.4,
+     "walk": true,
+     "in": 0
+    },
+    {
+     "type": "checklist",
+     "x": 1400,
+     "y": 480,
+     "w": 520,
+     "items": [
+      "Closing nostrils",
+      "Double eyelashes",
+      "Wide feet",
+      "Body temp rises"
+     ],
+     "step": 2.2,
+     "in": "@nostrils"
+    }
+   ]
+  },
+  {
+   "id": "s20",
+   "bg": "desert",
+   "ground": 900,
+   "say": "The fennec fox is the smallest fox in the world, but it has enormous ears. They release body heat, and they're so sensitive it can hear insects moving under the sand. Its furry feet work like built-in shoes on the burning ground.",
+   "cam": {
+    "z0": 1.05,
+    "z1": 1.15
+   },
+   "sfx": [
+    {
+     "at": "@fennec",
+     "name": "pop",
+     "vol": 0.45
+    },
+    {
+     "at": "@smallest",
+     "name": "boing",
+     "vol": 0.4
+    },
+    {
+     "at": "@ears",
+     "name": "boing",
+     "vol": 0.45
+    },
+    {
+     "at": "@heat",
+     "name": "fire",
+     "vol": 0.35
+    },
+    {
+     "at": "@hear",
+     "name": "chime",
+     "vol": 0.4
+    },
+    {
+     "at": "@furry",
+     "name": "pop",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "dunes",
+     "x": 0,
+     "y": 640,
+     "h": 300,
+     "in": 0
+    },
+    {
+     "type": "sun",
+     "x": 1650,
+     "y": 170,
+     "in": 0
+    },
+    {
+     "type": "fennec",
+     "x": 800,
+     "y": 900,
+     "s": 2.0,
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "FENNEC FOX",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 300,
+     "in": "@fennec",
+     "out": "@ears"
+    },
+    {
+     "type": "text",
+     "text": "GIANT EARS = AIR CON",
+     "font": "title",
+     "size": 80,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 300,
+     "in": "@heat",
+     "out": "@hear"
+    },
+    {
+     "type": "text",
+     "text": "HEARS BUGS UNDERGROUND",
+     "font": "title",
+     "size": 70,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 300,
+     "in": "@hear",
+     "out": "@furry"
+    },
+    {
+     "type": "text",
+     "text": "FURRY \"SHOES\"",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 300,
+     "in": "@furry"
+    }
+   ]
+  },
+  {
+   "id": "s21",
+   "bg": "desert",
+   "ground": 900,
+   "say": "And then there's the Saharan silver ant. It comes out in the hottest part of the day, when predators are hiding. Silvery hairs reflect the sunlight, and it races across the sand at almost a meter per second, about a hundred of its own body lengths every second.",
+   "cam": {
+    "z0": 1.05,
+    "z1": 1.12
+   },
+   "sfx": [
+    {
+     "at": "@silver",
+     "name": "sparkle",
+     "vol": 0.45
+    },
+    {
+     "at": "@hottest",
+     "name": "fire",
+     "vol": 0.4
+    },
+    {
+     "at": "@predators",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@reflect",
+     "name": "sparkle",
+     "vol": 0.4
+    },
+    {
+     "at": "@races",
+     "name": "zip",
+     "vol": 0.5
+    },
+    {
+     "at": "@hundred",
+     "name": "ding",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "dunes",
+     "x": 0,
+     "y": 640,
+     "h": 300,
+     "in": 0
+    },
+    {
+     "type": "sun",
+     "x": 1650,
+     "y": 170,
+     "in": 0,
+     "r": 110
+    },
+    {
+     "type": "ant",
+     "x": 500,
+     "y": 890,
+     "color": "#cfd8dc",
+     "s": 1.6,
+     "walk": true,
+     "in": 0,
+     "to": [
+      {
+       "at": "@races",
+       "x": 500
+      },
+      {
+       "at": "@hundred",
+       "x": 1500
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "SILVER ANT",
+     "font": "title",
+     "size": 100,
+     "color": "#eceff1",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 300,
+     "in": "@silver",
+     "out": "@reflect"
+    },
+    {
+     "type": "text",
+     "text": "REFLECTS THE SUN",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 300,
+     "in": "@reflect",
+     "out": "@races"
+    },
+    {
+     "type": "text",
+     "text": "~100 BODY LENGTHS / SECOND",
+     "font": "title",
+     "size": 70,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 300,
+     "in": "@hundred"
+    }
+   ]
+  },
+  {
+   "id": "s22",
+   "bg": "desertnight",
+   "ground": 900,
+   "say": "At night, the scorpions come out. Many desert scorpions can survive for months without eating. And here's a strange one: shine ultraviolet light on a scorpion, and it glows a bright blue-green. Scientists still aren't completely sure why.",
+   "cam": {
+    "z0": 1.05,
+    "z1": 1.12
+   },
+   "sfx": [
+    {
+     "at": "@scorpions",
+     "name": "pop",
+     "vol": 0.45
+    },
+    {
+     "at": "@months",
+     "name": "clock",
+     "vol": 0.45
+    },
+    {
+     "at": "@ultraviolet",
+     "name": "magic",
+     "vol": 0.45
+    },
+    {
+     "at": "@glows",
+     "name": "sparkle",
+     "vol": 0.5
+    },
+    {
+     "at": "@sure",
+     "name": "think",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "dunes",
+     "x": 0,
+     "y": 640,
+     "h": 300,
+     "in": 0,
+     "color": "#a88a5c"
+    },
+    {
+     "type": "scorpion",
+     "x": 900,
+     "y": 900,
+     "s": 2.2,
+     "in": 0,
+     "out": "@glows"
+    },
+    {
+     "type": "scorpion",
+     "x": 900,
+     "y": 900,
+     "s": 2.2,
+     "color": "#69f0ae",
+     "in": "@glows"
+    },
+    {
+     "type": "blob",
+     "x": 900,
+     "y": 820,
+     "r": 260,
+     "color": "#69f0ae",
+     "opacity": 0.25,
+     "in": "@glows"
+    },
+    {
+     "type": "text",
+     "text": "MONTHS WITHOUT FOOD",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 300,
+     "in": "@months",
+     "out": "@glows"
+    },
+    {
+     "type": "text",
+     "text": "GLOWS UNDER UV!",
+     "font": "title",
+     "size": 100,
+     "color": "#69f0ae",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 300,
+     "in": "@glows"
+    }
+   ]
+  },
+  {
+   "id": "s23",
+   "bg": "desert",
+   "ground": 900,
+   "say": "If you were really lucky, you might stumble on an oasis. Deep beneath the Sahara lie enormous stores of ancient groundwater, some of it trapped there for thousands of years. Where that water reaches the surface, palm trees grow, and towns have thrived for centuries.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@lucky",
+     "name": "sparkle",
+     "vol": 0.4
+    },
+    {
+     "at": "@oasis",
+     "name": "chime",
+     "vol": 0.5
+    },
+    {
+     "at": "@groundwater",
+     "name": "bubble",
+     "vol": 0.45
+    },
+    {
+     "at": "@thousands",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@palm",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@towns",
+     "name": "pop",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "dunes",
+     "x": 0,
+     "y": 640,
+     "h": 300,
+     "in": 0
+    },
+    {
+     "type": "sun",
+     "x": 1650,
+     "y": 170,
+     "in": 0
+    },
+    {
+     "type": "pool",
+     "x": 1250,
+     "y": 920,
+     "w": 520,
+     "h": 80,
+     "in": "@oasis"
+    },
+    {
+     "type": "palm",
+     "x": 1050,
+     "y": 900,
+     "in": "@palm"
+    },
+    {
+     "type": "palm",
+     "x": 1450,
+     "y": 900,
+     "h": 360,
+     "in": "@palm"
+    },
+    {
+     "type": "text",
+     "text": "OASIS!",
+     "font": "title",
+     "size": 110,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 1250,
+     "y": 300,
+     "in": "@oasis",
+     "out": "@groundwater"
+    },
+    {
+     "type": "text",
+     "text": "ANCIENT GROUNDWATER",
+     "font": "title",
+     "size": 80,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 1250,
+     "y": 300,
+     "in": "@groundwater",
+     "out": "@towns"
+    },
+    {
+     "type": "guy",
+     "x": 600,
+     "y": 900,
+     "pose": "cheer",
+     "face": "happy",
+     "shirt": "#f5f5f5"
+    }
+   ]
+  },
+  {
+   "id": "s24",
+   "bg": "desert",
+   "ground": 900,
+   "say": "Out in the dunes, you might hear something eerie: the sand singing. When sand slides down the steep face of certain dunes, the grains rub together and produce a deep, booming hum that can carry for kilometers. Travelers once blamed it on spirits.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "sfx": [
+    {
+     "at": "@eerie",
+     "name": "chime",
+     "vol": 0.35
+    },
+    {
+     "at": "@singing",
+     "name": "magic",
+     "vol": 0.45
+    },
+    {
+     "at": "@slides",
+     "name": "whoosh",
+     "vol": 0.45
+    },
+    {
+     "at": "@booming",
+     "name": "rumble",
+     "vol": 0.5
+    },
+    {
+     "at": "@spirits",
+     "name": "magic",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "dunes",
+     "x": 0,
+     "y": 520,
+     "h": 380,
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "SINGING SAND",
+     "font": "title",
+     "size": 110,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 300,
+     "in": "@singing",
+     "out": "@booming"
+    },
+    {
+     "type": "wifi",
+     "x": 960,
+     "y": 520,
+     "in": "@booming"
+    },
+    {
+     "type": "text",
+     "text": "A DEEP, BOOMING HUM",
+     "font": "title",
+     "size": 90,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 300,
+     "in": "@booming"
+    },
+    {
+     "type": "guy",
+     "x": 500,
+     "y": 900,
+     "pose": "stand",
+     "face": "wow",
+     "keys": [
+      {
+       "at": "@spirits",
+       "pose": "scared",
+       "face": "scared"
+      }
+     ],
+     "shirt": "#f5f5f5"
+    }
+   ]
+  },
+  {
+   "id": "s25",
+   "bg": "greensahara",
+   "ground": 900,
+   "say": "Now for the strangest part. Between roughly eleven thousand and five thousand years ago, the Sahara was green. It had grasslands, rivers and huge lakes, with hippos, giraffes and elephants. People painted them on rocks, along with herds of cattle.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@strangest",
+     "name": "magic",
+     "vol": 0.4
+    },
+    {
+     "at": "@eleven",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@green",
+     "name": "sparkle",
+     "vol": 0.5
+    },
+    {
+     "at": "@lakes",
+     "name": "bubble",
+     "vol": 0.4
+    },
+    {
+     "at": "@hippos",
+     "name": "boing",
+     "vol": 0.45
+    },
+    {
+     "at": "@painted",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@cattle",
+     "name": "pop",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "sun",
+     "x": 1650,
+     "y": 170,
+     "in": 0
+    },
+    {
+     "type": "pool",
+     "x": 700,
+     "y": 930,
+     "w": 800,
+     "h": 90,
+     "in": "@lakes"
+    },
+    {
+     "type": "hippo",
+     "x": 650,
+     "y": 900,
+     "in": "@hippos"
+    },
+    {
+     "type": "tree",
+     "x": 300,
+     "y": 900,
+     "in": "@green"
+    },
+    {
+     "type": "rockart",
+     "x": 1400,
+     "y": 680,
+     "in": "@painted"
+    },
+    {
+     "type": "text",
+     "text": "THE GREEN SAHARA",
+     "font": "title",
+     "size": 100,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 260,
+     "in": "@green",
+     "out": "@painted"
+    },
+    {
+     "type": "text",
+     "text": "~11,000–5,000 YEARS AGO",
+     "font": "title",
+     "size": 70,
+     "color": "#1f1d1a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 260,
+     "in": "@eleven",
+     "out": "@green"
+    },
+    {
+     "type": "text",
+     "text": "ROCK ART",
+     "font": "title",
+     "size": 80,
+     "color": "#1f1d1a",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 420,
+     "in": "@painted"
+    }
+   ]
+  },
+  {
+   "id": "s26",
+   "bg": "space",
+   "say": "What changed? Earth slowly wobbles in its orbit over thousands of years. That shifted where the summer monsoon rains fell. As the rains moved south, the lakes dried up, the grass died, and the sand took over. And one day, the rains may come back.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@changed",
+     "name": "think",
+     "vol": 0.4
+    },
+    {
+     "at": "@wobbles",
+     "name": "boing",
+     "vol": 0.45
+    },
+    {
+     "at": "@monsoon",
+     "name": "splash",
+     "vol": 0.4
+    },
+    {
+     "at": "@south",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@dried",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@back",
+     "name": "sparkle",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "globe",
+     "x": 960,
+     "y": 560,
+     "r": 230,
+     "in": 0,
+     "to": [
+      {
+       "at": "@wobbles",
+       "rot": -12
+      },
+      {
+       "at": "@monsoon",
+       "rot": 12
+      },
+      {
+       "at": "@south",
+       "rot": 0
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "EARTH WOBBLES",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 220,
+     "in": "@wobbles",
+     "out": "@monsoon"
+    },
+    {
+     "type": "text",
+     "text": "THE RAINS MOVED",
+     "font": "title",
+     "size": 90,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 220,
+     "in": "@monsoon",
+     "out": "@back"
+    },
+    {
+     "type": "text",
+     "text": "THEY MAY RETURN",
+     "font": "title",
+     "size": 90,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 220,
+     "in": "@back"
+    }
+   ]
+  },
+  {
+   "id": "s27",
+   "bg": "paper",
+   "say": "Even today, the Sahara reaches far beyond Africa. Winds carry millions of tons of its dust across the Atlantic Ocean every year. Some of it falls on the Amazon rainforest, bringing nutrients like phosphorus that help the trees grow. The desert helps feed the jungle.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@Africa",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@millions",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@Atlantic",
+     "name": "whoosh",
+     "vol": 0.45
+    },
+    {
+     "at": "@Amazon",
+     "name": "chirp",
+     "vol": 0.45
+    },
+    {
+     "at": "@phosphorus",
+     "name": "sparkle",
+     "vol": 0.4
+    },
+    {
+     "at": "@feed",
+     "name": "ding",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "globe",
+     "x": 960,
+     "y": 540,
+     "r": 300,
+     "in": 0
+    },
+    {
+     "type": "arrow",
+     "x": 1080,
+     "y": 440,
+     "x2": -300,
+     "y2": 160,
+     "color": "#c98f42",
+     "in": "@Atlantic"
+    },
+    {
+     "type": "text",
+     "text": "MILLIONS OF TONS OF DUST",
+     "font": "title",
+     "size": 80,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 140,
+     "in": "@millions",
+     "out": "@Amazon"
+    },
+    {
+     "type": "text",
+     "text": "SAHARA → AMAZON",
+     "font": "title",
+     "size": 90,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 140,
+     "in": "@Amazon",
+     "out": "@feed"
+    },
+    {
+     "type": "text",
+     "text": "THE DESERT FEEDS THE JUNGLE",
+     "font": "title",
+     "size": 70,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 140,
+     "in": "@feed"
+    }
+   ]
+  },
+  {
+   "id": "s28",
+   "bg": "desert",
+   "ground": 900,
+   "say": "So, if you got lost in the Sahara, you'd stay with your car, rest in the shade through the heat of the day, cover up, drink your water, and wait. And with a little luck, a plane would spot the flash of your mirror, and you'd be going home with an incredible story.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@car",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@shade",
+     "name": "whoosh",
+     "vol": 0.35
+    },
+    {
+     "at": "@cover",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@drink",
+     "name": "bubble",
+     "vol": 0.4
+    },
+    {
+     "at": "@plane",
+     "name": "whooshup",
+     "vol": 0.45
+    },
+    {
+     "at": "@flash",
+     "name": "sparkle",
+     "vol": 0.5
+    },
+    {
+     "at": "@home",
+     "name": "cheer",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "dunes",
+     "x": 0,
+     "y": 640,
+     "h": 300,
+     "in": 0
+    },
+    {
+     "type": "sun",
+     "x": 1650,
+     "y": 170,
+     "in": 0
+    },
+    {
+     "type": "car",
+     "x": 1200,
+     "y": 900,
+     "s": 1.5,
+     "color": "#90a4ae",
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 900,
+     "y": 900,
+     "pose": "sit",
+     "face": "tired",
+     "keys": [
+      {
+       "at": "@flash",
+       "pose": "wave",
+       "face": "happy"
+      },
+      {
+       "at": "@home",
+       "pose": "cheer",
+       "face": "happy"
+      }
+     ],
+     "shirt": "#f5f5f5"
+    },
+    {
+     "type": "plane",
+     "x": 1700,
+     "y": 200,
+     "in": "@plane",
+     "to": [
+      {
+       "at": "@plane",
+       "x": 1800
+      },
+      {
+       "at": "@home",
+       "x": 1100
+      }
+     ]
+    },
+    {
+     "type": "burst",
+     "x": 960,
+     "y": 560,
+     "r": 60,
+     "color": "#ffd54a",
+     "in": "@flash",
+     "out": "@home"
+    },
+    {
+     "type": "text",
+     "text": "RESCUED!",
+     "font": "title",
+     "size": 110,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 700,
+     "y": 300,
+     "in": "@home"
+    }
+   ]
+  },
+  {
+   "id": "s29",
+   "bg": "desert",
+   "ground": 900,
+   "hold": 0.6,
+   "say": "How long do you think you would last in the Sahara? Tell me in the comments. And if you like what-ifs like this, subscribe, so you don't miss the next one.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.04
+   },
+   "sfx": [
+    {
+     "at": "@long",
+     "name": "tick",
+     "vol": 0.4
+    },
+    {
+     "at": "@comments",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@subscribe",
+     "name": "sparkle",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "dunes",
+     "x": 0,
+     "y": 640,
+     "h": 300,
+     "in": 0
+    },
+    {
+     "type": "sun",
+     "x": 1650,
+     "y": 170,
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 600,
+     "y": 900,
+     "pose": "point",
+     "face": "grin",
+     "keys": [
+      {
+       "at": "@subscribe",
+       "pose": "wave",
+       "face": "happy"
+      }
+     ],
+     "shirt": "#f5f5f5"
+    },
+    {
+     "type": "camel",
+     "x": 1550,
+     "y": 900,
+     "s": 0.8,
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "HOW LONG COULD YOU LAST?",
+     "font": "title",
+     "size": 70,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1050,
+     "y": 300,
+     "in": "@long"
+    },
+    {
+     "type": "text",
+     "text": "TELL ME IN THE COMMENTS",
+     "font": "title",
+     "size": 56,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1050,
+     "y": 420,
+     "in": "@comments"
+    }
+   ]
+  }
+ ],
+ "chapters": [
+  [
+   "s01",
+   "Lost in the Sahara"
+  ],
+  [
+   "s03",
+   "How big is it?"
+  ],
+  [
+   "s05",
+   "The heat"
+  ],
+  [
+   "s06",
+   "What happens to your body"
+  ],
+  [
+   "s09",
+   "The four survival rules"
+  ],
+  [
+   "s13",
+   "Cold nights, mirages and sandstorms"
+  ],
+  [
+   "s16",
+   "Lost for nine days"
+  ],
+  [
+   "s18",
+   "Animals built for the desert"
+  ],
+  [
+   "s23",
+   "Oases and singing sand"
+  ],
+  [
+   "s25",
+   "When the Sahara was green"
+  ],
+  [
+   "s27",
+   "Desert dust feeds the Amazon"
+  ],
+  [
+   "s28",
+   "So what would happen?"
+  ]
+ ],
+ "short": {
+  "header": "What if you got lost in the Sahara?",
+  "scenes": [
+   {
+    "id": "sx1",
+    "bg": "desert",
+    "ground": 900,
+    "say": "Lost in the Sahara with one bottle of water? Here's the rule that could save your life.",
+    "cam": {
+     "z0": 1.06,
+     "z1": 1.0
+    },
+    "sfx": [
+     {
+      "at": "@Sahara",
+      "name": "whoosh",
+      "vol": 0.4
+     },
+     {
+      "at": "@rule",
+      "name": "chime",
+      "vol": 0.45
+     }
+    ],
+    "items": [
+     {
+      "type": "dunes",
+      "x": 0,
+      "y": 640,
+      "h": 300,
+      "in": 0
+     },
+     {
+      "type": "sun",
+      "x": 1650,
+      "y": 170,
+      "in": 0
+     },
+     {
+      "type": "bottle",
+      "x": 1250,
+      "y": 760,
+      "s": 0.8,
+      "color": "#4fc3f7",
+      "in": 0
+     },
+     {
+      "type": "guy",
+      "x": 800,
+      "y": 900,
+      "pose": "shock",
+      "face": "shock",
+      "shirt": "#f5f5f5"
+     },
+     {
+      "type": "text",
+      "text": "ONE BOTTLE",
+      "font": "title",
+      "size": 100,
+      "color": "#ffd54a",
+      "outline": "#1f1d1a",
+      "x": 960,
+      "y": 330,
+      "in": "@bottle"
+     }
+    ]
+   },
+   "s12",
+   "s09",
+   {
+    "id": "so1",
+    "say": "Full video on the channel.",
+    "bg": "desert",
+    "ground": 900,
+    "hold": 0.6,
+    "items": [
+     {
+      "type": "dunes",
+      "x": 0,
+      "y": 640,
+      "h": 300,
+      "in": 0
+     },
+     {
+      "type": "guy",
+      "x": 960,
+      "y": 900,
+      "pose": "wave",
+      "face": "happy",
+      "shirt": "#f5f5f5"
+     },
+     {
+      "type": "text",
+      "text": "FOLLOW FOR MORE\nWHAT-IFS",
+      "font": "title",
+      "size": 90,
+      "color": "#ffd54a",
+      "outline": "#1f1d1a",
+      "x": 960,
+      "y": 300,
+      "in": 0
+     }
+    ]
+   }
+  ]
+ },
+ "extra_shorts": [
+  {
+   "header": "Lost in the Sahara for 9 days 😳",
+   "title": "He was lost in the Sahara for 9 days 😳 #whatif #truestory",
+   "description": "In 1994, a sandstorm left a runner lost in the Sahara. Nine days later, a nomad family found him more than 200 km off course. Full video on the channel! #whatif #truestory #sahara #animation",
+   "scenes": [
+    "s16",
+    "s17",
+    {
+     "id": "so2",
+     "say": "Full video on the channel.",
+     "bg": "desert",
+     "ground": 900,
+     "hold": 0.6,
+     "items": [
+      {
+       "type": "dunes",
+       "x": 0,
+       "y": 640,
+       "h": 300,
+       "in": 0
+      },
+      {
+       "type": "guy",
+       "x": 960,
+       "y": 900,
+       "pose": "wave",
+       "face": "happy",
+       "shirt": "#f5f5f5"
+      },
+      {
+       "type": "text",
+       "text": "FOLLOW FOR MORE\nWHAT-IFS",
+       "font": "title",
+       "size": 90,
+       "color": "#ffd54a",
+       "outline": "#1f1d1a",
+       "x": 960,
+       "y": 300,
+       "in": 0
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "thumb": {
+  "bg": "desert",
+  "ground": 900,
+  "items": [
+   {
+    "type": "dunes",
+    "x": 0,
+    "y": 640,
+    "h": 300
+   },
+   {
+    "type": "sun",
+    "x": 1650,
+    "y": 180,
+    "r": 120
+   },
+   {
+    "type": "bottle",
+    "x": 1350,
+    "y": 740,
+    "color": "#4fc3f7",
+    "s": 1.0
+   },
+   {
+    "type": "guy",
+    "x": 600,
+    "y": 900,
+    "s": 1.1,
+    "pose": "shock",
+    "face": "shock",
+    "shirt": "#f5f5f5"
+   },
+   {
+    "type": "text",
+    "text": "LOST",
+    "font": "title",
+    "size": 170,
+    "color": "#ffd54a",
+    "outline": "#1f1d1a",
+    "x": 860,
+    "y": 300
+   },
+   {
+    "type": "text",
+    "text": "1 BOTTLE OF WATER",
+    "font": "title",
+    "size": 80,
+    "color": "#ffffff",
+    "outline": "#1f1d1a",
+    "x": 860,
+    "y": 450
+   }
+  ]
+ },
+ "meta": {
+  "titles": [
+   "What If You Got Lost in the Sahara Desert?",
+   "How Long Could You Survive Lost in the Sahara? (Animated)",
+   "Lost in the Sahara With One Bottle of Water"
+  ],
+  "description": "What would really happen if you got lost in the Sahara, the largest hot desert on Earth?\n\nIn this animated what-if, we look at how long a person could last, what heat and dehydration do to the body, the survival rules that matter, the runner who was lost for nine days, the animals built for the desert, singing sand, and the time the Sahara was green.\n\nChapters\n0:00 Lost in the Sahara\nThis is entertainment, not survival advice. Numbers are rounded estimates.\n\nHow long do you think you would last? Tell me in the comments!\n\n#whatif #sahara #desert #survival #animation",
+  "tags": [
+   "what if",
+   "lost in the sahara",
+   "sahara desert",
+   "desert survival",
+   "dehydration",
+   "mauro prosperi",
+   "marathon des sables",
+   "camel facts",
+   "fennec fox",
+   "silver ant",
+   "mirage",
+   "green sahara",
+   "stick figure animation",
+   "hypothetical"
+  ],
+  "short_title": "Lost in the Sahara? This rule could save your life 🏜️ #whatif #survival",
+  "short_description": "Lost in the desert with one bottle of water? Survival experts say: ration your sweat, not your water. Full video on the channel! #whatif #survival #sahara #animation",
+  "pinned_comment": "Fun fact: a thirsty camel can drink around 100 liters of water in about ten minutes. How long do you think you'd last in the Sahara? 🏜️👇"
+ }
+}
