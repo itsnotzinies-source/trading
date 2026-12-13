@@ -1,0 +1,3545 @@
+{
+ "id": "ep39-cave",
+ "title": "What If You Lived in a Cave With No Clock?",
+ "voice": "am_michael",
+ "speed": 1.05,
+ "accent": "#8d6e63",
+ "captions": "long",
+ "music": {
+  "mood": "lonely",
+  "seed": 339,
+  "vol": 0.07
+ },
+ "scenes": [
+  {
+   "id": "c01",
+   "bg": "cavelit",
+   "ground": 900,
+   "say": "You climb down a rope into the ground. The circle of daylight above you shrinks, and then it's gone. Down here there's no sun, no clock, no phone, and no one to tell you what day it is. And you're going to stay for months. What if you lived in a cave, with no way to tell the time?",
+   "cam": {
+    "z0": 1.1,
+    "z1": 1.0
+   },
+   "sfx": [
+    {
+     "at": "@rope",
+     "name": "zip",
+     "vol": 0.4
+    },
+    {
+     "at": "@daylight",
+     "name": "chime",
+     "vol": 0.35
+    },
+    {
+     "at": "@gone",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@sun",
+     "name": "wrong",
+     "vol": 0.35
+    },
+    {
+     "at": "@clock",
+     "name": "tick",
+     "vol": 0.4
+    },
+    {
+     "at": "@phone",
+     "name": "glitch",
+     "vol": 0.35
+    },
+    {
+     "at": "@months",
+     "name": "drumroll",
+     "vol": 0.35
+    },
+    {
+     "at": "@cave",
+     "name": "rumble",
+     "vol": 0.35
+    }
+   ],
+   "items": [
+    {
+     "type": "stalactites",
+     "x": 0,
+     "y": 0,
+     "w": 1920,
+     "n": 9,
+     "len": 170,
+     "floor": 900,
+     "in": 0
+    },
+    {
+     "type": "blob",
+     "x": 960,
+     "y": 30,
+     "r": 120,
+     "color": "#fff9c4",
+     "opacity": 0.9,
+     "in": 0,
+     "out": "@gone",
+     "to": [
+      {
+       "at": "@daylight",
+       "s": 1.0
+      },
+      {
+       "at": "@gone",
+       "s": 0.1
+      }
+     ]
+    },
+    {
+     "type": "rope",
+     "x": 960,
+     "y": 40,
+     "len": 620,
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 960,
+     "y": 560,
+     "pose": "hold",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@gone",
+       "pose": "stand",
+       "face": "worried"
+      },
+      {
+       "at": "@months",
+       "pose": "shrug",
+       "face": "worried"
+      }
+     ],
+     "acc": [
+      "headlamp"
+     ],
+     "to": [
+      {
+       "at": "@rope",
+       "y": 520
+      },
+      {
+       "at": "@gone",
+       "y": 900
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "NO SUN · NO CLOCK",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 330,
+     "in": "@sun",
+     "out": "@months"
+    },
+    {
+     "type": "text",
+     "text": "FOR MONTHS",
+     "font": "title",
+     "size": 110,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 330,
+     "in": "@months",
+     "out": "@cave"
+    },
+    {
+     "type": "text",
+     "text": "NO WAY TO TELL TIME",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 330,
+     "in": "@cave"
+    }
+   ]
+  },
+  {
+   "id": "c02",
+   "bg": "cavelit",
+   "ground": 900,
+   "say": "People have actually done this, on purpose, for science. One man lost track of almost a month without noticing. And we'll see what happened when a team of young footballers got trapped deep inside a flooded cave.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@purpose",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@science",
+     "name": "sparkle",
+     "vol": 0.4
+    },
+    {
+     "at": "@month",
+     "name": "wrong",
+     "vol": 0.45
+    },
+    {
+     "at": "@footballers",
+     "name": "whistle",
+     "vol": 0.0
+    },
+    {
+     "at": "@flooded",
+     "name": "splash",
+     "vol": 0.5
+    }
+   ],
+   "items": [
+    {
+     "type": "stalactites",
+     "x": 0,
+     "y": 0,
+     "w": 1920,
+     "n": 9,
+     "len": 170,
+     "floor": 900,
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "REAL EXPERIMENTS",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 340,
+     "in": "@science",
+     "out": "@month"
+    },
+    {
+     "type": "calendar",
+     "x": 960,
+     "y": 520,
+     "day": 1,
+     "pages": 25,
+     "flipDur": 2.5,
+     "in": "@month",
+     "out": "@footballers"
+    },
+    {
+     "type": "text",
+     "text": "A LOST MONTH",
+     "font": "title",
+     "size": 100,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 340,
+     "in": "@month",
+     "out": "@footballers"
+    },
+    {
+     "type": "ball",
+     "x": 960,
+     "y": 860,
+     "in": "@footballers"
+    },
+    {
+     "type": "text",
+     "text": "TRAPPED BY A FLOOD",
+     "font": "title",
+     "size": 90,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 340,
+     "in": "@flooded"
+    }
+   ]
+  },
+  {
+   "id": "c03",
+   "bg": "cavelit",
+   "ground": 900,
+   "say": "First, what is it like down there? Deep in a cave, the temperature barely changes all year. It stays close to the average temperature of the land above. The air is damp, often close to one hundred percent humidity. And it's quiet, except for the drip, drip, drip of water.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@temperature",
+     "name": "tick",
+     "vol": 0.4
+    },
+    {
+     "at": "@average",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@damp",
+     "name": "bubble",
+     "vol": 0.4
+    },
+    {
+     "at": "@hundred",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@quiet",
+     "name": "chime",
+     "vol": 0.3
+    },
+    {
+     "at": "@drip",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@drip#2",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@drip#3",
+     "name": "pop",
+     "vol": 0.35
+    }
+   ],
+   "items": [
+    {
+     "type": "stalactites",
+     "x": 0,
+     "y": 0,
+     "w": 1920,
+     "n": 9,
+     "len": 170,
+     "floor": 900,
+     "in": 0
+    },
+    {
+     "type": "thermo",
+     "x": 500,
+     "y": 600,
+     "in": "@temperature"
+    },
+    {
+     "type": "text",
+     "text": "SAME TEMPERATURE ALL YEAR",
+     "font": "title",
+     "size": 70,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 340,
+     "in": "@temperature",
+     "out": "@damp"
+    },
+    {
+     "type": "text",
+     "text": "~100% HUMIDITY",
+     "font": "title",
+     "size": 90,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 340,
+     "in": "@hundred",
+     "out": "@quiet"
+    },
+    {
+     "type": "guy",
+     "x": 1200,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@drip",
+       "pose": "pointUp",
+       "face": "think"
+      }
+     ],
+     "acc": [
+      "headlamp"
+     ]
+    },
+    {
+     "type": "text",
+     "text": "DRIP... DRIP...",
+     "font": "title",
+     "size": 90,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 340,
+     "in": "@drip"
+    }
+   ]
+  },
+  {
+   "id": "c04",
+   "bg": "cave",
+   "ground": 900,
+   "say": "And it's dark. Not night-time dark, but total darkness. With no light at all, your eyes can't adjust, no matter how long you wait. Some people start seeing flashes and shapes that aren't there. That's why cavers carry at least three separate light sources.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "sfx": [
+    {
+     "at": "@dark",
+     "name": "chime",
+     "vol": 0.3
+    },
+    {
+     "at": "@total",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@adjust",
+     "name": "think",
+     "vol": 0.4
+    },
+    {
+     "at": "@flashes",
+     "name": "magic",
+     "vol": 0.45
+    },
+    {
+     "at": "@three",
+     "name": "ding",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "text",
+     "text": "TOTAL DARKNESS",
+     "font": "title",
+     "size": 100,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 340,
+     "in": "@total",
+     "out": "@flashes"
+    },
+    {
+     "type": "stars",
+     "x": 960,
+     "y": 400,
+     "in": "@flashes",
+     "out": "@three"
+    },
+    {
+     "type": "text",
+     "text": "PHANTOM LIGHTS",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 340,
+     "in": "@flashes",
+     "out": "@three"
+    },
+    {
+     "type": "guy",
+     "x": 700,
+     "y": 900,
+     "pose": "stand",
+     "face": "scared",
+     "keys": [
+      {
+       "at": "@three",
+       "pose": "present",
+       "face": "proud"
+      }
+     ],
+     "acc": [
+      "headlamp"
+     ],
+     "in": "@three"
+    },
+    {
+     "type": "lamp",
+     "x": 1150,
+     "y": 900,
+     "in": "@three"
+    },
+    {
+     "type": "phone",
+     "x": 1400,
+     "y": 800,
+     "in": "@three"
+    },
+    {
+     "type": "text",
+     "text": "3 LIGHT SOURCES",
+     "font": "title",
+     "size": 90,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 1200,
+     "y": 340,
+     "in": "@three"
+    }
+   ]
+  },
+  {
+   "id": "c05",
+   "bg": "cavelit",
+   "ground": 900,
+   "say": "In 1962, a twenty-three-year-old French scientist named Michel Siffre went to live alone in a cave in the Alps, with no clock or watch. He set up a tent on an underground glacier, where it was close to freezing, and stayed for about two months.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@1962",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@Siffre",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@clock",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@tent",
+     "name": "zip",
+     "vol": 0.4
+    },
+    {
+     "at": "@glacier",
+     "name": "freeze",
+     "vol": 0.45
+    },
+    {
+     "at": "@two",
+     "name": "ding",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "stalactites",
+     "x": 0,
+     "y": 0,
+     "w": 1920,
+     "n": 9,
+     "len": 170,
+     "floor": 900,
+     "drip": false,
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "1962",
+     "font": "title",
+     "size": 110,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 330,
+     "in": "@1962",
+     "out": "@tent"
+    },
+    {
+     "type": "icesheet",
+     "x": 960,
+     "y": 900,
+     "in": "@glacier"
+    },
+    {
+     "type": "tent",
+     "x": 1300,
+     "y": 900,
+     "w": 300,
+     "color": "#ff7043",
+     "in": "@tent"
+    },
+    {
+     "type": "guy",
+     "x": 800,
+     "y": 900,
+     "pose": "shiver",
+     "face": "determined",
+     "acc": [
+      "headlamp"
+     ],
+     "shirt": "#90a4ae"
+    },
+    {
+     "type": "text",
+     "text": "ALONE · NO CLOCK",
+     "font": "title",
+     "size": 80,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 330,
+     "in": "@tent",
+     "out": "@two"
+    },
+    {
+     "type": "text",
+     "text": "~2 MONTHS",
+     "font": "title",
+     "size": 110,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 330,
+     "in": "@two"
+    }
+   ]
+  },
+  {
+   "id": "c06",
+   "bg": "cavelit",
+   "ground": 900,
+   "say": "He tried a little experiment on himself. He would count to one hundred and twenty, at what felt like one number per second, so it should take two minutes. A team on the surface timed him by phone. It actually took him about five minutes.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@experiment",
+     "name": "magic",
+     "vol": 0.4
+    },
+    {
+     "at": "@count",
+     "name": "tick",
+     "vol": 0.4
+    },
+    {
+     "at": "@twenty",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@two",
+     "name": "clock",
+     "vol": 0.4
+    },
+    {
+     "at": "@timed",
+     "name": "tick",
+     "vol": 0.4
+    },
+    {
+     "at": "@five",
+     "name": "boing",
+     "vol": 0.5
+    }
+   ],
+   "items": [
+    {
+     "type": "stalactites",
+     "x": 0,
+     "y": 0,
+     "w": 1920,
+     "n": 9,
+     "len": 170,
+     "floor": 900,
+     "drip": false,
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 700,
+     "y": 900,
+     "pose": "think",
+     "face": "think",
+     "keys": [
+      {
+       "at": "@timed",
+       "pose": "phone",
+       "face": "neutral"
+      },
+      {
+       "at": "@five",
+       "pose": "shock",
+       "face": "shock"
+      }
+     ],
+     "acc": [
+      "headlamp"
+     ],
+     "shirt": "#90a4ae"
+    },
+    {
+     "type": "bignum",
+     "x": 1300,
+     "y": 470,
+     "value": 120,
+     "size": 140,
+     "color": "#ffd54a",
+     "count": true,
+     "label": "COUNTING...",
+     "in": "@count",
+     "out": "@five"
+    },
+    {
+     "type": "text",
+     "text": "SHOULD TAKE 2 MIN",
+     "font": "title",
+     "size": 64,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 300,
+     "in": "@two",
+     "out": "@five"
+    },
+    {
+     "type": "clock",
+     "x": 1300,
+     "y": 480,
+     "r": 150,
+     "h": 12,
+     "m": 0,
+     "spin": true,
+     "in": "@five"
+    },
+    {
+     "type": "text",
+     "text": "TOOK ~5 MIN",
+     "font": "title",
+     "size": 100,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 260,
+     "in": "@five"
+    }
+   ]
+  },
+  {
+   "id": "c07",
+   "bg": "sky",
+   "ground": 900,
+   "say": "When his team finally told him it was time to come out, Siffre was stunned. By his count, it was the twentieth of August. It was actually the fourteenth of September. Without the sun, he had lost track of about twenty-five days.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@time",
+     "name": "chime",
+     "vol": 0.4
+    },
+    {
+     "at": "@stunned",
+     "name": "boing",
+     "vol": 0.45
+    },
+    {
+     "at": "@twentieth",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@fourteenth",
+     "name": "ding",
+     "vol": 0.5
+    },
+    {
+     "at": "@twenty",
+     "name": "wrong",
+     "vol": 0.5
+    }
+   ],
+   "items": [
+    {
+     "type": "sun",
+     "x": 1650,
+     "y": 200,
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 700,
+     "y": 900,
+     "pose": "shock",
+     "face": "shock",
+     "keys": [
+      {
+       "at": "@twenty",
+       "pose": "facepalm",
+       "face": "dizzy"
+      }
+     ],
+     "shirt": "#90a4ae"
+    },
+    {
+     "type": "calendar",
+     "x": 1050,
+     "y": 470,
+     "top": "AUG",
+     "day": 20,
+     "in": "@twentieth",
+     "out": "@fourteenth"
+    },
+    {
+     "type": "text",
+     "text": "HE THOUGHT...",
+     "font": "title",
+     "size": 70,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1050,
+     "y": 220,
+     "in": "@twentieth",
+     "out": "@fourteenth"
+    },
+    {
+     "type": "calendar",
+     "x": 1050,
+     "y": 470,
+     "top": "SEP",
+     "day": 14,
+     "in": "@fourteenth"
+    },
+    {
+     "type": "text",
+     "text": "ACTUALLY!",
+     "font": "title",
+     "size": 90,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1050,
+     "y": 220,
+     "in": "@fourteenth",
+     "out": "@twenty"
+    },
+    {
+     "type": "text",
+     "text": "~25 DAYS LOST",
+     "font": "title",
+     "size": 90,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1050,
+     "y": 220,
+     "in": "@twenty"
+    }
+   ]
+  },
+  {
+   "id": "c08",
+   "bg": "bedroom",
+   "ground": 900,
+   "say": "Why does this happen? You have a clock inside your brain, which tells you when to feel sleepy and when to feel awake. But it isn't perfect. In most people, it runs on a cycle slightly longer than twenty-four hours. Every morning, sunlight hitting your eyes resets it, like setting a watch.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@clock",
+     "name": "tick",
+     "vol": 0.45
+    },
+    {
+     "at": "@sleepy",
+     "name": "snore",
+     "vol": 0.35
+    },
+    {
+     "at": "@awake",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@perfect",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@longer",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@sunlight",
+     "name": "sparkle",
+     "vol": 0.45
+    },
+    {
+     "at": "@resets",
+     "name": "chime",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "brain",
+     "x": 1350,
+     "y": 440,
+     "in": "@clock"
+    },
+    {
+     "type": "clock",
+     "x": 1350,
+     "y": 440,
+     "r": 90,
+     "h": 7,
+     "m": 0,
+     "in": "@clock"
+    },
+    {
+     "type": "guy",
+     "x": 600,
+     "y": 900,
+     "pose": "lie",
+     "face": "asleep",
+     "keys": [
+      {
+       "at": "@awake",
+       "pose": "stretch",
+       "face": "happy"
+      },
+      {
+       "at": "@perfect",
+       "pose": "shrug",
+       "face": "neutral"
+      },
+      {
+       "at": "@sunlight",
+       "pose": "stand",
+       "face": "happy"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "BODY CLOCK",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 180,
+     "in": "@clock",
+     "out": "@longer"
+    },
+    {
+     "type": "text",
+     "text": "A BIT OVER 24 H",
+     "font": "title",
+     "size": 90,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 180,
+     "in": "@longer",
+     "out": "@sunlight"
+    },
+    {
+     "type": "window",
+     "x": 900,
+     "y": 380,
+     "in": "@sunlight"
+    },
+    {
+     "type": "text",
+     "text": "LIGHT RESETS IT",
+     "font": "title",
+     "size": 90,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 180,
+     "in": "@resets"
+    }
+   ]
+  },
+  {
+   "id": "c09",
+   "bg": "cavelit",
+   "ground": 900,
+   "say": "In a cave, with no sunlight, there's nothing to reset it. So your clock drifts. You go to bed a little later each day, and wake up a little later, without realizing. Over weeks, those small delays add up, and your days quietly get longer than everyone else's.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@nothing",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@drifts",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@later",
+     "name": "tick",
+     "vol": 0.35
+    },
+    {
+     "at": "@weeks",
+     "name": "clock",
+     "vol": 0.4
+    },
+    {
+     "at": "@longer",
+     "name": "boing",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "stalactites",
+     "x": 0,
+     "y": 0,
+     "w": 1920,
+     "n": 9,
+     "len": 170,
+     "floor": 900,
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "NO LIGHT = NO RESET",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 330,
+     "in": "@nothing",
+     "out": "@weeks"
+    },
+    {
+     "type": "clock",
+     "x": 1350,
+     "y": 560,
+     "r": 130,
+     "h": 11,
+     "m": 0,
+     "spin": true,
+     "in": "@drifts"
+    },
+    {
+     "type": "guy",
+     "x": 700,
+     "y": 900,
+     "pose": "lie",
+     "face": "asleep",
+     "keys": [
+      {
+       "at": "@wake",
+       "pose": "stretch",
+       "face": "sleepy"
+      },
+      {
+       "at": "@weeks",
+       "pose": "stand",
+       "face": "tired"
+      }
+     ],
+     "acc": [
+      "headlamp"
+     ]
+    },
+    {
+     "type": "text",
+     "text": "YOUR DAYS GET LONGER",
+     "font": "title",
+     "size": 80,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 330,
+     "in": "@longer"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "bg": "cavelit",
+   "ground": 900,
+   "say": "In 1972, Siffre went underground again, this time for about six months, in a cave in Texas. As the months went by, some of his days stretched wildly. At times, he would stay awake for thirty-six hours, then sleep for twelve, and feel like it had been a normal day.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@1972",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@six",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@Texas",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@stretched",
+     "name": "boing",
+     "vol": 0.45
+    },
+    {
+     "at": "@thirty",
+     "name": "clock",
+     "vol": 0.45
+    },
+    {
+     "at": "@twelve",
+     "name": "snore",
+     "vol": 0.4
+    },
+    {
+     "at": "@normal",
+     "name": "ding",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "stalactites",
+     "x": 0,
+     "y": 0,
+     "w": 1920,
+     "n": 9,
+     "len": 170,
+     "floor": 900,
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "1972: ~6 MONTHS",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 330,
+     "in": "@1972",
+     "out": "@stretched"
+    },
+    {
+     "type": "chart",
+     "x": 1300,
+     "y": 640,
+     "w": 560,
+     "h": 320,
+     "bars": [
+      24,
+      26,
+      30,
+      36,
+      48
+     ],
+     "labels": [
+      "WK 1",
+      "WK 4",
+      "WK 8",
+      "WK 12",
+      "WK 20"
+     ],
+     "in": "@stretched",
+     "out": "@thirty"
+    },
+    {
+     "type": "guy",
+     "x": 650,
+     "y": 900,
+     "pose": "stand",
+     "face": "tired",
+     "keys": [
+      {
+       "at": "@thirty",
+       "pose": "stand",
+       "face": "tired"
+      },
+      {
+       "at": "@twelve",
+       "pose": "lie",
+       "face": "asleep"
+      },
+      {
+       "at": "@normal",
+       "pose": "stand",
+       "face": "happy"
+      }
+     ],
+     "acc": [
+      "headlamp"
+     ],
+     "shirt": "#90a4ae"
+    },
+    {
+     "type": "text",
+     "text": "36 H AWAKE",
+     "font": "title",
+     "size": 90,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 330,
+     "in": "@thirty",
+     "out": "@normal"
+    },
+    {
+     "type": "text",
+     "text": "+ 12 H SLEEP",
+     "font": "title",
+     "size": 80,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 450,
+     "in": "@twelve",
+     "out": "@normal"
+    },
+    {
+     "type": "text",
+     "text": "= \"ONE DAY\"",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 330,
+     "in": "@normal"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "bg": "cavelit",
+   "ground": 900,
+   "say": "It's not just him. In 2021, fifteen volunteers spent forty days together in a cave in France, with no clocks. When they came out, many of them guessed that only about thirty days had passed. One of them said it felt like time had simply paused.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@2021",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@fifteen",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@forty",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@guessed",
+     "name": "think",
+     "vol": 0.4
+    },
+    {
+     "at": "@thirty",
+     "name": "wrong",
+     "vol": 0.45
+    },
+    {
+     "at": "@paused",
+     "name": "freeze",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "stalactites",
+     "x": 0,
+     "y": 0,
+     "w": 1920,
+     "n": 9,
+     "len": 170,
+     "floor": 900,
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "2021, FRANCE",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 330,
+     "in": "@2021",
+     "out": "@forty"
+    },
+    {
+     "type": "guy",
+     "x": 600,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "acc": [
+      "headlamp"
+     ],
+     "in": "@fifteen"
+    },
+    {
+     "type": "guy",
+     "x": 800,
+     "y": 900,
+     "pose": "wave",
+     "face": "happy",
+     "acc": [
+      "headlamp"
+     ],
+     "in": "@fifteen"
+    },
+    {
+     "type": "guy",
+     "x": 1000,
+     "y": 900,
+     "pose": "think",
+     "face": "think",
+     "acc": [
+      "headlamp"
+     ],
+     "in": "@fifteen"
+    },
+    {
+     "type": "bignum",
+     "x": 1450,
+     "y": 500,
+     "value": 40,
+     "suffix": " days",
+     "size": 110,
+     "color": "#9ccc65",
+     "label": "REALITY",
+     "in": "@forty",
+     "out": "@thirty"
+    },
+    {
+     "type": "bignum",
+     "x": 1450,
+     "y": 500,
+     "value": 30,
+     "prefix": "~",
+     "suffix": " days",
+     "size": 110,
+     "color": "#ff7043",
+     "label": "THEIR GUESS",
+     "in": "@thirty"
+    },
+    {
+     "type": "text",
+     "text": "\"TIME PAUSED\"",
+     "font": "title",
+     "size": 90,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 330,
+     "in": "@paused"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "bg": "cavelit",
+   "ground": 900,
+   "say": "And in 2023, a Spanish athlete named Beatriz Flamini came out of a cave after living in isolation for five hundred days, reading, drawing, and knitting. She said she stopped counting days after about two months, and when they came to get her, she thought she was being interrupted early.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@2023",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@Flamini",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@five",
+     "name": "ding",
+     "vol": 0.5
+    },
+    {
+     "at": "@reading",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@drawing",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@knitting",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@stopped",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@early",
+     "name": "boing",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "stalactites",
+     "x": 0,
+     "y": 0,
+     "w": 1920,
+     "n": 9,
+     "len": 170,
+     "floor": 900,
+     "in": 0
+    },
+    {
+     "type": "tent",
+     "x": 1350,
+     "y": 900,
+     "w": 300,
+     "color": "#42a5f5",
+     "in": 0
+    },
+    {
+     "type": "bignum",
+     "x": 960,
+     "y": 420,
+     "value": 500,
+     "suffix": " days",
+     "size": 130,
+     "color": "#ffd54a",
+     "count": true,
+     "in": "@five",
+     "out": "@stopped"
+    },
+    {
+     "type": "guy",
+     "x": 700,
+     "y": 900,
+     "pose": "read",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@stopped",
+       "pose": "shrug",
+       "face": "neutral"
+      },
+      {
+       "at": "@early",
+       "pose": "shock",
+       "face": "shock"
+      }
+     ],
+     "acc": [
+      "headlamp"
+     ]
+    },
+    {
+     "type": "text",
+     "text": "STOPPED COUNTING",
+     "font": "title",
+     "size": 90,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 330,
+     "in": "@stopped",
+     "out": "@early"
+    },
+    {
+     "type": "text",
+     "text": "\"ALREADY?!\"",
+     "font": "title",
+     "size": 110,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 330,
+     "in": "@early"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "bg": "cavelit",
+   "ground": 900,
+   "say": "Living without sunlight also affects your body. Your skin makes vitamin D when sunlight hits it, and you need vitamin D for strong bones and a healthy immune system. That's why people who spend long stretches away from the sun, like submarine crews, are often given supplements.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@body",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@vitamin",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@bones",
+     "name": "knock",
+     "vol": 0.4
+    },
+    {
+     "at": "@immune",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@submarine",
+     "name": "bubble",
+     "vol": 0.45
+    },
+    {
+     "at": "@supplements",
+     "name": "sparkle",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "stalactites",
+     "x": 0,
+     "y": 0,
+     "w": 1920,
+     "n": 9,
+     "len": 170,
+     "floor": 900,
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "VITAMIN D",
+     "font": "title",
+     "size": 110,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 330,
+     "in": "@vitamin",
+     "out": "@submarine"
+    },
+    {
+     "type": "bone",
+     "x": 1350,
+     "y": 640,
+     "in": "@bones",
+     "out": "@submarine"
+    },
+    {
+     "type": "sub",
+     "x": 1300,
+     "y": 600,
+     "in": "@submarine"
+    },
+    {
+     "type": "guy",
+     "x": 650,
+     "y": 900,
+     "pose": "stand",
+     "face": "tired",
+     "keys": [
+      {
+       "at": "@supplements",
+       "pose": "hold",
+       "face": "happy"
+      }
+     ],
+     "acc": [
+      "headlamp"
+     ]
+    },
+    {
+     "type": "text",
+     "text": "SUBMARINE CREWS TAKE SUPPLEMENTS",
+     "font": "title",
+     "size": 56,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 330,
+     "in": "@supplements"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "bg": "cavelit",
+   "ground": 900,
+   "say": "Your mind can struggle too. With no day and night, sleep gets messy, and long isolation can bring loneliness, low mood and trouble concentrating. Siffre later described feeling deeply depressed during his longest stay. Being cut off from the world is hard, even when you choose it.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@mind",
+     "name": "think",
+     "vol": 0.4
+    },
+    {
+     "at": "@sleep",
+     "name": "snore",
+     "vol": 0.35
+    },
+    {
+     "at": "@loneliness",
+     "name": "chime",
+     "vol": 0.35
+    },
+    {
+     "at": "@concentrating",
+     "name": "glitch",
+     "vol": 0.35
+    },
+    {
+     "at": "@depressed",
+     "name": "chime",
+     "vol": 0.3
+    },
+    {
+     "at": "@hard",
+     "name": "thud",
+     "vol": 0.35
+    }
+   ],
+   "items": [
+    {
+     "type": "stalactites",
+     "x": 0,
+     "y": 0,
+     "w": 1920,
+     "n": 9,
+     "len": 170,
+     "floor": 900,
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 900,
+     "y": 900,
+     "pose": "sitSad",
+     "face": "sad",
+     "keys": [
+      {
+       "at": "@concentrating",
+       "pose": "sitThink",
+       "face": "dizzy"
+      },
+      {
+       "at": "@depressed",
+       "pose": "sitSad",
+       "face": "sad"
+      }
+     ],
+     "acc": [
+      "headlamp"
+     ]
+    },
+    {
+     "type": "checklist",
+     "x": 1350,
+     "y": 520,
+     "w": 520,
+     "items": [
+      "Messy sleep",
+      "Loneliness",
+      "Low mood",
+      "Poor focus"
+     ],
+     "step": 1.8,
+     "in": "@sleep"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "bg": "cavelit",
+   "ground": 900,
+   "say": "Practically, you'd have to bring everything in with you: food, a stove, warm clothes, batteries, and something to read. Dripping water can be collected, but it should be filtered or boiled. And everything you bring in, including your waste, should come back out, to protect the cave.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@everything",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@food",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@stove",
+     "name": "fire",
+     "vol": 0.35
+    },
+    {
+     "at": "@batteries",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@read",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@Dripping",
+     "name": "bubble",
+     "vol": 0.4
+    },
+    {
+     "at": "@waste",
+     "name": "wrong",
+     "vol": 0.35
+    },
+    {
+     "at": "@protect",
+     "name": "sparkle",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "stalactites",
+     "x": 0,
+     "y": 0,
+     "w": 1920,
+     "n": 9,
+     "len": 170,
+     "floor": 900,
+     "in": 0
+    },
+    {
+     "type": "checklist",
+     "x": 1350,
+     "y": 500,
+     "w": 480,
+     "items": [
+      "Food",
+      "Stove",
+      "Warm clothes",
+      "Batteries",
+      "Books"
+     ],
+     "step": 0.8,
+     "in": "@food"
+    },
+    {
+     "type": "guy",
+     "x": 600,
+     "y": 900,
+     "pose": "hold",
+     "face": "determined",
+     "keys": [
+      {
+       "at": "@Dripping",
+       "pose": "hold",
+       "face": "think"
+      },
+      {
+       "at": "@protect",
+       "pose": "point",
+       "face": "proud"
+      }
+     ],
+     "acc": [
+      "headlamp"
+     ]
+    },
+    {
+     "type": "drop",
+     "x": 820,
+     "y": 420,
+     "r": 34,
+     "in": "@Dripping",
+     "out": "@waste"
+    },
+    {
+     "type": "text",
+     "text": "PACK IT ALL OUT",
+     "font": "title",
+     "size": 80,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 330,
+     "in": "@waste"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "bg": "cave",
+   "ground": 900,
+   "say": "You wouldn't be completely alone. Near the entrance, bats might be roosting by the thousands. They find their way through the pitch black using echolocation: they shout, and listen for the echoes bouncing back.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@alone",
+     "name": "chime",
+     "vol": 0.35
+    },
+    {
+     "at": "@bats",
+     "name": "chirp",
+     "vol": 0.45
+    },
+    {
+     "at": "@thousands",
+     "name": "chirp",
+     "vol": 0.45
+    },
+    {
+     "at": "@echolocation",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@shout",
+     "name": "chirp",
+     "vol": 0.5
+    },
+    {
+     "at": "@echoes",
+     "name": "chirp",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "stalactites",
+     "x": 0,
+     "y": 0,
+     "w": 1920,
+     "n": 9,
+     "len": 170,
+     "floor": 900,
+     "drip": false,
+     "in": 0
+    },
+    {
+     "type": "bat",
+     "x": 600,
+     "y": 260,
+     "hang": true,
+     "in": "@bats"
+    },
+    {
+     "type": "bat",
+     "x": 700,
+     "y": 250,
+     "hang": true,
+     "in": "@bats"
+    },
+    {
+     "type": "bat",
+     "x": 1250,
+     "y": 270,
+     "hang": true,
+     "in": "@bats"
+    },
+    {
+     "type": "bat",
+     "x": 900,
+     "y": 420,
+     "in": "@thousands",
+     "to": [
+      {
+       "at": "@thousands",
+       "x": 600
+      },
+      {
+       "at": "@echoes+1",
+       "x": 1400
+      }
+     ]
+    },
+    {
+     "type": "bat",
+     "x": 1100,
+     "y": 500,
+     "size": 0.8,
+     "in": "@thousands",
+     "to": [
+      {
+       "at": "@thousands",
+       "x": 1500
+      },
+      {
+       "at": "@echoes+1",
+       "x": 700
+      }
+     ]
+    },
+    {
+     "type": "wifi",
+     "x": 1050,
+     "y": 420,
+     "in": "@shout"
+    },
+    {
+     "type": "text",
+     "text": "ECHOLOCATION",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 640,
+     "in": "@echolocation"
+    },
+    {
+     "type": "guy",
+     "x": 400,
+     "y": 900,
+     "pose": "stand",
+     "face": "wow",
+     "acc": [
+      "headlamp"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c16b",
+   "bg": "cave",
+   "ground": 900,
+   "say": "In some caves in New Zealand, the ceiling looks like a night sky full of stars. Those blue-green lights are glowworms: the larvae of a small fly. Each one hangs sticky silk threads below it, and glows to lure in insects, which get tangled and eaten.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "sfx": [
+    {
+     "at": "@Zealand",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@stars",
+     "name": "sparkle",
+     "vol": 0.45
+    },
+    {
+     "at": "@glowworms",
+     "name": "magic",
+     "vol": 0.45
+    },
+    {
+     "at": "@larvae",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@sticky",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@lure",
+     "name": "sparkle",
+     "vol": 0.4
+    },
+    {
+     "at": "@eaten",
+     "name": "boing",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "stars",
+     "x": 960,
+     "y": 260,
+     "w": 1800,
+     "h": 420,
+     "n": 90,
+     "color": "#80deea",
+     "in": "@stars"
+    },
+    {
+     "type": "text",
+     "text": "NEW ZEALAND",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 620,
+     "in": "@Zealand",
+     "out": "@glowworms"
+    },
+    {
+     "type": "text",
+     "text": "GLOWWORMS",
+     "font": "title",
+     "size": 110,
+     "color": "#80deea",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 620,
+     "in": "@glowworms",
+     "out": "@sticky"
+    },
+    {
+     "type": "text",
+     "text": "STICKY SILK TRAPS",
+     "font": "title",
+     "size": 90,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 620,
+     "in": "@sticky"
+    },
+    {
+     "type": "guy",
+     "x": 400,
+     "y": 900,
+     "pose": "pointUp",
+     "face": "wow",
+     "acc": [
+      "headlamp"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c17",
+   "bg": "cave",
+   "ground": 900,
+   "say": "Deeper down live some of the strangest animals on Earth. In the caves of southern Europe lives the olm, a pale, blind salamander that can live for around a century, and can survive for years without eating.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "sfx": [
+    {
+     "at": "@strangest",
+     "name": "magic",
+     "vol": 0.4
+    },
+    {
+     "at": "@olm",
+     "name": "boing",
+     "vol": 0.45
+    },
+    {
+     "at": "@blind",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@century",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@years",
+     "name": "clock",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "river",
+     "x": 960,
+     "y": 640,
+     "w": 2000,
+     "h": 440,
+     "color": "#37474f",
+     "in": 0
+    },
+    {
+     "type": "olm",
+     "x": 960,
+     "y": 820,
+     "len": 420,
+     "swim": true,
+     "in": "@olm"
+    },
+    {
+     "type": "text",
+     "text": "THE OLM",
+     "font": "title",
+     "size": 110,
+     "color": "#f8d7d0",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 260,
+     "in": "@olm",
+     "out": "@century"
+    },
+    {
+     "type": "text",
+     "text": "~100 YEARS OLD",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 260,
+     "in": "@century",
+     "out": "@years"
+    },
+    {
+     "type": "text",
+     "text": "YEARS WITHOUT FOOD",
+     "font": "title",
+     "size": 90,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 260,
+     "in": "@years"
+    }
+   ]
+  },
+  {
+   "id": "c18",
+   "bg": "cave",
+   "ground": 900,
+   "say": "Many cave animals have lost their eyes and their color over thousands of generations. In total darkness, eyes are useless, and they cost energy to grow and run. So instead, these creatures rely on touch, smell, and sensing tiny movements in the water.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@eyes",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@color",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@useless",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@energy",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@touch",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@smell",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@movements",
+     "name": "bubble",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "river",
+     "x": 960,
+     "y": 560,
+     "w": 2000,
+     "h": 520,
+     "color": "#37474f",
+     "in": 0
+    },
+    {
+     "type": "fish",
+     "x": 700,
+     "y": 760,
+     "color": "#f5e6e0",
+     "in": 0
+    },
+    {
+     "type": "fish",
+     "x": 1250,
+     "y": 880,
+     "color": "#f5e6e0",
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "NO EYES, NO COLOR",
+     "font": "title",
+     "size": 90,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 240,
+     "in": "@color",
+     "out": "@energy"
+    },
+    {
+     "type": "text",
+     "text": "EYES COST ENERGY",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 240,
+     "in": "@energy",
+     "out": "@touch"
+    },
+    {
+     "type": "text",
+     "text": "TOUCH · SMELL · VIBRATION",
+     "font": "title",
+     "size": 70,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 240,
+     "in": "@touch"
+    }
+   ]
+  },
+  {
+   "id": "c19",
+   "bg": "cavelit",
+   "ground": 900,
+   "say": "Some caves are mind-bogglingly big. Mammoth Cave in Kentucky is the longest known cave system on Earth, with more than six hundred and eighty kilometers of passages mapped so far, and explorers keep finding more.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@big",
+     "name": "boing",
+     "vol": 0.4
+    },
+    {
+     "at": "@Mammoth",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@longest",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@six",
+     "name": "ding",
+     "vol": 0.5
+    },
+    {
+     "at": "@more",
+     "name": "sparkle",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "stalactites",
+     "x": 0,
+     "y": 0,
+     "w": 1920,
+     "n": 9,
+     "len": 170,
+     "floor": 900,
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "MAMMOTH CAVE, USA",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 330,
+     "in": "@Mammoth",
+     "out": "@six"
+    },
+    {
+     "type": "bignum",
+     "x": 960,
+     "y": 460,
+     "value": 680,
+     "suffix": "+ km",
+     "size": 140,
+     "color": "#ff7043",
+     "count": true,
+     "label": "OF PASSAGES",
+     "in": "@six"
+    },
+    {
+     "type": "guy",
+     "x": 500,
+     "y": 900,
+     "pose": "walk",
+     "face": "happy",
+     "acc": [
+      "headlamp"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c20",
+   "bg": "cavelit",
+   "ground": 900,
+   "say": "And in Vietnam, Son Doong cave has passages so huge that a city block of skyscrapers could fit inside. Where parts of the roof collapsed, sunlight pours in, and whole jungles have grown underground. The cave is so big it even has its own clouds.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@Vietnam",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@huge",
+     "name": "boing",
+     "vol": 0.45
+    },
+    {
+     "at": "@skyscrapers",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@sunlight",
+     "name": "sparkle",
+     "vol": 0.45
+    },
+    {
+     "at": "@jungles",
+     "name": "chirp",
+     "vol": 0.45
+    },
+    {
+     "at": "@clouds",
+     "name": "magic",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "stalactites",
+     "x": 0,
+     "y": 0,
+     "w": 1920,
+     "n": 6,
+     "len": 140,
+     "floor": 900,
+     "drip": false,
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "SON DOONG, VIETNAM",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 330,
+     "in": "@Vietnam",
+     "out": "@sunlight"
+    },
+    {
+     "type": "skyline",
+     "x": 960,
+     "y": 900,
+     "s": 0.8,
+     "in": "@skyscrapers",
+     "out": "@sunlight"
+    },
+    {
+     "type": "canopy",
+     "x": 0,
+     "y": -200,
+     "w": 1920,
+     "h": 260,
+     "rays": 2,
+     "in": "@sunlight",
+     "out": "@jungles"
+    },
+    {
+     "type": "jungletree",
+     "x": 700,
+     "y": 900,
+     "h": 520,
+     "w": 420,
+     "in": "@jungles"
+    },
+    {
+     "type": "jungletree",
+     "x": 1250,
+     "y": 900,
+     "h": 600,
+     "w": 460,
+     "in": "@jungles"
+    },
+    {
+     "type": "cloud",
+     "x": 960,
+     "y": 230,
+     "fill": "#eceff1",
+     "in": "@clouds"
+    },
+    {
+     "type": "text",
+     "text": "ITS OWN CLOUDS",
+     "font": "title",
+     "size": 90,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 480,
+     "in": "@clouds"
+    }
+   ]
+  },
+  {
+   "id": "c20b",
+   "bg": "cavelit",
+   "ground": 900,
+   "say": "And everywhere you look, there are stalactites hanging from the ceiling, and stalagmites growing up from the floor. They form drop by drop, as dripping water leaves behind tiny traces of minerals. Many grow only about a centimeter every hundred years, so a big one can be many thousands of years old.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@stalactites",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@stalagmites",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@drop",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@minerals",
+     "name": "sparkle",
+     "vol": 0.4
+    },
+    {
+     "at": "@centimeter",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@thousands",
+     "name": "boing",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "stalactites",
+     "x": 0,
+     "y": 0,
+     "w": 1920,
+     "n": 7,
+     "len": 260,
+     "floor": 900,
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "STALACTITES ↓",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 380,
+     "in": "@stalactites",
+     "out": "@drop"
+    },
+    {
+     "type": "text",
+     "text": "STALAGMITES ↑",
+     "font": "title",
+     "size": 80,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 380,
+     "in": "@stalagmites",
+     "out": "@drop"
+    },
+    {
+     "type": "text",
+     "text": "DROP BY DROP",
+     "font": "title",
+     "size": 90,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 380,
+     "in": "@drop",
+     "out": "@centimeter"
+    },
+    {
+     "type": "text",
+     "text": "~1 CM PER 100 YEARS",
+     "font": "title",
+     "size": 90,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 380,
+     "in": "@centimeter",
+     "out": "@thousands"
+    },
+    {
+     "type": "text",
+     "text": "THOUSANDS OF YEARS OLD",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 380,
+     "in": "@thousands"
+    },
+    {
+     "type": "guy",
+     "x": 1500,
+     "y": 900,
+     "pose": "think",
+     "face": "wow",
+     "acc": [
+      "headlamp"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c21",
+   "bg": "cavelit",
+   "ground": 900,
+   "say": "Caves can also be deadly. It's easy to get lost in a maze of tunnels that all look the same. There are slippery drops, icy water, and pockets of stale air with too little oxygen. The number one rule of caving: always tell someone where you're going, and when you'll be back.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@deadly",
+     "name": "alarm",
+     "vol": 0.4
+    },
+    {
+     "at": "@lost",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@slippery",
+     "name": "boing",
+     "vol": 0.4
+    },
+    {
+     "at": "@icy",
+     "name": "freeze",
+     "vol": 0.4
+    },
+    {
+     "at": "@stale",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@rule",
+     "name": "chime",
+     "vol": 0.45
+    },
+    {
+     "at": "@back",
+     "name": "ding",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "stalactites",
+     "x": 0,
+     "y": 0,
+     "w": 1920,
+     "n": 9,
+     "len": 170,
+     "floor": 900,
+     "in": 0
+    },
+    {
+     "type": "checklist",
+     "x": 1350,
+     "y": 520,
+     "w": 480,
+     "items": [
+      "Getting lost",
+      "Falls",
+      "Icy water",
+      "Bad air"
+     ],
+     "step": 1.4,
+     "in": "@lost",
+     "out": "@rule"
+    },
+    {
+     "type": "guy",
+     "x": 650,
+     "y": 900,
+     "pose": "walk",
+     "face": "worried",
+     "keys": [
+      {
+       "at": "@rule",
+       "pose": "phone",
+       "face": "determined"
+      }
+     ],
+     "acc": [
+      "headlamp"
+     ]
+    },
+    {
+     "type": "text",
+     "text": "TELL SOMEONE FIRST",
+     "font": "title",
+     "size": 90,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 1250,
+     "y": 400,
+     "in": "@rule"
+    }
+   ]
+  },
+  {
+   "id": "c22",
+   "bg": "cavelit",
+   "ground": 900,
+   "say": "And caves can flood. In June 2018, twelve boys from a youth football team in Thailand, and their coach, went exploring in a cave called Tham Luang. Heavy rain began to fall, and the rising water trapped them several kilometers inside, in the dark.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@flood",
+     "name": "splash",
+     "vol": 0.5
+    },
+    {
+     "at": "@2018",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@twelve",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@coach",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@rain",
+     "name": "splash",
+     "vol": 0.4
+    },
+    {
+     "at": "@rising",
+     "name": "splash",
+     "vol": 0.5
+    },
+    {
+     "at": "@dark",
+     "name": "chime",
+     "vol": 0.35
+    }
+   ],
+   "items": [
+    {
+     "type": "stalactites",
+     "x": 0,
+     "y": 0,
+     "w": 1920,
+     "n": 9,
+     "len": 170,
+     "floor": 900,
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "THAILAND, 2018",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 330,
+     "in": "@2018",
+     "out": "@rising"
+    },
+    {
+     "type": "guy",
+     "x": 500,
+     "y": 900,
+     "pose": "stand",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@rising",
+       "pose": "scared",
+       "face": "scared"
+      }
+     ]
+    },
+    {
+     "type": "guy",
+     "x": 650,
+     "y": 900,
+     "pose": "stand",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@rising",
+       "pose": "scared",
+       "face": "worried"
+      }
+     ]
+    },
+    {
+     "type": "guy",
+     "x": 800,
+     "y": 900,
+     "pose": "stand",
+     "face": "grin",
+     "keys": [
+      {
+       "at": "@rising",
+       "pose": "scared",
+       "face": "scared"
+      }
+     ]
+    },
+    {
+     "type": "river",
+     "x": 960,
+     "y": 1040,
+     "w": 2000,
+     "h": 400,
+     "color": "#6d8b9c",
+     "in": "@rain",
+     "to": [
+      {
+       "at": "@rain",
+       "y": 1040
+      },
+      {
+       "at": "@dark",
+       "y": 800
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "TRAPPED BY WATER",
+     "font": "title",
+     "size": 90,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 330,
+     "in": "@rising"
+    }
+   ]
+  },
+  {
+   "id": "c23",
+   "bg": "cavelit",
+   "ground": 900,
+   "say": "After nine days, two British cave divers found all thirteen of them alive, huddled on a muddy ledge. Getting them out took an international team of divers three days, through flooded passages. A former Thai Navy SEAL, Saman Kunan, lost his life during the operation. But all thirteen were rescued.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@nine",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@divers",
+     "name": "bubble",
+     "vol": 0.45
+    },
+    {
+     "at": "@alive",
+     "name": "cheer",
+     "vol": 0.4
+    },
+    {
+     "at": "@three",
+     "name": "clock",
+     "vol": 0.45
+    },
+    {
+     "at": "@SEAL",
+     "name": "chime",
+     "vol": 0.35
+    },
+    {
+     "at": "@rescued",
+     "name": "sparkle",
+     "vol": 0.5
+    }
+   ],
+   "items": [
+    {
+     "type": "stalactites",
+     "x": 0,
+     "y": 0,
+     "w": 1920,
+     "n": 9,
+     "len": 170,
+     "floor": 900,
+     "in": 0
+    },
+    {
+     "type": "river",
+     "x": 960,
+     "y": 820,
+     "w": 2000,
+     "h": 300,
+     "color": "#6d8b9c",
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "DAY 9: FOUND!",
+     "font": "title",
+     "size": 100,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 330,
+     "in": "@nine",
+     "out": "@three"
+    },
+    {
+     "type": "guy",
+     "x": 500,
+     "y": 800,
+     "pose": "sit",
+     "face": "tired",
+     "keys": [
+      {
+       "at": "@alive",
+       "pose": "cheer",
+       "face": "happy"
+      }
+     ]
+    },
+    {
+     "type": "guy",
+     "x": 650,
+     "y": 800,
+     "pose": "sit",
+     "face": "tired",
+     "keys": [
+      {
+       "at": "@alive",
+       "pose": "cheer",
+       "face": "happy"
+      }
+     ]
+    },
+    {
+     "type": "guy",
+     "x": 1300,
+     "y": 860,
+     "pose": "float",
+     "face": "determined",
+     "acc": [
+      "headlamp"
+     ],
+     "in": "@divers"
+    },
+    {
+     "type": "text",
+     "text": "3-DAY RESCUE",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 330,
+     "in": "@three",
+     "out": "@rescued"
+    },
+    {
+     "type": "text",
+     "text": "ALL 13 RESCUED",
+     "font": "title",
+     "size": 100,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 330,
+     "in": "@rescued"
+    }
+   ]
+  },
+  {
+   "id": "c24",
+   "bg": "cavelit",
+   "ground": 900,
+   "say": "Caves are so much like other worlds that the European Space Agency has sent astronauts underground for training. Living in the dark for days, working as a team, and exploring the unknown is great practice for missions to space, and maybe one day for exploring caves on the Moon or Mars.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@worlds",
+     "name": "magic",
+     "vol": 0.4
+    },
+    {
+     "at": "@Agency",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@astronauts",
+     "name": "whooshup",
+     "vol": 0.4
+    },
+    {
+     "at": "@team",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@Moon",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@Mars",
+     "name": "ding",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "stalactites",
+     "x": 0,
+     "y": 0,
+     "w": 1920,
+     "n": 9,
+     "len": 170,
+     "floor": 900,
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "ASTRONAUT TRAINING",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 330,
+     "in": "@astronauts",
+     "out": "@Moon"
+    },
+    {
+     "type": "guy",
+     "x": 650,
+     "y": 900,
+     "pose": "walk",
+     "face": "determined",
+     "acc": [
+      "headlamp"
+     ],
+     "shirt": "#eceff1"
+    },
+    {
+     "type": "guy",
+     "x": 850,
+     "y": 900,
+     "pose": "walk",
+     "face": "happy",
+     "acc": [
+      "headlamp"
+     ],
+     "shirt": "#eceff1"
+    },
+    {
+     "type": "planet",
+     "x": 1400,
+     "y": 520,
+     "r": 110,
+     "color": "#bdbdbd",
+     "in": "@Moon"
+    },
+    {
+     "type": "planet",
+     "x": 1620,
+     "y": 600,
+     "r": 90,
+     "color": "#e57373",
+     "in": "@Mars"
+    },
+    {
+     "type": "text",
+     "text": "CAVES ON THE MOON?",
+     "font": "title",
+     "size": 90,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 330,
+     "in": "@Moon"
+    }
+   ]
+  },
+  {
+   "id": "c25",
+   "bg": "sky",
+   "ground": 900,
+   "say": "So, if you lived in a cave with no clock, your days would quietly stretch, you'd lose track of weeks without noticing, and when you finally came out, the daylight would feel blinding, and the date would be a shock. Your body really does need the sun to keep time.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@stretch",
+     "name": "boing",
+     "vol": 0.4
+    },
+    {
+     "at": "@weeks",
+     "name": "clock",
+     "vol": 0.4
+    },
+    {
+     "at": "@daylight",
+     "name": "sparkle",
+     "vol": 0.5
+    },
+    {
+     "at": "@blinding",
+     "name": "sparkle",
+     "vol": 0.45
+    },
+    {
+     "at": "@shock",
+     "name": "boing",
+     "vol": 0.45
+    },
+    {
+     "at": "@sun",
+     "name": "chime",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "sun",
+     "x": 1600,
+     "y": 200,
+     "in": "@daylight"
+    },
+    {
+     "type": "guy",
+     "x": 700,
+     "y": 900,
+     "pose": "facepalm",
+     "face": "sleepy",
+     "keys": [
+      {
+       "at": "@shock",
+       "pose": "shock",
+       "face": "shock"
+      },
+      {
+       "at": "@sun",
+       "pose": "cheer",
+       "face": "happy"
+      }
+     ],
+     "acc": [
+      "headlamp"
+     ]
+    },
+    {
+     "type": "text",
+     "text": "DAYS STRETCH",
+     "font": "title",
+     "size": 64,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1150,
+     "y": 260,
+     "in": "@stretch"
+    },
+    {
+     "type": "text",
+     "text": "WEEKS VANISH",
+     "font": "title",
+     "size": 64,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1150,
+     "y": 360,
+     "in": "@weeks"
+    },
+    {
+     "type": "text",
+     "text": "THE SUN KEEPS YOUR TIME",
+     "font": "title",
+     "size": 64,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1150,
+     "y": 460,
+     "in": "@sun"
+    }
+   ]
+  },
+  {
+   "id": "c26",
+   "bg": "cavelit",
+   "ground": 900,
+   "hold": 0.6,
+   "say": "How long do you think you could last in a cave with no clock? Tell me in the comments. And if you like what-ifs like this, subscribe, so you don't miss the next one.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.04
+   },
+   "sfx": [
+    {
+     "at": "@long",
+     "name": "tick",
+     "vol": 0.4
+    },
+    {
+     "at": "@comments",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@subscribe",
+     "name": "sparkle",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "stalactites",
+     "x": 0,
+     "y": 0,
+     "w": 1920,
+     "n": 9,
+     "len": 170,
+     "floor": 900,
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 650,
+     "y": 900,
+     "pose": "point",
+     "face": "grin",
+     "keys": [
+      {
+       "at": "@subscribe",
+       "pose": "wave",
+       "face": "happy"
+      }
+     ],
+     "acc": [
+      "headlamp"
+     ]
+    },
+    {
+     "type": "text",
+     "text": "HOW LONG COULD YOU LAST?",
+     "font": "title",
+     "size": 70,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1150,
+     "y": 380,
+     "in": "@long"
+    },
+    {
+     "type": "text",
+     "text": "TELL ME IN THE COMMENTS",
+     "font": "title",
+     "size": 56,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1150,
+     "y": 500,
+     "in": "@comments"
+    }
+   ]
+  }
+ ],
+ "chapters": [
+  [
+   "c01",
+   "Into the cave"
+  ],
+  [
+   "c03",
+   "What it is like"
+  ],
+  [
+   "c05",
+   "The man who lost a month"
+  ],
+  [
+   "c08",
+   "Your body clock"
+  ],
+  [
+   "c10",
+   "Longer experiments"
+  ],
+  [
+   "c13",
+   "Body and mind"
+  ],
+  [
+   "c16",
+   "Cave creatures"
+  ],
+  [
+   "c16b",
+   "Glowworms"
+  ],
+  [
+   "c19",
+   "Giant caves"
+  ],
+  [
+   "c21",
+   "Dangers"
+  ],
+  [
+   "c22",
+   "The Thai cave rescue"
+  ],
+  [
+   "c24",
+   "Training astronauts"
+  ],
+  [
+   "c25",
+   "So what would happen?"
+  ]
+ ],
+ "short": {
+  "header": "What if you lived in a cave with no clock?",
+  "scenes": [
+   {
+    "id": "cx1",
+    "bg": "cavelit",
+    "ground": 900,
+    "say": "This man lived in a cave with no clock, and lost almost a month without noticing.",
+    "cam": {
+     "z0": 1.06,
+     "z1": 1.0
+    },
+    "sfx": [
+     {
+      "at": "@clock",
+      "name": "tick",
+      "vol": 0.45
+     },
+     {
+      "at": "@month",
+      "name": "wrong",
+      "vol": 0.45
+     }
+    ],
+    "items": [
+     {
+      "type": "stalactites",
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "n": 9,
+      "len": 170,
+      "floor": 900,
+      "in": 0
+     },
+     {
+      "type": "guy",
+      "x": 960,
+      "y": 900,
+      "pose": "shock",
+      "face": "shock",
+      "acc": [
+       "headlamp"
+      ]
+     },
+     {
+      "type": "text",
+      "text": "A LOST MONTH",
+      "font": "title",
+      "size": 110,
+      "color": "#ff7043",
+      "outline": "#1f1d1a",
+      "x": 960,
+      "y": 330,
+      "in": "@month"
+     }
+    ]
+   },
+   "c06",
+   "c07",
+   {
+    "id": "co1",
+    "say": "Full video on the channel.",
+    "bg": "cavelit",
+    "ground": 900,
+    "hold": 0.6,
+    "items": [
+     {
+      "type": "guy",
+      "x": 960,
+      "y": 900,
+      "pose": "wave",
+      "face": "happy",
+      "acc": [
+       "headlamp"
+      ]
+     },
+     {
+      "type": "text",
+      "text": "FOLLOW FOR MORE\nWHAT-IFS",
+      "font": "title",
+      "size": 90,
+      "color": "#ffd54a",
+      "outline": "#1f1d1a",
+      "x": 960,
+      "y": 300,
+      "in": 0
+     }
+    ]
+   }
+  ]
+ },
+ "extra_shorts": [
+  {
+   "header": "Trapped in a flooded cave 😳",
+   "title": "13 people trapped in a flooded cave, and how they got out 😳 #whatif #truestory",
+   "description": "In 2018, twelve boys and their coach were trapped by floodwater deep inside a cave in Thailand. Full video on the channel! #whatif #truestory #cave #animation",
+   "scenes": [
+    "c22",
+    "c23",
+    {
+     "id": "co2",
+     "say": "Full video on the channel.",
+     "bg": "cavelit",
+     "ground": 900,
+     "hold": 0.6,
+     "items": [
+      {
+       "type": "guy",
+       "x": 960,
+       "y": 900,
+       "pose": "wave",
+       "face": "happy",
+       "acc": [
+        "headlamp"
+       ]
+      },
+      {
+       "type": "text",
+       "text": "FOLLOW FOR MORE\nWHAT-IFS",
+       "font": "title",
+       "size": 90,
+       "color": "#ffd54a",
+       "outline": "#1f1d1a",
+       "x": 960,
+       "y": 300,
+       "in": 0
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "thumb": {
+  "bg": "cave",
+  "ground": 900,
+  "items": [
+   {
+    "type": "stalactites",
+    "x": 0,
+    "y": 0,
+    "w": 1920,
+    "n": 8,
+    "len": 160,
+    "floor": 900,
+    "drip": false
+   },
+   {
+    "type": "clock",
+    "x": 1400,
+    "y": 520,
+    "r": 200,
+    "h": 3,
+    "m": 40
+   },
+   {
+    "type": "mark",
+    "x": 1400,
+    "y": 520,
+    "kind": "x"
+   },
+   {
+    "type": "guy",
+    "x": 600,
+    "y": 900,
+    "s": 1.1,
+    "pose": "shock",
+    "face": "shock",
+    "acc": [
+     "headlamp"
+    ]
+   },
+   {
+    "type": "text",
+    "text": "NO CLOCK",
+    "font": "title",
+    "size": 150,
+    "color": "#ffd54a",
+    "outline": "#1f1d1a",
+    "x": 760,
+    "y": 330
+   },
+   {
+    "type": "text",
+    "text": "LOST A MONTH?!",
+    "font": "title",
+    "size": 80,
+    "color": "#ffffff",
+    "outline": "#1f1d1a",
+    "x": 760,
+    "y": 470
+   }
+  ]
+ },
+ "meta": {
+  "titles": [
+   "What If You Lived in a Cave With No Clock?",
+   "What Happens to Your Body Living in a Cave? (Animated)",
+   "He Lived in a Cave With No Clock and Lost a Month"
+  ],
+  "description": "What would really happen if you lived in a cave, with no way to tell the time?\n\nIn this animated what-if, we look at the real experiments where people lived underground without clocks, why their sense of time fell apart, what darkness does to your body and mind, the strange animals that live in caves, the biggest caves on Earth, and the 2018 Thai cave rescue.\n\nChapters\n0:00 Into the cave\nThis is entertainment, not caving advice. Numbers are rounded estimates.\n\nHow long could you last in a cave with no clock? Tell me in the comments!\n\n#whatif #cave #science #bodyclock #animation",
+  "tags": [
+   "what if",
+   "living in a cave",
+   "cave experiment",
+   "michel siffre",
+   "circadian rhythm",
+   "body clock",
+   "deep time experiment",
+   "beatriz flamini",
+   "olm",
+   "mammoth cave",
+   "son doong",
+   "thai cave rescue",
+   "stick figure animation",
+   "hypothetical"
+  ],
+  "short_title": "He lived in a cave with no clock and lost a month 😳 #whatif #science",
+  "short_description": "A scientist lived in a cave with no clock, and lost almost a month without noticing. Here's why. Full video on the channel! #whatif #science #cave #animation",
+  "pinned_comment": "Fun fact: counting to 120 took him about five minutes underground. How long could you last in a cave with no clock? 🕳️👇"
+ }
+}
