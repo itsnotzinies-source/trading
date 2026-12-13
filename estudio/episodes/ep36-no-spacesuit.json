@@ -3069,7 +3069,7 @@
      {
       "type": "guy",
       "x": 960,
-      "y": 640,
+      "y": 720,
       "pose": "float",
       "face": "scared",
       "float": true
@@ -3082,7 +3082,7 @@
       "color": "#e53935",
       "outline": "#1f1d1a",
       "x": 960,
-      "y": 230,
+      "y": 190,
       "in": "@hold"
      }
     ]
