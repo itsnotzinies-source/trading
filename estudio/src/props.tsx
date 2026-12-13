@@ -24,6 +24,7 @@ import {Bat, Olm, Rope, Stalactites} from './caveprops';
 import {Camel, Dunes, Fennec, Hippo, Mirage, Pool, RockArt, Sandstorm, Scorpion} from './desertprops';
 import {Efield, Fin, Seal, Shark, Surfboard, Teeth} from './sharkprops';
 import {Cat, GlassRoof, Net, Parachute, Pine} from './skyprops';
+import {Pylons, SunStorm, Telegraph, Transformer} from './solarprops';
 import {Hail, Overpass, Radar, Siren, Supercell, Tornado, Trailer} from './tornadoprops';
 import {Anaconda, Canopy, Eel, Hammock, Jaguar, JungleTree, Macaw, Mosquitoes, NutPod, Piranha, River} from './jungleprops';
 
@@ -2284,6 +2285,7 @@ export const PROPS: Record<string, PropFC> = {
   dunes: Dunes, camel: Camel, fennec: Fennec, mirage: Mirage, sandstorm: Sandstorm, scorpion: Scorpion, hippo: Hippo, rockart: RockArt, pool: Pool,
   shark: Shark, fin: Fin, seal: Seal, surfboard: Surfboard, teeth: Teeth, efield: Efield,
   parachute: Parachute, net: Net, pine: Pine, glassroof: GlassRoof, cat: Cat,
+  sunstorm: SunStorm, pylons: Pylons, transformer: Transformer, telegraph: Telegraph,
   jungletree: JungleTree, canopy: Canopy, river: River, piranha: Piranha, jaguar: Jaguar, anaconda: Anaconda, eel: Eel, hammock: Hammock, mosquitoes: Mosquitoes, macaw: Macaw, nutpod: NutPod,
   gasgiant: GasGiant,
   pluto: Pluto,
