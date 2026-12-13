@@ -1,0 +1,3455 @@
+{
+ "id": "ep43-solar-storm",
+ "title": "What If a Giant Solar Storm Hit Earth?",
+ "voice": "am_michael",
+ "speed": 1.05,
+ "accent": "#ffb300",
+ "captions": "long",
+ "music": {
+  "mood": "space",
+  "seed": 343,
+  "vol": 0.07
+ },
+ "scenes": [
+  {
+   "id": "k01",
+   "bg": "night",
+   "ground": 900,
+   "say": "It's a normal evening. Then the sky starts to glow red and green, even though you live nowhere near the North Pole. Your lights flicker, your phone loses signal, and your map app says you're standing in the middle of the ocean. What if a giant solar storm hit Earth?",
+   "cam": {
+    "z0": 1.1,
+    "z1": 1.0
+   },
+   "sfx": [
+    {
+     "at": "@glow",
+     "name": "magic",
+     "vol": 0.45
+    },
+    {
+     "at": "@flicker",
+     "name": "glitch",
+     "vol": 0.45
+    },
+    {
+     "at": "@signal",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@ocean",
+     "name": "splash",
+     "vol": 0.35
+    },
+    {
+     "at": "@solar",
+     "name": "drumroll",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "aurora",
+     "x": 960,
+     "y": 320,
+     "w": 1900,
+     "h": 500,
+     "in": "@glow"
+    },
+    {
+     "type": "skyline",
+     "x": 1250,
+     "y": 900,
+     "w": 1300,
+     "n": 7,
+     "seed": 3,
+     "night": true,
+     "lit": true,
+     "in": 0,
+     "out": "@flicker"
+    },
+    {
+     "type": "skyline",
+     "x": 1250,
+     "y": 900,
+     "w": 1300,
+     "n": 7,
+     "seed": 3,
+     "night": true,
+     "in": "@flicker"
+    },
+    {
+     "type": "guy",
+     "x": 380,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@glow",
+       "pose": "pointUp",
+       "face": "wow"
+      },
+      {
+       "at": "@flicker",
+       "pose": "shock",
+       "face": "shock"
+      },
+      {
+       "at": "@phone",
+       "pose": "phone",
+       "face": "worried"
+      },
+      {
+       "at": "@ocean",
+       "pose": "shrug",
+       "face": "dizzy"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "WHAT IF A GIANT\nSOLAR STORM HIT?",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1150,
+     "y": 230,
+     "in": "@solar"
+    }
+   ]
+  },
+  {
+   "id": "k02",
+   "bg": "space",
+   "say": "In this video, we'll see what the Sun can throw at us, the day in 1859 when telegraphs caught fire, the night a whole province lost power in ninety seconds, and the giant storm that missed us by about a week. And we'll find out what you can do.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@throw",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@1859",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@fire",
+     "name": "fire",
+     "vol": 0.4
+    },
+    {
+     "at": "@ninety",
+     "name": "glitch",
+     "vol": 0.4
+    },
+    {
+     "at": "@missed",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@do",
+     "name": "ding",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "sunstorm",
+     "x": 420,
+     "y": 540,
+     "r": 260,
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "1859: TELEGRAPHS\nON FIRE",
+     "font": "title",
+     "size": 72,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 320,
+     "in": "@1859",
+     "out": "@province"
+    },
+    {
+     "type": "text",
+     "text": "BLACKOUT IN\n90 SECONDS",
+     "font": "title",
+     "size": 80,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 320,
+     "in": "@province",
+     "out": "@missed"
+    },
+    {
+     "type": "text",
+     "text": "A NEAR MISS",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 320,
+     "in": "@missed",
+     "out": "@do"
+    },
+    {
+     "type": "text",
+     "text": "WHAT YOU CAN DO",
+     "font": "title",
+     "size": 80,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 320,
+     "in": "@do"
+    }
+   ]
+  },
+  {
+   "id": "k03",
+   "bg": "space",
+   "say": "First, meet the Sun. It's a giant ball of glowing gas, so big that more than a million Earths could fit inside it, and it holds almost all the mass in the solar system. It's also wrapped in powerful magnetic fields, and those fields are where the trouble starts.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@Sun",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@million",
+     "name": "pop",
+     "vol": 0.45
+    },
+    {
+     "at": "@mass",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@magnetic",
+     "name": "magic",
+     "vol": 0.4
+    },
+    {
+     "at": "@trouble",
+     "name": "wrong",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "sunstorm",
+     "x": 600,
+     "y": 540,
+     "r": 340,
+     "in": 0
+    },
+    {
+     "type": "magfield",
+     "x": 600,
+     "y": 540,
+     "r": 340,
+     "color": "#4fc3f7",
+     "in": "@magnetic"
+    },
+    {
+     "type": "globe",
+     "x": 1450,
+     "y": 560,
+     "r": 18,
+     "in": "@million",
+     "out": "@mass"
+    },
+    {
+     "type": "text",
+     "text": "1,000,000+\nEARTHS INSIDE",
+     "font": "title",
+     "size": 70,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 300,
+     "in": "@million",
+     "out": "@mass"
+    },
+    {
+     "type": "text",
+     "text": "99.8% OF THE\nSOLAR SYSTEM",
+     "font": "title",
+     "size": 70,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 300,
+     "in": "@mass",
+     "out": "@magnetic"
+    },
+    {
+     "type": "text",
+     "text": "MAGNETIC FIELDS",
+     "font": "title",
+     "size": 70,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 300,
+     "in": "@magnetic"
+    }
+   ]
+  },
+  {
+   "id": "k04",
+   "bg": "space",
+   "say": "The Sun spins faster at its middle than at its poles, so its magnetic fields get twisted and tangled, like a rubber band wound tighter and tighter. When they suddenly snap and reconnect, they release a blast of energy called a solar flare.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.08
+   },
+   "sfx": [
+    {
+     "at": "@spins",
+     "name": "swish",
+     "vol": 0.4
+    },
+    {
+     "at": "@twisted",
+     "name": "scratch",
+     "vol": 0.4
+    },
+    {
+     "at": "@tighter",
+     "name": "tick",
+     "vol": 0.4
+    },
+    {
+     "at": "@snap",
+     "name": "snap",
+     "vol": 0.6
+    },
+    {
+     "at": "@flare",
+     "name": "whooshup",
+     "vol": 0.5
+    }
+   ],
+   "items": [
+    {
+     "type": "sunstorm",
+     "x": 650,
+     "y": 540,
+     "r": 340,
+     "in": 0,
+     "out": "@snap"
+    },
+    {
+     "type": "sunstorm",
+     "x": 650,
+     "y": 540,
+     "r": 340,
+     "in": "@snap",
+     "flare": true
+    },
+    {
+     "type": "text",
+     "text": "TWISTED FIELDS",
+     "font": "title",
+     "size": 76,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 300,
+     "in": "@twisted",
+     "out": "@snap"
+    },
+    {
+     "type": "text",
+     "text": "SNAP!",
+     "font": "title",
+     "size": 120,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 300,
+     "in": "@snap",
+     "out": "@flare"
+    },
+    {
+     "type": "text",
+     "text": "SOLAR FLARE!",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 300,
+     "in": "@flare"
+    }
+   ]
+  },
+  {
+   "id": "k05",
+   "bg": "space",
+   "say": "A big flare can release as much energy as billions of nuclear bombs, in just a few minutes. Its light and X-rays race to Earth at the speed of light, arriving in just over eight minutes, and they can knock out radio signals on the sunny side of the planet.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@billions",
+     "name": "thud",
+     "vol": 0.5
+    },
+    {
+     "at": "@race",
+     "name": "whoosh",
+     "vol": 0.5
+    },
+    {
+     "at": "@eight",
+     "name": "tick",
+     "vol": 0.45
+    },
+    {
+     "at": "@radio",
+     "name": "glitch",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "sunstorm",
+     "x": 260,
+     "y": 540,
+     "r": 220,
+     "in": 0,
+     "flare": true
+    },
+    {
+     "type": "globe",
+     "x": 1650,
+     "y": 540,
+     "r": 110,
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "BILLIONS OF BOMBS",
+     "font": "title",
+     "size": 76,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1100,
+     "y": 300,
+     "in": "@billions",
+     "out": "@race"
+    },
+    {
+     "type": "arrow",
+     "x": 520,
+     "y": 540,
+     "x2": 950,
+     "y2": 0,
+     "color": "#ffd54a",
+     "in": "@race"
+    },
+    {
+     "type": "text",
+     "text": "8 MIN 20 S",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1100,
+     "y": 300,
+     "in": "@eight",
+     "out": "@radio"
+    },
+    {
+     "type": "text",
+     "text": "RADIO BLACKOUT",
+     "font": "title",
+     "size": 84,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1100,
+     "y": 300,
+     "in": "@radio"
+    },
+    {
+     "type": "wifi",
+     "x": 1650,
+     "y": 330,
+     "off": true,
+     "in": "@radio"
+    }
+   ]
+  },
+  {
+   "id": "k06",
+   "bg": "space",
+   "say": "But the real danger is something slower. Sometimes the Sun also hurls out a giant cloud of electrified gas, billions of tonnes of it, called a coronal mass ejection, or CME. It races through space at millions of kilometers per hour, and it can reach Earth in one to three days.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@danger",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@hurls",
+     "name": "whooshup",
+     "vol": 0.5
+    },
+    {
+     "at": "@billions",
+     "name": "thud",
+     "vol": 0.45
+    },
+    {
+     "at": "@coronal",
+     "name": "drumroll",
+     "vol": 0.4
+    },
+    {
+     "at": "@races",
+     "name": "whoosh",
+     "vol": 0.45
+    },
+    {
+     "at": "@one",
+     "name": "ding",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "sunstorm",
+     "x": 300,
+     "y": 540,
+     "r": 220,
+     "in": 0,
+     "out": "@hurls"
+    },
+    {
+     "type": "sunstorm",
+     "x": 300,
+     "y": 540,
+     "r": 220,
+     "in": "@hurls",
+     "cme": true
+    },
+    {
+     "type": "globe",
+     "x": 1680,
+     "y": 540,
+     "r": 100,
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "BILLIONS OF TONNES",
+     "font": "title",
+     "size": 70,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1150,
+     "y": 220,
+     "in": "@billions",
+     "out": "@coronal"
+    },
+    {
+     "type": "text",
+     "text": "CORONAL MASS\nEJECTION (CME)",
+     "font": "title",
+     "size": 70,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1150,
+     "y": 220,
+     "in": "@coronal",
+     "out": "@one"
+    },
+    {
+     "type": "text",
+     "text": "1 TO 3 DAYS",
+     "font": "title",
+     "size": 100,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 1150,
+     "y": 220,
+     "in": "@one"
+    }
+   ]
+  },
+  {
+   "id": "k07",
+   "bg": "space",
+   "say": "Luckily, Earth has a shield. Our planet's magnetic field wraps around us like an invisible bubble, and it deflects most of the Sun's particles. But when a CME arrives with its own magnetic field pointing the wrong way, the shield can link up with it, and huge amounts of energy pour in.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@shield",
+     "name": "magic",
+     "vol": 0.45
+    },
+    {
+     "at": "@deflects",
+     "name": "boing",
+     "vol": 0.45
+    },
+    {
+     "at": "@wrong",
+     "name": "wrong",
+     "vol": 0.45
+    },
+    {
+     "at": "@link",
+     "name": "snap",
+     "vol": 0.45
+    },
+    {
+     "at": "@pour",
+     "name": "whoosh",
+     "vol": 0.5
+    }
+   ],
+   "items": [
+    {
+     "type": "globe",
+     "x": 1200,
+     "y": 540,
+     "r": 150,
+     "in": 0
+    },
+    {
+     "type": "magfield",
+     "x": 1200,
+     "y": 540,
+     "r": 150,
+     "color": "#4fc3f7",
+     "in": "@shield"
+    },
+    {
+     "type": "arrow",
+     "x": 120,
+     "y": 470,
+     "x2": 560,
+     "y2": 0,
+     "color": "#ff7043",
+     "in": "@particles"
+    },
+    {
+     "type": "arrow",
+     "x": 120,
+     "y": 620,
+     "x2": 560,
+     "y2": 0,
+     "color": "#ff7043",
+     "in": "@particles"
+    },
+    {
+     "type": "text",
+     "text": "MAGNETIC SHIELD",
+     "font": "title",
+     "size": 70,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 480,
+     "y": 250,
+     "in": "@shield",
+     "out": "@wrong"
+    },
+    {
+     "type": "text",
+     "text": "WRONG WAY =\nENERGY IN",
+     "font": "title",
+     "size": 70,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 480,
+     "y": 250,
+     "in": "@wrong"
+    }
+   ]
+  },
+  {
+   "id": "k08",
+   "bg": "night",
+   "ground": 900,
+   "say": "That energy is what makes the northern and southern lights. Charged particles slam into the air high above us, and make oxygen glow green and red, and nitrogen glow blue and purple. In a normal storm, auroras stay near the poles. In a giant storm, they spread toward the equator.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@northern",
+     "name": "magic",
+     "vol": 0.45
+    },
+    {
+     "at": "@slam",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@oxygen",
+     "name": "sparkle",
+     "vol": 0.4
+    },
+    {
+     "at": "@nitrogen",
+     "name": "sparkle",
+     "vol": 0.4
+    },
+    {
+     "at": "@equator",
+     "name": "chime",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "aurora",
+     "x": 960,
+     "y": 320,
+     "w": 1900,
+     "h": 500,
+     "in": 0
+    },
+    {
+     "type": "hill",
+     "x": 960,
+     "y": 900,
+     "w": 2000,
+     "h": 120,
+     "color": "#2e3b2a",
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 480,
+     "y": 900,
+     "pose": "pointUp",
+     "face": "wow"
+    },
+    {
+     "type": "text",
+     "text": "OXYGEN: GREEN + RED",
+     "font": "title",
+     "size": 60,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 620,
+     "in": "@oxygen",
+     "out": "@normal"
+    },
+    {
+     "type": "text",
+     "text": "NITROGEN: BLUE + PURPLE",
+     "font": "title",
+     "size": 56,
+     "color": "#ce93d8",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 710,
+     "in": "@nitrogen",
+     "out": "@normal"
+    },
+    {
+     "type": "text",
+     "text": "NEAR THE POLES",
+     "font": "title",
+     "size": 76,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 650,
+     "in": "@normal",
+     "out": "@giant"
+    },
+    {
+     "type": "text",
+     "text": "TOWARD THE EQUATOR!",
+     "font": "title",
+     "size": 70,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1250,
+     "y": 650,
+     "in": "@equator"
+    }
+   ]
+  },
+  {
+   "id": "k09",
+   "bg": "paper",
+   "ground": 900,
+   "say": "On the first of September, 1859, an English astronomer named Richard Carrington was sketching sunspots, when he saw two bright patches of white light flare up on the Sun. They faded within minutes. He had just become the first person to see a solar flare.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@1859",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@sketching",
+     "name": "scratch",
+     "vol": 0.4
+    },
+    {
+     "at": "@bright",
+     "name": "sparkle",
+     "vol": 0.5
+    },
+    {
+     "at": "@faded",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@first",
+     "name": "cheer",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "telescope",
+     "x": 380,
+     "y": 900,
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 700,
+     "y": 900,
+     "pose": "read",
+     "face": "think",
+     "keys": [
+      {
+       "at": "@bright",
+       "pose": "shock",
+       "face": "wow"
+      },
+      {
+       "at": "@first",
+       "pose": "cheer",
+       "face": "proud"
+      }
+     ],
+     "acc": [
+      "beard"
+     ]
+    },
+    {
+     "type": "frame",
+     "x": 1380,
+     "y": 500,
+     "w": 560,
+     "h": 440,
+     "in": "@sketching"
+    },
+    {
+     "type": "sunstorm",
+     "x": 1380,
+     "y": 500,
+     "r": 140,
+     "in": "@sketching",
+     "out": "@bright"
+    },
+    {
+     "type": "sunstorm",
+     "x": 1380,
+     "y": 500,
+     "r": 140,
+     "in": "@bright",
+     "flare": true
+    },
+    {
+     "type": "text",
+     "text": "SEPTEMBER 1, 1859",
+     "font": "title",
+     "size": 70,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 150,
+     "in": "@September",
+     "out": "@first"
+    },
+    {
+     "type": "text",
+     "text": "THE FIRST FLARE EVER SEEN",
+     "font": "title",
+     "size": 64,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 150,
+     "in": "@first"
+    }
+   ]
+  },
+  {
+   "id": "k10",
+   "bg": "night",
+   "ground": 900,
+   "say": "About seventeen hours later, the storm hit Earth. Auroras lit up the sky as far south as Cuba and Hawaii. In the Rocky Mountains, the sky was so bright that gold miners woke up in the middle of the night and started making breakfast, thinking it was morning.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@seventeen",
+     "name": "tick",
+     "vol": 0.4
+    },
+    {
+     "at": "@storm",
+     "name": "rumble",
+     "vol": 0.45
+    },
+    {
+     "at": "@Cuba",
+     "name": "magic",
+     "vol": 0.45
+    },
+    {
+     "at": "@miners",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@breakfast",
+     "name": "fire",
+     "vol": 0.4
+    },
+    {
+     "at": "@morning",
+     "name": "chirp",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "aurora",
+     "x": 960,
+     "y": 320,
+     "w": 1900,
+     "h": 500,
+     "in": "@storm"
+    },
+    {
+     "type": "tent",
+     "x": 600,
+     "y": 900,
+     "in": 0
+    },
+    {
+     "type": "fire",
+     "x": 1000,
+     "y": 900,
+     "s": 0.5,
+     "in": "@breakfast"
+    },
+    {
+     "type": "guy",
+     "x": 1300,
+     "y": 1038,
+     "pose": "lie",
+     "face": "asleep",
+     "keys": [
+      {
+       "at": "@woke",
+       "pose": "stretch",
+       "face": "sleepy"
+      },
+      {
+       "at": "@breakfast",
+       "pose": "hold",
+       "face": "happy"
+      },
+      {
+       "at": "@morning",
+       "pose": "shrug",
+       "face": "think"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "~17 HOURS LATER",
+     "font": "title",
+     "size": 70,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 150,
+     "in": "@seventeen",
+     "out": "@Cuba"
+    },
+    {
+     "type": "text",
+     "text": "AURORAS OVER CUBA",
+     "font": "title",
+     "size": 70,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 150,
+     "in": "@Cuba",
+     "out": "@Rocky"
+    },
+    {
+     "type": "text",
+     "text": "BREAKFAST AT MIDNIGHT?",
+     "font": "title",
+     "size": 70,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 150,
+     "in": "@breakfast"
+    }
+   ]
+  },
+  {
+   "id": "k11",
+   "bg": "paper",
+   "ground": 900,
+   "say": "Back then, the world's high-tech network was the telegraph, and it went haywire. Sparks flew from the equipment, some operators got electric shocks, and telegraph paper caught fire. Amazingly, some operators unplugged their batteries and kept sending messages, using only the current from the storm.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@telegraph",
+     "name": "typing",
+     "vol": 0.4
+    },
+    {
+     "at": "@haywire",
+     "name": "glitch",
+     "vol": 0.45
+    },
+    {
+     "at": "@Sparks",
+     "name": "snap",
+     "vol": 0.5
+    },
+    {
+     "at": "@shocks",
+     "name": "snap",
+     "vol": 0.5
+    },
+    {
+     "at": "@fire",
+     "name": "fire",
+     "vol": 0.45
+    },
+    {
+     "at": "@Amazingly",
+     "name": "magic",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "telegraph",
+     "x": 620,
+     "y": 900,
+     "size": 1.6,
+     "in": 0,
+     "out": "@Sparks"
+    },
+    {
+     "type": "telegraph",
+     "x": 620,
+     "y": 900,
+     "size": 1.6,
+     "sparks": true,
+     "in": "@Sparks",
+     "out": "@Amazingly"
+    },
+    {
+     "type": "telegraph",
+     "x": 620,
+     "y": 900,
+     "size": 1.6,
+     "in": "@Amazingly"
+    },
+    {
+     "type": "fire",
+     "x": 1130,
+     "y": 900,
+     "s": 0.4,
+     "in": "@fire",
+     "out": "@Amazingly"
+    },
+    {
+     "type": "guy",
+     "x": 1550,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@shocks",
+       "pose": "shock",
+       "face": "shock"
+      },
+      {
+       "at": "@Amazingly",
+       "pose": "think",
+       "face": "think"
+      },
+      {
+       "at": "@current",
+       "pose": "cheer",
+       "face": "happy"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "THE TELEGRAPH",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 700,
+     "y": 250,
+     "in": "@telegraph",
+     "out": "@Sparks"
+    },
+    {
+     "type": "text",
+     "text": "SPARKS + FIRE",
+     "font": "title",
+     "size": 90,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 700,
+     "y": 250,
+     "in": "@Sparks",
+     "out": "@Amazingly"
+    },
+    {
+     "type": "text",
+     "text": "POWERED BY\nTHE STORM",
+     "font": "title",
+     "size": 80,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 760,
+     "y": 250,
+     "in": "@current"
+    }
+   ]
+  },
+  {
+   "id": "k12",
+   "bg": "paper",
+   "ground": 900,
+   "say": "In 1859, almost nothing ran on electricity, so the damage was small. Today, almost everything does: lights, water pumps, hospitals, phones, banks, trains and the internet. So what would happen if a storm that big hit us now? Scientists have spent years trying to work that out.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@1859",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@small",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@Today",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@phones",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@internet",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@now",
+     "name": "drumroll",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "text",
+     "text": "1859",
+     "font": "title",
+     "size": 110,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 480,
+     "y": 220,
+     "in": "@1859"
+    },
+    {
+     "type": "house",
+     "x": 480,
+     "y": 900,
+     "s": 0.7,
+     "in": "@1859"
+    },
+    {
+     "type": "text",
+     "text": "TODAY",
+     "font": "title",
+     "size": 110,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1440,
+     "y": 220,
+     "in": "@Today"
+    },
+    {
+     "type": "skyline",
+     "x": 1440,
+     "y": 900,
+     "w": 860,
+     "n": 5,
+     "lit": true,
+     "in": "@Today"
+    },
+    {
+     "type": "wifi",
+     "x": 1440,
+     "y": 420,
+     "in": "@internet",
+     "out": "@now"
+    },
+    {
+     "type": "text",
+     "text": "WHAT IF IT\nHAPPENED NOW?",
+     "font": "title",
+     "size": 80,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 420,
+     "in": "@now"
+    }
+   ]
+  },
+  {
+   "id": "k13",
+   "bg": "night",
+   "ground": 900,
+   "say": "The biggest worry is the power grid. A strong storm makes the Earth's magnetic field shake, and that pushes extra electric currents through anything long and metal, like power lines, pipelines and railway tracks. Those currents flow into giant transformers, which can overheat and fail.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@grid",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@shake",
+     "name": "rumble",
+     "vol": 0.45
+    },
+    {
+     "at": "@pushes",
+     "name": "zip",
+     "vol": 0.45
+    },
+    {
+     "at": "@transformers",
+     "name": "thud",
+     "vol": 0.45
+    },
+    {
+     "at": "@overheat",
+     "name": "fire",
+     "vol": 0.45
+    },
+    {
+     "at": "@fail",
+     "name": "glitch",
+     "vol": 0.5
+    }
+   ],
+   "items": [
+    {
+     "type": "pylons",
+     "x": 760,
+     "y": 900,
+     "w": 1200,
+     "in": 0,
+     "out": "@pushes"
+    },
+    {
+     "type": "pylons",
+     "x": 760,
+     "y": 900,
+     "w": 1200,
+     "surge": true,
+     "in": "@pushes"
+    },
+    {
+     "type": "transformer",
+     "x": 1690,
+     "y": 900,
+     "in": "@transformers"
+    },
+    {
+     "type": "text",
+     "text": "THE POWER GRID",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 160,
+     "in": "@grid",
+     "out": "@pushes"
+    },
+    {
+     "type": "text",
+     "text": "EXTRA CURRENTS",
+     "font": "title",
+     "size": 90,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 160,
+     "in": "@currents",
+     "out": "@transformers"
+    },
+    {
+     "type": "text",
+     "text": "OVERHEAT!",
+     "font": "title",
+     "size": 90,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1580,
+     "y": 420,
+     "in": "@overheat"
+    }
+   ]
+  },
+  {
+   "id": "k14",
+   "bg": "snownight",
+   "ground": 900,
+   "say": "This has already happened. In March 1989, a strong solar storm hit Canada. In just ninety seconds, the power grid in Québec collapsed, leaving six million people in the dark and the cold for about nine hours. And that storm was much weaker than the one in 1859.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@already",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@March",
+     "name": "freeze",
+     "vol": 0.4
+    },
+    {
+     "at": "@ninety",
+     "name": "tick",
+     "vol": 0.45
+    },
+    {
+     "at": "@collapsed",
+     "name": "glitch",
+     "vol": 0.55
+    },
+    {
+     "at": "@six",
+     "name": "thud",
+     "vol": 0.45
+    },
+    {
+     "at": "@weaker",
+     "name": "wrong",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "skyline",
+     "x": 1150,
+     "y": 900,
+     "w": 1300,
+     "n": 7,
+     "seed": 5,
+     "night": true,
+     "lit": true,
+     "in": 0,
+     "out": "@collapsed"
+    },
+    {
+     "type": "skyline",
+     "x": 1150,
+     "y": 900,
+     "w": 1300,
+     "n": 7,
+     "seed": 5,
+     "night": true,
+     "in": "@collapsed"
+    },
+    {
+     "type": "guy",
+     "x": 300,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@collapsed",
+       "pose": "shock",
+       "face": "shock"
+      },
+      {
+       "at": "@cold",
+       "pose": "shiver",
+       "face": "worried"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "QUÉBEC, MARCH 1989",
+     "font": "title",
+     "size": 76,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1000,
+     "y": 180,
+     "in": "@March",
+     "out": "@ninety"
+    },
+    {
+     "type": "bignum",
+     "x": 1000,
+     "y": 200,
+     "value": 90,
+     "suffix": " SECONDS",
+     "size": 100,
+     "color": "#e53935",
+     "in": "@ninety",
+     "out": "@six"
+    },
+    {
+     "type": "bignum",
+     "x": 1000,
+     "y": 200,
+     "value": 6,
+     "suffix": " MILLION",
+     "size": 100,
+     "color": "#ff7043",
+     "in": "@six",
+     "out": "@weaker"
+    },
+    {
+     "type": "text",
+     "text": "MUCH WEAKER\nTHAN 1859",
+     "font": "title",
+     "size": 80,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 1000,
+     "y": 200,
+     "in": "@weaker"
+    }
+   ]
+  },
+  {
+   "id": "k15",
+   "bg": "paper",
+   "ground": 900,
+   "say": "The scariest part is the transformers. The biggest ones weigh hundreds of tonnes, are often custom built, and can take a year or more to replace. If a storm damaged many of them at once, some areas could be without reliable power for weeks, or even months.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@scariest",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@hundreds",
+     "name": "thud",
+     "vol": 0.5
+    },
+    {
+     "at": "@custom",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@year",
+     "name": "tick",
+     "vol": 0.45
+    },
+    {
+     "at": "@weeks",
+     "name": "wrong",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "transformer",
+     "x": 560,
+     "y": 900,
+     "size": 1.5,
+     "hot": 0,
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 1000,
+     "y": 900,
+     "pose": "think",
+     "face": "worried",
+     "keys": [
+      {
+       "at": "@weeks",
+       "pose": "facepalm",
+       "face": "sad"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "HUNDREDS OF TONNES",
+     "font": "title",
+     "size": 70,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1380,
+     "y": 260,
+     "in": "@hundreds",
+     "out": "@year"
+    },
+    {
+     "type": "calendar",
+     "x": 1380,
+     "y": 560,
+     "in": "@year"
+    },
+    {
+     "type": "text",
+     "text": "1+ YEAR TO REPLACE",
+     "font": "title",
+     "size": 70,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1380,
+     "y": 260,
+     "in": "@year",
+     "out": "@weeks"
+    },
+    {
+     "type": "text",
+     "text": "WEEKS OR MONTHS",
+     "font": "title",
+     "size": 76,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1380,
+     "y": 260,
+     "in": "@weeks"
+    }
+   ]
+  },
+  {
+   "id": "k16",
+   "bg": "space",
+   "say": "Satellites are in danger too. A storm heats and puffs up Earth's upper atmosphere, which drags on satellites and pulls them lower. In February 2022, even a fairly mild storm caused about forty brand-new Starlink satellites to fall back and burn up. Electronics on board can also be zapped by fast particles.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@Satellites",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@puffs",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@drags",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@forty",
+     "name": "thud",
+     "vol": 0.45
+    },
+    {
+     "at": "@burn",
+     "name": "fire",
+     "vol": 0.45
+    },
+    {
+     "at": "@zapped",
+     "name": "glitch",
+     "vol": 0.5
+    }
+   ],
+   "items": [
+    {
+     "type": "globe",
+     "x": 960,
+     "y": 1500,
+     "r": 760,
+     "in": 0
+    },
+    {
+     "type": "satellite",
+     "x": 480,
+     "y": 380,
+     "in": 0,
+     "to": [
+      {
+       "at": "@drags",
+       "y": 380
+      },
+      {
+       "at": "@burn",
+       "y": 560
+      }
+     ]
+    },
+    {
+     "type": "satellite",
+     "x": 960,
+     "y": 300,
+     "in": 0,
+     "to": [
+      {
+       "at": "@drags",
+       "y": 300
+      },
+      {
+       "at": "@burn",
+       "y": 480
+      }
+     ]
+    },
+    {
+     "type": "satellite",
+     "x": 1440,
+     "y": 380,
+     "in": 0,
+     "to": [
+      {
+       "at": "@drags",
+       "y": 380
+      },
+      {
+       "at": "@burn",
+       "y": 600
+      }
+     ]
+    },
+    {
+     "type": "fire",
+     "x": 1440,
+     "y": 640,
+     "s": 0.35,
+     "in": "@burn",
+     "out": "@Electronics"
+    },
+    {
+     "type": "text",
+     "text": "ATMOSPHERE PUFFS UP",
+     "font": "title",
+     "size": 76,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 140,
+     "in": "@puffs",
+     "out": "@February"
+    },
+    {
+     "type": "text",
+     "text": "FEB 2022: ~40 STARLINKS",
+     "font": "title",
+     "size": 70,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 140,
+     "in": "@February",
+     "out": "@Electronics"
+    },
+    {
+     "type": "text",
+     "text": "ZAPPED ELECTRONICS",
+     "font": "title",
+     "size": 76,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 140,
+     "in": "@zapped"
+    }
+   ]
+  },
+  {
+   "id": "k17",
+   "bg": "paper",
+   "ground": 900,
+   "say": "Then there's GPS. The storm scrambles the upper atmosphere that GPS signals pass through, so positions can be wrong by many meters, or vanish completely. And it's not just your map app. Planes, ships, farms, and even banks and phone networks use GPS for navigation and super precise timing.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@GPS",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@scrambles",
+     "name": "glitch",
+     "vol": 0.45
+    },
+    {
+     "at": "@wrong",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@vanish",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@Planes",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@ships",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@banks",
+     "name": "cash",
+     "vol": 0.4
+    },
+    {
+     "at": "@timing",
+     "name": "tick",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "satellite",
+     "x": 500,
+     "y": 220,
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 500,
+     "y": 900,
+     "pose": "phone",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@wrong",
+       "pose": "phone",
+       "face": "worried"
+      },
+      {
+       "at": "@vanish",
+       "pose": "phone",
+       "face": "shock"
+      },
+      {
+       "at": "@Planes",
+       "pose": "present",
+       "face": "think"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "POSITION: ???",
+     "font": "title",
+     "size": 80,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 300,
+     "in": "@wrong",
+     "out": "@map"
+    },
+    {
+     "type": "plane",
+     "x": 1050,
+     "y": 560,
+     "s": 0.6,
+     "in": "@Planes"
+    },
+    {
+     "type": "boat",
+     "x": 1400,
+     "y": 640,
+     "s": 0.5,
+     "in": "@ships"
+    },
+    {
+     "type": "money",
+     "x": 1720,
+     "y": 600,
+     "n": 3,
+     "in": "@banks"
+    },
+    {
+     "type": "text",
+     "text": "GPS TIMING",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 300,
+     "in": "@timing"
+    }
+   ]
+  },
+  {
+   "id": "k18",
+   "bg": "sky",
+   "say": "Airlines would have to change their plans too. Flights over the North Pole rely on special radio, which can black out during solar storms, and passengers and crews would get a little extra radiation at high altitude. So polar flights would be moved to safer, lower routes.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@Airlines",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@North",
+     "name": "freeze",
+     "vol": 0.4
+    },
+    {
+     "at": "@black",
+     "name": "glitch",
+     "vol": 0.45
+    },
+    {
+     "at": "@radiation",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@moved",
+     "name": "chime",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "globe",
+     "x": 960,
+     "y": 1250,
+     "r": 560,
+     "in": 0
+    },
+    {
+     "type": "plane",
+     "x": 500,
+     "y": 360,
+     "in": 0,
+     "to": [
+      {
+       "at": 0,
+       "x": 500,
+       "y": 360
+      },
+      {
+       "at": "@moved",
+       "x": 1100,
+       "y": 360
+      },
+      {
+       "at": "@moved+2",
+       "x": 1400,
+       "y": 480
+      }
+     ]
+    },
+    {
+     "type": "wifi",
+     "x": 1500,
+     "y": 360,
+     "off": true,
+     "in": "@black",
+     "out": "@moved"
+    },
+    {
+     "type": "text",
+     "text": "POLAR ROUTES",
+     "font": "title",
+     "size": 90,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 160,
+     "in": "@North",
+     "out": "@black"
+    },
+    {
+     "type": "text",
+     "text": "RADIO BLACKOUT",
+     "font": "title",
+     "size": 90,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 160,
+     "in": "@black",
+     "out": "@radiation"
+    },
+    {
+     "type": "text",
+     "text": "EXTRA RADIATION",
+     "font": "title",
+     "size": 90,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 160,
+     "in": "@radiation",
+     "out": "@moved"
+    },
+    {
+     "type": "text",
+     "text": "REROUTED",
+     "font": "title",
+     "size": 100,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 160,
+     "in": "@moved"
+    }
+   ]
+  },
+  {
+   "id": "k19",
+   "bg": "space",
+   "say": "Astronauts would need to take cover. On the International Space Station, crews can shelter in the most heavily shielded parts of the station until the storm passes. Further out, on the Moon, it would be far more dangerous, which is why space agencies watch the Sun very closely before every mission.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@cover",
+     "name": "alarm",
+     "vol": 0.4
+    },
+    {
+     "at": "@shelter",
+     "name": "thud",
+     "vol": 0.4
+    },
+    {
+     "at": "@passes",
+     "name": "chime",
+     "vol": 0.4
+    },
+    {
+     "at": "@Moon",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@dangerous",
+     "name": "wrong",
+     "vol": 0.45
+    },
+    {
+     "at": "@watch",
+     "name": "ding",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "station",
+     "x": 760,
+     "y": 520,
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "TAKE COVER!",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 760,
+     "y": 200,
+     "in": "@cover",
+     "out": "@Moon"
+    },
+    {
+     "type": "moon",
+     "x": 1500,
+     "y": 520,
+     "in": "@Moon"
+    },
+    {
+     "type": "text",
+     "text": "FAR MORE DANGEROUS",
+     "font": "title",
+     "size": 70,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 200,
+     "in": "@dangerous",
+     "out": "@watch"
+    },
+    {
+     "type": "text",
+     "text": "WATCH THE SUN",
+     "font": "title",
+     "size": 80,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 200,
+     "in": "@watch"
+    }
+   ]
+  },
+  {
+   "id": "k20",
+   "bg": "ocean",
+   "say": "And the internet? The cables under the oceans carry most of the world's data, using light, which a storm can't touch. But the longest cables have powered boosters every hundred kilometers or so, and some researchers worry that a huge storm could damage their power supply. Nobody knows for sure.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@internet",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@cables",
+     "name": "zip",
+     "vol": 0.4
+    },
+    {
+     "at": "@light",
+     "name": "sparkle",
+     "vol": 0.4
+    },
+    {
+     "at": "@boosters",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@worry",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@Nobody",
+     "name": "think",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "cable",
+     "x": 960,
+     "y": 760,
+     "w": 1700,
+     "in": "@cables"
+    },
+    {
+     "type": "text",
+     "text": "UNDERSEA CABLES",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 220,
+     "in": "@cables",
+     "out": "@light"
+    },
+    {
+     "type": "text",
+     "text": "LIGHT: SAFE",
+     "font": "title",
+     "size": 100,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 220,
+     "in": "@light",
+     "out": "@boosters"
+    },
+    {
+     "type": "text",
+     "text": "POWERED BOOSTERS",
+     "font": "title",
+     "size": 90,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 220,
+     "in": "@boosters",
+     "out": "@Nobody"
+    },
+    {
+     "type": "text",
+     "text": "NOBODY KNOWS FOR SURE",
+     "font": "title",
+     "size": 76,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 220,
+     "in": "@Nobody"
+    }
+   ]
+  },
+  {
+   "id": "k21",
+   "bg": "paper",
+   "ground": 900,
+   "say": "So imagine a long blackout. Fridges warm up. Water pumps stop, so taps can run dry. Card machines and cash machines go offline, fuel pumps don't work, and phones die once their batteries run out. A few hours of this is an adventure. A few weeks would be a real crisis.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@blackout",
+     "name": "glitch",
+     "vol": 0.45
+    },
+    {
+     "at": "@Fridges",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@dry",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@Card",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@phones",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@adventure",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@crisis",
+     "name": "thud",
+     "vol": 0.5
+    }
+   ],
+   "items": [
+    {
+     "type": "fridge",
+     "x": 300,
+     "y": 900,
+     "in": "@Fridges"
+    },
+    {
+     "type": "mark",
+     "kind": "x",
+     "x": 300,
+     "y": 420,
+     "in": "@warm"
+    },
+    {
+     "type": "atm",
+     "x": 720,
+     "y": 900,
+     "error": true,
+     "in": "@Card"
+    },
+    {
+     "type": "battery",
+     "x": 1100,
+     "y": 600,
+     "from": 0.5,
+     "to": 0,
+     "dur": 2.5,
+     "in": "@phones"
+    },
+    {
+     "type": "guy",
+     "x": 1550,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@adventure",
+       "pose": "cheer",
+       "face": "happy"
+      },
+      {
+       "at": "@crisis",
+       "pose": "sad",
+       "face": "worried"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "AN ADVENTURE",
+     "font": "title",
+     "size": 84,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 1250,
+     "y": 250,
+     "in": "@adventure",
+     "out": "@crisis"
+    },
+    {
+     "type": "text",
+     "text": "A REAL CRISIS",
+     "font": "title",
+     "size": 90,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1250,
+     "y": 250,
+     "in": "@crisis"
+    }
+   ]
+  },
+  {
+   "id": "k22",
+   "bg": "space",
+   "say": "And we've already had a close call. In July 2012, the Sun launched a CME about as powerful as the one in 1859. It crossed Earth's orbit at a spot where our planet had been about a week earlier. If it had erupted a week sooner, it would have hit us.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@close",
+     "name": "drumroll",
+     "vol": 0.4
+    },
+    {
+     "at": "@launched",
+     "name": "whooshup",
+     "vol": 0.5
+    },
+    {
+     "at": "@crossed",
+     "name": "whoosh",
+     "vol": 0.5
+    },
+    {
+     "at": "@week",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@hit",
+     "name": "thud",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "sunstorm",
+     "x": 220,
+     "y": 540,
+     "r": 180,
+     "in": 0,
+     "out": "@launched"
+    },
+    {
+     "type": "sunstorm",
+     "x": 220,
+     "y": 540,
+     "r": 180,
+     "in": "@launched",
+     "cme": true,
+     "speed": 300
+    },
+    {
+     "type": "globe",
+     "x": 1050,
+     "y": 460,
+     "r": 70,
+     "in": 0,
+     "to": [
+      {
+       "at": 0,
+       "x": 1050,
+       "y": 460
+      },
+      {
+       "at": "@crossed",
+       "x": 1550,
+       "y": 720
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "JULY 2012",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 180,
+     "in": "@July",
+     "out": "@crossed"
+    },
+    {
+     "type": "text",
+     "text": "MISSED BY\n~1 WEEK",
+     "font": "title",
+     "size": 90,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 220,
+     "in": "@week"
+    }
+   ]
+  },
+  {
+   "id": "k23",
+   "bg": "paper",
+   "ground": 900,
+   "say": "So how likely is a Carrington-sized storm? Nobody can say exactly, but estimates for the chance of one in any ten-year period range from a few percent to around twelve percent. In other words, it's not likely in any one year, but it's very likely to happen again someday.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@likely",
+     "name": "think",
+     "vol": 0.4
+    },
+    {
+     "at": "@estimates",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@few",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@twelve",
+     "name": "pop",
+     "vol": 0.45
+    },
+    {
+     "at": "@someday",
+     "name": "drumroll",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "chart",
+     "x": 680,
+     "y": 780,
+     "w": 700,
+     "h": 460,
+     "bars": [
+      3,
+      12
+     ],
+     "labels": [
+      "LOW ESTIMATE",
+      "HIGH ESTIMATE"
+     ],
+     "colors": [
+      "#9ccc65",
+      "#ff7043"
+     ],
+     "in": "@estimates"
+    },
+    {
+     "type": "text",
+     "text": "CHANCE PER DECADE",
+     "font": "title",
+     "size": 70,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 680,
+     "y": 200,
+     "in": "@ten"
+    },
+    {
+     "type": "guy",
+     "x": 1450,
+     "y": 900,
+     "pose": "think",
+     "face": "think",
+     "keys": [
+      {
+       "at": "@someday",
+       "pose": "point",
+       "face": "determined"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "NOT IF, BUT WHEN",
+     "font": "title",
+     "size": 70,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 360,
+     "in": "@someday"
+    }
+   ]
+  },
+  {
+   "id": "k24",
+   "bg": "space",
+   "say": "The good news is that we can see them coming. Spacecraft like SOHO watch the Sun all the time, and can spot a CME as it leaves, giving us a day or more of warning. Other satellites, sitting one and a half million kilometers away, give a final alert up to an hour before it hits.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@good",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@SOHO",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@leaves",
+     "name": "whooshup",
+     "vol": 0.45
+    },
+    {
+     "at": "@day",
+     "name": "chime",
+     "vol": 0.4
+    },
+    {
+     "at": "@Other",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@hour",
+     "name": "alarm",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "sunstorm",
+     "x": 220,
+     "y": 540,
+     "r": 180,
+     "in": 0,
+     "out": "@leaves"
+    },
+    {
+     "type": "sunstorm",
+     "x": 220,
+     "y": 540,
+     "r": 180,
+     "in": "@leaves",
+     "cme": true,
+     "speed": 200
+    },
+    {
+     "type": "satellite",
+     "x": 860,
+     "y": 330,
+     "in": "@SOHO"
+    },
+    {
+     "type": "globe",
+     "x": 1680,
+     "y": 560,
+     "r": 100,
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "SOHO: 1+ DAY WARNING",
+     "font": "title",
+     "size": 64,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 900,
+     "y": 160,
+     "in": "@day",
+     "out": "@Other"
+    },
+    {
+     "type": "satellite",
+     "x": 1380,
+     "y": 560,
+     "in": "@Other"
+    },
+    {
+     "type": "text",
+     "text": "1.5 MILLION KM AWAY",
+     "font": "title",
+     "size": 64,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1150,
+     "y": 160,
+     "in": "@million",
+     "out": "@hour"
+    },
+    {
+     "type": "text",
+     "text": "UP TO 1 HOUR WARNING",
+     "font": "title",
+     "size": 64,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1150,
+     "y": 160,
+     "in": "@hour"
+    }
+   ]
+  },
+  {
+   "id": "k25",
+   "bg": "night",
+   "ground": 900,
+   "say": "With that warning, power companies can protect the grid, by spreading out the load and switching off the most vulnerable equipment. Satellites can be put into a safe mode, and flights can be rerouted. A big storm would still cause problems, but a warning makes a huge difference.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@protect",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@switching",
+     "name": "snap",
+     "vol": 0.4
+    },
+    {
+     "at": "@Satellites",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@safe",
+     "name": "chime",
+     "vol": 0.4
+    },
+    {
+     "at": "@flights",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@huge",
+     "name": "cheer",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "pylons",
+     "x": 760,
+     "y": 900,
+     "w": 1200,
+     "in": 0
+    },
+    {
+     "type": "transformer",
+     "x": 1690,
+     "y": 900,
+     "hot": 0,
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "PROTECT THE GRID",
+     "font": "title",
+     "size": 84,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 170,
+     "in": "@protect",
+     "out": "@Satellites"
+    },
+    {
+     "type": "satellite",
+     "x": 1450,
+     "y": 330,
+     "in": "@Satellites"
+    },
+    {
+     "type": "text",
+     "text": "SAFE MODE",
+     "font": "title",
+     "size": 90,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 170,
+     "in": "@safe",
+     "out": "@flights"
+    },
+    {
+     "type": "text",
+     "text": "REROUTE FLIGHTS",
+     "font": "title",
+     "size": 84,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 170,
+     "in": "@flights",
+     "out": "@huge"
+    },
+    {
+     "type": "text",
+     "text": "WARNING = HUGE HELP",
+     "font": "title",
+     "size": 76,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 170,
+     "in": "@huge"
+    }
+   ]
+  },
+  {
+   "id": "k26",
+   "bg": "night",
+   "ground": 900,
+   "say": "And here's something reassuring: a solar storm can't hurt you directly on the ground. Earth's atmosphere and magnetic field soak up the dangerous radiation. You could stand outside during the biggest storm in history and be perfectly fine. In fact, you'd get the best light show of your life.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@reassuring",
+     "name": "chime",
+     "vol": 0.45
+    },
+    {
+     "at": "@hurt",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@atmosphere",
+     "name": "magic",
+     "vol": 0.4
+    },
+    {
+     "at": "@fine",
+     "name": "cheer",
+     "vol": 0.4
+    },
+    {
+     "at": "@light",
+     "name": "sparkle",
+     "vol": 0.5
+    }
+   ],
+   "items": [
+    {
+     "type": "aurora",
+     "x": 960,
+     "y": 320,
+     "w": 1900,
+     "h": 500,
+     "in": "@stand"
+    },
+    {
+     "type": "guy",
+     "x": 960,
+     "y": 900,
+     "pose": "stand",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@fine",
+       "pose": "cheer",
+       "face": "happy"
+      },
+      {
+       "at": "@light",
+       "pose": "pointUp",
+       "face": "wow"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "YOU ARE SAFE",
+     "font": "title",
+     "size": 100,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@hurt",
+     "out": "@atmosphere"
+    },
+    {
+     "type": "text",
+     "text": "ATMOSPHERE +\nMAGNETIC FIELD",
+     "font": "title",
+     "size": 76,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@atmosphere",
+     "out": "@light"
+    },
+    {
+     "type": "text",
+     "text": "BEST LIGHT SHOW EVER",
+     "font": "title",
+     "size": 76,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@light"
+    }
+   ]
+  },
+  {
+   "id": "k27",
+   "bg": "night",
+   "ground": 900,
+   "say": "We got a taste of this in May 2024, during the strongest solar storm in about twenty years. Auroras appeared over places like Mexico, northern Italy and Portugal. Many people noticed that their phone cameras could see the colors even better than their own eyes.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@taste",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@May",
+     "name": "magic",
+     "vol": 0.45
+    },
+    {
+     "at": "@Mexico",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@Italy",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@Portugal",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@cameras",
+     "name": "snap",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "aurora",
+     "x": 960,
+     "y": 320,
+     "w": 1900,
+     "h": 500,
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 560,
+     "y": 900,
+     "pose": "stand",
+     "face": "wow",
+     "keys": [
+      {
+       "at": "@cameras",
+       "pose": "phone",
+       "face": "wow"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "MAY 2024",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1250,
+     "y": 560,
+     "in": "@May",
+     "out": "@Mexico"
+    },
+    {
+     "type": "text",
+     "text": "MEXICO · ITALY · PORTUGAL",
+     "font": "title",
+     "size": 64,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 1250,
+     "y": 560,
+     "in": "@Mexico",
+     "out": "@cameras"
+    },
+    {
+     "type": "text",
+     "text": "PHONES SEE MORE",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1250,
+     "y": 560,
+     "in": "@cameras"
+    }
+   ]
+  },
+  {
+   "id": "k28",
+   "bg": "paper",
+   "ground": 900,
+   "say": "So what can you do? The same things that help in any long power cut. Keep a flashlight with spare batteries, some bottled water, a bit of cash, a battery or wind-up radio, and some food that doesn't need cooking. And keep your phone and a power bank charged.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@do",
+     "name": "think",
+     "vol": 0.4
+    },
+    {
+     "at": "@flashlight",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@water",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@cash",
+     "name": "cash",
+     "vol": 0.4
+    },
+    {
+     "at": "@radio",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@food",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@charged",
+     "name": "ding",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "guy",
+     "x": 500,
+     "y": 900,
+     "pose": "present",
+     "face": "determined",
+     "keys": [
+      {
+       "at": "@charged",
+       "pose": "cheer",
+       "face": "happy"
+      }
+     ]
+    },
+    {
+     "type": "checklist",
+     "x": 1300,
+     "y": 470,
+     "w": 660,
+     "items": [
+      "Flashlight + batteries",
+      "Bottled water",
+      "Some cash",
+      "Battery radio",
+      "Food, no cooking",
+      "Charged power bank"
+     ],
+     "step": 2.1,
+     "in": "@flashlight"
+    }
+   ]
+  },
+  {
+   "id": "k29",
+   "bg": "space",
+   "say": "So what would happen if a giant solar storm hit Earth today? The sky would light up with auroras almost everywhere. GPS, radio and satellites would struggle, and some places could lose power for days or longer. It wouldn't hurt you directly, but it would test the systems we all depend on.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@giant",
+     "name": "drumroll",
+     "vol": 0.4
+    },
+    {
+     "at": "@auroras",
+     "name": "magic",
+     "vol": 0.45
+    },
+    {
+     "at": "@GPS",
+     "name": "glitch",
+     "vol": 0.4
+    },
+    {
+     "at": "@power",
+     "name": "thud",
+     "vol": 0.45
+    },
+    {
+     "at": "@test",
+     "name": "ding",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "sunstorm",
+     "x": 200,
+     "y": 540,
+     "r": 170,
+     "in": 0,
+     "cme": true,
+     "speed": 180
+    },
+    {
+     "type": "globe",
+     "x": 1350,
+     "y": 560,
+     "r": 190,
+     "in": 0
+    },
+    {
+     "type": "magfield",
+     "x": 1350,
+     "y": 560,
+     "r": 190,
+     "color": "#4fc3f7",
+     "in": "@auroras"
+    },
+    {
+     "type": "text",
+     "text": "AURORAS EVERYWHERE",
+     "font": "title",
+     "size": 70,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 1250,
+     "y": 160,
+     "in": "@auroras",
+     "out": "@GPS"
+    },
+    {
+     "type": "text",
+     "text": "GPS · RADIO · SATELLITES",
+     "font": "title",
+     "size": 60,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1250,
+     "y": 160,
+     "in": "@GPS",
+     "out": "@power"
+    },
+    {
+     "type": "text",
+     "text": "BLACKOUTS",
+     "font": "title",
+     "size": 90,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1250,
+     "y": 160,
+     "in": "@power",
+     "out": "@test"
+    },
+    {
+     "type": "text",
+     "text": "A TEST FOR OUR WORLD",
+     "font": "title",
+     "size": 70,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1250,
+     "y": 160,
+     "in": "@test"
+    }
+   ]
+  },
+  {
+   "id": "k30",
+   "bg": "night",
+   "ground": 900,
+   "say": "Have you ever seen an aurora, or would you travel to see one? Tell me in the comments. And if you enjoyed this, subscribe for more what-ifs. See you in the next one!",
+   "hold": 0.8,
+   "sfx": [
+    {
+     "at": "@aurora",
+     "name": "magic",
+     "vol": 0.4
+    },
+    {
+     "at": "@comments",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@subscribe",
+     "name": "ding",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "aurora",
+     "x": 960,
+     "y": 320,
+     "w": 1900,
+     "h": 500,
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 1350,
+     "y": 900,
+     "pose": "wave",
+     "face": "happy"
+    },
+    {
+     "type": "text",
+     "text": "SEEN AN AURORA?",
+     "font": "title",
+     "size": 90,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 620,
+     "y": 330,
+     "in": "@aurora"
+    },
+    {
+     "type": "text",
+     "text": "SUBSCRIBE!",
+     "font": "title",
+     "size": 110,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 620,
+     "y": 560,
+     "in": "@subscribe"
+    }
+   ]
+  }
+ ],
+ "chapters": [
+  [
+   "k01",
+   "The sky turns red and green"
+  ],
+  [
+   "k03",
+   "Meet the Sun"
+  ],
+  [
+   "k04",
+   "Solar flares"
+  ],
+  [
+   "k06",
+   "Coronal mass ejections"
+  ],
+  [
+   "k07",
+   "Earth's shield"
+  ],
+  [
+   "k08",
+   "Auroras"
+  ],
+  [
+   "k09",
+   "The Carrington Event"
+  ],
+  [
+   "k12",
+   "What if it happened today?"
+  ],
+  [
+   "k13",
+   "The power grid"
+  ],
+  [
+   "k14",
+   "Québec, 1989"
+  ],
+  [
+   "k16",
+   "Satellites and GPS"
+  ],
+  [
+   "k19",
+   "Astronauts and the internet"
+  ],
+  [
+   "k21",
+   "A long blackout"
+  ],
+  [
+   "k22",
+   "The 2012 near miss"
+  ],
+  [
+   "k23",
+   "How likely is it?"
+  ],
+  [
+   "k24",
+   "Early warning"
+  ],
+  [
+   "k26",
+   "Are you safe?"
+  ],
+  [
+   "k28",
+   "What you can do"
+  ],
+  [
+   "k29",
+   "So what would happen?"
+  ]
+ ],
+ "short": {
+  "header": "The day telegraphs caught fire 🔥",
+  "scenes": [
+   {
+    "id": "kx1",
+    "bg": "space",
+    "say": "In 1859, a solar storm set telegraphs on fire. Here's what happened.",
+    "cam": {
+     "z0": 1.06,
+     "z1": 1.0
+    },
+    "sfx": [
+     {
+      "at": "@solar",
+      "name": "whooshup",
+      "vol": 0.5
+     },
+     {
+      "at": "@fire",
+      "name": "fire",
+      "vol": 0.45
+     }
+    ],
+    "items": [
+     {
+      "type": "sunstorm",
+      "x": 960,
+      "y": 560,
+      "r": 300,
+      "in": 0,
+      "flare": true
+     },
+     {
+      "type": "text",
+      "text": "1859",
+      "font": "title",
+      "size": 130,
+      "color": "#ffd54a",
+      "outline": "#1f1d1a",
+      "x": 960,
+      "y": 200,
+      "in": "@1859"
+     }
+    ]
+   },
+   "k10",
+   "k11",
+   {
+    "id": "ko1",
+    "say": "Full video on the channel.",
+    "bg": "night",
+    "ground": 900,
+    "hold": 0.6,
+    "items": [
+     {
+      "type": "aurora",
+      "x": 960,
+      "y": 320,
+      "w": 1900,
+      "h": 500,
+      "in": 0
+     },
+     {
+      "type": "guy",
+      "x": 960,
+      "y": 900,
+      "pose": "wave",
+      "face": "happy"
+     },
+     {
+      "type": "text",
+      "text": "FOLLOW FOR MORE\nWHAT-IFS",
+      "font": "title",
+      "size": 90,
+      "color": "#ffd54a",
+      "outline": "#1f1d1a",
+      "x": 960,
+      "y": 300,
+      "in": 0
+     }
+    ]
+   }
+  ]
+ },
+ "extra_shorts": [
+  {
+   "header": "Blackout in 90 seconds ⚡",
+   "title": "A solar storm blacked out 6 million people in 90 seconds ⚡ #whatif #space",
+   "description": "In March 1989, a solar storm collapsed the power grid in Québec in just 90 seconds. Full video on the channel! #whatif #space #science #animation",
+   "scenes": [
+    "k14",
+    "k15",
+    {
+     "id": "ko2",
+     "say": "Full video on the channel.",
+     "bg": "night",
+     "ground": 900,
+     "hold": 0.6,
+     "items": [
+      {
+       "type": "aurora",
+       "x": 960,
+       "y": 320,
+       "w": 1900,
+       "h": 500,
+       "in": 0
+      },
+      {
+       "type": "guy",
+       "x": 960,
+       "y": 900,
+       "pose": "wave",
+       "face": "happy"
+      },
+      {
+       "type": "text",
+       "text": "FOLLOW FOR MORE\nWHAT-IFS",
+       "font": "title",
+       "size": 90,
+       "color": "#ffd54a",
+       "outline": "#1f1d1a",
+       "x": 960,
+       "y": 300,
+       "in": 0
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "thumb": {
+  "bg": "space",
+  "items": [
+   {
+    "type": "sunstorm",
+    "x": 460,
+    "y": 560,
+    "r": 330,
+    "flare": true
+   },
+   {
+    "type": "globe",
+    "x": 1480,
+    "y": 640,
+    "r": 170
+   },
+   {
+    "type": "magfield",
+    "x": 1480,
+    "y": 640,
+    "r": 170,
+    "color": "#4fc3f7"
+   },
+   {
+    "type": "text",
+    "text": "SOLAR STORM!",
+    "font": "title",
+    "size": 130,
+    "color": "#ffd54a",
+    "outline": "#1f1d1a",
+    "x": 1300,
+    "y": 190
+   }
+  ]
+ },
+ "meta": {
+  "titles": [
+   "What If a Giant Solar Storm Hit Earth?",
+   "What Would a Carrington Event Do Today? (Animated)",
+   "The Solar Storm That Could Black Out the World"
+  ],
+  "description": "What would really happen if a giant solar storm hit Earth today?\n\nIn this animated what-if, we look at solar flares and coronal mass ejections, how Earth's magnetic field protects us, the Carrington Event of 1859, the 1989 Québec blackout, the 2012 near miss, what a big storm could do to power grids, satellites, GPS and the internet, and what you can do to be ready.\n\nChapters\n0:00 The sky turns red and green\nThis is entertainment, not official advice. Numbers are rounded estimates.\n\nHave you ever seen an aurora? Tell me in the comments!\n\n#whatif #space #sun #science #animation",
+  "tags": [
+   "what if",
+   "solar storm",
+   "solar flare",
+   "carrington event",
+   "coronal mass ejection",
+   "cme",
+   "geomagnetic storm",
+   "aurora",
+   "northern lights",
+   "power grid",
+   "blackout",
+   "space weather",
+   "stick figure animation",
+   "hypothetical"
+  ],
+  "short_title": "In 1859, a solar storm set telegraphs on fire 🔥 #whatif #space",
+  "short_description": "The Carrington Event lit up the sky as far south as Cuba and set telegraph paper on fire. Full video on the channel! #whatif #space #sun #animation",
+  "pinned_comment": "Fun fact: during the 1859 storm, some telegraph operators unplugged their batteries and kept sending messages using only the storm's current. Have you ever seen an aurora? 🌌👇"
+ }
+}
