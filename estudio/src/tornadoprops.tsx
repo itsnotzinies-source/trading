@@ -44,9 +44,12 @@ export const Tornado: PropFC = ({it, t, k}) => {
         return <path key={i} d={`M ${wob - half * 0.85} ${y} Q ${wob} ${y + 16} ${wob + half * 0.85} ${y - 4}`} stroke="#5f5f5f" strokeWidth={4} fill="none" strokeLinecap="round" />;
       })}
       {/* nuvem de pó na base */}
-      {[0, 1, 2, 3, 4].map((i) => (
-        <circle key={`d${i}`} cx={(i - 2) * base * 0.55 + Math.sin(t * 2 + i) * 10 + Math.sin(t * 1.3) * 30} cy={-24 - (i % 2) * 18} r={base * 0.45 + (i % 3) * 8} fill="#a1887f" opacity={0.75} stroke={INK} strokeWidth={2.5} />
-      ))}
+      {Array.from({length: Math.max(5, Math.round(base / 45))}).map((_, i, arr) => {
+        const nd = arr.length;
+        const rr = Math.min(base * 0.45, 55) + (i % 3) * 8;
+        const cx = (i / (nd - 1) - 0.5) * (base + rr) + Math.sin(t * 2 + i) * 10 + Math.sin(t * 1.3) * 30;
+        return <circle key={`d${i}`} cx={cx} cy={-rr * 0.55 - (i % 2) * 14} r={rr} fill="#a1887f" opacity={0.75} stroke={INK} strokeWidth={2.5} />;
+      })}
       {/* destroços a orbitar */}
       {Array.from({length: debris}).map((_, i) => {
         const a = t * (2.5 + rnd(i, k) * 2) * spin + i * 2.1;
@@ -75,7 +78,7 @@ export const Supercell: PropFC = ({it, t, k}) => {
         o={SOLID(col, {strokeWidth: 5})} k={k + 1} />
       {wall && (
         <g>
-          <RRect x={-w * 0.12} y={-6} w={w * 0.24} h={w * 0.07} o={SOLID('#3c464f', {strokeWidth: 4.5})} k={k + 2} />
+          <RPath d={`M ${-w * 0.13} -4 Q ${-w * 0.12} ${w * 0.075} 0 ${w * 0.075} Q ${w * 0.12} ${w * 0.075} ${w * 0.13} -4 Z`} o={SOLID('#3c464f', {strokeWidth: 4.5})} k={k + 2} />
           <ellipse cx={0} cy={w * 0.035} rx={w * 0.1} ry={w * 0.022} fill="none" stroke="#90a4ae" strokeWidth={3} strokeDasharray="30 18" transform={`rotate(0)`} strokeDashoffset={-rot} />
         </g>
       )}
