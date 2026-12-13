@@ -1,0 +1,3800 @@
+{
+ "id": "ep37-amazon",
+ "title": "What If You Got Lost in the Amazon Rainforest?",
+ "voice": "am_michael",
+ "speed": 1.05,
+ "accent": "#43a047",
+ "captions": "long",
+ "music": {
+  "mood": "calm",
+  "seed": 337,
+  "vol": 0.07
+ },
+ "scenes": [
+  {
+   "id": "j01",
+   "bg": "jungle",
+   "ground": 900,
+   "say": "You open your eyes on a carpet of wet leaves. All around you, giant trees rise into a green ceiling so thick you can't see the sky. Something screeches high above. Insects buzz in your ears. And there's no path, no phone signal, and no one in sight. What if you got lost in the Amazon rainforest?",
+   "cam": {
+    "z0": 1.1,
+    "z1": 1.0
+   },
+   "sfx": [
+    {
+     "at": "@eyes",
+     "name": "whoosh",
+     "vol": 0.35
+    },
+    {
+     "at": "@giant",
+     "name": "rumble",
+     "vol": 0.3
+    },
+    {
+     "at": "@screeches",
+     "name": "chirp",
+     "vol": 0.5
+    },
+    {
+     "at": "@Insects",
+     "name": "zip",
+     "vol": 0.4
+    },
+    {
+     "at": "@path",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@signal",
+     "name": "glitch",
+     "vol": 0.4
+    },
+    {
+     "at": "@Amazon",
+     "name": "drumroll",
+     "vol": 0.35
+    }
+   ],
+   "items": [
+    {
+     "type": "canopy",
+     "x": 0,
+     "y": 0,
+     "w": 1920,
+     "h": 260,
+     "in": 0
+    },
+    {
+     "type": "jungletree",
+     "x": 150,
+     "y": 900,
+     "h": 720,
+     "w": 520,
+     "vines": 3,
+     "in": 0
+    },
+    {
+     "type": "jungletree",
+     "x": 1780,
+     "y": 900,
+     "h": 760,
+     "w": 560,
+     "vines": 3,
+     "in": 0
+    },
+    {
+     "type": "macaw",
+     "x": 1500,
+     "y": 360,
+     "wing": true,
+     "in": "@screeches"
+    },
+    {
+     "type": "mosquitoes",
+     "x": 900,
+     "y": 560,
+     "n": 10,
+     "w": 260,
+     "h": 160,
+     "in": "@Insects"
+    },
+    {
+     "type": "guy",
+     "x": 900,
+     "y": 900,
+     "pose": "lie",
+     "face": "sleepy",
+     "keys": [
+      {
+       "at": "@eyes",
+       "pose": "sitThink",
+       "face": "worried"
+      },
+      {
+       "at": "@path",
+       "pose": "stand",
+       "face": "worried"
+      },
+      {
+       "at": "@signal",
+       "pose": "phone",
+       "face": "shock"
+      }
+     ],
+     "shirt": "#a1887f"
+    },
+    {
+     "type": "text",
+     "text": "NO SIGNAL",
+     "font": "title",
+     "size": 80,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 900,
+     "y": 420,
+     "in": "@signal",
+     "out": "@Amazon"
+    },
+    {
+     "type": "text",
+     "text": "LOST IN THE AMAZON",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 420,
+     "in": "@Amazon"
+    }
+   ]
+  },
+  {
+   "id": "j02",
+   "bg": "jungle",
+   "ground": 900,
+   "say": "The thing most likely to hurt you here isn't a jaguar or a giant snake. It's something much smaller. And we'll see how one seventeen-year-old girl walked out of this forest alive, after falling from the sky.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@jaguar",
+     "name": "thud",
+     "vol": 0.4
+    },
+    {
+     "at": "@snake",
+     "name": "thud",
+     "vol": 0.4
+    },
+    {
+     "at": "@smaller",
+     "name": "pop",
+     "vol": 0.45
+    },
+    {
+     "at": "@seventeen",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@alive",
+     "name": "sparkle",
+     "vol": 0.45
+    },
+    {
+     "at": "@sky",
+     "name": "whoosh",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "jungletree",
+     "x": 150,
+     "y": 900,
+     "h": 720,
+     "w": 520,
+     "vines": 3,
+     "in": 0
+    },
+    {
+     "type": "jungletree",
+     "x": 1780,
+     "y": 900,
+     "h": 760,
+     "w": 560,
+     "vines": 3,
+     "in": 0
+    },
+    {
+     "type": "jaguar",
+     "x": 700,
+     "y": 900,
+     "size": 0.9,
+     "in": "@jaguar",
+     "out": "@smaller"
+    },
+    {
+     "type": "anaconda",
+     "x": 1250,
+     "y": 760,
+     "len": 520,
+     "in": "@snake",
+     "out": "@smaller"
+    },
+    {
+     "type": "text",
+     "text": "NOPE",
+     "font": "title",
+     "size": 110,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 300,
+     "in": "@jaguar",
+     "out": "@smaller"
+    },
+    {
+     "type": "mosquitoes",
+     "x": 960,
+     "y": 560,
+     "n": 6,
+     "w": 140,
+     "h": 100,
+     "in": "@smaller",
+     "out": "@seventeen"
+    },
+    {
+     "type": "text",
+     "text": "SOMETHING SMALLER...",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 300,
+     "in": "@smaller",
+     "out": "@seventeen"
+    },
+    {
+     "type": "text",
+     "text": "A TRUE STORY",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 300,
+     "in": "@seventeen"
+    },
+    {
+     "type": "plane",
+     "x": 960,
+     "y": 560,
+     "s": 0.6,
+     "rot": 25,
+     "in": "@sky"
+    }
+   ]
+  },
+  {
+   "id": "j03",
+   "say": "First, you'd be lost in something enormous. The Amazon rainforest covers around five and a half million square kilometers, spread across nine countries. It holds an estimated three hundred and ninety billion trees, of around sixteen thousand different species.",
+   "bg": "sky",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@enormous",
+     "name": "boing",
+     "vol": 0.4
+    },
+    {
+     "at": "@five",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@nine",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@three",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@sixteen",
+     "name": "pop",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "globe",
+     "x": 520,
+     "y": 560,
+     "r": 330,
+     "speed": 0,
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "~5.5 MILLION KM²",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 220,
+     "in": "@five"
+    },
+    {
+     "type": "text",
+     "text": "9 COUNTRIES",
+     "font": "title",
+     "size": 70,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 340,
+     "in": "@nine"
+    },
+    {
+     "type": "bignum",
+     "x": 1350,
+     "y": 560,
+     "value": 390,
+     "suffix": " billion",
+     "size": 110,
+     "color": "#9ccc65",
+     "count": true,
+     "label": "TREES",
+     "in": "@three"
+    },
+    {
+     "type": "text",
+     "text": "~16,000 SPECIES",
+     "font": "title",
+     "size": 70,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 780,
+     "in": "@sixteen"
+    }
+   ]
+  },
+  {
+   "id": "j04",
+   "bg": "jungle",
+   "ground": 900,
+   "say": "Around one in ten of all the known species on Earth lives here. So it's never quiet. Frogs croak, insects whine, and howler monkeys roar so loudly that their calls can carry for kilometers.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "sfx": [
+    {
+     "at": "@ten",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@quiet",
+     "name": "wrong",
+     "vol": 0.35
+    },
+    {
+     "at": "@Frogs",
+     "name": "boing",
+     "vol": 0.4
+    },
+    {
+     "at": "@insects",
+     "name": "zip",
+     "vol": 0.4
+    },
+    {
+     "at": "@howler",
+     "name": "rumble",
+     "vol": 0.5
+    },
+    {
+     "at": "@kilometers",
+     "name": "pop",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "canopy",
+     "x": 0,
+     "y": 0,
+     "w": 1920,
+     "h": 260,
+     "in": 0
+    },
+    {
+     "type": "jungletree",
+     "x": 150,
+     "y": 900,
+     "h": 720,
+     "w": 520,
+     "vines": 3,
+     "in": 0
+    },
+    {
+     "type": "jungletree",
+     "x": 1780,
+     "y": 900,
+     "h": 760,
+     "w": 560,
+     "vines": 3,
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "1 IN 10 SPECIES",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 360,
+     "in": "@ten",
+     "out": "@Frogs"
+    },
+    {
+     "type": "frog",
+     "x": 640,
+     "y": 900,
+     "color": "#43a047",
+     "in": "@Frogs"
+    },
+    {
+     "type": "mosquitoes",
+     "x": 960,
+     "y": 600,
+     "n": 8,
+     "w": 220,
+     "h": 120,
+     "in": "@insects"
+    },
+    {
+     "type": "macaw",
+     "x": 1300,
+     "y": 470,
+     "wing": true,
+     "in": "@Frogs"
+    },
+    {
+     "type": "text",
+     "text": "ROAR!",
+     "font": "title",
+     "size": 110,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 360,
+     "in": "@howler"
+    },
+    {
+     "type": "guy",
+     "x": 1000,
+     "y": 900,
+     "pose": "scared",
+     "face": "scared",
+     "shirt": "#a1887f"
+    }
+   ]
+  },
+  {
+   "id": "j05",
+   "bg": "jungle",
+   "ground": 900,
+   "say": "Getting your bearings is almost impossible. The canopy is so dense that as little as two percent of the sunlight reaches the ground. You can't see the sun to find north, every direction looks the same, and people who try to walk in a straight line often end up going in circles.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "sfx": [
+    {
+     "at": "@bearings",
+     "name": "think",
+     "vol": 0.4
+    },
+    {
+     "at": "@canopy",
+     "name": "whoosh",
+     "vol": 0.35
+    },
+    {
+     "at": "@two",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@north",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@same",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@circles",
+     "name": "boing",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "canopy",
+     "x": 0,
+     "y": 0,
+     "w": 1920,
+     "h": 260,
+     "rays": 2,
+     "in": 0
+    },
+    {
+     "type": "jungletree",
+     "x": 150,
+     "y": 900,
+     "h": 720,
+     "w": 520,
+     "vines": 3,
+     "in": 0
+    },
+    {
+     "type": "jungletree",
+     "x": 1780,
+     "y": 900,
+     "h": 760,
+     "w": 560,
+     "vines": 3,
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "~2% OF SUNLIGHT",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 360,
+     "in": "@two",
+     "out": "@circles"
+    },
+    {
+     "type": "guy",
+     "x": 800,
+     "y": 900,
+     "pose": "walk",
+     "face": "worried",
+     "keys": [
+      {
+       "at": "@circles",
+       "pose": "walk",
+       "face": "dizzy"
+      }
+     ],
+     "shirt": "#a1887f",
+     "to": [
+      {
+       "at": "@same",
+       "x": 800
+      },
+      {
+       "at": "@circles",
+       "x": 1200
+      },
+      {
+       "at": "@circles+1.2",
+       "x": 760
+      },
+      {
+       "at": "@circles+2.4",
+       "x": 1150
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "GOING IN CIRCLES",
+     "font": "title",
+     "size": 90,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 360,
+     "in": "@circles"
+    }
+   ]
+  },
+  {
+   "id": "j06",
+   "bg": "jungle",
+   "ground": 900,
+   "say": "So should you stay put, or start walking? Survival experts say that if people know roughly where you are, like near a crash site, it's usually best to stay and make yourself easy to find. But if nobody is coming, you'll have to rescue yourself.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@stay",
+     "name": "think",
+     "vol": 0.45
+    },
+    {
+     "at": "@walking",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@crash",
+     "name": "thud",
+     "vol": 0.4
+    },
+    {
+     "at": "@find",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@nobody",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@rescue",
+     "name": "whooshup",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "jungletree",
+     "x": 150,
+     "y": 900,
+     "h": 720,
+     "w": 520,
+     "vines": 3,
+     "in": 0
+    },
+    {
+     "type": "jungletree",
+     "x": 1780,
+     "y": 900,
+     "h": 760,
+     "w": 560,
+     "vines": 3,
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 960,
+     "y": 900,
+     "pose": "think",
+     "face": "think",
+     "keys": [
+      {
+       "at": "@crash",
+       "pose": "point",
+       "face": "neutral"
+      },
+      {
+       "at": "@nobody",
+       "pose": "shrug",
+       "face": "worried"
+      },
+      {
+       "at": "@rescue",
+       "pose": "hips",
+       "face": "determined"
+      }
+     ],
+     "shirt": "#a1887f"
+    },
+    {
+     "type": "text",
+     "text": "STAY?",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 640,
+     "y": 320,
+     "in": "@stay"
+    },
+    {
+     "type": "text",
+     "text": "OR GO?",
+     "font": "title",
+     "size": 100,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1280,
+     "y": 320,
+     "in": "@walking"
+    },
+    {
+     "type": "text",
+     "text": "THEY KNOW WHERE YOU ARE: STAY",
+     "font": "title",
+     "size": 60,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 480,
+     "in": "@crash",
+     "out": "@nobody"
+    },
+    {
+     "type": "text",
+     "text": "NOBODY COMING: MOVE",
+     "font": "title",
+     "size": 70,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 480,
+     "in": "@nobody"
+    }
+   ]
+  },
+  {
+   "id": "j07",
+   "bg": "jungle",
+   "ground": 900,
+   "say": "And here's the golden rule. Find water, and follow it downhill. A trickle leads to a stream, a stream leads to a river, and rivers are where people live, fish and travel by boat. In the Amazon, rivers are the roads.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@golden",
+     "name": "chime",
+     "vol": 0.45
+    },
+    {
+     "at": "@water",
+     "name": "bubble",
+     "vol": 0.45
+    },
+    {
+     "at": "@trickle",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@stream",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@river",
+     "name": "splash",
+     "vol": 0.4
+    },
+    {
+     "at": "@boat",
+     "name": "honk",
+     "vol": 0.35
+    },
+    {
+     "at": "@roads",
+     "name": "ding",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "jungletree",
+     "x": 150,
+     "y": 900,
+     "h": 720,
+     "w": 520,
+     "vines": 3,
+     "in": 0
+    },
+    {
+     "type": "jungletree",
+     "x": 1780,
+     "y": 900,
+     "h": 760,
+     "w": 560,
+     "vines": 3,
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "THE GOLDEN RULE",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@golden",
+     "out": "@roads"
+    },
+    {
+     "type": "text",
+     "text": "FOLLOW WATER DOWNHILL",
+     "font": "title",
+     "size": 70,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 320,
+     "in": "@water",
+     "out": "@roads"
+    },
+    {
+     "type": "river",
+     "x": 960,
+     "y": 900,
+     "w": 2000,
+     "h": 120,
+     "in": "@river"
+    },
+    {
+     "type": "boat",
+     "x": 1300,
+     "y": 900,
+     "color": "#8d6e63",
+     "in": "@boat"
+    },
+    {
+     "type": "guy",
+     "x": 600,
+     "y": 900,
+     "pose": "walk",
+     "face": "determined",
+     "keys": [
+      {
+       "at": "@roads",
+       "pose": "point",
+       "face": "happy"
+      }
+     ],
+     "shirt": "#a1887f"
+    },
+    {
+     "type": "text",
+     "text": "RIVERS = ROADS",
+     "font": "title",
+     "size": 110,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 260,
+     "in": "@roads"
+    }
+   ]
+  },
+  {
+   "id": "j08",
+   "bg": "jungle",
+   "ground": 900,
+   "say": "Funny thing is, water is everywhere, and it can still make you sick. River water can carry parasites and bacteria that cause diarrhea, and that dehydrates you even faster. If you can, boil it first. Rainwater dripping off big leaves is usually a safer bet.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@everywhere",
+     "name": "splash",
+     "vol": 0.4
+    },
+    {
+     "at": "@sick",
+     "name": "wrong",
+     "vol": 0.45
+    },
+    {
+     "at": "@parasites",
+     "name": "glitch",
+     "vol": 0.4
+    },
+    {
+     "at": "@boil",
+     "name": "bubble",
+     "vol": 0.5
+    },
+    {
+     "at": "@Rainwater",
+     "name": "pop",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "river",
+     "x": 960,
+     "y": 900,
+     "w": 2000,
+     "h": 120,
+     "in": 0
+    },
+    {
+     "type": "jungletree",
+     "x": 1780,
+     "y": 900,
+     "h": 760,
+     "w": 560,
+     "vines": 3,
+     "in": 0
+    },
+    {
+     "type": "bacteria",
+     "x": 760,
+     "y": 520,
+     "in": "@parasites",
+     "out": "@boil"
+    },
+    {
+     "type": "virus",
+     "x": 1060,
+     "y": 470,
+     "in": "@parasites",
+     "out": "@boil"
+    },
+    {
+     "type": "text",
+     "text": "DON'T DRINK IT RAW",
+     "font": "title",
+     "size": 80,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 240,
+     "in": "@sick",
+     "out": "@boil"
+    },
+    {
+     "type": "pot",
+     "x": 900,
+     "y": 640,
+     "in": "@boil",
+     "out": "@Rainwater"
+    },
+    {
+     "type": "fire",
+     "x": 900,
+     "y": 700,
+     "s": 0.6,
+     "in": "@boil",
+     "out": "@Rainwater"
+    },
+    {
+     "type": "text",
+     "text": "BOIL IT",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 240,
+     "in": "@boil",
+     "out": "@Rainwater"
+    },
+    {
+     "type": "leaf",
+     "x": 860,
+     "y": 420,
+     "w": 300,
+     "color": "#43a047",
+     "in": "@Rainwater"
+    },
+    {
+     "type": "drop",
+     "x": 900,
+     "y": 600,
+     "r": 36,
+     "in": "@Rainwater"
+    },
+    {
+     "type": "text",
+     "text": "RAINWATER: SAFER",
+     "font": "title",
+     "size": 90,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 240,
+     "in": "@Rainwater"
+    }
+   ]
+  },
+  {
+   "id": "j09",
+   "bg": "jungle",
+   "ground": 900,
+   "say": "And there's a lot of it. Parts of the Amazon get two to three meters of rain a year. The forest even makes its own weather: trees pump so much water vapor into the air that around half of the rain falling here was recycled by the forest itself.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@lot",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@two",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@weather",
+     "name": "magic",
+     "vol": 0.4
+    },
+    {
+     "at": "@vapor",
+     "name": "whooshup",
+     "vol": 0.45
+    },
+    {
+     "at": "@half",
+     "name": "ding",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "cloud",
+     "x": 700,
+     "y": 200,
+     "in": 0
+    },
+    {
+     "type": "cloud",
+     "x": 1300,
+     "y": 170,
+     "in": 0
+    },
+    {
+     "type": "rain",
+     "x": 960,
+     "y": 260,
+     "w": 1600,
+     "n": 40,
+     "color": "#90caf9",
+     "in": 0,
+     "out": "@weather"
+    },
+    {
+     "type": "jungletree",
+     "x": 500,
+     "y": 900,
+     "h": 600,
+     "w": 480,
+     "vines": 3,
+     "in": 0
+    },
+    {
+     "type": "jungletree",
+     "x": 1450,
+     "y": 900,
+     "h": 640,
+     "w": 500,
+     "vines": 3,
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "2–3 M OF RAIN A YEAR",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 420,
+     "in": "@two",
+     "out": "@weather"
+    },
+    {
+     "type": "arrow",
+     "x": 500,
+     "y": 300,
+     "x2": 0,
+     "y2": -150,
+     "bend": 0,
+     "color": "#ffffff",
+     "in": "@vapor"
+    },
+    {
+     "type": "arrow",
+     "x": 1450,
+     "y": 280,
+     "x2": 0,
+     "y2": -150,
+     "bend": 0,
+     "color": "#ffffff",
+     "in": "@vapor"
+    },
+    {
+     "type": "text",
+     "text": "~HALF THE RAIN IS RECYCLED",
+     "font": "title",
+     "size": 70,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 420,
+     "in": "@half"
+    }
+   ]
+  },
+  {
+   "id": "j10",
+   "bg": "jungle",
+   "ground": 900,
+   "say": "That means you're wet. All the time. Your clothes never dry, and your feet start to wrinkle, crack and even rot in soggy boots. Soldiers in jungles have suffered badly from this. So whenever you can, take your boots off and let your feet dry out.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "sfx": [
+    {
+     "at": "@wet",
+     "name": "splash",
+     "vol": 0.45
+    },
+    {
+     "at": "@wrinkle",
+     "name": "wrong",
+     "vol": 0.35
+    },
+    {
+     "at": "@rot",
+     "name": "wrong",
+     "vol": 0.45
+    },
+    {
+     "at": "@Soldiers",
+     "name": "ding",
+     "vol": 0.35
+    },
+    {
+     "at": "@boots",
+     "name": "pop",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "jungletree",
+     "x": 150,
+     "y": 900,
+     "h": 720,
+     "w": 520,
+     "vines": 3,
+     "in": 0
+    },
+    {
+     "type": "jungletree",
+     "x": 1780,
+     "y": 900,
+     "h": 760,
+     "w": 560,
+     "vines": 3,
+     "in": 0
+    },
+    {
+     "type": "rain",
+     "x": 960,
+     "y": 0,
+     "w": 1920,
+     "n": 50,
+     "color": "#90caf9",
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 900,
+     "y": 900,
+     "pose": "sad",
+     "face": "sad",
+     "keys": [
+      {
+       "at": "@boots#2",
+       "pose": "sit",
+       "face": "happy"
+      }
+     ],
+     "shirt": "#795548"
+    },
+    {
+     "type": "text",
+     "text": "ALWAYS WET",
+     "font": "title",
+     "size": 100,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 300,
+     "in": "@wet",
+     "out": "@rot"
+    },
+    {
+     "type": "text",
+     "text": "FEET CAN ROT",
+     "font": "title",
+     "size": 100,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 300,
+     "in": "@rot",
+     "out": "@boots#2"
+    },
+    {
+     "type": "shoe",
+     "x": 1150,
+     "y": 880,
+     "in": "@boots#2"
+    },
+    {
+     "type": "text",
+     "text": "DRY YOUR FEET!",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 300,
+     "in": "@boots#2"
+    }
+   ]
+  },
+  {
+   "id": "j11",
+   "bg": "jungle",
+   "ground": 900,
+   "say": "When night comes, don't sleep on the ground. It's crawling with ants, it can flood in minutes, and it's where snakes and scorpions hunt. Locals sleep in hammocks, and you can do something similar: tie a raised bed between two trees, with big palm leaves above you for a roof.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@night",
+     "name": "chime",
+     "vol": 0.35
+    },
+    {
+     "at": "@ground",
+     "name": "wrong",
+     "vol": 0.45
+    },
+    {
+     "at": "@ants",
+     "name": "zip",
+     "vol": 0.4
+    },
+    {
+     "at": "@flood",
+     "name": "splash",
+     "vol": 0.45
+    },
+    {
+     "at": "@snakes",
+     "name": "thud",
+     "vol": 0.4
+    },
+    {
+     "at": "@hammocks",
+     "name": "pop",
+     "vol": 0.45
+    },
+    {
+     "at": "@roof",
+     "name": "ding",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "jungletree",
+     "x": 560,
+     "y": 900,
+     "h": 700,
+     "w": 460,
+     "vines": 3,
+     "in": 0
+    },
+    {
+     "type": "jungletree",
+     "x": 1360,
+     "y": 900,
+     "h": 720,
+     "w": 480,
+     "vines": 3,
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "DON'T SLEEP ON THE GROUND",
+     "font": "title",
+     "size": 70,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@ground",
+     "out": "@hammocks"
+    },
+    {
+     "type": "ant",
+     "x": 820,
+     "y": 900,
+     "s": 0.9,
+     "color": "#c62828",
+     "walk": true,
+     "in": "@ants",
+     "out": "@hammocks"
+    },
+    {
+     "type": "ant",
+     "x": 900,
+     "y": 900,
+     "s": 0.75,
+     "color": "#c62828",
+     "walk": true,
+     "in": "@ants",
+     "out": "@hammocks"
+    },
+    {
+     "type": "anaconda",
+     "x": 1050,
+     "y": 880,
+     "len": 300,
+     "thick": 28,
+     "in": "@snakes",
+     "out": "@hammocks"
+    },
+    {
+     "type": "hammock",
+     "x": 610,
+     "y": 520,
+     "w": 700,
+     "sag": 130,
+     "in": "@hammocks"
+    },
+    {
+     "type": "guy",
+     "x": 960,
+     "y": 690,
+     "pose": "lie",
+     "face": "happy",
+     "s": 0.8,
+     "shirt": "#a1887f",
+     "in": "@hammocks"
+    },
+    {
+     "type": "leaf",
+     "x": 960,
+     "y": 470,
+     "w": 560,
+     "color": "#43a047",
+     "in": "@roof"
+    },
+    {
+     "type": "text",
+     "text": "SLEEP OFF THE GROUND",
+     "font": "title",
+     "size": 80,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@hammocks"
+    }
+   ]
+  },
+  {
+   "id": "j12",
+   "bg": "junglenight",
+   "ground": 900,
+   "say": "Night in the rainforest is darker than you can imagine. Under the canopy, you might not see your own hand. And starting a fire to keep warm, cook, or signal for help is really hard when every twig, leaf and log is soaked.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@darker",
+     "name": "chime",
+     "vol": 0.35
+    },
+    {
+     "at": "@hand",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@fire",
+     "name": "fire",
+     "vol": 0.4
+    },
+    {
+     "at": "@soaked",
+     "name": "splash",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "jungletree",
+     "x": 150,
+     "y": 900,
+     "h": 720,
+     "w": 520,
+     "vines": 3,
+     "in": 0
+    },
+    {
+     "type": "jungletree",
+     "x": 1780,
+     "y": 900,
+     "h": 760,
+     "w": 560,
+     "vines": 3,
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 900,
+     "y": 900,
+     "pose": "holdUp",
+     "face": "scared",
+     "keys": [
+      {
+       "at": "@fire",
+       "pose": "kneel",
+       "face": "determined"
+      },
+      {
+       "at": "@soaked",
+       "pose": "kneel",
+       "face": "sad"
+      }
+     ],
+     "shirt": "#a1887f"
+    },
+    {
+     "type": "text",
+     "text": "CAN'T SEE YOUR HAND",
+     "font": "title",
+     "size": 80,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 300,
+     "in": "@hand",
+     "out": "@fire"
+    },
+    {
+     "type": "fire",
+     "x": 1130,
+     "y": 900,
+     "s": 0.5,
+     "in": "@fire",
+     "out": "@soaked"
+    },
+    {
+     "type": "text",
+     "text": "EVERYTHING IS WET",
+     "font": "title",
+     "size": 90,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 300,
+     "in": "@soaked"
+    }
+   ]
+  },
+  {
+   "id": "j13",
+   "bg": "jungle",
+   "ground": 900,
+   "say": "Food is surprisingly hard to find. Most of the fruit grows high up in the canopy, far out of reach. One thing that does fall is the Brazil nut pod: a hard, wooden ball that can weigh up to two kilograms, dropping from trees fifty meters tall. Don't stand underneath.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@surprisingly",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@canopy",
+     "name": "whooshup",
+     "vol": 0.35
+    },
+    {
+     "at": "@Brazil",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@two",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@fifty",
+     "name": "whoosh",
+     "vol": 0.45
+    },
+    {
+     "at": "@underneath",
+     "name": "thud",
+     "vol": 0.5
+    }
+   ],
+   "items": [
+    {
+     "type": "jungletree",
+     "x": 960,
+     "y": 900,
+     "h": 760,
+     "w": 620,
+     "vines": 3,
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "FOOD IS UP THERE",
+     "font": "title",
+     "size": 70,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1500,
+     "y": 300,
+     "in": "@canopy",
+     "out": "@Brazil"
+    },
+    {
+     "type": "nutpod",
+     "x": 1000,
+     "y": 330,
+     "r": 60,
+     "in": "@Brazil",
+     "to": [
+      {
+       "at": "@fifty",
+       "y": 330
+      },
+      {
+       "at": "@underneath",
+       "y": 840
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "UP TO 2 KG",
+     "font": "title",
+     "size": 90,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1500,
+     "y": 300,
+     "in": "@two"
+    },
+    {
+     "type": "text",
+     "text": "FROM 50 M UP!",
+     "font": "title",
+     "size": 70,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1500,
+     "y": 420,
+     "in": "@fifty"
+    },
+    {
+     "type": "guy",
+     "x": 1300,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@underneath",
+       "pose": "scared",
+       "face": "shock"
+      }
+     ],
+     "shirt": "#a1887f"
+    }
+   ]
+  },
+  {
+   "id": "j14",
+   "bg": "jungle",
+   "ground": 900,
+   "say": "Crack one open with a rock, and inside you'll find around a dozen or more nuts, packed with fat and energy. Local people also eat fat palm grubs, which are full of protein. What you shouldn't do is eat random berries or plants you don't know. Many are poisonous.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "sfx": [
+    {
+     "at": "@Crack",
+     "name": "snap",
+     "vol": 0.5
+    },
+    {
+     "at": "@dozen",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@energy",
+     "name": "sparkle",
+     "vol": 0.4
+    },
+    {
+     "at": "@grubs",
+     "name": "boing",
+     "vol": 0.4
+    },
+    {
+     "at": "@protein",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@berries",
+     "name": "wrong",
+     "vol": 0.45
+    },
+    {
+     "at": "@poisonous",
+     "name": "wrong",
+     "vol": 0.5
+    }
+   ],
+   "items": [
+    {
+     "type": "jungletree",
+     "x": 150,
+     "y": 900,
+     "h": 720,
+     "w": 520,
+     "vines": 3,
+     "in": 0
+    },
+    {
+     "type": "jungletree",
+     "x": 1780,
+     "y": 900,
+     "h": 760,
+     "w": 560,
+     "vines": 3,
+     "in": 0
+    },
+    {
+     "type": "nutpod",
+     "x": 760,
+     "y": 820,
+     "r": 70,
+     "open": true,
+     "in": "@Crack"
+    },
+    {
+     "type": "guy",
+     "x": 1000,
+     "y": 900,
+     "pose": "kneel",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@berries",
+       "pose": "stand",
+       "face": "worried"
+      }
+     ],
+     "shirt": "#a1887f"
+    },
+    {
+     "type": "text",
+     "text": "FAT + ENERGY",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 300,
+     "in": "@energy",
+     "out": "@grubs"
+    },
+    {
+     "type": "text",
+     "text": "PALM GRUBS = PROTEIN",
+     "font": "title",
+     "size": 80,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 300,
+     "in": "@grubs",
+     "out": "@berries"
+    },
+    {
+     "type": "fruit",
+     "x": 1300,
+     "y": 640,
+     "color": "#7b1fa2",
+     "in": "@berries"
+    },
+    {
+     "type": "text",
+     "text": "UNKNOWN BERRIES? NO!",
+     "font": "title",
+     "size": 80,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 300,
+     "in": "@berries"
+    }
+   ]
+  },
+  {
+   "id": "j15",
+   "bg": "jungle",
+   "ground": 900,
+   "say": "Now, the animals. Piranhas have a terrifying reputation, but most of them are shy scavengers. Bites on people are uncommon, and usually happen when rivers are low and the fish are hungry. You won't be stripped to a skeleton in seconds, like in the movies.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@Piranhas",
+     "name": "snap",
+     "vol": 0.45
+    },
+    {
+     "at": "@terrifying",
+     "name": "drumroll",
+     "vol": 0.3
+    },
+    {
+     "at": "@shy",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@uncommon",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@skeleton",
+     "name": "wrong",
+     "vol": 0.45
+    },
+    {
+     "at": "@movies",
+     "name": "boing",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "river",
+     "x": 960,
+     "y": 560,
+     "w": 2000,
+     "h": 520,
+     "color": "#6d8b74",
+     "in": 0
+    },
+    {
+     "type": "piranha",
+     "x": 700,
+     "y": 760,
+     "size": 1.4,
+     "bite": true,
+     "in": "@Piranhas"
+    },
+    {
+     "type": "piranha",
+     "x": 1250,
+     "y": 860,
+     "size": 1.0,
+     "dir": -1,
+     "in": "@shy"
+    },
+    {
+     "type": "text",
+     "text": "PIRANHAS",
+     "font": "title",
+     "size": 110,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@Piranhas",
+     "out": "@shy"
+    },
+    {
+     "type": "text",
+     "text": "MOSTLY SHY SCAVENGERS",
+     "font": "title",
+     "size": 80,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@shy",
+     "out": "@skeleton"
+    },
+    {
+     "type": "text",
+     "text": "NOT LIKE THE MOVIES",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@skeleton"
+    }
+   ]
+  },
+  {
+   "id": "j16",
+   "bg": "jungle",
+   "ground": 900,
+   "say": "A bigger worry in muddy water is the electric eel. It can deliver a shock of up to around eight hundred volts, enough to knock a grown adult off their feet. It's another reason not to wade through murky water you can't see into.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@electric",
+     "name": "glitch",
+     "vol": 0.45
+    },
+    {
+     "at": "@shock",
+     "name": "glitch",
+     "vol": 0.5
+    },
+    {
+     "at": "@eight",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@knock",
+     "name": "thud",
+     "vol": 0.45
+    },
+    {
+     "at": "@murky",
+     "name": "wrong",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "river",
+     "x": 960,
+     "y": 560,
+     "w": 2000,
+     "h": 520,
+     "color": "#6d8b74",
+     "in": 0
+    },
+    {
+     "type": "eel",
+     "x": 960,
+     "y": 780,
+     "len": 620,
+     "in": "@electric",
+     "zap": false
+    },
+    {
+     "type": "eel",
+     "x": 960,
+     "y": 780,
+     "len": 620,
+     "zap": true,
+     "in": "@shock"
+    },
+    {
+     "type": "text",
+     "text": "ELECTRIC EEL",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@electric",
+     "out": "@eight"
+    },
+    {
+     "type": "bignum",
+     "x": 960,
+     "y": 300,
+     "value": 800,
+     "prefix": "~",
+     "suffix": " V",
+     "size": 140,
+     "color": "#ffd54a",
+     "count": true,
+     "in": "@eight",
+     "out": "@murky"
+    },
+    {
+     "type": "text",
+     "text": "AVOID MURKY WATER",
+     "font": "title",
+     "size": 90,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@murky"
+    }
+   ]
+  },
+  {
+   "id": "j17",
+   "bg": "jungle",
+   "ground": 900,
+   "say": "Then there's the green anaconda, one of the heaviest snakes in the world, which can grow longer than a car. And the jaguar, with one of the strongest bites of any big cat, strong enough to crack a turtle shell. But here's the surprising part. Attacks on humans by either one are very rare.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@anaconda",
+     "name": "thud",
+     "vol": 0.45
+    },
+    {
+     "at": "@car",
+     "name": "honk",
+     "vol": 0.35
+    },
+    {
+     "at": "@jaguar",
+     "name": "rumble",
+     "vol": 0.45
+    },
+    {
+     "at": "@turtle",
+     "name": "snap",
+     "vol": 0.45
+    },
+    {
+     "at": "@surprising",
+     "name": "magic",
+     "vol": 0.4
+    },
+    {
+     "at": "@rare",
+     "name": "ding",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "jungletree",
+     "x": 150,
+     "y": 900,
+     "h": 720,
+     "w": 520,
+     "vines": 3,
+     "in": 0
+    },
+    {
+     "type": "jungletree",
+     "x": 1780,
+     "y": 900,
+     "h": 760,
+     "w": 560,
+     "vines": 3,
+     "in": 0
+    },
+    {
+     "type": "anaconda",
+     "x": 960,
+     "y": 820,
+     "len": 900,
+     "thick": 60,
+     "in": "@anaconda",
+     "out": "@jaguar"
+    },
+    {
+     "type": "text",
+     "text": "LONGER THAN A CAR",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 300,
+     "in": "@car",
+     "out": "@jaguar"
+    },
+    {
+     "type": "jaguar",
+     "x": 900,
+     "y": 900,
+     "size": 1.2,
+     "walk": true,
+     "in": "@jaguar",
+     "to": [
+      {
+       "at": "@jaguar",
+       "x": 700
+      },
+      {
+       "at": "@rare",
+       "x": 1100
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "MIGHTY BITE",
+     "font": "title",
+     "size": 100,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 300,
+     "in": "@turtle",
+     "out": "@surprising"
+    },
+    {
+     "type": "text",
+     "text": "ATTACKS ARE RARE",
+     "font": "title",
+     "size": 100,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 300,
+     "in": "@rare"
+    }
+   ]
+  },
+  {
+   "id": "j18",
+   "bg": "jungle",
+   "ground": 900,
+   "say": "The real danger is tiny. Mosquitoes can carry diseases like malaria and dengue. The bullet ant has one of the most painful stings of any insect, and the pain can last a full day. Some brightly colored frogs have poison in their skin. And in this heat, even a small cut can get badly infected.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "sfx": [
+    {
+     "at": "@tiny",
+     "name": "pop",
+     "vol": 0.45
+    },
+    {
+     "at": "@Mosquitoes",
+     "name": "zip",
+     "vol": 0.45
+    },
+    {
+     "at": "@malaria",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@bullet",
+     "name": "snap",
+     "vol": 0.5
+    },
+    {
+     "at": "@day",
+     "name": "clock",
+     "vol": 0.4
+    },
+    {
+     "at": "@frogs",
+     "name": "boing",
+     "vol": 0.4
+    },
+    {
+     "at": "@cut",
+     "name": "wrong",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "jungletree",
+     "x": 150,
+     "y": 900,
+     "h": 720,
+     "w": 520,
+     "vines": 3,
+     "in": 0
+    },
+    {
+     "type": "jungletree",
+     "x": 1780,
+     "y": 900,
+     "h": 760,
+     "w": 560,
+     "vines": 3,
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "THE REAL DANGER IS TINY",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 180,
+     "in": "@tiny"
+    },
+    {
+     "type": "mosquitoes",
+     "x": 520,
+     "y": 520,
+     "n": 12,
+     "w": 280,
+     "h": 200,
+     "in": "@Mosquitoes"
+    },
+    {
+     "type": "text",
+     "text": "MALARIA, DENGUE",
+     "font": "title",
+     "size": 56,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 520,
+     "y": 340,
+     "in": "@malaria"
+    },
+    {
+     "type": "ant",
+     "x": 960,
+     "y": 640,
+     "s": 2.0,
+     "color": "#3e2723",
+     "in": "@bullet"
+    },
+    {
+     "type": "text",
+     "text": "BULLET ANT: 24 H OF PAIN",
+     "font": "title",
+     "size": 56,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 420,
+     "in": "@day"
+    },
+    {
+     "type": "frog",
+     "x": 1420,
+     "y": 700,
+     "color": "#1e88e5",
+     "in": "@frogs"
+    },
+    {
+     "type": "text",
+     "text": "POISON SKIN",
+     "font": "title",
+     "size": 56,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 1420,
+     "y": 520,
+     "in": "@frogs"
+    },
+    {
+     "type": "text",
+     "text": "INFECTED CUTS",
+     "font": "title",
+     "size": 60,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 820,
+     "in": "@cut"
+    }
+   ]
+  },
+  {
+   "id": "j19",
+   "bg": "storm",
+   "say": "On Christmas Eve in 1971, a passenger plane flying over the Peruvian rainforest was hit by lightning and broke apart in the air. Seventeen-year-old Juliane Koepcke fell about three kilometers, still strapped to her row of seats, and crashed down through the trees.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "sfx": [
+    {
+     "at": "@Christmas",
+     "name": "chime",
+     "vol": 0.4
+    },
+    {
+     "at": "@lightning",
+     "name": "thud",
+     "vol": 0.5
+    },
+    {
+     "at": "@broke",
+     "name": "snap",
+     "vol": 0.5
+    },
+    {
+     "at": "@Seventeen",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@three",
+     "name": "whoosh",
+     "vol": 0.5
+    },
+    {
+     "at": "@trees",
+     "name": "thud",
+     "vol": 0.5
+    }
+   ],
+   "items": [
+    {
+     "type": "cloud",
+     "x": 700,
+     "y": 180,
+     "fill": "#546e7a",
+     "in": 0
+    },
+    {
+     "type": "plane",
+     "x": 960,
+     "y": 360,
+     "s": 0.7,
+     "in": 0,
+     "out": "@broke+0.6"
+    },
+    {
+     "type": "lightning",
+     "x": 900,
+     "y": 120,
+     "h": 240,
+     "in": "@lightning",
+     "out": "@Seventeen"
+    },
+    {
+     "type": "burst",
+     "x": 960,
+     "y": 360,
+     "in": "@broke",
+     "out": "@Seventeen"
+    },
+    {
+     "type": "text",
+     "text": "CHRISTMAS EVE, 1971",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 160,
+     "in": "@Christmas",
+     "out": "@Seventeen"
+    },
+    {
+     "type": "text",
+     "text": "JULIANE, 17",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 200,
+     "in": "@Seventeen"
+    },
+    {
+     "type": "guy",
+     "x": 960,
+     "y": 480,
+     "pose": "fall",
+     "face": "scared",
+     "in": "@Seventeen",
+     "to": [
+      {
+       "at": "@three",
+       "y": 480
+      },
+      {
+       "at": "@trees",
+       "y": 900
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "~3 KM FALL",
+     "font": "title",
+     "size": 80,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 330,
+     "in": "@three"
+    }
+   ]
+  },
+  {
+   "id": "j20",
+   "bg": "jungle",
+   "ground": 900,
+   "say": "Incredibly, she survived, with a broken collarbone, a deep cut on her arm, no glasses, and one sandal. Her parents were biologists, and her father had once told her: if you're ever lost in the jungle, find water and follow it, because streams lead to rivers, and rivers lead to people.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@survived",
+     "name": "sparkle",
+     "vol": 0.45
+    },
+    {
+     "at": "@collarbone",
+     "name": "snap",
+     "vol": 0.4
+    },
+    {
+     "at": "@cut",
+     "name": "wrong",
+     "vol": 0.35
+    },
+    {
+     "at": "@glasses",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@sandal",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@father",
+     "name": "chime",
+     "vol": 0.4
+    },
+    {
+     "at": "@people",
+     "name": "ding",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "jungletree",
+     "x": 150,
+     "y": 900,
+     "h": 720,
+     "w": 520,
+     "vines": 3,
+     "in": 0
+    },
+    {
+     "type": "jungletree",
+     "x": 1780,
+     "y": 900,
+     "h": 760,
+     "w": 560,
+     "vines": 3,
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 800,
+     "y": 900,
+     "pose": "sitSad",
+     "face": "sad",
+     "keys": [
+      {
+       "at": "@father",
+       "pose": "stand",
+       "face": "think"
+      },
+      {
+       "at": "@people",
+       "pose": "point",
+       "face": "determined"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "SHE SURVIVED",
+     "font": "title",
+     "size": 100,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@survived",
+     "out": "@father"
+    },
+    {
+     "type": "checklist",
+     "x": 1350,
+     "y": 520,
+     "w": 520,
+     "items": [
+      "Broken collarbone",
+      "Deep cut",
+      "No glasses",
+      "One sandal"
+     ],
+     "step": 1.1,
+     "in": "@collarbone",
+     "out": "@father"
+    },
+    {
+     "type": "thought",
+     "x": 1250,
+     "y": 380,
+     "text": "FOLLOW THE WATER",
+     "in": "@father"
+    },
+    {
+     "type": "river",
+     "x": 960,
+     "y": 900,
+     "w": 2000,
+     "h": 120,
+     "in": "@streams"
+    }
+   ]
+  },
+  {
+   "id": "j21",
+   "bg": "jungle",
+   "ground": 900,
+   "say": "So she walked and waded downstream, day after day, watching for stingrays and caimans. Flies laid eggs in the wound on her arm. After about ten days, she found a hut with a boat and some fuel, poured it on her wound, and waited. The next day, loggers found her. She was the only survivor of ninety-two people on board.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@waded",
+     "name": "splash",
+     "vol": 0.45
+    },
+    {
+     "at": "@day",
+     "name": "clock",
+     "vol": 0.4
+    },
+    {
+     "at": "@stingrays",
+     "name": "wrong",
+     "vol": 0.35
+    },
+    {
+     "at": "@Flies",
+     "name": "zip",
+     "vol": 0.45
+    },
+    {
+     "at": "@ten",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@hut",
+     "name": "knock",
+     "vol": 0.4
+    },
+    {
+     "at": "@loggers",
+     "name": "cheer",
+     "vol": 0.4
+    },
+    {
+     "at": "@only",
+     "name": "chime",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "river",
+     "x": 960,
+     "y": 860,
+     "w": 2000,
+     "h": 160,
+     "in": 0
+    },
+    {
+     "type": "jungletree",
+     "x": 150,
+     "y": 900,
+     "h": 720,
+     "w": 520,
+     "vines": 3,
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 500,
+     "y": 880,
+     "pose": "walk",
+     "face": "tired",
+     "keys": [
+      {
+       "at": "@hut",
+       "pose": "stand",
+       "face": "happy"
+      },
+      {
+       "at": "@loggers",
+       "pose": "cheer",
+       "face": "happy"
+      }
+     ],
+     "to": [
+      {
+       "at": "@waded",
+       "x": 500
+      },
+      {
+       "at": "@hut",
+       "x": 1000
+      }
+     ]
+    },
+    {
+     "type": "calendar",
+     "x": 1500,
+     "y": 300,
+     "day": 1,
+     "pages": 9,
+     "flipDur": 4,
+     "in": "@day",
+     "out": "@hut"
+    },
+    {
+     "type": "mosquitoes",
+     "x": 560,
+     "y": 560,
+     "n": 5,
+     "w": 120,
+     "h": 80,
+     "in": "@Flies",
+     "out": "@ten"
+    },
+    {
+     "type": "house",
+     "x": 1400,
+     "y": 800,
+     "s": 0.6,
+     "in": "@hut"
+    },
+    {
+     "type": "boat",
+     "x": 1600,
+     "y": 860,
+     "color": "#8d6e63",
+     "in": "@hut"
+    },
+    {
+     "type": "text",
+     "text": "FOUND!",
+     "font": "title",
+     "size": 110,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 220,
+     "in": "@loggers",
+     "out": "@only"
+    },
+    {
+     "type": "text",
+     "text": "1 OF 92",
+     "font": "title",
+     "size": 120,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 220,
+     "in": "@only"
+    }
+   ]
+  },
+  {
+   "id": "j22",
+   "bg": "jungle",
+   "ground": 900,
+   "say": "Juliane later became a biologist herself, and she now runs a research station in that same stretch of rainforest. She wasn't rescued by luck alone. She survived because she stayed calm, and knew exactly which way to walk.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@biologist",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@station",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@luck",
+     "name": "magic",
+     "vol": 0.35
+    },
+    {
+     "at": "@calm",
+     "name": "chime",
+     "vol": 0.4
+    },
+    {
+     "at": "@walk",
+     "name": "ding",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "jungletree",
+     "x": 150,
+     "y": 900,
+     "h": 720,
+     "w": 520,
+     "vines": 3,
+     "in": 0
+    },
+    {
+     "type": "jungletree",
+     "x": 1780,
+     "y": 900,
+     "h": 760,
+     "w": 560,
+     "vines": 3,
+     "in": 0
+    },
+    {
+     "type": "house",
+     "x": 1350,
+     "y": 900,
+     "s": 0.8,
+     "in": "@station"
+    },
+    {
+     "type": "guy",
+     "x": 700,
+     "y": 900,
+     "pose": "read",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@calm",
+       "pose": "point",
+       "face": "proud"
+      }
+     ],
+     "acc": [
+      "glasses"
+     ]
+    },
+    {
+     "type": "text",
+     "text": "BIOLOGIST",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 220,
+     "in": "@biologist",
+     "out": "@luck"
+    },
+    {
+     "type": "text",
+     "text": "STAY CALM",
+     "font": "title",
+     "size": 90,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 220,
+     "in": "@calm"
+    },
+    {
+     "type": "text",
+     "text": "KNOW WHICH WAY",
+     "font": "title",
+     "size": 70,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 340,
+     "in": "@walk"
+    }
+   ]
+  },
+  {
+   "id": "j22b",
+   "bg": "jungle",
+   "ground": 900,
+   "say": "And she isn't the only one. In 1981, a young backpacker named Yossi Ghinsberg got separated from his group in the Bolivian Amazon. He survived about three weeks alone, eating fruit and bird eggs, until a friend came back up the river in a boat to search for him, and spotted him on the riverbank.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@1981",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@separated",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@three",
+     "name": "clock",
+     "vol": 0.45
+    },
+    {
+     "at": "@eggs",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@boat",
+     "name": "honk",
+     "vol": 0.35
+    },
+    {
+     "at": "@spotted",
+     "name": "cheer",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "river",
+     "x": 960,
+     "y": 860,
+     "w": 2000,
+     "h": 160,
+     "in": 0
+    },
+    {
+     "type": "jungletree",
+     "x": 150,
+     "y": 900,
+     "h": 720,
+     "w": 520,
+     "vines": 3,
+     "in": 0
+    },
+    {
+     "type": "jungletree",
+     "x": 1780,
+     "y": 900,
+     "h": 760,
+     "w": 560,
+     "vines": 3,
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "1981, BOLIVIA",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@1981",
+     "out": "@three"
+    },
+    {
+     "type": "guy",
+     "x": 700,
+     "y": 860,
+     "pose": "sitSad",
+     "face": "tired",
+     "keys": [
+      {
+       "at": "@spotted",
+       "pose": "wave",
+       "face": "excited"
+      }
+     ],
+     "shirt": "#a1887f"
+    },
+    {
+     "type": "text",
+     "text": "~3 WEEKS ALONE",
+     "font": "title",
+     "size": 90,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@three",
+     "out": "@spotted"
+    },
+    {
+     "type": "boat",
+     "x": 1500,
+     "y": 860,
+     "in": "@boat",
+     "to": [
+      {
+       "at": "@boat",
+       "x": 1700
+      },
+      {
+       "at": "@spotted",
+       "x": 1150
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "SPOTTED!",
+     "font": "title",
+     "size": 110,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@spotted"
+    }
+   ]
+  },
+  {
+   "id": "j23",
+   "bg": "jungle",
+   "ground": 900,
+   "say": "If people are searching for you, the canopy is your enemy. From a helicopter, the forest looks like an endless sea of broccoli, and a person underneath is invisible. Get to a riverbank or a clearing, spread out anything brightly colored, and make noise.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@searching",
+     "name": "think",
+     "vol": 0.4
+    },
+    {
+     "at": "@enemy",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@helicopter",
+     "name": "whoosh",
+     "vol": 0.5
+    },
+    {
+     "at": "@broccoli",
+     "name": "boing",
+     "vol": 0.45
+    },
+    {
+     "at": "@invisible",
+     "name": "magic",
+     "vol": 0.4
+    },
+    {
+     "at": "@riverbank",
+     "name": "splash",
+     "vol": 0.4
+    },
+    {
+     "at": "@noise",
+     "name": "alarm",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "canopy",
+     "x": 0,
+     "y": 0,
+     "w": 1920,
+     "h": 420,
+     "rays": 0,
+     "in": 0
+    },
+    {
+     "type": "plane",
+     "x": 600,
+     "y": 120,
+     "s": 0.45,
+     "in": "@helicopter",
+     "to": [
+      {
+       "at": "@helicopter",
+       "x": 300
+      },
+      {
+       "at": "@noise",
+       "x": 1600
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "A SEA OF BROCCOLI",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 560,
+     "in": "@broccoli",
+     "out": "@riverbank"
+    },
+    {
+     "type": "river",
+     "x": 960,
+     "y": 900,
+     "w": 2000,
+     "h": 120,
+     "in": "@riverbank"
+    },
+    {
+     "type": "guy",
+     "x": 960,
+     "y": 900,
+     "pose": "wave",
+     "face": "determined",
+     "keys": [
+      {
+       "at": "@noise",
+       "pose": "jump",
+       "face": "shock"
+      }
+     ],
+     "shirt": "#ff7043",
+     "in": "@riverbank"
+    },
+    {
+     "type": "text",
+     "text": "BRIGHT COLORS + NOISE",
+     "font": "title",
+     "size": 70,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 560,
+     "in": "@colored"
+    }
+   ]
+  },
+  {
+   "id": "j24",
+   "say": "By the way, you've probably heard that the Amazon is the lungs of the planet, making a fifth of our oxygen. That's a myth. The forest does make huge amounts of oxygen, but its plants, animals and microbes use up almost all of it. Its real superpowers are storing carbon, making rain, and holding a huge share of life on Earth.",
+   "bg": "sky",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@lungs",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@fifth",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@myth",
+     "name": "wrong",
+     "vol": 0.5
+    },
+    {
+     "at": "@use",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@carbon",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@rain",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@life",
+     "name": "sparkle",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "jungletree",
+     "x": 500,
+     "y": 900,
+     "h": 640,
+     "w": 520,
+     "vines": 3,
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "\"LUNGS OF THE PLANET\"",
+     "font": "title",
+     "size": 70,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 220,
+     "in": "@lungs",
+     "out": "@myth"
+    },
+    {
+     "type": "text",
+     "text": "MYTH",
+     "font": "title",
+     "size": 130,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 220,
+     "in": "@myth",
+     "out": "@carbon"
+    },
+    {
+     "type": "text",
+     "text": "USES ALMOST ALL ITS OWN O₂",
+     "font": "title",
+     "size": 56,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 360,
+     "in": "@use",
+     "out": "@carbon"
+    },
+    {
+     "type": "checklist",
+     "x": 1300,
+     "y": 420,
+     "w": 560,
+     "items": [
+      "Stores carbon",
+      "Makes rain",
+      "Home to huge biodiversity"
+     ],
+     "step": 1.4,
+     "in": "@carbon"
+    }
+   ]
+  },
+  {
+   "id": "j24b",
+   "bg": "jungle",
+   "ground": 900,
+   "say": "And for the Indigenous peoples who have lived in the Amazon for thousands of years, none of this is a survival story. It's home. They know which plants heal, which fruits are safe to eat, and how to read the rivers. Studies suggest that forests in Indigenous territories are often among the best protected.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@thousands",
+     "name": "chime",
+     "vol": 0.4
+    },
+    {
+     "at": "@home",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@plants",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@fruits",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@rivers",
+     "name": "splash",
+     "vol": 0.4
+    },
+    {
+     "at": "@protected",
+     "name": "sparkle",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "river",
+     "x": 960,
+     "y": 880,
+     "w": 2000,
+     "h": 140,
+     "in": 0
+    },
+    {
+     "type": "jungletree",
+     "x": 150,
+     "y": 900,
+     "h": 720,
+     "w": 520,
+     "vines": 3,
+     "in": 0
+    },
+    {
+     "type": "jungletree",
+     "x": 1780,
+     "y": 900,
+     "h": 760,
+     "w": 560,
+     "vines": 3,
+     "in": 0
+    },
+    {
+     "type": "kayak",
+     "x": 1100,
+     "y": 880,
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "IT'S HOME",
+     "font": "title",
+     "size": 110,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 220,
+     "in": "@home",
+     "out": "@protected"
+    },
+    {
+     "type": "leaf",
+     "x": 640,
+     "y": 560,
+     "w": 220,
+     "color": "#43a047",
+     "in": "@plants"
+    },
+    {
+     "type": "fruit",
+     "x": 960,
+     "y": 560,
+     "color": "#ff9800",
+     "in": "@fruits"
+    },
+    {
+     "type": "fish",
+     "x": 1280,
+     "y": 600,
+     "in": "@rivers"
+    },
+    {
+     "type": "text",
+     "text": "BEST PROTECTED FORESTS",
+     "font": "title",
+     "size": 80,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 220,
+     "in": "@protected"
+    }
+   ]
+  },
+  {
+   "id": "j25",
+   "bg": "jungle",
+   "ground": 900,
+   "say": "So, if you got lost in the Amazon, you'd find water and follow it downhill. Boil what you drink, sleep off the ground, keep your feet dry, and leave the berries alone. Don't fear the jaguars. Respect the mosquitoes. And if you can, head for a river, because that's where the people are.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@water",
+     "name": "bubble",
+     "vol": 0.4
+    },
+    {
+     "at": "@Boil",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@sleep",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@feet",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@berries",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@jaguars",
+     "name": "rumble",
+     "vol": 0.35
+    },
+    {
+     "at": "@mosquitoes",
+     "name": "zip",
+     "vol": 0.4
+    },
+    {
+     "at": "@river",
+     "name": "splash",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "jungletree",
+     "x": 150,
+     "y": 900,
+     "h": 720,
+     "w": 520,
+     "vines": 3,
+     "in": 0
+    },
+    {
+     "type": "jungletree",
+     "x": 1780,
+     "y": 900,
+     "h": 760,
+     "w": 560,
+     "vines": 3,
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 560,
+     "y": 900,
+     "pose": "walk",
+     "face": "determined",
+     "keys": [
+      {
+       "at": "@river",
+       "pose": "cheer",
+       "face": "happy"
+      }
+     ],
+     "shirt": "#a1887f"
+    },
+    {
+     "type": "text",
+     "text": "FOLLOW WATER DOWNHILL",
+     "font": "title",
+     "size": 56,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 1150,
+     "y": 140,
+     "in": "@water"
+    },
+    {
+     "type": "text",
+     "text": "BOIL YOUR WATER",
+     "font": "title",
+     "size": 56,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1150,
+     "y": 220,
+     "in": "@Boil"
+    },
+    {
+     "type": "text",
+     "text": "SLEEP OFF THE GROUND",
+     "font": "title",
+     "size": 56,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1150,
+     "y": 300,
+     "in": "@sleep"
+    },
+    {
+     "type": "text",
+     "text": "KEEP FEET DRY",
+     "font": "title",
+     "size": 56,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1150,
+     "y": 380,
+     "in": "@feet"
+    },
+    {
+     "type": "text",
+     "text": "NO RANDOM BERRIES",
+     "font": "title",
+     "size": 56,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1150,
+     "y": 460,
+     "in": "@berries"
+    },
+    {
+     "type": "text",
+     "text": "RESPECT THE MOSQUITOES",
+     "font": "title",
+     "size": 56,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1150,
+     "y": 540,
+     "in": "@mosquitoes"
+    },
+    {
+     "type": "river",
+     "x": 960,
+     "y": 900,
+     "w": 2000,
+     "h": 120,
+     "in": "@river"
+    }
+   ]
+  },
+  {
+   "id": "j26",
+   "bg": "jungle",
+   "ground": 900,
+   "hold": 0.6,
+   "say": "Which would scare you most: piranhas, jaguars, or bullet ants? Tell me in the comments. And if you like what-ifs like this, subscribe, so you don't miss the next one.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.04
+   },
+   "sfx": [
+    {
+     "at": "@piranhas",
+     "name": "snap",
+     "vol": 0.4
+    },
+    {
+     "at": "@jaguars",
+     "name": "rumble",
+     "vol": 0.4
+    },
+    {
+     "at": "@ants",
+     "name": "zip",
+     "vol": 0.4
+    },
+    {
+     "at": "@comments",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@subscribe",
+     "name": "sparkle",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "jungletree",
+     "x": 150,
+     "y": 900,
+     "h": 720,
+     "w": 520,
+     "vines": 3,
+     "in": 0
+    },
+    {
+     "type": "jungletree",
+     "x": 1780,
+     "y": 900,
+     "h": 760,
+     "w": 560,
+     "vines": 3,
+     "in": 0
+    },
+    {
+     "type": "piranha",
+     "x": 560,
+     "y": 420,
+     "size": 0.8,
+     "bite": true,
+     "in": "@piranhas"
+    },
+    {
+     "type": "jaguar",
+     "x": 960,
+     "y": 520,
+     "size": 0.6,
+     "in": "@jaguars"
+    },
+    {
+     "type": "ant",
+     "x": 1380,
+     "y": 460,
+     "s": 1.6,
+     "color": "#3e2723",
+     "in": "@ants"
+    },
+    {
+     "type": "guy",
+     "x": 960,
+     "y": 900,
+     "pose": "point",
+     "face": "grin",
+     "keys": [
+      {
+       "at": "@subscribe",
+       "pose": "wave",
+       "face": "happy"
+      }
+     ],
+     "shirt": "#a1887f",
+     "in": "@comments"
+    },
+    {
+     "type": "text",
+     "text": "TELL ME IN THE COMMENTS",
+     "font": "title",
+     "size": 70,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 170,
+     "in": "@comments"
+    }
+   ]
+  }
+ ],
+ "chapters": [
+  [
+   "j01",
+   "Lost in the Amazon"
+  ],
+  [
+   "j03",
+   "How big is it?"
+  ],
+  [
+   "j05",
+   "Which way?"
+  ],
+  [
+   "j08",
+   "Water and rain"
+  ],
+  [
+   "j11",
+   "Shelter and night"
+  ],
+  [
+   "j13",
+   "Food"
+  ],
+  [
+   "j15",
+   "The animals"
+  ],
+  [
+   "j18",
+   "The real danger"
+  ],
+  [
+   "j19",
+   "Juliane's story"
+  ],
+  [
+   "j23",
+   "Getting found"
+  ],
+  [
+   "j24",
+   "The oxygen myth"
+  ],
+  [
+   "j25",
+   "So what would happen?"
+  ]
+ ],
+ "short": {
+  "header": "What if you got lost in the Amazon?",
+  "scenes": [
+   {
+    "id": "jx1",
+    "bg": "jungle",
+    "ground": 900,
+    "say": "Lost in the Amazon? This one rule could save your life.",
+    "cam": {
+     "z0": 1.06,
+     "z1": 1.0
+    },
+    "sfx": [
+     {
+      "at": "@Lost",
+      "name": "whoosh",
+      "vol": 0.4
+     },
+     {
+      "at": "@rule",
+      "name": "chime",
+      "vol": 0.45
+     }
+    ],
+    "items": [
+     {
+      "type": "jungletree",
+      "x": 150,
+      "y": 900,
+      "h": 720,
+      "w": 520,
+      "vines": 3,
+      "in": 0
+     },
+     {
+      "type": "jungletree",
+      "x": 1780,
+      "y": 900,
+      "h": 760,
+      "w": 560,
+      "vines": 3,
+      "in": 0
+     },
+     {
+      "type": "guy",
+      "x": 960,
+      "y": 900,
+      "pose": "scared",
+      "face": "worried",
+      "shirt": "#a1887f"
+     },
+     {
+      "type": "text",
+      "text": "ONE RULE",
+      "font": "title",
+      "size": 120,
+      "color": "#ffd54a",
+      "outline": "#1f1d1a",
+      "x": 960,
+      "y": 300,
+      "in": "@rule"
+     }
+    ]
+   },
+   "j07",
+   "j20",
+   {
+    "id": "jo1",
+    "say": "Full video on the channel.",
+    "bg": "jungle",
+    "ground": 900,
+    "hold": 0.6,
+    "items": [
+     {
+      "type": "guy",
+      "x": 960,
+      "y": 900,
+      "pose": "wave",
+      "face": "happy",
+      "shirt": "#a1887f"
+     },
+     {
+      "type": "text",
+      "text": "FOLLOW FOR MORE\nWHAT-IFS",
+      "font": "title",
+      "size": 90,
+      "color": "#ffd54a",
+      "outline": "#1f1d1a",
+      "x": 960,
+      "y": 300,
+      "in": 0
+     }
+    ]
+   }
+  ]
+ },
+ "extra_shorts": [
+  {
+   "header": "She fell 3 km and survived 😳",
+   "title": "She fell 3 km into the Amazon and walked out alive 😳 #whatif #truestory",
+   "description": "In 1971, 17-year-old Juliane Koepcke fell from a plane into the Peruvian rainforest and survived 11 days alone. Full video on the channel! #whatif #truestory #amazon #survival #animation",
+   "scenes": [
+    "j19",
+    "j21",
+    {
+     "id": "jo2",
+     "say": "Full video on the channel.",
+     "bg": "jungle",
+     "ground": 900,
+     "hold": 0.6,
+     "items": [
+      {
+       "type": "guy",
+       "x": 960,
+       "y": 900,
+       "pose": "wave",
+       "face": "happy",
+       "shirt": "#a1887f"
+      },
+      {
+       "type": "text",
+       "text": "FOLLOW FOR MORE\nWHAT-IFS",
+       "font": "title",
+       "size": 90,
+       "color": "#ffd54a",
+       "outline": "#1f1d1a",
+       "x": 960,
+       "y": 300,
+       "in": 0
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "thumb": {
+  "bg": "jungle",
+  "ground": 900,
+  "items": [
+   {
+    "type": "canopy",
+    "x": 0,
+    "y": 0,
+    "w": 1920,
+    "h": 220,
+    "rays": 2
+   },
+   {
+    "type": "jungletree",
+    "x": 1750,
+    "y": 900,
+    "h": 760,
+    "w": 560,
+    "vines": 3
+   },
+   {
+    "type": "jaguar",
+    "x": 1330,
+    "y": 900,
+    "size": 1.1,
+    "dir": -1
+   },
+   {
+    "type": "mosquitoes",
+    "x": 520,
+    "y": 560,
+    "n": 10,
+    "w": 260,
+    "h": 180
+   },
+   {
+    "type": "guy",
+    "x": 760,
+    "y": 900,
+    "s": 1.1,
+    "pose": "scared",
+    "face": "scared",
+    "shirt": "#a1887f"
+   },
+   {
+    "type": "text",
+    "text": "LOST IN THE AMAZON",
+    "font": "title",
+    "size": 120,
+    "color": "#ffd54a",
+    "outline": "#1f1d1a",
+    "x": 900,
+    "y": 300
+   },
+   {
+    "type": "text",
+    "text": "COULD YOU SURVIVE?",
+    "font": "title",
+    "size": 70,
+    "color": "#ffffff",
+    "outline": "#1f1d1a",
+    "x": 900,
+    "y": 440
+   }
+  ]
+ },
+ "meta": {
+  "titles": [
+   "What If You Got Lost in the Amazon Rainforest?",
+   "How to Survive Lost in the Amazon Jungle (Animated)",
+   "Lost in the Amazon: The Real Danger Isn't Jaguars"
+  ],
+  "description": "What would really happen if you got lost in the Amazon rainforest?\n\nIn this animated what-if, we find out why the canopy makes it so hard to find your way, the golden rule for getting out, how to deal with water, rain, shelter and food, which animals to actually worry about, and the incredible true story of Juliane Koepcke, who fell from a plane into the rainforest in 1971 and walked out alive.\n\nChapters\n0:00 Lost in the Amazon\nThis is entertainment, not a survival course. Numbers are rounded estimates.\n\nWhich would scare you most: piranhas, jaguars or bullet ants? Tell me in the comments!\n\n#whatif #amazon #rainforest #survival #animation",
+  "tags": [
+   "what if",
+   "lost in the amazon",
+   "amazon rainforest",
+   "jungle survival",
+   "how to survive in the jungle",
+   "juliane koepcke",
+   "piranhas",
+   "electric eel",
+   "anaconda",
+   "jaguar",
+   "bullet ant",
+   "lungs of the planet myth",
+   "stick figure animation",
+   "hypothetical"
+  ],
+  "short_title": "Lost in the Amazon? This rule could save your life 🌳 #whatif #survival",
+  "short_description": "Lost in the Amazon rainforest? This one rule could save your life. Full video on the channel! #whatif #amazon #survival #animation",
+  "pinned_comment": "Fun fact: Brazil nut pods can weigh up to 2 kg and fall from 50 meters up. Which would scare you most: piranhas, jaguars or bullet ants? 🐆👇"
+ }
+}

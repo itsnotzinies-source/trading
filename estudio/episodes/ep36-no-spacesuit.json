@@ -1031,6 +1031,98 @@
    ]
   },
   {
+   "id": "a10b",
+   "say": "Space would also be completely silent. Sound needs air to travel, so you could scream as loud as you like, and nobody nearby would hear a thing. The only sounds you'd notice would travel through your own body, like the thump of your heartbeat.",
+   "bg": "space",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "sfx": [
+    {
+     "at": "@silent",
+     "name": "chime",
+     "vol": 0.3
+    },
+    {
+     "at": "@scream",
+     "name": "wrong",
+     "vol": 0.3
+    },
+    {
+     "at": "@heartbeat",
+     "name": "heartbeat",
+     "vol": 0.55
+    }
+   ],
+   "items": [
+    {
+     "type": "globe",
+     "x": 960,
+     "y": 1780,
+     "r": 900,
+     "speed": 4,
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 760,
+     "y": 600,
+     "pose": "float",
+     "face": "shock",
+     "keys": [
+      {
+       "at": "@nobody",
+       "pose": "float",
+       "face": "worried"
+      }
+     ],
+     "float": true
+    },
+    {
+     "type": "text",
+     "text": "TOTAL SILENCE",
+     "font": "title",
+     "size": 100,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 240,
+     "in": "@silent",
+     "out": "@heartbeat"
+    },
+    {
+     "type": "text",
+     "text": "NO AIR = NO SOUND",
+     "font": "title",
+     "size": 70,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 380,
+     "in": "@Sound",
+     "out": "@heartbeat"
+    },
+    {
+     "type": "heart",
+     "x": 1400,
+     "y": 480,
+     "in": "@heartbeat"
+    },
+    {
+     "type": "text",
+     "text": "THUMP... THUMP...",
+     "font": "title",
+     "size": 90,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 240,
+     "in": "@heartbeat"
+    }
+   ]
+  },
+  {
    "id": "a11",
    "say": "Here's the good news. If someone pulled you back inside and repressurized the airlock within about a minute and a half, you'd probably survive. Experiments on animals in the 1960s suggest the human body can take that much. Any longer, and your chances drop fast.",
    "bg": "module",
@@ -2365,6 +2457,133 @@
      "x": 960,
      "y": 140,
      "in": "@chipped"
+    }
+   ]
+  },
+  {
+   "id": "a22b",
+   "say": "Even spacecraft spring leaks. In 2018, astronauts on the space station noticed the air pressure slowly dropping. They tracked it down to a hole about two millimeters wide in a docked Soyuz capsule, and sealed it with epoxy glue and gauze. The crew was never in danger, but it shows how thin the line is between you and the vacuum.",
+   "bg": "module",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@leaks",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@2018",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@dropping",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@hole",
+     "name": "pop",
+     "vol": 0.45
+    },
+    {
+     "at": "@epoxy",
+     "name": "zip",
+     "vol": 0.4
+    },
+    {
+     "at": "@danger",
+     "name": "chime",
+     "vol": 0.4
+    },
+    {
+     "at": "@thin",
+     "name": "ding",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "gauge",
+     "x": 1450,
+     "y": 480,
+     "r": 200,
+     "from": 0.6,
+     "to": 0.45,
+     "dur": 4,
+     "label": "PRESSURE",
+     "in": "@dropping",
+     "out": "@hole"
+    },
+    {
+     "type": "text",
+     "text": "2018",
+     "font": "title",
+     "size": 110,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 180,
+     "in": "@2018",
+     "out": "@hole"
+    },
+    {
+     "type": "capsule",
+     "x": 1450,
+     "y": 520,
+     "s": 1.0,
+     "in": "@hole"
+    },
+    {
+     "type": "text",
+     "text": "A 2 MM HOLE",
+     "font": "title",
+     "size": 90,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 200,
+     "in": "@hole",
+     "out": "@epoxy"
+    },
+    {
+     "type": "guy",
+     "x": 700,
+     "y": 900,
+     "pose": "stand",
+     "face": "worried",
+     "keys": [
+      {
+       "at": "@hole",
+       "pose": "point",
+       "face": "shock"
+      },
+      {
+       "at": "@epoxy",
+       "pose": "push",
+       "face": "determined"
+      },
+      {
+       "at": "@danger",
+       "pose": "stand",
+       "face": "happy"
+      }
+     ],
+     "shirt": "#4fc3f7"
+    },
+    {
+     "type": "text",
+     "text": "SEALED WITH GLUE + GAUZE",
+     "font": "title",
+     "size": 64,
+     "color": "#66bb6a",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 200,
+     "in": "@epoxy"
     }
    ]
   },
