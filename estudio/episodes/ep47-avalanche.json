@@ -1,0 +1,4002 @@
+{
+ "id": "ep47-avalanche",
+ "title": "What If You Got Caught in an Avalanche?",
+ "voice": "am_michael",
+ "speed": 1.05,
+ "accent": "#81d4fa",
+ "captions": "long",
+ "music": {
+  "mood": "tense",
+  "seed": 347,
+  "vol": 0.07
+ },
+ "scenes": [
+  {
+   "id": "a01",
+   "bg": "snow",
+   "ground": 900,
+   "say": "You're skiing down a perfect, untouched slope. Fresh powder, blue sky, total silence. Then you hear a deep, hollow whumpf. A crack shoots across the snow above you, and the whole mountainside starts to slide. What if you got caught in an avalanche?",
+   "cam": {
+    "z0": 1.1,
+    "z1": 1.0,
+    "shake": [
+     {
+      "at": "@whumpf",
+      "dur": 0.6,
+      "amt": 10
+     },
+     {
+      "at": "@slide",
+      "dur": 4.0,
+      "amt": 14
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@powder",
+     "name": "swish",
+     "vol": 0.35
+    },
+    {
+     "at": "@silence",
+     "name": "chime",
+     "vol": 0.3
+    },
+    {
+     "at": "@whumpf",
+     "name": "thud",
+     "vol": 0.55
+    },
+    {
+     "at": "@crack",
+     "name": "snap",
+     "vol": 0.55
+    },
+    {
+     "at": "@slide",
+     "name": "rumble",
+     "vol": 0.55
+    },
+    {
+     "at": "@avalanche",
+     "name": "drumroll",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "ridge",
+     "x": 960,
+     "y": 560,
+     "w": 2200,
+     "h": 700,
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 1350,
+     "y": 435.9090909090909,
+     "pose": "stand",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@whumpf",
+       "pose": "shock",
+       "face": "shock"
+      },
+      {
+       "at": "@slide",
+       "pose": "scared",
+       "face": "scared"
+      }
+     ],
+     "dir": -1,
+     "acc": [
+      "goggles"
+     ],
+     "to": [
+      {
+       "at": 0,
+       "x": 1350,
+       "y": 435.9090909090909
+      },
+      {
+       "at": "@whumpf",
+       "x": 980,
+       "y": 553.6363636363636
+      },
+      {
+       "at": "@slide",
+       "x": 900,
+       "y": 579.0909090909091
+      },
+      {
+       "at": "@avalanche",
+       "x": 520,
+       "y": 700.0
+      }
+     ],
+     "in": 0
+    },
+    {
+     "type": "skis",
+     "x": 1350,
+     "y": 435.9090909090909,
+     "angle": -17,
+     "in": 0,
+     "to": [
+      {
+       "at": 0,
+       "x": 1350,
+       "y": 435.9090909090909
+      },
+      {
+       "at": "@whumpf",
+       "x": 980,
+       "y": 553.6363636363636
+      },
+      {
+       "at": "@slide",
+       "x": 900,
+       "y": 579.0909090909091
+      },
+      {
+       "at": "@avalanche",
+       "x": 520,
+       "y": 700.0
+      }
+     ]
+    },
+    {
+     "type": "crack",
+     "x": 1500,
+     "y": 348.1818181818182,
+     "w": 600,
+     "in": "@crack"
+    },
+    {
+     "type": "avalanche",
+     "x": 1900,
+     "y": 300.90909090909093,
+     "dir": -1,
+     "in": "@slide",
+     "to": [
+      {
+       "at": "@slide",
+       "x": 1900,
+       "y": 300.90909090909093
+      },
+      {
+       "at": "@avalanche+1",
+       "x": 1250,
+       "y": 507.72727272727275
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "WHAT IF YOU GOT CAUGHT\nIN AN AVALANCHE?",
+     "font": "title",
+     "size": 84,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 760,
+     "y": 200,
+     "in": "@avalanche"
+    }
+   ]
+  },
+  {
+   "id": "a02",
+   "bg": "blue",
+   "say": "In this video, we'll find out what makes a mountain of snow suddenly let go, how fast an avalanche can move, why being buried is so dangerous, the clever gadgets that save lives, the dogs that sniff people out, and exactly what you should do if the snow starts moving.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@suddenly",
+     "name": "snap",
+     "vol": 0.4
+    },
+    {
+     "at": "@fast",
+     "name": "whoosh",
+     "vol": 0.45
+    },
+    {
+     "at": "@buried",
+     "name": "thud",
+     "vol": 0.4
+    },
+    {
+     "at": "@gadgets",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@dogs",
+     "name": "bark",
+     "vol": 0.45
+    },
+    {
+     "at": "@exactly",
+     "name": "drumroll",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "guy",
+     "x": 450,
+     "y": 900,
+     "pose": "present",
+     "face": "excited",
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "WHY SNOW LETS GO",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 250,
+     "in": "@suddenly",
+     "out": "@fast"
+    },
+    {
+     "type": "snowlayers",
+     "x": 1300,
+     "y": 420,
+     "w": 640,
+     "h": 280,
+     "tilt": -12,
+     "slide": 0.8,
+     "in": "@suddenly",
+     "out": "@fast"
+    },
+    {
+     "type": "text",
+     "text": "HOW FAST?",
+     "font": "title",
+     "size": 110,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 250,
+     "in": "@fast",
+     "out": "@buried"
+    },
+    {
+     "type": "avalanche",
+     "x": 1150,
+     "y": 860,
+     "dir": -1,
+     "size": 0.6,
+     "in": "@fast",
+     "out": "@buried"
+    },
+    {
+     "type": "text",
+     "text": "BURIED!",
+     "font": "title",
+     "size": 120,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 250,
+     "in": "@buried",
+     "out": "@gadgets"
+    },
+    {
+     "type": "text",
+     "text": "LIFE-SAVING GADGETS",
+     "font": "title",
+     "size": 72,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 250,
+     "in": "@gadgets",
+     "out": "@dogs"
+    },
+    {
+     "type": "beacon",
+     "x": 1300,
+     "y": 600,
+     "text": "3 m",
+     "in": "@gadgets",
+     "out": "@dogs"
+    },
+    {
+     "type": "text",
+     "text": "RESCUE DOGS",
+     "font": "title",
+     "size": 96,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 250,
+     "in": "@dogs",
+     "out": "@exactly"
+    },
+    {
+     "type": "dog",
+     "x": 1300,
+     "y": 860,
+     "happy": true,
+     "in": "@dogs",
+     "out": "@exactly"
+    },
+    {
+     "type": "text",
+     "text": "WHAT TO DO",
+     "font": "title",
+     "size": 110,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 250,
+     "in": "@exactly"
+    }
+   ]
+  },
+  {
+   "id": "a03",
+   "bg": "paper",
+   "ground": 900,
+   "say": "An avalanche is simply a huge mass of snow sliding down a slope. Small ones, called sluffs, happen all the time and are mostly harmless. The big killers are slab avalanches, where a whole sheet of snow, sometimes hundreds of meters wide, breaks free at once and slides as one piece.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@mass",
+     "name": "rumble",
+     "vol": 0.35
+    },
+    {
+     "at": "@sluffs",
+     "name": "swish",
+     "vol": 0.35
+    },
+    {
+     "at": "@harmless",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@slab",
+     "name": "thud",
+     "vol": 0.45
+    },
+    {
+     "at": "@breaks",
+     "name": "snap",
+     "vol": 0.5
+    },
+    {
+     "at": "@piece",
+     "name": "rumble",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "snowlayers",
+     "x": 1050,
+     "y": 420,
+     "w": 1100,
+     "h": 420,
+     "tilt": -14,
+     "weak": 2,
+     "slide": -1,
+     "in": 0,
+     "out": "@breaks",
+     "exit": "none"
+    },
+    {
+     "type": "snowlayers",
+     "x": 1050,
+     "y": 420,
+     "w": 1100,
+     "h": 420,
+     "tilt": -14,
+     "weak": 2,
+     "slide": 0,
+     "in": "@breaks",
+     "enter": "none"
+    },
+    {
+     "type": "text",
+     "text": "SLUFFS: SMALL",
+     "font": "title",
+     "size": 86,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 180,
+     "in": "@sluffs",
+     "out": "@slab"
+    },
+    {
+     "type": "text",
+     "text": "SLAB AVALANCHE",
+     "font": "title",
+     "size": 96,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 180,
+     "in": "@slab",
+     "out": "@hundreds"
+    },
+    {
+     "type": "text",
+     "text": "100s OF METERS WIDE",
+     "font": "title",
+     "size": 86,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 180,
+     "in": "@hundreds"
+    }
+   ]
+  },
+  {
+   "id": "a04",
+   "bg": "paper",
+   "ground": 900,
+   "say": "Snow falls in layers, storm after storm, all winter long. Some layers are strong and sticky. But others are weak, like a layer of tiny ice beads, or fragile, sugary crystals. When a heavy slab of new snow sits on top of a weak layer, it's like a stack of books resting on marbles.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@layers",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@strong",
+     "name": "knock",
+     "vol": 0.4
+    },
+    {
+     "at": "@weak",
+     "name": "wrong",
+     "vol": 0.45
+    },
+    {
+     "at": "@beads",
+     "name": "sparkle",
+     "vol": 0.35
+    },
+    {
+     "at": "@heavy",
+     "name": "thud",
+     "vol": 0.4
+    },
+    {
+     "at": "@marbles",
+     "name": "boing",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "snowlayers",
+     "x": 760,
+     "y": 400,
+     "w": 900,
+     "h": 420,
+     "tilt": 0,
+     "weak": 2,
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "STRONG",
+     "font": "title",
+     "size": 80,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 1500,
+     "y": 330,
+     "in": "@strong"
+    },
+    {
+     "type": "arrow",
+     "x": 1330,
+     "y": 330,
+     "x2": -100,
+     "y2": 110,
+     "color": "#9ccc65",
+     "in": "@strong"
+    },
+    {
+     "type": "text",
+     "text": "WEAK LAYER!",
+     "font": "title",
+     "size": 84,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1520,
+     "y": 620,
+     "in": "@weak"
+    },
+    {
+     "type": "arrow",
+     "x": 1320,
+     "y": 620,
+     "x2": -90,
+     "y2": -10,
+     "color": "#e53935",
+     "in": "@weak"
+    },
+    {
+     "type": "text",
+     "text": "BOOKS ON MARBLES",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 160,
+     "in": "@marbles"
+    }
+   ]
+  },
+  {
+   "id": "a05",
+   "bg": "snow",
+   "ground": 900,
+   "say": "All it takes is a trigger. Sometimes it's a fresh storm, strong wind, or a sudden warm spell. But most of the time, it's people. In around nine out of ten avalanche accidents, the victim, or someone in their group, triggered the slide themselves. Usually a skier, snowboarder, or snowmobiler.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@trigger",
+     "name": "drumroll",
+     "vol": 0.4
+    },
+    {
+     "at": "@storm",
+     "name": "whoosh",
+     "vol": 0.35
+    },
+    {
+     "at": "@warm",
+     "name": "sparkle",
+     "vol": 0.35
+    },
+    {
+     "at": "@people",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@nine",
+     "name": "thud",
+     "vol": 0.45
+    },
+    {
+     "at": "@skier",
+     "name": "swish",
+     "vol": 0.35
+    }
+   ],
+   "items": [
+    {
+     "type": "ridge",
+     "x": 960,
+     "y": 560,
+     "w": 2200,
+     "h": 700,
+     "in": 0
+    },
+    {
+     "type": "snowfall",
+     "x": 960,
+     "y": 540,
+     "n": 50,
+     "in": "@storm",
+     "out": "@people"
+    },
+    {
+     "type": "sun",
+     "x": 1700,
+     "y": 160,
+     "r": 90,
+     "in": "@warm",
+     "out": "@people"
+    },
+    {
+     "type": "guy",
+     "x": 1100,
+     "y": 515.4545454545455,
+     "pose": "stand",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@nine",
+       "pose": "shock",
+       "face": "worried"
+      }
+     ],
+     "dir": -1,
+     "acc": [
+      "goggles"
+     ],
+     "in": 0
+    },
+    {
+     "type": "skis",
+     "x": 1100,
+     "y": 515.4545454545455,
+     "angle": -17,
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "A TRIGGER",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 600,
+     "y": 220,
+     "in": "@trigger",
+     "out": "@people"
+    },
+    {
+     "type": "text",
+     "text": "MOSTLY... PEOPLE",
+     "font": "title",
+     "size": 90,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 600,
+     "y": 220,
+     "in": "@people",
+     "out": "@nine"
+    },
+    {
+     "type": "text",
+     "text": "~9 IN 10",
+     "font": "title",
+     "size": 130,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 600,
+     "y": 230,
+     "in": "@nine"
+    }
+   ]
+  },
+  {
+   "id": "a06",
+   "bg": "snow",
+   "ground": 900,
+   "say": "And the most dangerous slopes aren't the steepest cliffs. Snow can't pile up much on those. The sweet spot for avalanches is between about thirty and forty-five degrees, the same angle that makes for great skiing. That's exactly why so many skiers get caught.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@steepest",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@pile",
+     "name": "swish",
+     "vol": 0.35
+    },
+    {
+     "at": "@sweet",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@thirty",
+     "name": "drumroll",
+     "vol": 0.4
+    },
+    {
+     "at": "@skiing",
+     "name": "swish",
+     "vol": 0.35
+    },
+    {
+     "at": "@caught",
+     "name": "wrong",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "ridge",
+     "x": 380,
+     "y": 840,
+     "w": 480,
+     "h": 120,
+     "in": 0
+    },
+    {
+     "type": "ridge",
+     "x": 960,
+     "y": 710,
+     "w": 480,
+     "h": 380,
+     "in": 0
+    },
+    {
+     "type": "ridge",
+     "x": 1540,
+     "y": 520,
+     "w": 480,
+     "h": 760,
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "TOO GENTLE",
+     "font": "title",
+     "size": 60,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 380,
+     "y": 300,
+     "in": "@pile"
+    },
+    {
+     "type": "text",
+     "text": "TOO STEEP",
+     "font": "title",
+     "size": 60,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 1460,
+     "y": 200,
+     "in": "@steepest"
+    },
+    {
+     "type": "text",
+     "text": "30°–45°\nDANGER ZONE",
+     "font": "title",
+     "size": 76,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 280,
+     "in": "@sweet"
+    },
+    {
+     "type": "mark",
+     "kind": "star",
+     "x": 960,
+     "y": 640,
+     "in": "@sweet"
+    }
+   ]
+  },
+  {
+   "id": "a07",
+   "bg": "snow",
+   "ground": 900,
+   "say": "Once a slab breaks, it speeds up incredibly fast. Within about five seconds, it can be racing downhill at around a hundred and thirty kilometers per hour. Big powder avalanches, which throw up giant clouds of snow, can reach speeds of over three hundred. You can't outrun that.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06,
+    "shake": [
+     {
+      "at": "@racing",
+      "dur": 4.0,
+      "amt": 10
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@breaks",
+     "name": "snap",
+     "vol": 0.45
+    },
+    {
+     "at": "@five",
+     "name": "tick",
+     "vol": 0.4
+    },
+    {
+     "at": "@racing",
+     "name": "whoosh",
+     "vol": 0.5
+    },
+    {
+     "at": "@powder",
+     "name": "rumble",
+     "vol": 0.5
+    },
+    {
+     "at": "@outrun",
+     "name": "wrong",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "avalanche",
+     "x": 2300,
+     "y": 900,
+     "dir": -1,
+     "size": 0.9,
+     "in": "@breaks",
+     "to": [
+      {
+       "at": "@breaks",
+       "x": 2300
+      },
+      {
+       "at": "@outrun",
+       "x": 1350
+      }
+     ]
+    },
+    {
+     "type": "guy",
+     "x": 1100,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@racing",
+       "pose": "run",
+       "face": "scared"
+      }
+     ],
+     "dir": -1,
+     "to": [
+      {
+       "at": "@racing",
+       "x": 1100
+      },
+      {
+       "at": "@outrun+1",
+       "x": 500
+      }
+     ],
+     "in": 0
+    },
+    {
+     "type": "bignum",
+     "x": 560,
+     "y": 260,
+     "prefix": "~",
+     "value": 130,
+     "suffix": " km/h",
+     "size": 120,
+     "color": "#ffd54a",
+     "label": "IN ~5 SECONDS",
+     "in": "@racing",
+     "out": "@powder"
+    },
+    {
+     "type": "bignum",
+     "x": 560,
+     "y": 260,
+     "value": 300,
+     "suffix": "+ km/h",
+     "size": 120,
+     "color": "#e53935",
+     "label": "POWDER AVALANCHES",
+     "in": "@powder",
+     "out": "@outrun"
+    },
+    {
+     "type": "text",
+     "text": "YOU CAN'T OUTRUN IT",
+     "font": "title",
+     "size": 86,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 760,
+     "y": 240,
+     "in": "@outrun"
+    }
+   ]
+  },
+  {
+   "id": "a08",
+   "bg": "snow",
+   "ground": 900,
+   "say": "And it's not just the snow. The biggest avalanches push a wall of air ahead of them, a blast strong enough to snap trees and flatten buildings, sometimes before the snow even arrives. That's why avalanche paths often look like giant stripes cut through the forest.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05,
+    "shake": [
+     {
+      "at": "@blast",
+      "dur": 2.5,
+      "amt": 14
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@wall",
+     "name": "whoosh",
+     "vol": 0.45
+    },
+    {
+     "at": "@blast",
+     "name": "whoosh",
+     "vol": 0.55
+    },
+    {
+     "at": "@snap",
+     "name": "snap",
+     "vol": 0.5
+    },
+    {
+     "at": "@flatten",
+     "name": "thud",
+     "vol": 0.5
+    },
+    {
+     "at": "@stripes",
+     "name": "swish",
+     "vol": 0.35
+    }
+   ],
+   "items": [
+    {
+     "type": "pine",
+     "x": 420,
+     "y": 900,
+     "snow": true,
+     "in": 0,
+     "to": [
+      {
+       "at": "@snap",
+       "rot": 0
+      },
+      {
+       "at": "@snap+0.4",
+       "rot": -78
+      }
+     ]
+    },
+    {
+     "type": "pine",
+     "x": 640,
+     "y": 900,
+     "snow": true,
+     "in": 0,
+     "to": [
+      {
+       "at": "@snap",
+       "rot": 0
+      },
+      {
+       "at": "@snap+0.4",
+       "rot": -78
+      }
+     ]
+    },
+    {
+     "type": "pine",
+     "x": 860,
+     "y": 900,
+     "snow": true,
+     "in": 0,
+     "to": [
+      {
+       "at": "@snap",
+       "rot": 0
+      },
+      {
+       "at": "@snap+0.4",
+       "rot": -78
+      }
+     ]
+    },
+    {
+     "type": "house",
+     "x": 1150,
+     "y": 900,
+     "in": 0,
+     "out": "@flatten",
+     "exit": "none"
+    },
+    {
+     "type": "rubble",
+     "x": 1150,
+     "y": 900,
+     "w": 360,
+     "in": "@flatten",
+     "enter": "none"
+    },
+    {
+     "type": "wind",
+     "x": 1000,
+     "y": 600,
+     "w": 1400,
+     "h": 500,
+     "in": "@wall",
+     "out": "@stripes"
+    },
+    {
+     "type": "avalanche",
+     "x": 2300,
+     "y": 900,
+     "dir": -1,
+     "in": "@flatten",
+     "to": [
+      {
+       "at": "@flatten",
+       "x": 2300
+      },
+      {
+       "at": "@stripes+2",
+       "x": 1700
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "AIR BLAST!",
+     "font": "title",
+     "size": 120,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@blast",
+     "out": "@stripes"
+    },
+    {
+     "type": "text",
+     "text": "PATHS CUT THROUGH FORESTS",
+     "font": "title",
+     "size": 72,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@stripes"
+    }
+   ]
+  },
+  {
+   "id": "a09",
+   "bg": "snow",
+   "ground": 900,
+   "say": "If you're caught, it's like being inside a giant washing machine full of snow and ice. You're tumbled over and over, with no idea which way is up. Snow forces its way into your mouth and nose. And it's usually all over in less than a minute.",
+   "cam": {
+    "z0": 1.05,
+    "z1": 1.1,
+    "shake": [
+     {
+      "at": "@tumbled",
+      "dur": 4.0,
+      "amt": 12
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@washing",
+     "name": "rumble",
+     "vol": 0.5
+    },
+    {
+     "at": "@tumbled",
+     "name": "whoosh",
+     "vol": 0.45
+    },
+    {
+     "at": "@idea",
+     "name": "think",
+     "vol": 0.35
+    },
+    {
+     "at": "@mouth",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@minute",
+     "name": "clock",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "avalanche",
+     "x": 700,
+     "y": 960,
+     "dir": 1,
+     "size": 1.3,
+     "powder": false,
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 330,
+     "y": 700,
+     "pose": "fall",
+     "face": "scared",
+     "keys": [
+      {
+       "at": "@tumbled",
+       "pose": "fly",
+       "face": "dizzy"
+      },
+      {
+       "at": "@mouth",
+       "pose": "fall",
+       "face": "scared"
+      }
+     ],
+     "s": 0.65,
+     "to": [
+      {
+       "at": "@tumbled",
+       "x": 330,
+       "y": 700
+      },
+      {
+       "at": "@tumbled+0.8",
+       "x": 520,
+       "y": 560
+      },
+      {
+       "at": "@tumbled+1.6",
+       "x": 300,
+       "y": 640
+      },
+      {
+       "at": "@idea",
+       "x": 480,
+       "y": 760
+      },
+      {
+       "at": "@mouth",
+       "x": 360,
+       "y": 650
+      }
+     ],
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "A WASHING\nMACHINE OF SNOW",
+     "font": "title",
+     "size": 86,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1380,
+     "y": 300,
+     "in": "@washing",
+     "out": "@minute"
+    },
+    {
+     "type": "text",
+     "text": "UNDER 1 MINUTE",
+     "font": "title",
+     "size": 90,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1380,
+     "y": 280,
+     "in": "@minute"
+    }
+   ]
+  },
+  {
+   "id": "a10",
+   "bg": "snow",
+   "ground": 900,
+   "say": "Then the avalanche stops, and something terrifying happens. The churned-up snow packs together and sets almost like concrete. A single cubic meter of it can weigh as much as a horse. Even buried under just thirty centimeters, you might not be able to move your arms, or dig yourself out.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "sfx": [
+    {
+     "at": "@stops",
+     "name": "thud",
+     "vol": 0.5
+    },
+    {
+     "at": "@terrifying",
+     "name": "drumroll",
+     "vol": 0.4
+    },
+    {
+     "at": "@concrete",
+     "name": "knock",
+     "vol": 0.5
+    },
+    {
+     "at": "@horse",
+     "name": "thud",
+     "vol": 0.4
+    },
+    {
+     "at": "@thirty",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@arms",
+     "name": "wrong",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "quicksand",
+     "kind": "snow",
+     "x": 1200,
+     "y": 900,
+     "w": 820,
+     "ripples": false,
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 1200,
+     "y": 1180,
+     "pose": "cheer",
+     "face": "scared",
+     "keys": [
+      {
+       "at": "@arms",
+       "pose": "cheer",
+       "face": "worried"
+      }
+     ],
+     "in": 0
+    },
+    {
+     "type": "quicksand",
+     "kind": "snow",
+     "x": 1200,
+     "y": 900,
+     "w": 820,
+     "ripples": false,
+     "in": 0,
+     "front": true
+    },
+    {
+     "type": "text",
+     "text": "SETS LIKE\nCONCRETE",
+     "font": "title",
+     "size": 100,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 560,
+     "y": 300,
+     "in": "@concrete",
+     "out": "@horse"
+    },
+    {
+     "type": "text",
+     "text": "1 M³ ≈ A HORSE",
+     "font": "title",
+     "size": 90,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 560,
+     "y": 280,
+     "in": "@horse",
+     "out": "@thirty"
+    },
+    {
+     "type": "text",
+     "text": "30 CM = STUCK",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 560,
+     "y": 280,
+     "in": "@thirty"
+    }
+   ]
+  },
+  {
+   "id": "a11",
+   "bg": "blue",
+   "say": "And now the clock is ticking. Rescue statistics show that if you're dug out within fifteen minutes, your chances of survival are over ninety percent. But after about thirty-five minutes, they drop to around a third. Most victims die because they can't breathe, not from their injuries.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@clock",
+     "name": "tick",
+     "vol": 0.45
+    },
+    {
+     "at": "@fifteen",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@ninety",
+     "name": "cheer",
+     "vol": 0.35
+    },
+    {
+     "at": "@drop",
+     "name": "wrong",
+     "vol": 0.45
+    },
+    {
+     "at": "@breathe",
+     "name": "heartbeat",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "clock",
+     "x": 480,
+     "y": 520,
+     "r": 200,
+     "spin": true,
+     "in": 0
+    },
+    {
+     "type": "chart",
+     "x": 1300,
+     "y": 820,
+     "w": 620,
+     "h": 420,
+     "bars": [
+      92,
+      34
+     ],
+     "labels": [
+      "15 MIN",
+      "35 MIN"
+     ],
+     "colors": [
+      "#9ccc65",
+      "#e53935"
+     ],
+     "in": "@ninety"
+    },
+    {
+     "type": "text",
+     "text": ">90% SURVIVE",
+     "font": "title",
+     "size": 90,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 240,
+     "in": "@ninety",
+     "out": "@drop"
+    },
+    {
+     "type": "text",
+     "text": "~1 IN 3",
+     "font": "title",
+     "size": 110,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 240,
+     "in": "@drop",
+     "out": "@breathe"
+    },
+    {
+     "type": "text",
+     "text": "IT'S THE AIR",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 240,
+     "in": "@breathe"
+    }
+   ]
+  },
+  {
+   "id": "a12",
+   "bg": "snow",
+   "ground": 900,
+   "say": "Why so fast? Fresh snow is mostly air. But your warm breath melts the snow right around your face, which then refreezes into a thin sheet of ice, an ice mask. It seals off the air, while the carbon dioxide you breathe out builds up around you.",
+   "cam": {
+    "z0": 1.15,
+    "z1": 1.25
+   },
+   "sfx": [
+    {
+     "at": "@mostly",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@warm",
+     "name": "sparkle",
+     "vol": 0.35
+    },
+    {
+     "at": "@refreezes",
+     "name": "freeze",
+     "vol": 0.5
+    },
+    {
+     "at": "@mask",
+     "name": "freeze",
+     "vol": 0.45
+    },
+    {
+     "at": "@carbon",
+     "name": "wrong",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "quicksand",
+     "kind": "snow",
+     "x": 960,
+     "y": 900,
+     "w": 900,
+     "ripples": false,
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 960,
+     "y": 1180,
+     "pose": "cheer",
+     "face": "scared",
+     "keys": [
+      {
+       "at": "@mask",
+       "pose": "cheer",
+       "face": "tired"
+      }
+     ],
+     "in": 0
+    },
+    {
+     "type": "quicksand",
+     "kind": "snow",
+     "x": 960,
+     "y": 900,
+     "w": 900,
+     "ripples": false,
+     "in": 0,
+     "front": true
+    },
+    {
+     "type": "iceblock",
+     "x": 960,
+     "y": 790,
+     "w": 220,
+     "h": 170,
+     "in": "@mask"
+    },
+    {
+     "type": "text",
+     "text": "SNOW = MOSTLY AIR",
+     "font": "title",
+     "size": 80,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 260,
+     "in": "@mostly",
+     "out": "@mask"
+    },
+    {
+     "type": "text",
+     "text": "ICE MASK",
+     "font": "title",
+     "size": 110,
+     "color": "#81d4fa",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 260,
+     "in": "@mask",
+     "out": "@carbon"
+    },
+    {
+     "type": "text",
+     "text": "CO₂ BUILDS UP",
+     "font": "title",
+     "size": 100,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 260,
+     "in": "@carbon"
+    }
+   ]
+  },
+  {
+   "id": "a13",
+   "bg": "snow",
+   "ground": 900,
+   "say": "So what should you do if the snow starts moving? First, try to get off the slab. Ski or ride hard to the side, away from the main flow, because the edges move slower. And if you can't escape, grab onto a tree or a rock if there's one close by.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@moving",
+     "name": "rumble",
+     "vol": 0.45
+    },
+    {
+     "at": "@side",
+     "name": "swish",
+     "vol": 0.45
+    },
+    {
+     "at": "@edges",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@grab",
+     "name": "pop",
+     "vol": 0.45
+    },
+    {
+     "at": "@rock",
+     "name": "knock",
+     "vol": 0.35
+    }
+   ],
+   "items": [
+    {
+     "type": "pine",
+     "x": 330,
+     "y": 900,
+     "snow": true,
+     "in": 0
+    },
+    {
+     "type": "avalanche",
+     "x": 2200,
+     "y": 900,
+     "dir": -1,
+     "size": 0.8,
+     "in": "@moving",
+     "to": [
+      {
+       "at": "@moving",
+       "x": 2200
+      },
+      {
+       "at": "@rock+1",
+       "x": 1500
+      }
+     ]
+    },
+    {
+     "type": "guy",
+     "x": 1100,
+     "y": 900,
+     "pose": "stand",
+     "face": "shock",
+     "keys": [
+      {
+       "at": "@side",
+       "pose": "run",
+       "face": "determined"
+      },
+      {
+       "at": "@grab",
+       "pose": "hold",
+       "face": "scared"
+      }
+     ],
+     "dir": -1,
+     "acc": [
+      "goggles"
+     ],
+     "to": [
+      {
+       "at": "@side",
+       "x": 1100
+      },
+      {
+       "at": "@grab",
+       "x": 420
+      }
+     ],
+     "in": 0
+    },
+    {
+     "type": "skis",
+     "x": 1100,
+     "y": 900,
+     "in": 0,
+     "to": [
+      {
+       "at": "@side",
+       "x": 1100
+      },
+      {
+       "at": "@grab",
+       "x": 420
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "1. GET TO THE SIDE",
+     "font": "title",
+     "size": 84,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 220,
+     "in": "@side",
+     "out": "@grab"
+    },
+    {
+     "type": "text",
+     "text": "2. GRAB A TREE",
+     "font": "title",
+     "size": 90,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 220,
+     "in": "@grab"
+    }
+   ]
+  },
+  {
+   "id": "a14",
+   "bg": "snow",
+   "ground": 900,
+   "say": "If you're swept away, fight like crazy to stay on top. Kick, and use swimming motions, and try to roll onto your back with your feet pointing downhill. The closer you are to the surface when it stops, the faster you'll be found, and the easier you'll be to dig out.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06,
+    "shake": [
+     {
+      "at": "@swept",
+      "dur": 3.0,
+      "amt": 10
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@swept",
+     "name": "whoosh",
+     "vol": 0.45
+    },
+    {
+     "at": "@fight",
+     "name": "drumroll",
+     "vol": 0.4
+    },
+    {
+     "at": "@swimming",
+     "name": "splash",
+     "vol": 0.4
+    },
+    {
+     "at": "@back",
+     "name": "swish",
+     "vol": 0.35
+    },
+    {
+     "at": "@surface",
+     "name": "ding",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "avalanche",
+     "x": 1700,
+     "y": 960,
+     "dir": -1,
+     "size": 1.2,
+     "powder": false,
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 1500,
+     "y": 620,
+     "pose": "fly",
+     "face": "determined",
+     "keys": [
+      {
+       "at": "@swimming",
+       "pose": "float",
+       "face": "determined"
+      },
+      {
+       "at": "@back",
+       "pose": "lie",
+       "face": "determined"
+      },
+      {
+       "at": "@surface",
+       "pose": "cheer",
+       "face": "happy"
+      }
+     ],
+     "dir": -1,
+     "s": 0.75,
+     "to": [
+      {
+       "at": "@swept",
+       "x": 1500,
+       "y": 620
+      },
+      {
+       "at": "@back",
+       "x": 1350,
+       "y": 560
+      },
+      {
+       "at": "@surface",
+       "x": 1300,
+       "y": 520
+      }
+     ],
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "3. SWIM TO\nSTAY ON TOP",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 560,
+     "y": 280,
+     "in": "@fight",
+     "out": "@surface"
+    },
+    {
+     "type": "text",
+     "text": "CLOSER TO THE\nSURFACE = SAFER",
+     "font": "title",
+     "size": 80,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 560,
+     "y": 290,
+     "in": "@surface"
+    }
+   ]
+  },
+  {
+   "id": "a15",
+   "bg": "snow",
+   "ground": 900,
+   "say": "And here's the most important trick. As the avalanche slows down, push one hand up toward the surface, and cup the other in front of your face to make an air pocket. A hand sticking out of the snow can be spotted. And that little pocket of air can buy you precious minutes.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.08
+   },
+   "sfx": [
+    {
+     "at": "@trick",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@slows",
+     "name": "thud",
+     "vol": 0.4
+    },
+    {
+     "at": "@hand",
+     "name": "pop",
+     "vol": 0.45
+    },
+    {
+     "at": "@pocket",
+     "name": "magic",
+     "vol": 0.45
+    },
+    {
+     "at": "@spotted",
+     "name": "chime",
+     "vol": 0.4
+    },
+    {
+     "at": "@minutes",
+     "name": "clock",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "quicksand",
+     "kind": "snow",
+     "x": 1200,
+     "y": 900,
+     "w": 820,
+     "ripples": false,
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 1200,
+     "y": 1270,
+     "pose": "cheer",
+     "face": "scared",
+     "keys": [
+      {
+       "at": "@hand",
+       "pose": "cheer",
+       "face": "determined"
+      }
+     ],
+     "in": 0
+    },
+    {
+     "type": "quicksand",
+     "kind": "snow",
+     "x": 1200,
+     "y": 900,
+     "w": 820,
+     "ripples": false,
+     "in": 0,
+     "front": true
+    },
+    {
+     "type": "arrow",
+     "x": 1480,
+     "y": 600,
+     "x2": -190,
+     "y2": 170,
+     "color": "#ffd54a",
+     "in": "@spotted"
+    },
+    {
+     "type": "text",
+     "text": "4. ONE HAND UP",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 560,
+     "y": 270,
+     "in": "@hand",
+     "out": "@pocket"
+    },
+    {
+     "type": "text",
+     "text": "5. AIR POCKET\nIN FRONT OF\nYOUR FACE",
+     "font": "title",
+     "size": 80,
+     "color": "#81d4fa",
+     "outline": "#1f1d1a",
+     "x": 560,
+     "y": 320,
+     "in": "@pocket",
+     "out": "@minutes"
+    },
+    {
+     "type": "text",
+     "text": "PRECIOUS\nMINUTES",
+     "font": "title",
+     "size": 100,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 560,
+     "y": 300,
+     "in": "@minutes"
+    }
+   ]
+  },
+  {
+   "id": "a16",
+   "bg": "paper",
+   "ground": 900,
+   "say": "Once you stop, try to stay as calm as you can, because panicking burns through your air much faster. Some experts suggest letting a little spit dribble out of your mouth. Gravity pulls it down, so you'll know which way is up, and which way to dig.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@calm",
+     "name": "chime",
+     "vol": 0.4
+    },
+    {
+     "at": "@panicking",
+     "name": "heartbeat",
+     "vol": 0.45
+    },
+    {
+     "at": "@spit",
+     "name": "bubble",
+     "vol": 0.45
+    },
+    {
+     "at": "@Gravity",
+     "name": "whoosh",
+     "vol": 0.35
+    },
+    {
+     "at": "@dig",
+     "name": "pop",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "guy",
+     "x": 700,
+     "y": 980,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@panicking",
+       "pose": "scared",
+       "face": "scared"
+      },
+      {
+       "at": "@spit",
+       "pose": "think",
+       "face": "think"
+      },
+      {
+       "at": "@dig",
+       "pose": "point",
+       "face": "determined"
+      }
+     ],
+     "s": 1.3,
+     "in": 0
+    },
+    {
+     "type": "drop",
+     "x": 735,
+     "y": 520,
+     "r": 18,
+     "in": "@spit",
+     "to": [
+      {
+       "at": "@Gravity",
+       "y": 520
+      },
+      {
+       "at": "@Gravity+1.2",
+       "y": 900
+      }
+     ]
+    },
+    {
+     "type": "arrow",
+     "x": 1000,
+     "y": 520,
+     "x2": 0,
+     "y2": 300,
+     "bend": 0,
+     "color": "#4fc3f7",
+     "in": "@Gravity"
+    },
+    {
+     "type": "text",
+     "text": "STAY CALM",
+     "font": "title",
+     "size": 110,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 1380,
+     "y": 280,
+     "in": "@calm",
+     "out": "@spit"
+    },
+    {
+     "type": "text",
+     "text": "SPIT TEST",
+     "font": "title",
+     "size": 110,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 1380,
+     "y": 280,
+     "in": "@spit",
+     "out": "@dig"
+    },
+    {
+     "type": "text",
+     "text": "DIG THE\nOTHER WAY",
+     "font": "title",
+     "size": 96,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1380,
+     "y": 300,
+     "in": "@dig"
+    }
+   ]
+  },
+  {
+   "id": "a17",
+   "bg": "snow",
+   "ground": 900,
+   "say": "Backcountry skiers carry three pieces of gear. The first is an avalanche transceiver, worn under the jacket. It constantly sends out a radio signal. If someone gets buried, everyone else switches to search mode, and their transceiver beeps louder and shows the distance as they get closer.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@three",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@transceiver",
+     "name": "chime",
+     "vol": 0.45
+    },
+    {
+     "at": "@signal",
+     "name": "glitch",
+     "vol": 0.35
+    },
+    {
+     "at": "@search",
+     "name": "tick",
+     "vol": 0.4
+    },
+    {
+     "at": "@louder",
+     "name": "alarm",
+     "vol": 0.35
+    },
+    {
+     "at": "@closer",
+     "name": "ding",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "quicksand",
+     "kind": "snow",
+     "x": 560,
+     "y": 900,
+     "w": 600,
+     "ripples": false,
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 560,
+     "y": 1270,
+     "pose": "cheer",
+     "face": "scared",
+     "in": 0
+    },
+    {
+     "type": "quicksand",
+     "kind": "snow",
+     "x": 560,
+     "y": 900,
+     "w": 600,
+     "ripples": false,
+     "in": 0,
+     "front": true
+    },
+    {
+     "type": "beacon",
+     "x": 560,
+     "y": 600,
+     "size": 0.6,
+     "in": "@signal",
+     "out": "@search"
+    },
+    {
+     "type": "guy",
+     "x": 1450,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@search",
+       "pose": "hold",
+       "face": "determined"
+      },
+      {
+       "at": "@closer",
+       "pose": "point",
+       "face": "excited"
+      }
+     ],
+     "dir": -1,
+     "acc": [
+      "goggles"
+     ],
+     "to": [
+      {
+       "at": "@search",
+       "x": 1450
+      },
+      {
+       "at": "@closer+1",
+       "x": 1000
+      }
+     ],
+     "in": 0
+    },
+    {
+     "type": "beacon",
+     "x": 1300,
+     "y": 560,
+     "send": false,
+     "text": "24 m",
+     "in": "@search",
+     "out": "@closer",
+     "exit": "none",
+     "to": [
+      {
+       "at": "@search",
+       "x": 1300
+      },
+      {
+       "at": "@closer",
+       "x": 1100
+      }
+     ]
+    },
+    {
+     "type": "beacon",
+     "x": 1100,
+     "y": 560,
+     "send": false,
+     "text": "2 m",
+     "in": "@closer",
+     "enter": "none",
+     "to": [
+      {
+       "at": "@closer",
+       "x": 1100
+      },
+      {
+       "at": "@closer+1",
+       "x": 850
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "1. TRANSCEIVER",
+     "font": "title",
+     "size": 96,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@transceiver"
+    }
+   ]
+  },
+  {
+   "id": "a18",
+   "bg": "snow",
+   "ground": 900,
+   "say": "The second is a probe, a long folding pole you push into the snow to find exactly where the person is, and how deep. The third is a shovel, because digging through avalanche snow is brutally hard. Rescuers dig in teams, passing the snow back like a conveyor belt.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@probe",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@push",
+     "name": "knock",
+     "vol": 0.45
+    },
+    {
+     "at": "@deep",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@shovel",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@brutally",
+     "name": "thud",
+     "vol": 0.4
+    },
+    {
+     "at": "@conveyor",
+     "name": "swish",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "quicksand",
+     "kind": "snow",
+     "x": 700,
+     "y": 900,
+     "w": 700,
+     "ripples": false,
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 700,
+     "y": 1270,
+     "pose": "cheer",
+     "face": "scared",
+     "in": 0
+    },
+    {
+     "type": "quicksand",
+     "kind": "snow",
+     "x": 700,
+     "y": 900,
+     "w": 700,
+     "ripples": false,
+     "in": 0,
+     "front": true
+    },
+    {
+     "type": "probe",
+     "x": 860,
+     "y": 380,
+     "len": 520,
+     "in": "@probe",
+     "to": [
+      {
+       "at": "@push",
+       "y": 380
+      },
+      {
+       "at": "@push+0.8",
+       "y": 520
+      }
+     ]
+    },
+    {
+     "type": "shovel",
+     "x": 1250,
+     "y": 520,
+     "dig": true,
+     "in": "@shovel"
+    },
+    {
+     "type": "guy",
+     "x": 1150,
+     "y": 900,
+     "pose": "kneel",
+     "face": "determined",
+     "keys": [
+      {
+       "at": "@conveyor",
+       "pose": "push",
+       "face": "determined"
+      }
+     ],
+     "dir": -1,
+     "in": "@shovel"
+    },
+    {
+     "type": "guy",
+     "x": 1450,
+     "y": 900,
+     "pose": "push",
+     "face": "determined",
+     "dir": -1,
+     "in": "@conveyor"
+    },
+    {
+     "type": "text",
+     "text": "2. PROBE",
+     "font": "title",
+     "size": 110,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@probe",
+     "out": "@shovel"
+    },
+    {
+     "type": "text",
+     "text": "3. SHOVEL",
+     "font": "title",
+     "size": 110,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@shovel",
+     "out": "@conveyor"
+    },
+    {
+     "type": "text",
+     "text": "DIG AS A TEAM",
+     "font": "title",
+     "size": 100,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@conveyor"
+    }
+   ]
+  },
+  {
+   "id": "a19",
+   "bg": "snow",
+   "ground": 900,
+   "say": "Here's the hard truth. Professional rescue teams usually take much longer than fifteen minutes to arrive. So the people most likely to save you are your own friends, right there on the mountain. That's why you should never ski avalanche terrain alone.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@hard",
+     "name": "drumroll",
+     "vol": 0.4
+    },
+    {
+     "at": "@longer",
+     "name": "clock",
+     "vol": 0.4
+    },
+    {
+     "at": "@friends",
+     "name": "cheer",
+     "vol": 0.4
+    },
+    {
+     "at": "@never",
+     "name": "ding",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "clock",
+     "x": 400,
+     "y": 480,
+     "r": 150,
+     "spin": true,
+     "in": "@longer",
+     "out": "@friends"
+    },
+    {
+     "type": "guy",
+     "x": 760,
+     "y": 900,
+     "pose": "stand",
+     "face": "happy",
+     "acc": [
+      "goggles"
+     ],
+     "in": "@friends+0.0"
+    },
+    {
+     "type": "guy",
+     "x": 1060,
+     "y": 900,
+     "pose": "stand",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@never",
+       "pose": "point",
+       "face": "determined"
+      }
+     ],
+     "acc": [
+      "goggles"
+     ],
+     "in": "@friends+0.2"
+    },
+    {
+     "type": "guy",
+     "x": 1360,
+     "y": 900,
+     "pose": "stand",
+     "face": "happy",
+     "acc": [
+      "goggles"
+     ],
+     "in": "@friends+0.4"
+    },
+    {
+     "type": "text",
+     "text": "RESCUE TAKES TIME",
+     "font": "title",
+     "size": 86,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 220,
+     "in": "@longer",
+     "out": "@friends"
+    },
+    {
+     "type": "text",
+     "text": "YOUR FRIENDS\nARE THE RESCUE",
+     "font": "title",
+     "size": 90,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 240,
+     "in": "@friends",
+     "out": "@never"
+    },
+    {
+     "type": "text",
+     "text": "NEVER GO ALONE",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 220,
+     "in": "@never"
+    }
+   ]
+  },
+  {
+   "id": "a20",
+   "bg": "snow",
+   "ground": 900,
+   "say": "Some skiers also wear avalanche airbag backpacks. Pull a handle, and a big balloon inflates in seconds. In a tumbling avalanche, bigger objects tend to rise to the top, like the biggest nuts in a shaken bag. Studies suggest airbags can roughly halve the risk of dying.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@airbag",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@handle",
+     "name": "pop",
+     "vol": 0.45
+    },
+    {
+     "at": "@inflates",
+     "name": "whooshup",
+     "vol": 0.5
+    },
+    {
+     "at": "@nuts",
+     "name": "boing",
+     "vol": 0.4
+    },
+    {
+     "at": "@halve",
+     "name": "cheer",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "guy",
+     "x": 700,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@handle",
+       "pose": "shock",
+       "face": "shock"
+      },
+      {
+       "at": "@halve",
+       "pose": "cheer",
+       "face": "happy"
+      }
+     ],
+     "acc": [
+      "goggles"
+     ],
+     "in": 0
+    },
+    {
+     "type": "airbag",
+     "x": 700,
+     "y": 650,
+     "inflate": -1,
+     "in": 0,
+     "out": "@handle",
+     "exit": "none"
+    },
+    {
+     "type": "airbag",
+     "x": 700,
+     "y": 650,
+     "inflate": 0,
+     "in": "@handle",
+     "enter": "none"
+    },
+    {
+     "type": "text",
+     "text": "AIRBAG PACK",
+     "font": "title",
+     "size": 96,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 250,
+     "in": "@airbag",
+     "out": "@tumbling"
+    },
+    {
+     "type": "text",
+     "text": "BIG THINGS RISE\nTO THE TOP",
+     "font": "title",
+     "size": 80,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 270,
+     "in": "@tumbling",
+     "out": "@halve"
+    },
+    {
+     "type": "text",
+     "text": "~HALF THE RISK",
+     "font": "title",
+     "size": 96,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 250,
+     "in": "@halve"
+    }
+   ]
+  },
+  {
+   "id": "a21",
+   "bg": "snow",
+   "ground": 900,
+   "say": "And then there are the heroes with four legs. Avalanche rescue dogs can smell a person buried deep under the snow. A trained dog can search an area the size of a football field in about half an hour. Doing the same with probes could take a team of twenty people several hours.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@heroes",
+     "name": "cheer",
+     "vol": 0.4
+    },
+    {
+     "at": "@smell",
+     "name": "sparkle",
+     "vol": 0.4
+    },
+    {
+     "at": "@football",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@half",
+     "name": "clock",
+     "vol": 0.4
+    },
+    {
+     "at": "@twenty",
+     "name": "ding",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "quicksand",
+     "kind": "snow",
+     "x": 1350,
+     "y": 900,
+     "w": 640,
+     "ripples": false,
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 1350,
+     "y": 1270,
+     "pose": "cheer",
+     "face": "scared",
+     "in": "@smell"
+    },
+    {
+     "type": "quicksand",
+     "kind": "snow",
+     "x": 1350,
+     "y": 900,
+     "w": 640,
+     "ripples": false,
+     "in": 0,
+     "front": true
+    },
+    {
+     "type": "dog",
+     "x": 300,
+     "y": 900,
+     "walk": true,
+     "happy": true,
+     "in": "@heroes",
+     "to": [
+      {
+       "at": "@heroes",
+       "x": 300
+      },
+      {
+       "at": "@smell+1.5",
+       "x": 1020
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "RESCUE DOGS",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 760,
+     "y": 220,
+     "in": "@heroes",
+     "out": "@football"
+    },
+    {
+     "type": "text",
+     "text": "A FIELD IN\n~30 MINUTES",
+     "font": "title",
+     "size": 86,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 760,
+     "y": 250,
+     "in": "@football",
+     "out": "@twenty"
+    },
+    {
+     "type": "text",
+     "text": "1 DOG ≈ 20 PEOPLE",
+     "font": "title",
+     "size": 90,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 760,
+     "y": 220,
+     "in": "@twenty"
+    }
+   ]
+  },
+  {
+   "id": "a22",
+   "bg": "snownight",
+   "ground": 900,
+   "say": "Avalanches have shaped history, too. During World War One, armies fought high in the Alps, and avalanches became one of their deadliest enemies. On a single day in December 1916, later known as White Friday, avalanches buried thousands of soldiers.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@history",
+     "name": "chime",
+     "vol": 0.4
+    },
+    {
+     "at": "@Alps",
+     "name": "whoosh",
+     "vol": 0.35
+    },
+    {
+     "at": "@deadliest",
+     "name": "drumroll",
+     "vol": 0.4
+    },
+    {
+     "at": "@White",
+     "name": "rumble",
+     "vol": 0.5
+    },
+    {
+     "at": "@thousands",
+     "name": "thud",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "ridge",
+     "x": 960,
+     "y": 560,
+     "w": 2200,
+     "h": 700,
+     "in": 0
+    },
+    {
+     "type": "tent",
+     "x": 700,
+     "y": 642.7272727272727,
+     "w": 200,
+     "in": 0
+    },
+    {
+     "type": "tent",
+     "x": 1000,
+     "y": 547.2727272727273,
+     "w": 200,
+     "in": 0
+    },
+    {
+     "type": "avalanche",
+     "x": 2200,
+     "y": 225.45454545454544,
+     "dir": -1,
+     "in": "@White",
+     "to": [
+      {
+       "at": "@White",
+       "x": 2200,
+       "y": 225.45454545454544
+      },
+      {
+       "at": "@thousands+1",
+       "x": 1350,
+       "y": 495.9090909090909
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "WORLD WAR ONE",
+     "font": "title",
+     "size": 96,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 600,
+     "y": 220,
+     "in": "@World",
+     "out": "@White"
+    },
+    {
+     "type": "text",
+     "text": "\"WHITE FRIDAY\"\nDECEMBER 1916",
+     "font": "title",
+     "size": 86,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 600,
+     "y": 250,
+     "in": "@White"
+    }
+   ]
+  },
+  {
+   "id": "a23",
+   "bg": "snow",
+   "ground": 900,
+   "say": "Today, ski resorts fight back. Before the slopes open, ski patrollers often throw explosives onto risky slopes, or fire them from special cannons, to trigger small, controlled avalanches on purpose, while nobody is around. It sounds wild, but it keeps the pistes much safer.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05,
+    "shake": [
+     {
+      "at": "@explosives",
+      "dur": 1.2,
+      "amt": 16
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@fight",
+     "name": "drumroll",
+     "vol": 0.4
+    },
+    {
+     "at": "@explosives",
+     "name": "thud",
+     "vol": 0.6
+    },
+    {
+     "at": "@cannons",
+     "name": "thud",
+     "vol": 0.55
+    },
+    {
+     "at": "@controlled",
+     "name": "rumble",
+     "vol": 0.45
+    },
+    {
+     "at": "@safer",
+     "name": "cheer",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "ridge",
+     "x": 960,
+     "y": 560,
+     "w": 2200,
+     "h": 700,
+     "in": 0
+    },
+    {
+     "type": "burst",
+     "x": 1500,
+     "y": 348.1818181818182,
+     "r": 150,
+     "color": "#ff7043",
+     "in": "@explosives",
+     "out": "@explosives+1"
+    },
+    {
+     "type": "burst",
+     "x": 1700,
+     "y": 284.5454545454545,
+     "r": 130,
+     "color": "#ff7043",
+     "in": "@cannons",
+     "out": "@cannons+1"
+    },
+    {
+     "type": "avalanche",
+     "x": 1800,
+     "y": 332.72727272727275,
+     "dir": -1,
+     "size": 0.5,
+     "in": "@controlled",
+     "to": [
+      {
+       "at": "@controlled",
+       "x": 1800,
+       "y": 332.72727272727275
+      },
+      {
+       "at": "@safer",
+       "x": 1300,
+       "y": 491.8181818181818
+      }
+     ]
+    },
+    {
+     "type": "guy",
+     "x": 380,
+     "y": 744.5454545454545,
+     "pose": "point",
+     "face": "determined",
+     "keys": [
+      {
+       "at": "@safer",
+       "pose": "cheer",
+       "face": "happy"
+      }
+     ],
+     "acc": [
+      "helmet"
+     ],
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "BOOM!",
+     "font": "title",
+     "size": 130,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1500,
+     "y": 200,
+     "in": "@explosives",
+     "out": "@controlled"
+    },
+    {
+     "type": "text",
+     "text": "ON PURPOSE",
+     "font": "title",
+     "size": 110,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@controlled",
+     "out": "@safer"
+    },
+    {
+     "type": "text",
+     "text": "SAFER SLOPES",
+     "font": "title",
+     "size": 110,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@safer"
+    }
+   ]
+  },
+  {
+   "id": "a24",
+   "bg": "snow",
+   "ground": 900,
+   "say": "In the Alps, many villages are protected by rows of steel fences high on the mountainsides that hold the snow in place, by walls that steer avalanches away, and by forests. In Switzerland, some forests are protected by law, because they stop avalanches from reaching the towns below.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@protected",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@fences",
+     "name": "knock",
+     "vol": 0.4
+    },
+    {
+     "at": "@walls",
+     "name": "thud",
+     "vol": 0.4
+    },
+    {
+     "at": "@forests",
+     "name": "swish",
+     "vol": 0.35
+    },
+    {
+     "at": "@law",
+     "name": "chime",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "ridge",
+     "x": 960,
+     "y": 560,
+     "w": 2200,
+     "h": 700,
+     "in": 0
+    },
+    {
+     "type": "net",
+     "x": 1450,
+     "y": 344.0909090909091,
+     "w": 160,
+     "h": 90,
+     "in": "@fences+0.0"
+    },
+    {
+     "type": "net",
+     "x": 1650,
+     "y": 280.4545454545455,
+     "w": 160,
+     "h": 90,
+     "in": "@fences+0.2"
+    },
+    {
+     "type": "net",
+     "x": 1850,
+     "y": 216.8181818181818,
+     "w": 160,
+     "h": 90,
+     "in": "@fences+0.4"
+    },
+    {
+     "type": "pine",
+     "x": 900,
+     "y": 579.0909090909091,
+     "snow": true,
+     "h": 200,
+     "in": "@forests+0.0"
+    },
+    {
+     "type": "pine",
+     "x": 1000,
+     "y": 547.2727272727273,
+     "snow": true,
+     "h": 200,
+     "in": "@forests+0.1"
+    },
+    {
+     "type": "pine",
+     "x": 1100,
+     "y": 515.4545454545455,
+     "snow": true,
+     "h": 200,
+     "in": "@forests+0.3"
+    },
+    {
+     "type": "pine",
+     "x": 1200,
+     "y": 483.6363636363636,
+     "snow": true,
+     "h": 200,
+     "in": "@forests+0.4"
+    },
+    {
+     "type": "house",
+     "x": 260,
+     "y": 812.7272727272727,
+     "in": 0
+    },
+    {
+     "type": "house",
+     "x": 520,
+     "y": 730.0,
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "FENCES · WALLS · FORESTS",
+     "font": "title",
+     "size": 76,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 160,
+     "in": "@fences",
+     "out": "@law"
+    },
+    {
+     "type": "text",
+     "text": "PROTECTED BY LAW",
+     "font": "title",
+     "size": 90,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 160,
+     "in": "@law"
+    }
+   ]
+  },
+  {
+   "id": "a25",
+   "bg": "paper",
+   "ground": 900,
+   "say": "Before heading out, experts check the avalanche forecast. In Europe and North America, it uses a danger scale from one to five. Surprisingly, most deadly accidents don't happen at level five. They often happen at level three, considerable, when conditions seem okay, but the snow is quietly unstable.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@forecast",
+     "name": "chime",
+     "vol": 0.4
+    },
+    {
+     "at": "@scale",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@Surprisingly",
+     "name": "think",
+     "vol": 0.4
+    },
+    {
+     "at": "@three",
+     "name": "ding",
+     "vol": 0.5
+    },
+    {
+     "at": "@unstable",
+     "name": "wrong",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "dangerscale",
+     "x": 960,
+     "y": 460,
+     "w": 1300,
+     "level": 0,
+     "in": "@scale",
+     "out": "@three",
+     "exit": "none"
+    },
+    {
+     "type": "dangerscale",
+     "x": 960,
+     "y": 460,
+     "w": 1300,
+     "level": 3,
+     "in": "@three",
+     "enter": "none"
+    },
+    {
+     "type": "text",
+     "text": "AVALANCHE FORECAST",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@forecast",
+     "out": "@Surprisingly"
+    },
+    {
+     "type": "text",
+     "text": "NOT LEVEL 5...",
+     "font": "title",
+     "size": 96,
+     "color": "#ce93d8",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@Surprisingly",
+     "out": "@three"
+    },
+    {
+     "type": "text",
+     "text": "LEVEL 3!",
+     "font": "title",
+     "size": 120,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@three"
+    }
+   ]
+  },
+  {
+   "id": "a26",
+   "bg": "snow",
+   "ground": 900,
+   "say": "The mountain often gives warnings. Recent avalanches nearby. Cracks shooting out across the snow from your skis. That hollow whumpf sound, which is a weak layer collapsing under you. Heavy snow or rain in the last day or two, or a sudden warm-up. If you notice any of these, turn around.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@warnings",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@Cracks",
+     "name": "snap",
+     "vol": 0.4
+    },
+    {
+     "at": "@whumpf",
+     "name": "thud",
+     "vol": 0.5
+    },
+    {
+     "at": "@Heavy",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@turn",
+     "name": "whoosh",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "guy",
+     "x": 420,
+     "y": 900,
+     "pose": "present",
+     "face": "determined",
+     "keys": [
+      {
+       "at": "@turn",
+       "pose": "walk",
+       "face": "determined"
+      }
+     ],
+     "acc": [
+      "goggles"
+     ],
+     "to": [
+      {
+       "at": "@turn",
+       "x": 420
+      },
+      {
+       "at": "@turn+2",
+       "x": 120
+      }
+     ],
+     "dir": -1,
+     "in": 0
+    },
+    {
+     "type": "checklist",
+     "x": 1250,
+     "y": 220,
+     "w": 760,
+     "items": [
+      "Recent avalanches",
+      "Shooting cracks",
+      "\"Whumpf\" sounds",
+      "Heavy snow or rain",
+      "Sudden warm-up"
+     ],
+     "step": 2.6,
+     "in": "@Recent"
+    },
+    {
+     "type": "text",
+     "text": "TURN AROUND",
+     "font": "title",
+     "size": 90,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1250,
+     "y": 800,
+     "in": "@turn"
+    }
+   ]
+  },
+  {
+   "id": "a27",
+   "bg": "space",
+   "say": "Avalanches even happen on other planets. In 2008, a NASA spacecraft orbiting Mars photographed clouds of ice and dust tumbling down a steep cliff near the Martian north pole. It was the first time anyone had caught an avalanche in action on another world.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@planets",
+     "name": "magic",
+     "vol": 0.4
+    },
+    {
+     "at": "@spacecraft",
+     "name": "chime",
+     "vol": 0.4
+    },
+    {
+     "at": "@photographed",
+     "name": "pop",
+     "vol": 0.45
+    },
+    {
+     "at": "@tumbling",
+     "name": "rumble",
+     "vol": 0.45
+    },
+    {
+     "at": "@first",
+     "name": "ding",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "planet",
+     "x": 600,
+     "y": 620,
+     "r": 300,
+     "color": "#e57345",
+     "in": 0
+    },
+    {
+     "type": "satellite",
+     "x": 1350,
+     "y": 380,
+     "in": "@spacecraft",
+     "orbit": {
+      "cx": 1350,
+      "cy": 380,
+      "rx": 40,
+      "ry": 20,
+      "speed": 40
+     }
+    },
+    {
+     "type": "avalanche",
+     "x": 560,
+     "y": 420,
+     "dir": -1,
+     "size": 0.35,
+     "in": "@tumbling"
+    },
+    {
+     "type": "text",
+     "text": "MARS, 2008",
+     "font": "title",
+     "size": 100,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 600,
+     "in": "@photographed",
+     "out": "@first"
+    },
+    {
+     "type": "text",
+     "text": "FIRST AVALANCHE\nCAUGHT IN ACTION",
+     "font": "title",
+     "size": 76,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 640,
+     "in": "@first"
+    }
+   ]
+  },
+  {
+   "id": "a28",
+   "bg": "snow",
+   "ground": 900,
+   "say": "So what would happen if you got caught in an avalanche? It would be fast, violent, and over in under a minute. But if you fight to stay on top, make an air pocket, and carry the right gear with friends who know how to use it, your chances of making it out are actually pretty good.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@caught",
+     "name": "drumroll",
+     "vol": 0.4
+    },
+    {
+     "at": "@violent",
+     "name": "rumble",
+     "vol": 0.45
+    },
+    {
+     "at": "@fight",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@pocket",
+     "name": "magic",
+     "vol": 0.4
+    },
+    {
+     "at": "@gear",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@chances",
+     "name": "cheer",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "quicksand",
+     "kind": "snow",
+     "x": 1250,
+     "y": 900,
+     "w": 760,
+     "ripples": false,
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 1250,
+     "y": 1180,
+     "pose": "cheer",
+     "face": "scared",
+     "keys": [
+      {
+       "at": "@chances",
+       "pose": "cheer",
+       "face": "happy"
+      }
+     ],
+     "to": [
+      {
+       "at": "@chances",
+       "x": 1250,
+       "y": 1180
+      },
+      {
+       "at": "@chances+0.8",
+       "x": 1250,
+       "y": 900
+      }
+     ],
+     "in": 0
+    },
+    {
+     "type": "quicksand",
+     "kind": "snow",
+     "x": 1250,
+     "y": 900,
+     "w": 760,
+     "ripples": false,
+     "in": 0,
+     "front": true
+    },
+    {
+     "type": "text",
+     "text": "FAST + VIOLENT",
+     "font": "title",
+     "size": 90,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 560,
+     "y": 260,
+     "in": "@violent",
+     "out": "@fight"
+    },
+    {
+     "type": "text",
+     "text": "SWIM · AIR POCKET\n· GEAR · FRIENDS",
+     "font": "title",
+     "size": 70,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 560,
+     "y": 280,
+     "in": "@fight",
+     "out": "@chances"
+    },
+    {
+     "type": "text",
+     "text": "YOU CAN\nMAKE IT!",
+     "font": "title",
+     "size": 100,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 560,
+     "y": 280,
+     "in": "@chances"
+    }
+   ]
+  },
+  {
+   "id": "a29",
+   "bg": "snow",
+   "ground": 900,
+   "say": "But the best way to survive an avalanche is to never be in one. Check the forecast, take an avalanche safety course, watch for the warning signs, and when in doubt, choose the safer slope. The mountain will still be there tomorrow.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@never",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@forecast",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@course",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@doubt",
+     "name": "think",
+     "vol": 0.4
+    },
+    {
+     "at": "@tomorrow",
+     "name": "chime",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "ridge",
+     "x": 960,
+     "y": 560,
+     "w": 2200,
+     "h": 700,
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 420,
+     "y": 731.8181818181818,
+     "pose": "stand",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@doubt",
+       "pose": "think",
+       "face": "think"
+      },
+      {
+       "at": "@tomorrow",
+       "pose": "wave",
+       "face": "happy"
+      }
+     ],
+     "dir": -1,
+     "acc": [
+      "goggles"
+     ],
+     "in": 0
+    },
+    {
+     "type": "skis",
+     "x": 420,
+     "y": 731.8181818181818,
+     "angle": -17,
+     "in": 0
+    },
+    {
+     "type": "checklist",
+     "x": 1060,
+     "y": 520,
+     "w": 700,
+     "items": [
+      "Check the forecast",
+      "Take a course",
+      "Watch for signs",
+      "When in doubt, back off"
+     ],
+     "step": 2.0,
+     "in": "@forecast"
+    }
+   ]
+  },
+  {
+   "id": "a30",
+   "bg": "sky",
+   "ground": 900,
+   "say": "Have you ever seen an avalanche, or skied through deep powder? Tell me in the comments. And if you enjoyed this, subscribe for more what-ifs. See you in the next one!",
+   "hold": 0.8,
+   "sfx": [
+    {
+     "at": "@avalanche",
+     "name": "rumble",
+     "vol": 0.35
+    },
+    {
+     "at": "@comments",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@subscribe",
+     "name": "ding",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "guy",
+     "x": 1350,
+     "y": 900,
+     "pose": "wave",
+     "face": "happy",
+     "acc": [
+      "goggles"
+     ],
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "EVER SEEN AN\nAVALANCHE?",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 620,
+     "y": 330,
+     "in": "@avalanche"
+    },
+    {
+     "type": "text",
+     "text": "SUBSCRIBE!",
+     "font": "title",
+     "size": 110,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 620,
+     "y": 600,
+     "in": "@subscribe"
+    }
+   ]
+  }
+ ],
+ "chapters": [
+  [
+   "a01",
+   "The mountain starts to slide"
+  ],
+  [
+   "a03",
+   "What an avalanche is"
+  ],
+  [
+   "a04",
+   "Weak layers"
+  ],
+  [
+   "a05",
+   "What triggers them"
+  ],
+  [
+   "a06",
+   "The deadliest slopes"
+  ],
+  [
+   "a07",
+   "How fast they move"
+  ],
+  [
+   "a09",
+   "What being caught feels like"
+  ],
+  [
+   "a10",
+   "Buried in snow"
+  ],
+  [
+   "a11",
+   "The 15-minute rule"
+  ],
+  [
+   "a13",
+   "What to do"
+  ],
+  [
+   "a17",
+   "Life-saving gear"
+  ],
+  [
+   "a19",
+   "Your friends are the rescue"
+  ],
+  [
+   "a20",
+   "Airbags"
+  ],
+  [
+   "a21",
+   "Rescue dogs"
+  ],
+  [
+   "a22",
+   "White Friday, 1916"
+  ],
+  [
+   "a23",
+   "Fighting avalanches"
+  ],
+  [
+   "a25",
+   "The danger scale"
+  ],
+  [
+   "a26",
+   "Warning signs"
+  ],
+  [
+   "a27",
+   "Avalanches on Mars"
+  ],
+  [
+   "a28",
+   "So what would happen?"
+  ]
+ ],
+ "short": {
+  "header": "The trick that can save you in an avalanche ❄️",
+  "scenes": [
+   {
+    "id": "ax1",
+    "bg": "snow",
+    "ground": 900,
+    "say": "If an avalanche ever buries you, this one trick could save your life.",
+    "cam": {
+     "z0": 1.06,
+     "z1": 1.0
+    },
+    "sfx": [
+     {
+      "at": "@buries",
+      "name": "rumble",
+      "vol": 0.45
+     },
+     {
+      "at": "@trick",
+      "name": "ding",
+      "vol": 0.45
+     }
+    ],
+    "items": [
+     {
+      "type": "quicksand",
+      "kind": "snow",
+      "x": 960,
+      "y": 900,
+      "w": 700,
+      "ripples": false,
+      "in": 0
+     },
+     {
+      "type": "guy",
+      "x": 960,
+      "y": 1270,
+      "pose": "cheer",
+      "face": "scared",
+      "in": 0
+     },
+     {
+      "type": "quicksand",
+      "kind": "snow",
+      "x": 960,
+      "y": 900,
+      "w": 700,
+      "ripples": false,
+      "in": 0,
+      "front": true
+     },
+     {
+      "type": "text",
+      "text": "ONE TRICK",
+      "font": "title",
+      "size": 120,
+      "color": "#ffd54a",
+      "outline": "#1f1d1a",
+      "x": 960,
+      "y": 300,
+      "in": "@trick"
+     }
+    ]
+   },
+   "a14",
+   "a15",
+   {
+    "id": "ao1",
+    "say": "Full video on the channel.",
+    "bg": "sky",
+    "ground": 900,
+    "hold": 0.6,
+    "items": [
+     {
+      "type": "guy",
+      "x": 960,
+      "y": 900,
+      "pose": "wave",
+      "face": "happy",
+      "in": 0
+     },
+     {
+      "type": "text",
+      "text": "FOLLOW FOR MORE\nWHAT-IFS",
+      "font": "title",
+      "size": 90,
+      "color": "#ffd54a",
+      "outline": "#1f1d1a",
+      "x": 960,
+      "y": 300,
+      "in": 0
+     }
+    ]
+   }
+  ]
+ },
+ "extra_shorts": [
+  {
+   "header": "Why avalanche victims have 15 minutes ⏱️",
+   "title": "Why avalanche victims only have about 15 minutes ⏱️ #whatif #science",
+   "description": "Avalanche snow sets almost like concrete. Dug out within 15 minutes, over 90% survive. After 35 minutes, it's about a third. Full video on the channel! #whatif #avalanche #science #animation",
+   "scenes": [
+    {
+     "id": "ax2",
+     "bg": "snow",
+     "ground": 900,
+     "say": "Why do people buried by an avalanche only have about fifteen minutes?",
+     "cam": {
+      "z0": 1.06,
+      "z1": 1.0
+     },
+     "sfx": [
+      {
+       "at": "@buried",
+       "name": "thud",
+       "vol": 0.45
+      },
+      {
+       "at": "@fifteen",
+       "name": "tick",
+       "vol": 0.45
+      }
+     ],
+     "items": [
+      {
+       "type": "clock",
+       "x": 960,
+       "y": 560,
+       "r": 200,
+       "spin": true,
+       "in": 0
+      },
+      {
+       "type": "text",
+       "text": "15 MINUTES?",
+       "font": "title",
+       "size": 110,
+       "color": "#ffd54a",
+       "outline": "#1f1d1a",
+       "x": 960,
+       "y": 260,
+       "in": "@fifteen"
+      }
+     ]
+    },
+    "a10",
+    "a11",
+    {
+     "id": "ao2",
+     "say": "Full video on the channel.",
+     "bg": "sky",
+     "ground": 900,
+     "hold": 0.6,
+     "items": [
+      {
+       "type": "guy",
+       "x": 960,
+       "y": 900,
+       "pose": "wave",
+       "face": "happy",
+       "in": 0
+      },
+      {
+       "type": "text",
+       "text": "FOLLOW FOR MORE\nWHAT-IFS",
+       "font": "title",
+       "size": 90,
+       "color": "#ffd54a",
+       "outline": "#1f1d1a",
+       "x": 960,
+       "y": 300,
+       "in": 0
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "thumb": {
+  "bg": "snow",
+  "items": [
+   {
+    "type": "ridge",
+    "x": 960,
+    "y": 560,
+    "w": 2200,
+    "h": 700,
+    "in": 0
+   },
+   {
+    "type": "avalanche",
+    "x": 1080,
+    "y": 571.8181818181819,
+    "dir": -1,
+    "size": 1.35
+   },
+   {
+    "type": "guy",
+    "x": 640,
+    "y": 661.8181818181818,
+    "pose": "scared",
+    "face": "scared",
+    "dir": -1,
+    "acc": [
+     "goggles"
+    ],
+    "s": 1.1
+   },
+   {
+    "type": "skis",
+    "x": 640,
+    "y": 661.8181818181818,
+    "angle": -17
+   },
+   {
+    "type": "text",
+    "text": "AVALANCHE!",
+    "font": "title",
+    "size": 150,
+    "color": "#ff7043",
+    "outline": "#1f1d1a",
+    "x": 620,
+    "y": 190
+   },
+   {
+    "type": "text",
+    "text": "COULD YOU SURVIVE?",
+    "font": "title",
+    "size": 64,
+    "color": "#ffffff",
+    "outline": "#1f1d1a",
+    "x": 620,
+    "y": 320
+   }
+  ]
+ },
+ "meta": {
+  "titles": [
+   "What If You Got Caught in an Avalanche?",
+   "How to Survive an Avalanche (Animated)",
+   "Buried by an Avalanche: The 15-Minute Rule"
+  ],
+  "description": "What would really happen if you got caught in an avalanche?\n\nIn this animated what-if, we find out why snowpacks suddenly collapse, what triggers most avalanches, how fast they move, why buried snow sets like concrete, the 15-minute rule, and exactly what to do if the snow starts moving. Then we look at transceivers, probes, shovels, airbags and rescue dogs, White Friday in 1916, how ski resorts set off avalanches on purpose, the danger scale, the warning signs, and an avalanche caught in action on Mars.\n\nChapters\n0:00 The mountain starts to slide\nThis is entertainment, not official safety advice. If you go into avalanche terrain, take a proper avalanche safety course and follow your local avalanche forecast. Numbers are rounded estimates.\n\nHave you ever seen an avalanche? Tell me in the comments!\n\n#whatif #avalanche #science #animation",
+  "tags": [
+   "what if",
+   "avalanche",
+   "how to survive an avalanche",
+   "avalanche survival",
+   "snow",
+   "skiing",
+   "backcountry",
+   "avalanche transceiver",
+   "avalanche airbag",
+   "rescue dogs",
+   "white friday",
+   "avalanche danger scale",
+   "survival",
+   "stick figure animation",
+   "hypothetical"
+  ],
+  "short_title": "This trick could save you in an avalanche ❄️ #whatif #science",
+  "short_description": "Stay on top, push one hand up, and make an air pocket in front of your face. Full video on the channel! #whatif #avalanche #science #animation",
+  "pinned_comment": "Fun fact: avalanche snow can set almost like concrete, and a single cubic meter can weigh as much as a horse. Have you ever seen an avalanche? ❄️👇"
+ }
+}

@@ -16,6 +16,7 @@ const POOL: Record<string, {fill: string; top: string}> = {
   bog: {fill: '#4e5b31', top: '#6b7a45'},
   mud: {fill: '#6d4c41', top: '#8d6e63'},
   tar: {fill: '#212121', top: '#3a3a3a'},
+  snow: {fill: '#f5f9fc', top: '#ffffff'},
 };
 
 // ---------------- poço (areia movediça / pântano / lama / alcatrão); (0,0) = superfície ao centro.
