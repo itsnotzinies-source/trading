@@ -1098,10 +1098,11 @@
      "type": "arrow",
      "x": 1580,
      "y": 230,
-     "x2": 1100,
-     "y2": 700,
+     "x2": -480,
+     "y2": 470,
      "color": "#ffd54a",
-     "in": "@focus"
+     "in": "@focus",
+     "_rel": true
     },
     {
      "type": "text",
@@ -1572,10 +1573,11 @@
      "type": "arrow",
      "x": 1320,
      "y": 540,
-     "x2": 1800,
-     "y2": 250,
+     "x2": 480,
+     "y2": -290,
      "color": "#fff59d",
-     "in": "@mirror"
+     "in": "@mirror",
+     "_rel": true
     },
     {
      "type": "text",

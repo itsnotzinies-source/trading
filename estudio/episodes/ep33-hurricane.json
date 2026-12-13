@@ -313,28 +313,34 @@
      "type": "arrow",
      "x": 600,
      "y": 760,
-     "x2": 600,
-     "y2": 400,
+     "x2": 0,
+     "y2": -360,
      "color": "#ffffff",
-     "in": "@evaporate"
+     "in": "@evaporate",
+     "_rel": true,
+     "bend": 0
     },
     {
      "type": "arrow",
      "x": 900,
      "y": 760,
-     "x2": 900,
-     "y2": 380,
+     "x2": 0,
+     "y2": -380,
      "color": "#ffffff",
-     "in": "@rise"
+     "in": "@rise",
+     "_rel": true,
+     "bend": 0
     },
     {
      "type": "arrow",
      "x": 1200,
      "y": 760,
-     "x2": 1200,
-     "y2": 420,
+     "x2": 0,
+     "y2": -340,
      "color": "#ffffff",
-     "in": "@sky"
+     "in": "@sky",
+     "_rel": true,
+     "bend": 0
     }
    ]
   },
@@ -413,21 +419,25 @@
      "type": "arrow",
      "x": 200,
      "y": 840,
-     "x2": 700,
-     "y2": 840,
+     "x2": 500,
+     "y2": 0,
      "color": "#ffffff",
      "in": "@rushes",
-     "out": "@spinning"
+     "out": "@spinning",
+     "_rel": true,
+     "bend": 0
     },
     {
      "type": "arrow",
      "x": 1720,
      "y": 840,
-     "x2": 1220,
-     "y2": 840,
+     "x2": -500,
+     "y2": 0,
      "color": "#ffffff",
      "in": "@rushes",
-     "out": "@spinning"
+     "out": "@spinning",
+     "_rel": true,
+     "bend": 0
     },
     {
      "type": "globe",
@@ -544,9 +554,9 @@
     },
     {
      "type": "checklist",
-     "x": 1400,
+     "x": 1240,
      "y": 420,
-     "w": 560,
+     "w": 660,
      "items": [
       "Atlantic: HURRICANE",
       "Asia: TYPHOON",
@@ -660,8 +670,8 @@
      "size": 90,
      "color": "#ffd54a",
      "outline": "#1f1d1a",
-     "x": 1600,
-     "y": 900,
+     "x": 1620,
+     "y": 560,
      "in": "@thousand"
     },
     {
@@ -671,8 +681,8 @@
      "size": 70,
      "color": "#ffffff",
      "outline": "#1f1d1a",
-     "x": 360,
-     "y": 900,
+     "x": 310,
+     "y": 560,
      "in": "@half"
     }
    ]
@@ -745,17 +755,17 @@
      "size": 70,
      "color": "#ff7043",
      "outline": "#1f1d1a",
-     "x": 1550,
+     "x": 1640,
      "y": 300,
      "in": "@Patricia"
     },
     {
      "type": "bignum",
-     "x": 1550,
+     "x": 1640,
      "y": 520,
      "value": 345,
      "suffix": " km/h",
-     "size": 130,
+     "size": 110,
      "color": "#e53935",
      "count": true,
      "in": "@forty"
@@ -842,10 +852,12 @@
      "type": "arrow",
      "x": 1500,
      "y": 900,
-     "x2": 1500,
-     "y2": 520,
+     "x2": 0,
+     "y2": -380,
      "color": "#ffffff",
-     "in": "@three"
+     "in": "@three",
+     "_rel": true,
+     "bend": 0
     },
     {
      "type": "text",
@@ -1354,7 +1366,7 @@
      "color": "#c5e1a5",
      "outline": "#1f1d1a",
      "x": 960,
-     "y": 860,
+     "y": 720,
      "in": "@stomach"
     }
    ]
@@ -1868,21 +1880,25 @@
      "type": "arrow",
      "x": 880,
      "y": 300,
-     "x2": 880,
-     "y2": 640,
+     "x2": 0,
+     "y2": 340,
      "color": "#4fc3f7",
      "in": "@sinks",
-     "out": "@dozen"
+     "out": "@dozen",
+     "_rel": true,
+     "bend": 0
     },
     {
      "type": "arrow",
      "x": 1040,
      "y": 300,
-     "x2": 1040,
-     "y2": 640,
+     "x2": 0,
+     "y2": 340,
      "color": "#4fc3f7",
      "in": "@sinks",
-     "out": "@dozen"
+     "out": "@dozen",
+     "_rel": true,
+     "bend": 0
     },
     {
      "type": "text",
@@ -2131,19 +2147,21 @@
      "type": "arrow",
      "x": 300,
      "y": 420,
-     "x2": 700,
-     "y2": 560,
+     "x2": 400,
+     "y2": 140,
      "color": "#e53935",
-     "in": "@shoving"
+     "in": "@shoving",
+     "_rel": true
     },
     {
      "type": "arrow",
      "x": 1620,
      "y": 420,
-     "x2": 1220,
-     "y2": 560,
+     "x2": -400,
+     "y2": 140,
      "color": "#e53935",
-     "in": "@shoving"
+     "in": "@shoving",
+     "_rel": true
     }
    ]
   },
@@ -2256,7 +2274,8 @@
      "outline": "#1f1d1a",
      "x": 1400,
      "y": 200,
-     "in": "@dropsondes"
+     "in": "@dropsondes",
+     "out": "@temperature"
     },
     {
      "type": "checklist",
@@ -2466,7 +2485,7 @@
      "color": "#66bb6a",
      "outline": "#1f1d1a",
      "x": 960,
-     "y": 900,
+     "y": 760,
      "in": "@millions"
     }
    ]
@@ -2989,7 +3008,7 @@
     {
      "type": "checklist",
      "x": 700,
-     "y": 300,
+     "y": 400,
      "w": 560,
      "items": [
       "Alex",
@@ -3008,7 +3027,7 @@
      "color": "#ffd54a",
      "outline": "#1f1d1a",
      "x": 700,
-     "y": 160,
+     "y": 120,
      "in": "@lists"
     },
     {
@@ -3313,55 +3332,55 @@
      "type": "text",
      "text": "SHAKING",
      "font": "title",
-     "size": 64,
+     "size": 60,
      "color": "#ff7043",
      "outline": "#1f1d1a",
-     "x": 900,
-     "y": 160,
+     "x": 760,
+     "y": 130,
      "in": "@shaking"
     },
     {
      "type": "text",
      "text": "POUNDING RAIN",
      "font": "title",
-     "size": 64,
+     "size": 60,
      "color": "#4fc3f7",
      "outline": "#1f1d1a",
-     "x": 900,
-     "y": 250,
+     "x": 760,
+     "y": 210,
      "in": "@pounding"
     },
     {
      "type": "text",
      "text": "BAD COFFEE",
      "font": "title",
-     "size": 64,
+     "size": 60,
      "color": "#ffffff",
      "outline": "#1f1d1a",
-     "x": 900,
-     "y": 340,
+     "x": 760,
+     "y": 290,
      "in": "@coffee"
     },
     {
      "type": "text",
      "text": "A MOMENT OF CALM",
      "font": "title",
-     "size": 64,
+     "size": 60,
      "color": "#ffd54a",
      "outline": "#1f1d1a",
-     "x": 900,
-     "y": 430,
+     "x": 760,
+     "y": 370,
      "in": "@calm"
     },
     {
      "type": "text",
      "text": "DATA THAT SAVES LIVES",
      "font": "title",
-     "size": 64,
+     "size": 60,
      "color": "#66bb6a",
      "outline": "#1f1d1a",
-     "x": 900,
-     "y": 520,
+     "x": 760,
+     "y": 450,
      "in": "@save"
     }
    ]
@@ -3425,7 +3444,7 @@
      "size": 100,
      "color": "#ffd54a",
      "outline": "#1f1d1a",
-     "x": 1000,
+     "x": 1180,
      "y": 640,
      "in": "@ride"
     },
@@ -3436,7 +3455,7 @@
      "size": 60,
      "color": "#ffffff",
      "outline": "#1f1d1a",
-     "x": 1000,
+     "x": 1180,
      "y": 770,
      "in": "@comments"
     }
