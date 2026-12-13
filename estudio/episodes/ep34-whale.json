@@ -199,7 +199,7 @@
      "x": 960,
      "y": 170,
      "in": "@actually",
-     "out": "@scooped"
+     "out": "@2021"
     },
     {
      "type": "guy",
@@ -428,7 +428,7 @@
      "color": "#ffffff",
      "outline": "#1f1d1a",
      "x": 960,
-     "y": 900,
+     "y": 720,
      "in": "@going"
     }
    ]
@@ -539,7 +539,7 @@
      "color": "#e53935",
      "outline": "#1f1d1a",
      "x": 1420,
-     "y": 860,
+     "y": 780,
      "in": "@no"
     }
    ]
@@ -630,7 +630,7 @@
      "color": "#ffffff",
      "outline": "#1f1d1a",
      "x": 960,
-     "y": 900,
+     "y": 820,
      "in": "@sieve"
     }
    ]
@@ -917,7 +917,7 @@
      "color": "#ffd54a",
      "outline": "#1f1d1a",
      "x": 1500,
-     "y": 860,
+     "y": 790,
      "in": "@narrow",
      "out": "@opens"
     },
@@ -1062,7 +1062,7 @@
      "color": "#ffffff",
      "outline": "#1f1d1a",
      "x": 960,
-     "y": 900,
+     "y": 140,
      "in": "@tongue"
     }
    ]
@@ -1345,7 +1345,7 @@
      "color": "#ffffff",
      "outline": "#1f1d1a",
      "x": 1650,
-     "y": 520,
+     "y": 390,
      "in": "@adult"
     }
    ]
@@ -3380,7 +3380,7 @@
      "size": 70,
      "color": "#ffd54a",
      "outline": "#1f1d1a",
-     "x": 900,
+     "x": 1150,
      "y": 140,
      "in": "@humpback"
     },
@@ -3391,7 +3391,7 @@
      "size": 64,
      "color": "#ffffff",
      "outline": "#1f1d1a",
-     "x": 900,
+     "x": 1150,
      "y": 240,
      "in": "@scary"
     },
@@ -3402,7 +3402,7 @@
      "size": 80,
      "color": "#66bb6a",
      "outline": "#1f1d1a",
-     "x": 900,
+     "x": 1150,
      "y": 340,
      "in": "@spat"
     },
@@ -3413,8 +3413,8 @@
      "size": 64,
      "color": "#ff7043",
      "outline": "#1f1d1a",
-     "x": 900,
-     "y": 900,
+     "x": 1150,
+     "y": 440,
      "in": "@sperm"
     }
    ]
@@ -3478,7 +3478,7 @@
      "color": "#ffd54a",
      "outline": "#1f1d1a",
      "x": 1100,
-     "y": 760,
+     "y": 200,
      "in": "@swimming"
     },
     {
@@ -3489,7 +3489,7 @@
      "color": "#ffffff",
      "outline": "#1f1d1a",
      "x": 1100,
-     "y": 890,
+     "y": 320,
      "in": "@comments"
     }
    ]
