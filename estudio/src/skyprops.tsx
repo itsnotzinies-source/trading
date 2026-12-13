@@ -108,3 +108,48 @@ export const GlassRoof: PropFC = ({it, lt, k}) => {
     </g>
   );
 };
+
+// ---------------- gato; (0,0) = pés (de pé) ou centro do corpo (spread = a cair de patas abertas). size, dir, color, spread ----------------
+export const Cat: PropFC = ({it, t, k}) => {
+  const s = num(it.size, 1);
+  const dir = num(it.dir, 1) < 0 ? -1 : 1;
+  const col = str(it.color, '#ffb74d');
+  const spread = !!it.spread;
+  const by = spread ? 0 : -70;
+  const wag = Math.sin(t * 3) * 10;
+  const legs: [number, number, number, number][] = spread
+    ? [[50, by + 20, 120, by + 70], [30, by + 25, 70, by + 95], [-50, by + 20, -120, by + 70], [-30, by + 25, -70, by + 95]]
+    : [[50, by + 25, 55, 0], [30, by + 28, 28, 0], [-45, by + 25, -50, 0], [-25, by + 28, -22, 0]];
+  return (
+    <g transform={`scale(${s * dir} ${s})`}>
+      <path d={`M -75 ${by - 5} Q -130 ${by - 40} ${-115 + wag} ${by - 110}`} fill="none" stroke={INK} strokeWidth={14} strokeLinecap="round" />
+      <path d={`M -75 ${by - 5} Q -130 ${by - 40} ${-115 + wag} ${by - 110}`} fill="none" stroke={col} strokeWidth={8} strokeLinecap="round" />
+      {legs.map(([x1, y1, x2, y2], i) => (
+        <line key={i} x1={x1} y1={y1} x2={x2} y2={y2} stroke={INK} strokeWidth={9} strokeLinecap="round" />
+      ))}
+      <RPath d={`M -85 ${by} A 85 40 0 1 0 85 ${by} A 85 40 0 1 0 -85 ${by} Z`} o={SOLID(col, {strokeWidth: 4.5})} k={k} />
+      <RPath d={`M 64 ${by - 62} L 74 ${by - 104} L 92 ${by - 72} Z`} o={SOLID(col, {strokeWidth: 4})} k={k + 1} />
+      <RPath d={`M 104 ${by - 72} L 124 ${by - 104} L 128 ${by - 60} Z`} o={SOLID(col, {strokeWidth: 4})} k={k + 2} />
+      <RPath d={`M 58 ${by - 40} A 38 34 0 1 0 134 ${by - 40} A 38 34 0 1 0 58 ${by - 40} Z`} o={SOLID(col, {strokeWidth: 4.5})} k={k + 3} />
+      {spread ? (
+        <>
+          <circle cx={88} cy={by - 46} r={7} fill="#fff" stroke={INK} strokeWidth={2.5} />
+          <circle cx={112} cy={by - 46} r={7} fill="#fff" stroke={INK} strokeWidth={2.5} />
+          <circle cx={100} cy={by - 26} r={6} fill={INK} />
+        </>
+      ) : (
+        <>
+          <circle cx={90} cy={by - 46} r={4} fill={INK} />
+          <circle cx={112} cy={by - 46} r={4} fill={INK} />
+          <path d={`M 98 ${by - 34} q 3 4 6 0`} fill="none" stroke={INK} strokeWidth={2.5} />
+        </>
+      )}
+      {[[-8, -2], [0, 0], [8, 2]].map(([dy, d2], i) => (
+        <g key={`w${i}`}>
+          <line x1={84} y1={by - 32 + dy} x2={50} y2={by - 34 + dy * 2 + d2} stroke={INK} strokeWidth={2} />
+          <line x1={116} y1={by - 32 + dy} x2={150} y2={by - 34 + dy * 2 + d2} stroke={INK} strokeWidth={2} />
+        </g>
+      ))}
+    </g>
+  );
+};
