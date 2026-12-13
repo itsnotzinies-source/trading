@@ -991,7 +991,7 @@
      "size": 80,
      "color": "#ffd54a",
      "outline": "#1f1d1a",
-     "x": 960,
+     "x": 650,
      "y": 160,
      "in": "@hopeless"
     }
@@ -1118,7 +1118,7 @@
     {
      "type": "checklist",
      "x": 1250,
-     "y": 460,
+     "y": 580,
      "w": 520,
      "items": [
       "Glasses",
@@ -1259,6 +1259,129 @@
    ]
   },
   {
+   "id": "i11b",
+   "say": "On some Pacific and Indian Ocean islands, you might meet the coconut crab, the largest crab that lives on land. Its legs can span about a meter, and its claws are strong enough to crack open a coconut. It's an incredible animal to see, but keep your fingers well away from those claws.",
+   "bg": "beach",
+   "ground": 900,
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.08
+   },
+   "sfx": [
+    {
+     "at": "@coconut",
+     "name": "pop",
+     "vol": 0.45
+    },
+    {
+     "at": "@largest",
+     "name": "boing",
+     "vol": 0.45
+    },
+    {
+     "at": "@meter",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@crack",
+     "name": "knock",
+     "vol": 0.5
+    },
+    {
+     "at": "@fingers",
+     "name": "wrong",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "palm",
+     "x": 1550,
+     "y": 900,
+     "in": 0
+    },
+    {
+     "type": "crab",
+     "x": 900,
+     "y": 900,
+     "s": 2.6,
+     "color": "#c0392b",
+     "walk": true,
+     "in": "@coconut"
+    },
+    {
+     "type": "text",
+     "text": "COCONUT CRAB",
+     "font": "title",
+     "size": 100,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 220,
+     "in": "@coconut",
+     "out": "@meter"
+    },
+    {
+     "type": "text",
+     "text": "~1 M LEG SPAN",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 220,
+     "in": "@meter",
+     "out": "@crack"
+    },
+    {
+     "type": "coconut",
+     "x": 1250,
+     "y": 860,
+     "r": 50,
+     "in": "@crack"
+    },
+    {
+     "type": "text",
+     "text": "CRACKS COCONUTS",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 220,
+     "in": "@crack",
+     "out": "@fingers"
+    },
+    {
+     "type": "text",
+     "text": "MIND YOUR FINGERS!",
+     "font": "title",
+     "size": 90,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 220,
+     "in": "@fingers"
+    },
+    {
+     "type": "guy",
+     "x": 420,
+     "y": 900,
+     "pose": "stand",
+     "face": "wow",
+     "keys": [
+      {
+       "at": "@fingers",
+       "pose": "scared",
+       "face": "scared"
+      }
+     ],
+     "shirt": "#90a4ae"
+    }
+   ]
+  },
+  {
    "id": "i12",
    "say": "But be careful what you eat. Some tropical reef fish carry a toxin called ciguatera that cooking doesn't destroy. Pretty cone shells can hide a venomous snail. And never eat plants or berries you don't recognize. On a desert island, food poisoning could be the end of you.",
    "bg": "reef",
@@ -1362,7 +1485,7 @@
      "color": "#ffd54a",
      "outline": "#1f1d1a",
      "x": 960,
-     "y": 880,
+     "y": 760,
      "in": "@berries"
     }
    ]
@@ -1442,7 +1565,7 @@
     {
      "type": "plane",
      "x": -200,
-     "y": 220,
+     "y": 100,
      "s": 0.6,
      "in": "@pilot",
      "to": [
