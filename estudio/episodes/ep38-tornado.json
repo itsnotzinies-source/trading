@@ -2699,6 +2699,83 @@
    ]
   },
   {
+   "id": "t22b",
+   "bg": "storm",
+   "ground": 900,
+   "say": "Tornadoes can form over water too, and then they're called waterspouts. Most are fairly weak, and form in calm weather. But some are true tornadoes that happen to be over a lake or the sea, and they can be just as dangerous, especially if they move ashore.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@water",
+     "name": "splash",
+     "vol": 0.45
+    },
+    {
+     "at": "@waterspouts",
+     "name": "whoosh",
+     "vol": 0.45
+    },
+    {
+     "at": "@weak",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@true",
+     "name": "rumble",
+     "vol": 0.45
+    },
+    {
+     "at": "@ashore",
+     "name": "alarm",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "tornado",
+     "x": 1200,
+     "y": 640,
+     "h": 520,
+     "w": 160,
+     "color": "#b0bec5",
+     "in": "@water"
+    },
+    {
+     "type": "sea",
+     "x": 960,
+     "y": 640,
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "WATERSPOUT",
+     "font": "title",
+     "size": 110,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 700,
+     "y": 260,
+     "in": "@waterspouts",
+     "out": "@true"
+    },
+    {
+     "type": "text",
+     "text": "SOMETIMES A REAL TORNADO",
+     "font": "title",
+     "size": 64,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 600,
+     "y": 380,
+     "in": "@true"
+    }
+   ]
+  },
+  {
    "id": "t23",
    "bg": "storm",
    "ground": 900,
