@@ -1,0 +1,3622 @@
+{
+ "id": "ep49-hibernate",
+ "title": "What If Humans Could Hibernate?",
+ "voice": "am_michael",
+ "speed": 1.05,
+ "accent": "#81d4fa",
+ "captions": "long",
+ "music": {
+  "mood": "chill",
+  "seed": 349,
+  "vol": 0.07
+ },
+ "scenes": [
+  {
+   "id": "c01",
+   "bg": "bedroom",
+   "ground": 900,
+   "say": "It's November. Instead of digging out your winter coat, you eat an enormous meal, crawl into bed, and drift off. When you finally open your eyes, the snow is melting and it's spring. You slept through the entire winter. What if humans could hibernate?",
+   "cam": {
+    "z0": 1.1,
+    "z1": 1.0
+   },
+   "sfx": [
+    {
+     "at": "@November",
+     "name": "chime",
+     "vol": 0.4
+    },
+    {
+     "at": "@enormous",
+     "name": "pop",
+     "vol": 0.45
+    },
+    {
+     "at": "@crawl",
+     "name": "swish",
+     "vol": 0.4
+    },
+    {
+     "at": "@drift",
+     "name": "snore",
+     "vol": 0.4
+    },
+    {
+     "at": "@spring",
+     "name": "chirp",
+     "vol": 0.45
+    },
+    {
+     "at": "@hibernate",
+     "name": "drumroll",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "window",
+     "x": 1450,
+     "y": 420,
+     "sky": "storm",
+     "in": 0,
+     "out": "@spring",
+     "exit": "none"
+    },
+    {
+     "type": "window",
+     "x": 1450,
+     "y": 420,
+     "sky": "day",
+     "in": "@spring",
+     "enter": "none"
+    },
+    {
+     "type": "calendar",
+     "x": 420,
+     "y": 380,
+     "text": "NOV",
+     "top": "2026",
+     "in": 0,
+     "out": "@spring",
+     "exit": "none"
+    },
+    {
+     "type": "calendar",
+     "x": 420,
+     "y": 380,
+     "text": "MAR",
+     "top": "2027",
+     "in": "@spring",
+     "enter": "none"
+    },
+    {
+     "type": "bed",
+     "x": 860,
+     "y": 900,
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 870,
+     "y": 900,
+     "pose": "lieAwake",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@drift",
+       "pose": "lieAwake",
+       "face": "asleep"
+      },
+      {
+       "at": "@spring",
+       "pose": "lieAwake",
+       "face": "sleepy"
+      }
+     ],
+     "in": 0
+    },
+    {
+     "type": "zzz",
+     "x": 1060,
+     "y": 600,
+     "in": "@drift",
+     "out": "@spring"
+    },
+    {
+     "type": "text",
+     "text": "WHAT IF HUMANS\nCOULD HIBERNATE?",
+     "font": "title",
+     "size": 84,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@hibernate"
+    }
+   ]
+  },
+  {
+   "id": "c02",
+   "bg": "blue",
+   "say": "In this video, we'll find out what hibernation really does to a body, meet the animals that are champions at it, work out how much you'd need to eat first, discover why hibernators wake up just to sleep, and see why space agencies dream of putting astronauts into a deep winter sleep.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@body",
+     "name": "heartbeat",
+     "vol": 0.4
+    },
+    {
+     "at": "@champions",
+     "name": "cheer",
+     "vol": 0.4
+    },
+    {
+     "at": "@eat",
+     "name": "pop",
+     "vol": 0.45
+    },
+    {
+     "at": "@sleep",
+     "name": "snore",
+     "vol": 0.4
+    },
+    {
+     "at": "@space",
+     "name": "whoosh",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "guy",
+     "x": 450,
+     "y": 900,
+     "pose": "present",
+     "face": "excited",
+     "in": 0
+    },
+    {
+     "type": "heartmonitor",
+     "x": 1300,
+     "y": 560,
+     "w": 480,
+     "h": 260,
+     "bpm": 8,
+     "bpmFrom": 70,
+     "bpmDur": 3,
+     "in": "@body",
+     "out": "@champions"
+    },
+    {
+     "type": "bear",
+     "x": 1300,
+     "y": 860,
+     "size": 0.7,
+     "sleep": true,
+     "in": "@champions",
+     "out": "@eat"
+    },
+    {
+     "type": "text",
+     "text": "CHAMPION SLEEPERS",
+     "font": "title",
+     "size": 80,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 240,
+     "in": "@champions",
+     "out": "@eat"
+    },
+    {
+     "type": "text",
+     "text": "HOW MUCH FOOD?",
+     "font": "title",
+     "size": 90,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 240,
+     "in": "@eat",
+     "out": "@sleep"
+    },
+    {
+     "type": "text",
+     "text": "WAKING UP\nTO SLEEP?!",
+     "font": "title",
+     "size": 90,
+     "color": "#ce93d8",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 260,
+     "in": "@sleep",
+     "out": "@space"
+    },
+    {
+     "type": "torporpod",
+     "x": 1300,
+     "y": 820,
+     "in": "@space",
+     "label": "CREW 1"
+    },
+    {
+     "type": "guy",
+     "x": 1300,
+     "y": 800,
+     "pose": "lie",
+     "face": "asleep",
+     "in": 0
+    },
+    {
+     "type": "torporpod",
+     "x": 1300,
+     "y": 820,
+     "front": true,
+     "frost": 0.4,
+     "in": "@space"
+    },
+    {
+     "type": "text",
+     "text": "SPACE SLEEP",
+     "font": "title",
+     "size": 100,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 240,
+     "in": "@space"
+    }
+   ]
+  },
+  {
+   "id": "c03",
+   "bg": "paper",
+   "ground": 900,
+   "say": "First, hibernation isn't just a really long nap. It's more like a power-saving mode for the whole body. Body temperature drops, the heartbeat and breathing slow down dramatically, and the body burns only a tiny fraction of its usual energy, for days, weeks, or even months.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@nap",
+     "name": "snore",
+     "vol": 0.4
+    },
+    {
+     "at": "@power",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@temperature",
+     "name": "freeze",
+     "vol": 0.4
+    },
+    {
+     "at": "@heartbeat",
+     "name": "heartbeat",
+     "vol": 0.45
+    },
+    {
+     "at": "@fraction",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@months",
+     "name": "clock",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "battery",
+     "x": 520,
+     "y": 560,
+     "in": "@power"
+    },
+    {
+     "type": "thermo",
+     "x": 960,
+     "y": 760,
+     "from": 0.8,
+     "to": 0.25,
+     "dur": 3,
+     "in": "@temperature"
+    },
+    {
+     "type": "heartmonitor",
+     "x": 1450,
+     "y": 520,
+     "w": 480,
+     "h": 260,
+     "bpm": 6,
+     "bpmFrom": 70,
+     "bpmDur": 4,
+     "in": "@heartbeat"
+    },
+    {
+     "type": "text",
+     "text": "NOT A NAP",
+     "font": "title",
+     "size": 100,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 180,
+     "in": "@nap",
+     "out": "@power"
+    },
+    {
+     "type": "text",
+     "text": "POWER-SAVING MODE",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 180,
+     "in": "@power"
+    }
+   ]
+  },
+  {
+   "id": "c04",
+   "bg": "snow",
+   "ground": 900,
+   "say": "The champion is the Arctic ground squirrel. During hibernation, its body temperature can drop below freezing, to around minus three degrees Celsius, without the animal turning into ice. Its heart slows from hundreds of beats per minute to fewer than ten.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.08
+   },
+   "sfx": [
+    {
+     "at": "@champion",
+     "name": "cheer",
+     "vol": 0.4
+    },
+    {
+     "at": "@Arctic",
+     "name": "chirp",
+     "vol": 0.4
+    },
+    {
+     "at": "@freezing",
+     "name": "freeze",
+     "vol": 0.5
+    },
+    {
+     "at": "@minus",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@hundreds",
+     "name": "heartbeat",
+     "vol": 0.45
+    },
+    {
+     "at": "@ten",
+     "name": "tick",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "squirrel",
+     "x": 520,
+     "y": 900,
+     "size": 1.6,
+     "in": "@Arctic",
+     "out": "@freezing",
+     "exit": "none"
+    },
+    {
+     "type": "squirrel",
+     "x": 520,
+     "y": 900,
+     "size": 1.6,
+     "curled": true,
+     "frost": true,
+     "in": "@freezing",
+     "enter": "none"
+    },
+    {
+     "type": "heartmonitor",
+     "x": 1380,
+     "y": 520,
+     "w": 520,
+     "h": 280,
+     "bpm": 6,
+     "bpmFrom": 240,
+     "bpmDur": 4,
+     "in": "@hundreds"
+    },
+    {
+     "type": "text",
+     "text": "ARCTIC GROUND\nSQUIRREL",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1380,
+     "y": 230,
+     "in": "@Arctic",
+     "out": "@minus"
+    },
+    {
+     "type": "text",
+     "text": "BODY: −3°C",
+     "font": "title",
+     "size": 100,
+     "color": "#81d4fa",
+     "outline": "#1f1d1a",
+     "x": 1380,
+     "y": 220,
+     "in": "@minus",
+     "out": "@hundreds"
+    }
+   ]
+  },
+  {
+   "id": "c05",
+   "bg": "snow",
+   "ground": 900,
+   "say": "Bears do it differently. Their body temperature only drops a few degrees, but they can go for months without eating, drinking, peeing, or pooping. Instead of getting rid of waste, their bodies recycle it, turning it back into useful protein. Some bears stay in their dens for more than half the year.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@Bears",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@few",
+     "name": "freeze",
+     "vol": 0.35
+    },
+    {
+     "at": "@months",
+     "name": "clock",
+     "vol": 0.4
+    },
+    {
+     "at": "@pooping",
+     "name": "boing",
+     "vol": 0.45
+    },
+    {
+     "at": "@recycle",
+     "name": "magic",
+     "vol": 0.45
+    },
+    {
+     "at": "@protein",
+     "name": "sparkle",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "den",
+     "x": 700,
+     "y": 900,
+     "in": 0
+    },
+    {
+     "type": "bear",
+     "x": 700,
+     "y": 900,
+     "size": 0.7,
+     "sleep": true,
+     "in": 0
+    },
+    {
+     "type": "checklist",
+     "x": 1180,
+     "y": 260,
+     "w": 620,
+     "items": [
+      "No eating",
+      "No drinking",
+      "No peeing",
+      "No pooping"
+     ],
+     "step": 0.9,
+     "in": "@eating"
+    },
+    {
+     "type": "text",
+     "text": "WASTE → PROTEIN",
+     "font": "title",
+     "size": 70,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 1480,
+     "y": 760,
+     "in": "@recycle"
+    }
+   ]
+  },
+  {
+   "id": "c06",
+   "bg": "wild",
+   "ground": 900,
+   "say": "Even more amazing, bears come out in spring with their muscles and bones still strong. If a person stayed in bed for months, they would lose a lot of muscle and bone. That's why scientists study bears, hoping to help patients stuck in bed and astronauts in space.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@amazing",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@spring",
+     "name": "chirp",
+     "vol": 0.4
+    },
+    {
+     "at": "@strong",
+     "name": "cheer",
+     "vol": 0.4
+    },
+    {
+     "at": "@lose",
+     "name": "wrong",
+     "vol": 0.45
+    },
+    {
+     "at": "@scientists",
+     "name": "think",
+     "vol": 0.35
+    },
+    {
+     "at": "@astronauts",
+     "name": "whoosh",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "bear",
+     "x": 600,
+     "y": 900,
+     "walk": true,
+     "in": "@spring",
+     "to": [
+      {
+       "at": "@spring",
+       "x": 300
+      },
+      {
+       "at": "@strong+1",
+       "x": 640
+      }
+     ]
+    },
+    {
+     "type": "bed",
+     "x": 1350,
+     "y": 900,
+     "in": "@person"
+    },
+    {
+     "type": "guy",
+     "x": 1360,
+     "y": 900,
+     "pose": "lieAwake",
+     "face": "tired",
+     "in": "@person"
+    },
+    {
+     "type": "text",
+     "text": "STILL STRONG!",
+     "font": "title",
+     "size": 90,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 600,
+     "y": 300,
+     "in": "@strong",
+     "out": "@scientists"
+    },
+    {
+     "type": "text",
+     "text": "MUSCLE + BONE LOSS",
+     "font": "title",
+     "size": 70,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 380,
+     "in": "@lose",
+     "out": "@scientists"
+    },
+    {
+     "type": "text",
+     "text": "BEARS COULD\nHELP US",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 260,
+     "in": "@scientists"
+    }
+   ]
+  },
+  {
+   "id": "c07",
+   "bg": "grassland",
+   "ground": 900,
+   "say": "And here's a surprise. At least one of our primate cousins hibernates. The fat-tailed dwarf lemur of Madagascar curls up inside tree holes for up to seven months a year, living off fat it stores in its tail. If a primate can do it, maybe the ability isn't so far from us.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "sfx": [
+    {
+     "at": "@surprise",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@primate",
+     "name": "chirp",
+     "vol": 0.4
+    },
+    {
+     "at": "@lemur",
+     "name": "pop",
+     "vol": 0.45
+    },
+    {
+     "at": "@seven",
+     "name": "clock",
+     "vol": 0.4
+    },
+    {
+     "at": "@tail",
+     "name": "boing",
+     "vol": 0.45
+    },
+    {
+     "at": "@far",
+     "name": "think",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "jungletree",
+     "x": 520,
+     "y": 900,
+     "in": 0
+    },
+    {
+     "type": "lemur",
+     "x": 1050,
+     "y": 900,
+     "size": 1.6,
+     "fat": 1,
+     "fatFrom": 0.2,
+     "fatDur": 2,
+     "in": "@lemur",
+     "out": "@seven",
+     "exit": "none"
+    },
+    {
+     "type": "lemur",
+     "x": 1050,
+     "y": 900,
+     "size": 1.6,
+     "fat": 1,
+     "sleep": true,
+     "in": "@seven",
+     "enter": "none"
+    },
+    {
+     "type": "guy",
+     "x": 1550,
+     "y": 900,
+     "pose": "stand",
+     "face": "wow",
+     "keys": [
+      {
+       "at": "@far",
+       "pose": "think",
+       "face": "think"
+      }
+     ],
+     "dir": -1,
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "FAT-TAILED\nDWARF LEMUR",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1050,
+     "y": 260,
+     "in": "@lemur",
+     "out": "@seven"
+    },
+    {
+     "type": "text",
+     "text": "UP TO 7 MONTHS",
+     "font": "title",
+     "size": 86,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 1050,
+     "y": 240,
+     "in": "@seven",
+     "out": "@far"
+    },
+    {
+     "type": "text",
+     "text": "A PRIMATE!",
+     "font": "title",
+     "size": 100,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1050,
+     "y": 240,
+     "in": "@far"
+    }
+   ]
+  },
+  {
+   "id": "c07b",
+   "bg": "grassland",
+   "ground": 900,
+   "say": "Hibernation also has a little cousin called torpor, a shorter shutdown that can last just a few hours. Some hummingbirds go into torpor every single night. One species in the Andes was measured cooling its body to just over three degrees Celsius overnight, then warming back up by morning.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "sfx": [
+    {
+     "at": "@cousin",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@hours",
+     "name": "clock",
+     "vol": 0.4
+    },
+    {
+     "at": "@hummingbirds",
+     "name": "chirp",
+     "vol": 0.45
+    },
+    {
+     "at": "@night",
+     "name": "snore",
+     "vol": 0.4
+    },
+    {
+     "at": "@three",
+     "name": "freeze",
+     "vol": 0.45
+    },
+    {
+     "at": "@morning",
+     "name": "chirp",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "flower",
+     "x": 520,
+     "y": 900,
+     "in": 0
+    },
+    {
+     "type": "flower",
+     "x": 700,
+     "y": 900,
+     "in": 0,
+     "color": "#f06292"
+    },
+    {
+     "type": "bird",
+     "x": 860,
+     "y": 560,
+     "in": "@hummingbirds",
+     "to": [
+      {
+       "at": "@hummingbirds",
+       "x": 860,
+       "y": 560
+      },
+      {
+       "at": "@night",
+       "x": 620,
+       "y": 640
+      }
+     ]
+    },
+    {
+     "type": "shade",
+     "color": "#1a237e",
+     "opacity": 0.45,
+     "in": "@night",
+     "out": "@morning"
+    },
+    {
+     "type": "thermo",
+     "x": 1500,
+     "y": 760,
+     "from": 0.8,
+     "to": 0.1,
+     "dur": 3,
+     "in": "@three",
+     "out": "@morning",
+     "exit": "none"
+    },
+    {
+     "type": "thermo",
+     "x": 1500,
+     "y": 760,
+     "from": 0.1,
+     "to": 0.8,
+     "dur": 2,
+     "in": "@morning",
+     "enter": "none"
+    },
+    {
+     "type": "text",
+     "text": "TORPOR",
+     "font": "title",
+     "size": 110,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1100,
+     "y": 220,
+     "in": "@cousin",
+     "out": "@three"
+    },
+    {
+     "type": "text",
+     "text": "~3°C OVERNIGHT",
+     "font": "title",
+     "size": 96,
+     "color": "#81d4fa",
+     "outline": "#1f1d1a",
+     "x": 1100,
+     "y": 220,
+     "in": "@three"
+    }
+   ]
+  },
+  {
+   "id": "c08",
+   "bg": "snow",
+   "ground": 900,
+   "say": "Humans can't hibernate. But cold bodies can survive surprising things. In 1999, a skier in Norway was trapped under ice in freezing water. Her body cooled to just under fourteen degrees Celsius, and her heart stopped. Yet doctors slowly warmed her up, and she recovered.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@surprising",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@trapped",
+     "name": "splash",
+     "vol": 0.45
+    },
+    {
+     "at": "@fourteen",
+     "name": "freeze",
+     "vol": 0.5
+    },
+    {
+     "at": "@stopped",
+     "name": "wrong",
+     "vol": 0.45
+    },
+    {
+     "at": "@warmed",
+     "name": "sparkle",
+     "vol": 0.45
+    },
+    {
+     "at": "@recovered",
+     "name": "cheer",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "thermo",
+     "x": 520,
+     "y": 760,
+     "from": 0.7,
+     "to": 0.12,
+     "dur": 4,
+     "in": "@trapped"
+    },
+    {
+     "type": "heartmonitor",
+     "x": 1300,
+     "y": 500,
+     "w": 520,
+     "h": 280,
+     "bpm": 1,
+     "bpmFrom": 60,
+     "bpmDur": 2,
+     "in": "@stopped",
+     "out": "@warmed",
+     "exit": "none"
+    },
+    {
+     "type": "heartmonitor",
+     "x": 1300,
+     "y": 500,
+     "w": 520,
+     "h": 280,
+     "bpm": 72,
+     "bpmFrom": 20,
+     "bpmDur": 3,
+     "in": "@warmed",
+     "enter": "none"
+    },
+    {
+     "type": "text",
+     "text": "BODY: ~13.7°C",
+     "font": "title",
+     "size": 80,
+     "color": "#81d4fa",
+     "outline": "#1f1d1a",
+     "x": 520,
+     "y": 260,
+     "in": "@fourteen"
+    },
+    {
+     "type": "text",
+     "text": "SHE RECOVERED!",
+     "font": "title",
+     "size": 80,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 820,
+     "in": "@recovered"
+    }
+   ]
+  },
+  {
+   "id": "c09",
+   "bg": "room",
+   "ground": 900,
+   "say": "Doctors already use cold on purpose. After some cardiac arrests, they gently cool patients by a few degrees to protect the brain. And during certain complicated surgeries, they cool the body much more, which slows everything down and buys them precious time.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@purpose",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@cool",
+     "name": "freeze",
+     "vol": 0.45
+    },
+    {
+     "at": "@brain",
+     "name": "think",
+     "vol": 0.4
+    },
+    {
+     "at": "@surgeries",
+     "name": "tick",
+     "vol": 0.4
+    },
+    {
+     "at": "@time",
+     "name": "clock",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "bed",
+     "x": 700,
+     "y": 900,
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 710,
+     "y": 900,
+     "pose": "lieAwake",
+     "face": "asleep",
+     "in": 0
+    },
+    {
+     "type": "heartmonitor",
+     "x": 1350,
+     "y": 470,
+     "w": 440,
+     "h": 240,
+     "bpm": 50,
+     "in": 0
+    },
+    {
+     "type": "snowfall",
+     "x": 700,
+     "y": 600,
+     "w": 600,
+     "h": 500,
+     "n": 18,
+     "in": "@cool",
+     "out": "@surgeries"
+    },
+    {
+     "type": "brain",
+     "x": 1350,
+     "y": 790,
+     "s": 0.6,
+     "in": "@brain",
+     "out": "@surgeries"
+    },
+    {
+     "type": "text",
+     "text": "COOLING PROTECTS\nTHE BRAIN",
+     "font": "title",
+     "size": 76,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@brain",
+     "out": "@surgeries"
+    },
+    {
+     "type": "text",
+     "text": "COLD BUYS TIME",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@time"
+    }
+   ]
+  },
+  {
+   "id": "c09b",
+   "bg": "room",
+   "ground": 900,
+   "say": "Some doctors have pushed this even further. In an experimental trial in the United States, surgeons have tested rapidly cooling some patients with severe injuries to around ten to fifteen degrees Celsius. The idea is to pause the body for a while, buying extra time to stop the bleeding.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@further",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@experimental",
+     "name": "think",
+     "vol": 0.4
+    },
+    {
+     "at": "@cooling",
+     "name": "freeze",
+     "vol": 0.5
+    },
+    {
+     "at": "@fifteen",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@pause",
+     "name": "freeze",
+     "vol": 0.45
+    },
+    {
+     "at": "@bleeding",
+     "name": "heartbeat",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "bed",
+     "x": 700,
+     "y": 900,
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 710,
+     "y": 900,
+     "pose": "lieAwake",
+     "face": "asleep",
+     "in": 0
+    },
+    {
+     "type": "thermo",
+     "x": 1300,
+     "y": 760,
+     "from": 0.75,
+     "to": 0.15,
+     "dur": 4,
+     "in": "@cooling"
+    },
+    {
+     "type": "clock",
+     "x": 1600,
+     "y": 420,
+     "r": 110,
+     "in": "@pause"
+    },
+    {
+     "type": "text",
+     "text": "EXPERIMENTAL",
+     "font": "title",
+     "size": 96,
+     "color": "#ce93d8",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@experimental",
+     "out": "@fifteen"
+    },
+    {
+     "type": "text",
+     "text": "10–15°C",
+     "font": "title",
+     "size": 110,
+     "color": "#81d4fa",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@fifteen",
+     "out": "@pause"
+    },
+    {
+     "type": "text",
+     "text": "\"PAUSING\" THE BODY",
+     "font": "title",
+     "size": 86,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@pause"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "bg": "paper",
+   "ground": 900,
+   "say": "So let's imagine humans could do it. First, you'd need fuel. Say your body slowed down to about a quarter of its normal energy use. Four months of hibernation would then burn roughly eight kilograms of body fat. So autumn would turn into a serious eating season.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@imagine",
+     "name": "magic",
+     "vol": 0.4
+    },
+    {
+     "at": "@fuel",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@quarter",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@Four",
+     "name": "clock",
+     "vol": 0.4
+    },
+    {
+     "at": "@eight",
+     "name": "drumroll",
+     "vol": 0.45
+    },
+    {
+     "at": "@eating",
+     "name": "pop",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "guy",
+     "x": 500,
+     "y": 900,
+     "pose": "stand",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@eating",
+       "pose": "hold",
+       "face": "love"
+      }
+     ],
+     "hold": "pizza",
+     "in": 0
+    },
+    {
+     "type": "battery",
+     "x": 1350,
+     "y": 300,
+     "s": 0.8,
+     "in": "@quarter",
+     "out": "@eight"
+    },
+    {
+     "type": "text",
+     "text": "25% ENERGY",
+     "font": "title",
+     "size": 80,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 470,
+     "in": "@quarter",
+     "out": "@eight"
+    },
+    {
+     "type": "bignum",
+     "x": 1350,
+     "y": 420,
+     "prefix": "~",
+     "value": 8,
+     "suffix": " KG FAT",
+     "size": 130,
+     "color": "#ff7043",
+     "label": "FOR 4 MONTHS",
+     "in": "@eight"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "bg": "wild",
+   "ground": 900,
+   "say": "Bears are the masters of this. Before winter, a big bear can eat around twenty thousand calories a day, about as much as sixty cheeseburgers, and pack on a thick layer of fat. Scientists call this feeding frenzy hyperphagia. We'd probably just call it autumn.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "sfx": [
+    {
+     "at": "@masters",
+     "name": "cheer",
+     "vol": 0.4
+    },
+    {
+     "at": "@twenty",
+     "name": "drumroll",
+     "vol": 0.45
+    },
+    {
+     "at": "@sixty",
+     "name": "pop",
+     "vol": 0.45
+    },
+    {
+     "at": "@fat",
+     "name": "boing",
+     "vol": 0.45
+    },
+    {
+     "at": "@hyperphagia",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@autumn",
+     "name": "chime",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "bear",
+     "x": 700,
+     "y": 900,
+     "fat": 1,
+     "fatFrom": 0,
+     "fatDur": 5,
+     "in": 0
+    },
+    {
+     "type": "fish",
+     "x": 1150,
+     "y": 820,
+     "in": "@twenty",
+     "out": "@sixty"
+    },
+    {
+     "type": "bignum",
+     "x": 1400,
+     "y": 320,
+     "prefix": "~",
+     "value": 20000,
+     "suffix": " kcal",
+     "size": 100,
+     "color": "#ff7043",
+     "label": "PER DAY",
+     "in": "@twenty",
+     "out": "@hyperphagia"
+    },
+    {
+     "type": "text",
+     "text": "= 60 CHEESEBURGERS",
+     "font": "title",
+     "size": 66,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 520,
+     "in": "@sixty",
+     "out": "@hyperphagia"
+    },
+    {
+     "type": "text",
+     "text": "\"HYPERPHAGIA\"",
+     "font": "title",
+     "size": 86,
+     "color": "#ce93d8",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 320,
+     "in": "@hyperphagia",
+     "out": "@autumn"
+    },
+    {
+     "type": "guy",
+     "x": 1500,
+     "y": 900,
+     "pose": "stand",
+     "face": "grin",
+     "hold": "pizza",
+     "in": "@autumn"
+    },
+    {
+     "type": "text",
+     "text": "\"AUTUMN\"",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 320,
+     "in": "@autumn"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "bg": "bedroom",
+   "ground": 900,
+   "say": "Then you'd find a cool, dark, quiet place. Your hibernation room. As you drift off, your body temperature would sink a few degrees, your breathing would slow to just a few breaths a minute, and your heart would beat slower and slower.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.1
+   },
+   "sfx": [
+    {
+     "at": "@cool",
+     "name": "freeze",
+     "vol": 0.35
+    },
+    {
+     "at": "@room",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@drift",
+     "name": "snore",
+     "vol": 0.45
+    },
+    {
+     "at": "@sink",
+     "name": "freeze",
+     "vol": 0.4
+    },
+    {
+     "at": "@breathing",
+     "name": "snore",
+     "vol": 0.4
+    },
+    {
+     "at": "@slower",
+     "name": "heartbeat",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "bed",
+     "x": 760,
+     "y": 900,
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 770,
+     "y": 900,
+     "pose": "lieAwake",
+     "face": "sleepy",
+     "keys": [
+      {
+       "at": "@drift",
+       "pose": "lieAwake",
+       "face": "asleep"
+      }
+     ],
+     "in": 0
+    },
+    {
+     "type": "zzz",
+     "x": 960,
+     "y": 620,
+     "in": "@drift"
+    },
+    {
+     "type": "thermo",
+     "x": 1650,
+     "y": 760,
+     "from": 0.7,
+     "to": 0.45,
+     "dur": 3,
+     "in": "@sink"
+    },
+    {
+     "type": "heartmonitor",
+     "x": 1350,
+     "y": 380,
+     "w": 460,
+     "h": 240,
+     "bpm": 8,
+     "bpmFrom": 65,
+     "bpmDur": 5,
+     "in": "@sink"
+    },
+    {
+     "type": "text",
+     "text": "HIBERNATION ROOM",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 760,
+     "y": 200,
+     "in": "@room",
+     "out": "@sink"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "bg": "bedroom",
+   "ground": 900,
+   "say": "Waking up wouldn't be like hitting snooze. Hibernating animals take hours to warm back up. They shiver hard and burn a special kind of fat, called brown fat, that works like a built-in heater. You'd probably wake up groggy, hungry, and very, very thirsty.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@snooze",
+     "name": "alarm",
+     "vol": 0.4
+    },
+    {
+     "at": "@hours",
+     "name": "clock",
+     "vol": 0.4
+    },
+    {
+     "at": "@shiver",
+     "name": "freeze",
+     "vol": 0.45
+    },
+    {
+     "at": "@brown",
+     "name": "fire",
+     "vol": 0.45
+    },
+    {
+     "at": "@heater",
+     "name": "fire",
+     "vol": 0.4
+    },
+    {
+     "at": "@thirsty",
+     "name": "splash",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "bed",
+     "x": 760,
+     "y": 900,
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 770,
+     "y": 900,
+     "pose": "lieAwake",
+     "face": "asleep",
+     "keys": [
+      {
+       "at": "@shiver",
+       "pose": "lieAwake",
+       "face": "worried"
+      },
+      {
+       "at": "@groggy",
+       "pose": "lieAwake",
+       "face": "tired"
+      }
+     ],
+     "in": 0
+    },
+    {
+     "type": "clock",
+     "x": 1450,
+     "y": 400,
+     "r": 130,
+     "spin": true,
+     "in": "@hours"
+    },
+    {
+     "type": "text",
+     "text": "HOURS TO WARM UP",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 760,
+     "y": 220,
+     "in": "@hours",
+     "out": "@brown"
+    },
+    {
+     "type": "text",
+     "text": "BROWN FAT =\nBUILT-IN HEATER",
+     "font": "title",
+     "size": 76,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 760,
+     "y": 230,
+     "in": "@brown",
+     "out": "@groggy"
+    },
+    {
+     "type": "text",
+     "text": "GROGGY + THIRSTY",
+     "font": "title",
+     "size": 80,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 760,
+     "y": 220,
+     "in": "@groggy"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "bg": "snow",
+   "ground": 900,
+   "say": "And here's something strange. Ground squirrels don't stay cold all winter. Every week or two, they warm their bodies all the way back up for about a day, then cool down again. These wake-ups use most of the energy they burn all winter. So why do they bother?",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@strange",
+     "name": "think",
+     "vol": 0.4
+    },
+    {
+     "at": "@week",
+     "name": "tick",
+     "vol": 0.4
+    },
+    {
+     "at": "@warm",
+     "name": "fire",
+     "vol": 0.4
+    },
+    {
+     "at": "@cool",
+     "name": "freeze",
+     "vol": 0.4
+    },
+    {
+     "at": "@most",
+     "name": "wrong",
+     "vol": 0.45
+    },
+    {
+     "at": "@bother",
+     "name": "think",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "squirrel",
+     "x": 560,
+     "y": 900,
+     "size": 1.6,
+     "curled": true,
+     "frost": true,
+     "in": 0,
+     "out": "@warm",
+     "exit": "none"
+    },
+    {
+     "type": "squirrel",
+     "x": 560,
+     "y": 900,
+     "size": 1.6,
+     "in": "@warm",
+     "out": "@cool",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "type": "squirrel",
+     "x": 560,
+     "y": 900,
+     "size": 1.6,
+     "curled": true,
+     "frost": true,
+     "in": "@cool",
+     "enter": "none"
+    },
+    {
+     "type": "chart",
+     "x": 1350,
+     "y": 820,
+     "w": 640,
+     "h": 380,
+     "bars": [
+      10,
+      95,
+      10,
+      95,
+      10,
+      95,
+      10
+     ],
+     "colors": [
+      "#4fc3f7",
+      "#ff7043",
+      "#4fc3f7",
+      "#ff7043",
+      "#4fc3f7",
+      "#ff7043",
+      "#4fc3f7"
+     ],
+     "in": "@week"
+    },
+    {
+     "type": "text",
+     "text": "WAKE-UPS EVERY\n1–2 WEEKS",
+     "font": "title",
+     "size": 70,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 260,
+     "in": "@week",
+     "out": "@most"
+    },
+    {
+     "type": "text",
+     "text": "MOST OF THE ENERGY!",
+     "font": "title",
+     "size": 70,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 250,
+     "in": "@most",
+     "out": "@bother"
+    },
+    {
+     "type": "text",
+     "text": "WHY?",
+     "font": "title",
+     "size": 120,
+     "color": "#ce93d8",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 250,
+     "in": "@bother"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "bg": "snow",
+   "ground": 900,
+   "say": "One fascinating idea is that they wake up to sleep. When scientists recorded their brains during these wake-ups, the squirrels went straight into deep, normal sleep, as if being in hibernation had left them sleep-deprived. Hibernation and sleep are not the same thing at all.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.08
+   },
+   "sfx": [
+    {
+     "at": "@fascinating",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@sleep",
+     "name": "snore",
+     "vol": 0.45
+    },
+    {
+     "at": "@brains",
+     "name": "think",
+     "vol": 0.4
+    },
+    {
+     "at": "@deep",
+     "name": "snore",
+     "vol": 0.45
+    },
+    {
+     "at": "@sleep-",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@same",
+     "name": "pop",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "squirrel",
+     "x": 700,
+     "y": 900,
+     "size": 1.8,
+     "in": 0,
+     "out": "@deep",
+     "exit": "none"
+    },
+    {
+     "type": "squirrel",
+     "x": 700,
+     "y": 900,
+     "size": 1.8,
+     "curled": true,
+     "in": "@deep",
+     "enter": "none"
+    },
+    {
+     "type": "zzz",
+     "x": 850,
+     "y": 620,
+     "in": "@deep"
+    },
+    {
+     "type": "brain",
+     "x": 1350,
+     "y": 560,
+     "s": 0.8,
+     "in": "@brains"
+    },
+    {
+     "type": "text",
+     "text": "WAKING UP\nTO SLEEP!",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 250,
+     "in": "@sleep",
+     "out": "@same"
+    },
+    {
+     "type": "text",
+     "text": "HIBERNATION ≠ SLEEP",
+     "font": "title",
+     "size": 76,
+     "color": "#ce93d8",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 250,
+     "in": "@same"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "bg": "street",
+   "ground": 900,
+   "say": "Now imagine a whole country hibernating. In December, streets would empty out. Offices, schools, and shopping malls would go dark. Heating bills would drop, roads would stay empty, and food stores would barely need restocking until spring. Only snowplows and a few delivery trucks would move through the silent, snowy cities.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@country",
+     "name": "chime",
+     "vol": 0.4
+    },
+    {
+     "at": "@empty",
+     "name": "swish",
+     "vol": 0.4
+    },
+    {
+     "at": "@dark",
+     "name": "freeze",
+     "vol": 0.4
+    },
+    {
+     "at": "@Heating",
+     "name": "cash",
+     "vol": 0.45
+    },
+    {
+     "at": "@roads",
+     "name": "whoosh",
+     "vol": 0.35
+    },
+    {
+     "at": "@spring",
+     "name": "chirp",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "skyline",
+     "x": 960,
+     "y": 900,
+     "lit": true,
+     "night": true,
+     "in": 0,
+     "out": "@dark",
+     "exit": "none"
+    },
+    {
+     "type": "skyline",
+     "x": 960,
+     "y": 900,
+     "lit": false,
+     "night": true,
+     "in": "@dark",
+     "enter": "none"
+    },
+    {
+     "type": "snowfall",
+     "x": 960,
+     "y": 540,
+     "n": 40,
+     "in": "@empty"
+    },
+    {
+     "type": "car",
+     "x": 300,
+     "y": 900,
+     "moving": true,
+     "in": 0,
+     "out": "@empty"
+    },
+    {
+     "type": "car",
+     "x": 800,
+     "y": 900,
+     "moving": true,
+     "in": 0,
+     "out": "@empty"
+    },
+    {
+     "type": "car",
+     "x": 1300,
+     "y": 900,
+     "moving": true,
+     "in": 0,
+     "out": "@empty"
+    },
+    {
+     "type": "text",
+     "text": "A SLEEPING COUNTRY",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@country",
+     "out": "@Heating"
+    },
+    {
+     "type": "text",
+     "text": "LOWER BILLS",
+     "font": "title",
+     "size": 100,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@Heating"
+    }
+   ]
+  },
+  {
+   "id": "c17",
+   "bg": "night",
+   "ground": 900,
+   "say": "But someone would have to stay awake. Hospitals, power plants, firefighters, and police can't just switch off for four months. There might be a special winter shift, with volunteers who stay awake and get paid extra, then hibernate the following year.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@awake",
+     "name": "alarm",
+     "vol": 0.35
+    },
+    {
+     "at": "@Hospitals",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@firefighters",
+     "name": "fire",
+     "vol": 0.4
+    },
+    {
+     "at": "@switch",
+     "name": "snap",
+     "vol": 0.4
+    },
+    {
+     "at": "@winter",
+     "name": "chime",
+     "vol": 0.45
+    },
+    {
+     "at": "@extra",
+     "name": "cash",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "powerplant",
+     "x": 420,
+     "y": 900,
+     "in": "@power"
+    },
+    {
+     "type": "guy",
+     "x": 900,
+     "y": 900,
+     "pose": "stand",
+     "face": "determined",
+     "keys": [
+      {
+       "at": "@extra",
+       "pose": "cheer",
+       "face": "happy"
+      }
+     ],
+     "acc": [
+      "helmet"
+     ],
+     "in": "@winter+0.0"
+    },
+    {
+     "type": "guy",
+     "x": 1180,
+     "y": 900,
+     "pose": "stand",
+     "face": "determined",
+     "keys": [
+      {
+       "at": "@extra",
+       "pose": "cheer",
+       "face": "happy"
+      }
+     ],
+     "acc": [
+      "cap"
+     ],
+     "in": "@winter+0.2"
+    },
+    {
+     "type": "guy",
+     "x": 1460,
+     "y": 900,
+     "pose": "stand",
+     "face": "determined",
+     "keys": [
+      {
+       "at": "@extra",
+       "pose": "cheer",
+       "face": "happy"
+      }
+     ],
+     "acc": [
+      "headset"
+     ],
+     "in": "@winter+0.4"
+    },
+    {
+     "type": "text",
+     "text": "THE WINTER SHIFT",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1180,
+     "y": 250,
+     "in": "@winter",
+     "out": "@extra"
+    },
+    {
+     "type": "text",
+     "text": "PAID EXTRA!",
+     "font": "title",
+     "size": 100,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 1180,
+     "y": 250,
+     "in": "@extra"
+    }
+   ]
+  },
+  {
+   "id": "c18",
+   "bg": "snow",
+   "ground": 900,
+   "say": "Our calendar would change too. Winter holidays would probably move to late autumn, as one last big party before bedtime. And the biggest celebration of the year might be Wake-Up Day, when everyone opens their front doors and sees each other again for the first time in months.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@calendar",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@holidays",
+     "name": "chime",
+     "vol": 0.4
+    },
+    {
+     "at": "@party",
+     "name": "cheer",
+     "vol": 0.45
+    },
+    {
+     "at": "@Wake",
+     "name": "drumroll",
+     "vol": 0.45
+    },
+    {
+     "at": "@doors",
+     "name": "knock",
+     "vol": 0.4
+    },
+    {
+     "at": "@again",
+     "name": "cheer",
+     "vol": 0.5
+    }
+   ],
+   "items": [
+    {
+     "type": "calendar",
+     "x": 420,
+     "y": 400,
+     "text": "MAR 1",
+     "top": "WAKE-UP DAY",
+     "in": "@Wake"
+    },
+    {
+     "type": "confetti",
+     "x": 1100,
+     "y": 300,
+     "w": 1200,
+     "in": "@party",
+     "out": "@Wake"
+    },
+    {
+     "type": "guy",
+     "x": 820,
+     "y": 900,
+     "pose": "stand",
+     "face": "sleepy",
+     "keys": [
+      {
+       "at": "@again",
+       "pose": "cheer",
+       "face": "excited"
+      }
+     ],
+     "acc": [
+      "beanie"
+     ],
+     "in": "@doors+0.0"
+    },
+    {
+     "type": "guy",
+     "x": 1120,
+     "y": 900,
+     "pose": "stand",
+     "face": "sleepy",
+     "keys": [
+      {
+       "at": "@again",
+       "pose": "wave",
+       "face": "excited"
+      }
+     ],
+     "acc": [
+      "cap"
+     ],
+     "in": "@doors+0.2"
+    },
+    {
+     "type": "guy",
+     "x": 1420,
+     "y": 900,
+     "pose": "stand",
+     "face": "sleepy",
+     "keys": [
+      {
+       "at": "@again",
+       "pose": "cheer",
+       "face": "excited"
+      }
+     ],
+     "acc": [
+      "bow"
+     ],
+     "in": "@doors+0.4"
+    },
+    {
+     "type": "confetti",
+     "x": 1120,
+     "y": 300,
+     "w": 1200,
+     "in": "@again"
+    },
+    {
+     "type": "text",
+     "text": "LAST PARTY\nBEFORE BED",
+     "font": "title",
+     "size": 80,
+     "color": "#ce93d8",
+     "outline": "#1f1d1a",
+     "x": 1120,
+     "y": 250,
+     "in": "@party",
+     "out": "@Wake"
+    },
+    {
+     "type": "text",
+     "text": "WAKE-UP DAY!",
+     "font": "title",
+     "size": 110,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1120,
+     "y": 230,
+     "in": "@Wake"
+    }
+   ]
+  },
+  {
+   "id": "c19",
+   "bg": "night",
+   "ground": 900,
+   "say": "Hibernation might even slow down aging. Some studies suggest hibernating animals age more slowly while they're in deep winter sleep. Bats that hibernate live unusually long for their size. Some tiny bats weighing less than a coin have lived for more than forty years.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "sfx": [
+    {
+     "at": "@aging",
+     "name": "clock",
+     "vol": 0.4
+    },
+    {
+     "at": "@studies",
+     "name": "think",
+     "vol": 0.4
+    },
+    {
+     "at": "@Bats",
+     "name": "chirp",
+     "vol": 0.45
+    },
+    {
+     "at": "@long",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@coin",
+     "name": "cash",
+     "vol": 0.4
+    },
+    {
+     "at": "@forty",
+     "name": "cheer",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "stalactites",
+     "x": 960,
+     "y": 0,
+     "in": 0
+    },
+    {
+     "type": "bat",
+     "x": 700,
+     "y": 160,
+     "hang": true,
+     "in": "@Bats+0.0"
+    },
+    {
+     "type": "bat",
+     "x": 960,
+     "y": 160,
+     "hang": true,
+     "in": "@Bats+0.2"
+    },
+    {
+     "type": "bat",
+     "x": 1220,
+     "y": 160,
+     "hang": true,
+     "in": "@Bats+0.4"
+    },
+    {
+     "type": "hourglass",
+     "x": 420,
+     "y": 620,
+     "in": "@aging"
+    },
+    {
+     "type": "bignum",
+     "x": 1300,
+     "y": 560,
+     "value": 40,
+     "suffix": "+ YEARS",
+     "size": 130,
+     "color": "#9ccc65",
+     "label": "A TINY BAT",
+     "in": "@forty"
+    },
+    {
+     "type": "text",
+     "text": "SLOWER AGING?",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 560,
+     "in": "@aging",
+     "out": "@forty"
+    }
+   ]
+  },
+  {
+   "id": "c20",
+   "bg": "snow",
+   "ground": 900,
+   "say": "There's another mystery. When people lie still for a long time, they risk dangerous blood clots. Bears lie still for months, yet they don't get them. Scientists have found that the bears' blood changes in winter, and they're studying it, hoping it could help protect people too.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@mystery",
+     "name": "think",
+     "vol": 0.4
+    },
+    {
+     "at": "@clots",
+     "name": "wrong",
+     "vol": 0.45
+    },
+    {
+     "at": "@months",
+     "name": "clock",
+     "vol": 0.4
+    },
+    {
+     "at": "@blood",
+     "name": "heartbeat",
+     "vol": 0.45
+    },
+    {
+     "at": "@studying",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@protect",
+     "name": "cheer",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "den",
+     "x": 600,
+     "y": 900,
+     "in": 0
+    },
+    {
+     "type": "bear",
+     "x": 600,
+     "y": 900,
+     "size": 0.7,
+     "sleep": true,
+     "in": 0
+    },
+    {
+     "type": "redcell",
+     "x": 1300,
+     "y": 520,
+     "in": "@blood"
+    },
+    {
+     "type": "redcell",
+     "x": 1460,
+     "y": 600,
+     "in": "@blood+0.3"
+    },
+    {
+     "type": "text",
+     "text": "BLOOD CLOTS?",
+     "font": "title",
+     "size": 96,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 250,
+     "in": "@clots",
+     "out": "@blood"
+    },
+    {
+     "type": "text",
+     "text": "BEARS' SECRET",
+     "font": "title",
+     "size": 96,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 250,
+     "in": "@blood"
+    }
+   ]
+  },
+  {
+   "id": "c21",
+   "bg": "space",
+   "say": "This is where it gets really exciting. A trip to Mars takes around six to nine months. An awake crew needs food, water, oxygen, room to move, and something to keep them from going stir-crazy. A sleeping crew would need far less of all of that.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@exciting",
+     "name": "drumroll",
+     "vol": 0.4
+    },
+    {
+     "at": "@Mars",
+     "name": "whoosh",
+     "vol": 0.45
+    },
+    {
+     "at": "@nine",
+     "name": "clock",
+     "vol": 0.4
+    },
+    {
+     "at": "@food",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@stir",
+     "name": "boing",
+     "vol": 0.45
+    },
+    {
+     "at": "@less",
+     "name": "ding",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "planet",
+     "x": 1650,
+     "y": 300,
+     "r": 140,
+     "color": "#e57345",
+     "in": "@Mars"
+    },
+    {
+     "type": "globe",
+     "x": 260,
+     "y": 760,
+     "r": 140,
+     "in": 0
+    },
+    {
+     "type": "rocket",
+     "x": 500,
+     "y": 640,
+     "fire": true,
+     "rot": 55,
+     "in": "@Mars",
+     "to": [
+      {
+       "at": "@Mars",
+       "x": 500,
+       "y": 640
+      },
+      {
+       "at": "@less+2",
+       "x": 1350,
+       "y": 380
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "6–9 MONTHS",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 180,
+     "in": "@nine",
+     "out": "@food"
+    },
+    {
+     "type": "text",
+     "text": "FOOD · WATER · AIR · SPACE",
+     "font": "title",
+     "size": 70,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 180,
+     "in": "@food",
+     "out": "@less"
+    },
+    {
+     "type": "text",
+     "text": "ASLEEP = MUCH LESS",
+     "font": "title",
+     "size": 86,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 180,
+     "in": "@less"
+    }
+   ]
+  },
+  {
+   "id": "c22",
+   "bg": "space",
+   "say": "NASA has funded studies of exactly this idea. The crew would lie in pods, cooled a few degrees, with fluids and nutrients fed in automatically while machines watched over them. Their living space could be smaller and lighter, which makes the whole spaceship cheaper to launch.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "sfx": [
+    {
+     "at": "@NASA",
+     "name": "chime",
+     "vol": 0.45
+    },
+    {
+     "at": "@pods",
+     "name": "pop",
+     "vol": 0.45
+    },
+    {
+     "at": "@cooled",
+     "name": "freeze",
+     "vol": 0.45
+    },
+    {
+     "at": "@nutrients",
+     "name": "bubble",
+     "vol": 0.4
+    },
+    {
+     "at": "@smaller",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@cheaper",
+     "name": "cash",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "torporpod",
+     "x": 560,
+     "y": 780,
+     "in": "@pods",
+     "label": "CREW 1"
+    },
+    {
+     "type": "guy",
+     "x": 560,
+     "y": 760,
+     "pose": "lie",
+     "face": "asleep",
+     "in": "@pods"
+    },
+    {
+     "type": "torporpod",
+     "x": 560,
+     "y": 780,
+     "front": true,
+     "frost": 0.4,
+     "in": "@pods"
+    },
+    {
+     "type": "torporpod",
+     "x": 1360,
+     "y": 780,
+     "in": "@pods+0.3",
+     "label": "CREW 2"
+    },
+    {
+     "type": "guy",
+     "x": 1360,
+     "y": 760,
+     "pose": "lie",
+     "face": "asleep",
+     "in": "@pods+0.3"
+    },
+    {
+     "type": "torporpod",
+     "x": 1360,
+     "y": 780,
+     "front": true,
+     "frost": 0.4,
+     "in": "@pods+0.3"
+    },
+    {
+     "type": "heartmonitor",
+     "x": 960,
+     "y": 340,
+     "w": 420,
+     "h": 230,
+     "bpm": 30,
+     "label": "CREW",
+     "in": "@machines"
+    },
+    {
+     "type": "text",
+     "text": "TORPOR PODS",
+     "font": "title",
+     "size": 90,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 160,
+     "in": "@pods",
+     "out": "@smaller"
+    },
+    {
+     "type": "text",
+     "text": "SMALLER + CHEAPER",
+     "font": "title",
+     "size": 86,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 160,
+     "in": "@smaller"
+    }
+   ]
+  },
+  {
+   "id": "c23",
+   "bg": "space",
+   "say": "There might even be a bonus. Space is full of harmful radiation, and some animal studies hint that hibernating bodies may be better at resisting radiation damage. That's one reason the European Space Agency is also studying hibernation for future missions.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@bonus",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@radiation",
+     "name": "glitch",
+     "vol": 0.45
+    },
+    {
+     "at": "@resisting",
+     "name": "sparkle",
+     "vol": 0.4
+    },
+    {
+     "at": "@European",
+     "name": "chime",
+     "vol": 0.45
+    },
+    {
+     "at": "@missions",
+     "name": "whoosh",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "sunstorm",
+     "x": -60,
+     "y": 540,
+     "r": 300,
+     "cme": true,
+     "in": "@radiation"
+    },
+    {
+     "type": "torporpod",
+     "x": 1250,
+     "y": 800,
+     "in": 0,
+     "label": "CREW"
+    },
+    {
+     "type": "guy",
+     "x": 1250,
+     "y": 780,
+     "pose": "lie",
+     "face": "asleep",
+     "in": 0
+    },
+    {
+     "type": "torporpod",
+     "x": 1250,
+     "y": 800,
+     "front": true,
+     "frost": 0.4,
+     "in": 0
+    },
+    {
+     "type": "mark",
+     "kind": "check",
+     "x": 1250,
+     "y": 420,
+     "in": "@resisting"
+    },
+    {
+     "type": "text",
+     "text": "RADIATION SHIELD?",
+     "font": "title",
+     "size": 86,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1250,
+     "y": 200,
+     "in": "@resisting",
+     "out": "@European"
+    },
+    {
+     "type": "text",
+     "text": "ESA IS STUDYING IT",
+     "font": "title",
+     "size": 80,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 1250,
+     "y": 200,
+     "in": "@European"
+    }
+   ]
+  },
+  {
+   "id": "c24",
+   "bg": "paper",
+   "ground": 900,
+   "say": "And scientists are getting closer. In 2020, researchers found a group of brain cells in mice that, when switched on, put the mice into a hibernation-like state for days, even though mice don't normally hibernate. Later, another team managed something similar using sound waves aimed at the brain.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "sfx": [
+    {
+     "at": "@closer",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@brain",
+     "name": "think",
+     "vol": 0.4
+    },
+    {
+     "at": "@switched",
+     "name": "snap",
+     "vol": 0.45
+    },
+    {
+     "at": "@days",
+     "name": "snore",
+     "vol": 0.4
+    },
+    {
+     "at": "@sound",
+     "name": "whoosh",
+     "vol": 0.45
+    },
+    {
+     "at": "@aimed",
+     "name": "zip",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "mouse",
+     "x": 700,
+     "y": 900,
+     "size": 2,
+     "in": "@mice",
+     "out": "@switched",
+     "exit": "none"
+    },
+    {
+     "type": "mouse",
+     "x": 700,
+     "y": 900,
+     "size": 2,
+     "sleep": true,
+     "in": "@switched",
+     "enter": "none"
+    },
+    {
+     "type": "zzz",
+     "x": 900,
+     "y": 620,
+     "in": "@days"
+    },
+    {
+     "type": "brain",
+     "x": 1350,
+     "y": 560,
+     "s": 0.8,
+     "in": "@brain"
+    },
+    {
+     "type": "text",
+     "text": "2020: MICE\n\"SWITCHED\" TO SLEEP",
+     "font": "title",
+     "size": 66,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 260,
+     "in": "@switched",
+     "out": "@sound"
+    },
+    {
+     "type": "text",
+     "text": "SOUND WAVES TOO",
+     "font": "title",
+     "size": 76,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 250,
+     "in": "@sound"
+    }
+   ]
+  },
+  {
+   "id": "c25",
+   "bg": "paper",
+   "ground": 900,
+   "say": "But humans have some big hurdles. When our bodies get very cold, our hearts can fall into a dangerous, chaotic rhythm. Hibernating animals somehow keep a steady beat, even when they're almost freezing. And our huge brains are very hungry for energy, even when we rest.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@hurdles",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@cold",
+     "name": "freeze",
+     "vol": 0.4
+    },
+    {
+     "at": "@chaotic",
+     "name": "glitch",
+     "vol": 0.5
+    },
+    {
+     "at": "@steady",
+     "name": "heartbeat",
+     "vol": 0.45
+    },
+    {
+     "at": "@brains",
+     "name": "think",
+     "vol": 0.4
+    },
+    {
+     "at": "@hungry",
+     "name": "pop",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "heart",
+     "x": 520,
+     "y": 520,
+     "bpm": 120,
+     "in": "@cold"
+    },
+    {
+     "type": "text",
+     "text": "CHAOTIC RHYTHM",
+     "font": "title",
+     "size": 76,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 520,
+     "y": 220,
+     "in": "@chaotic"
+    },
+    {
+     "type": "squirrel",
+     "x": 1350,
+     "y": 900,
+     "size": 1.5,
+     "curled": true,
+     "frost": true,
+     "in": "@steady"
+    },
+    {
+     "type": "text",
+     "text": "STEADY BEAT",
+     "font": "title",
+     "size": 80,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 520,
+     "in": "@steady",
+     "out": "@brains"
+    },
+    {
+     "type": "brain",
+     "x": 1350,
+     "y": 380,
+     "s": 0.7,
+     "in": "@brains"
+    },
+    {
+     "type": "text",
+     "text": "HUNGRY BRAINS",
+     "font": "title",
+     "size": 80,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 560,
+     "in": "@brains"
+    }
+   ]
+  },
+  {
+   "id": "c26",
+   "bg": "snow",
+   "ground": 900,
+   "say": "And would you even want to? You'd miss snowball fights, skiing, and cozy winter nights. You'd also lose about a third of every year. On the other hand, no dark winter mornings, no shoveling snow, and no freezing walks to school or work.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@want",
+     "name": "think",
+     "vol": 0.4
+    },
+    {
+     "at": "@snowball",
+     "name": "thud",
+     "vol": 0.4
+    },
+    {
+     "at": "@third",
+     "name": "wrong",
+     "vol": 0.45
+    },
+    {
+     "at": "@other",
+     "name": "swish",
+     "vol": 0.35
+    },
+    {
+     "at": "@shoveling",
+     "name": "scratch",
+     "vol": 0.4
+    },
+    {
+     "at": "@freezing",
+     "name": "freeze",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "guy",
+     "x": 560,
+     "y": 900,
+     "pose": "stand",
+     "face": "think",
+     "keys": [
+      {
+       "at": "@snowball",
+       "pose": "catch",
+       "face": "happy"
+      },
+      {
+       "at": "@third",
+       "pose": "sad",
+       "face": "sad"
+      },
+      {
+       "at": "@other",
+       "pose": "shrug",
+       "face": "smirk"
+      }
+     ],
+     "in": 0
+    },
+    {
+     "type": "snowfall",
+     "x": 960,
+     "y": 540,
+     "n": 30,
+     "in": 0
+    },
+    {
+     "type": "chart",
+     "x": 1350,
+     "y": 820,
+     "w": 520,
+     "h": 380,
+     "bars": [
+      67,
+      33
+     ],
+     "labels": [
+      "AWAKE",
+      "ASLEEP"
+     ],
+     "colors": [
+      "#9ccc65",
+      "#4fc3f7"
+     ],
+     "in": "@third",
+     "out": "@other"
+    },
+    {
+     "type": "shovel",
+     "x": 1350,
+     "y": 760,
+     "angle": 20,
+     "in": "@shoveling"
+    },
+    {
+     "type": "mark",
+     "kind": "x",
+     "x": 1350,
+     "y": 640,
+     "in": "@shoveling+0.4"
+    },
+    {
+     "type": "text",
+     "text": "NO SHOVELING!",
+     "font": "title",
+     "size": 86,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 300,
+     "in": "@shoveling"
+    }
+   ]
+  },
+  {
+   "id": "c27",
+   "bg": "bedroom",
+   "ground": 900,
+   "say": "So what would happen if humans could hibernate? Autumns would become giant feasts, winters would turn our cities into quiet, sleeping towns, and spring would start with the biggest party of the year. And one day, astronauts might sleep their way all the way to Mars.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@hibernate",
+     "name": "drumroll",
+     "vol": 0.4
+    },
+    {
+     "at": "@feasts",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@quiet",
+     "name": "snore",
+     "vol": 0.4
+    },
+    {
+     "at": "@party",
+     "name": "cheer",
+     "vol": 0.45
+    },
+    {
+     "at": "@Mars",
+     "name": "whoosh",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "bed",
+     "x": 760,
+     "y": 900,
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 770,
+     "y": 900,
+     "pose": "lieAwake",
+     "face": "asleep",
+     "keys": [
+      {
+       "at": "@party",
+       "pose": "lieAwake",
+       "face": "excited"
+      }
+     ],
+     "in": 0
+    },
+    {
+     "type": "zzz",
+     "x": 960,
+     "y": 600,
+     "in": "@quiet",
+     "out": "@party"
+    },
+    {
+     "type": "confetti",
+     "x": 760,
+     "y": 300,
+     "w": 900,
+     "in": "@party",
+     "out": "@Mars"
+    },
+    {
+     "type": "rocket",
+     "x": 1450,
+     "y": 700,
+     "fire": true,
+     "in": "@Mars",
+     "to": [
+      {
+       "at": "@Mars",
+       "y": 700
+      },
+      {
+       "at": "@Mars+2",
+       "y": -200
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "FEAST · SLEEP · PARTY",
+     "font": "title",
+     "size": 76,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 760,
+     "y": 220,
+     "in": "@feasts",
+     "out": "@Mars"
+    },
+    {
+     "type": "text",
+     "text": "SLEEP TO MARS?",
+     "font": "title",
+     "size": 90,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 760,
+     "y": 220,
+     "in": "@Mars"
+    }
+   ]
+  },
+  {
+   "id": "c28",
+   "bg": "snow",
+   "ground": 900,
+   "say": "Would you sleep through the winter if you could? Tell me in the comments. And if you enjoyed this, subscribe for more what-ifs. See you in the next one!",
+   "hold": 0.8,
+   "sfx": [
+    {
+     "at": "@winter",
+     "name": "chime",
+     "vol": 0.4
+    },
+    {
+     "at": "@comments",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@subscribe",
+     "name": "ding",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "guy",
+     "x": 1350,
+     "y": 900,
+     "pose": "wave",
+     "face": "happy",
+     "in": 0
+    },
+    {
+     "type": "snowfall",
+     "x": 960,
+     "y": 540,
+     "n": 30,
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "SLEEP THROUGH\nWINTER?",
+     "font": "title",
+     "size": 96,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 620,
+     "y": 330,
+     "in": "@winter"
+    },
+    {
+     "type": "text",
+     "text": "SUBSCRIBE!",
+     "font": "title",
+     "size": 110,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 620,
+     "y": 620,
+     "in": "@subscribe"
+    }
+   ]
+  }
+ ],
+ "chapters": [
+  [
+   "c01",
+   "Sleeping through winter"
+  ],
+  [
+   "c03",
+   "What hibernation really is"
+  ],
+  [
+   "c04",
+   "The Arctic ground squirrel"
+  ],
+  [
+   "c05",
+   "How bears do it"
+  ],
+  [
+   "c07",
+   "A primate that hibernates"
+  ],
+  [
+   "c07b",
+   "Hummingbird torpor"
+  ],
+  [
+   "c08",
+   "Can humans survive the cold?"
+  ],
+  [
+   "c10",
+   "How much would you eat?"
+  ],
+  [
+   "c12",
+   "Falling asleep"
+  ],
+  [
+   "c13",
+   "Waking up"
+  ],
+  [
+   "c14",
+   "Why hibernators wake up to sleep"
+  ],
+  [
+   "c16",
+   "A country asleep"
+  ],
+  [
+   "c18",
+   "Wake-Up Day"
+  ],
+  [
+   "c19",
+   "Slower aging?"
+  ],
+  [
+   "c21",
+   "Hibernating to Mars"
+  ],
+  [
+   "c24",
+   "Hibernating mice"
+  ],
+  [
+   "c25",
+   "The big hurdles"
+  ],
+  [
+   "c26",
+   "Would you want to?"
+  ],
+  [
+   "c27",
+   "So what would happen?"
+  ]
+ ],
+ "short": {
+  "header": "These animals wake up just to sleep 😴",
+  "scenes": [
+   {
+    "id": "cx1",
+    "bg": "snow",
+    "ground": 900,
+    "say": "Some hibernating animals wake up in the middle of winter, just to get some sleep.",
+    "cam": {
+     "z0": 1.06,
+     "z1": 1.0
+    },
+    "sfx": [
+     {
+      "at": "@wake",
+      "name": "alarm",
+      "vol": 0.4
+     },
+     {
+      "at": "@sleep",
+      "name": "snore",
+      "vol": 0.45
+     }
+    ],
+    "items": [
+     {
+      "type": "squirrel",
+      "x": 960,
+      "y": 900,
+      "size": 2,
+      "curled": true,
+      "frost": true,
+      "in": 0
+     },
+     {
+      "type": "text",
+      "text": "WAKE UP...\nTO SLEEP?",
+      "font": "title",
+      "size": 100,
+      "color": "#ffd54a",
+      "outline": "#1f1d1a",
+      "x": 960,
+      "y": 360,
+      "in": "@sleep"
+     }
+    ]
+   },
+   "c14",
+   "c15",
+   {
+    "id": "co1",
+    "say": "Full video on the channel.",
+    "bg": "sky",
+    "ground": 900,
+    "hold": 0.6,
+    "items": [
+     {
+      "type": "guy",
+      "x": 960,
+      "y": 900,
+      "pose": "wave",
+      "face": "happy",
+      "in": 0
+     },
+     {
+      "type": "text",
+      "text": "FOLLOW FOR MORE\nWHAT-IFS",
+      "font": "title",
+      "size": 90,
+      "color": "#ffd54a",
+      "outline": "#1f1d1a",
+      "x": 960,
+      "y": 300,
+      "in": 0
+     }
+    ]
+   }
+  ]
+ },
+ "extra_shorts": [
+  {
+   "header": "Could astronauts hibernate to Mars? 🚀",
+   "title": "Could astronauts hibernate all the way to Mars? 🚀 #whatif #space",
+   "description": "A trip to Mars takes 6 to 9 months. A hibernating crew would need far less food, water and space, and NASA has funded studies of the idea. Full video on the channel! #whatif #space #science #animation",
+   "scenes": [
+    {
+     "id": "cx2",
+     "bg": "space",
+     "say": "What if astronauts could simply hibernate all the way to Mars?",
+     "cam": {
+      "z0": 1.06,
+      "z1": 1.0
+     },
+     "sfx": [
+      {
+       "at": "@hibernate",
+       "name": "snore",
+       "vol": 0.45
+      },
+      {
+       "at": "@Mars",
+       "name": "whoosh",
+       "vol": 0.45
+      }
+     ],
+     "items": [
+      {
+       "type": "planet",
+       "x": 960,
+       "y": 420,
+       "r": 160,
+       "color": "#e57345",
+       "in": "@Mars"
+      },
+      {
+       "type": "text",
+       "text": "SLEEP TO MARS?",
+       "font": "title",
+       "size": 100,
+       "color": "#4fc3f7",
+       "outline": "#1f1d1a",
+       "x": 960,
+       "y": 760,
+       "in": "@hibernate"
+      }
+     ]
+    },
+    "c21",
+    "c22",
+    {
+     "id": "co2",
+     "say": "Full video on the channel.",
+     "bg": "sky",
+     "ground": 900,
+     "hold": 0.6,
+     "items": [
+      {
+       "type": "guy",
+       "x": 960,
+       "y": 900,
+       "pose": "wave",
+       "face": "happy",
+       "in": 0
+      },
+      {
+       "type": "text",
+       "text": "FOLLOW FOR MORE\nWHAT-IFS",
+       "font": "title",
+       "size": 90,
+       "color": "#ffd54a",
+       "outline": "#1f1d1a",
+       "x": 960,
+       "y": 300,
+       "in": 0
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "thumb": {
+  "bg": "snow",
+  "items": [
+   {
+    "type": "snowfall",
+    "x": 960,
+    "y": 540,
+    "n": 40
+   },
+   {
+    "type": "den",
+    "x": 1500,
+    "y": 900,
+    "w": 640,
+    "h": 340
+   },
+   {
+    "type": "bear",
+    "x": 1500,
+    "y": 900,
+    "size": 0.65,
+    "sleep": true
+   },
+   {
+    "type": "bed",
+    "x": 560,
+    "y": 900
+   },
+   {
+    "type": "guy",
+    "x": 570,
+    "y": 900,
+    "pose": "lieAwake",
+    "face": "asleep"
+   },
+   {
+    "type": "zzz",
+    "x": 760,
+    "y": 600
+   },
+   {
+    "type": "text",
+    "text": "HIBERNATE?!",
+    "font": "title",
+    "size": 150,
+    "color": "#81d4fa",
+    "outline": "#1f1d1a",
+    "x": 960,
+    "y": 200
+   },
+   {
+    "type": "text",
+    "text": "SKIP THE WHOLE WINTER",
+    "font": "title",
+    "size": 62,
+    "color": "#ffffff",
+    "outline": "#1f1d1a",
+    "x": 960,
+    "y": 330
+   }
+  ]
+ },
+ "meta": {
+  "titles": [
+   "What If Humans Could Hibernate?",
+   "What If You Could Sleep Through Winter? (Animated)",
+   "Human Hibernation: Could We Sleep to Mars?"
+  ],
+  "description": "What would really happen if humans could hibernate?\n\nIn this animated what-if, we find out what hibernation does to a body, meet the Arctic ground squirrel that cools below freezing, bears that go months without eating or peeing, and a lemur that hibernates in tree holes. Then we imagine humans doing it: the autumn feast, the slow wake-up, why hibernators wake up just to sleep, a sleeping country, Wake-Up Day, slower aging, and how hibernation could help astronauts reach Mars.\n\nChapters\n0:00 Sleeping through winter\nNumbers are rounded estimates and parts of this video are scientific speculation. Not medical advice.\n\nWould you sleep through the winter? Tell me in the comments!\n\n#whatif #science #hibernation #animation",
+  "tags": [
+   "what if",
+   "hibernation",
+   "human hibernation",
+   "what if humans could hibernate",
+   "sleep through winter",
+   "bears",
+   "arctic ground squirrel",
+   "torpor",
+   "space travel",
+   "mars mission",
+   "suspended animation",
+   "science",
+   "stick figure animation",
+   "hypothetical",
+   "biology"
+  ],
+  "short_title": "These animals wake up just to sleep 😴 #whatif #science",
+  "short_description": "Arctic ground squirrels warm up every week or two during hibernation, and go straight into deep sleep. Full video on the channel! #whatif #science #animals #animation",
+  "pinned_comment": "Fun fact: the Arctic ground squirrel can cool its body to around −3°C during hibernation without freezing solid. Would you sleep through the winter? 😴👇"
+ }
+}

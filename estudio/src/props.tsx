@@ -29,6 +29,7 @@ import {Cell, CryoTank, IceBlock, IceCrystal, Tardigrade, Worm} from './coldprop
 import {Damper, IsoBuilding, Plates, Rubble, SeisWave, Seismo, SinkBuilding, Table} from './quakeprops';
 import {Clapper, Mammoth, QuickSand, Rover, Sinkhole} from './sandprops';
 import {BinaryPair, GroundShadow, HabZone, OrbitPath, Sundial} from './binaryprops';
+import {Bear, Den, HeartMonitor, Lemur, Mouse, Squirrel, TorporPod} from './hibernateprops';
 import {Airbag, Avalanche, Beacon, DangerScale, Probe, Shovel, Skis, SnowLayers} from './avalancheprops';
 import {Hail, Overpass, Radar, Siren, Supercell, Tornado, Trailer} from './tornadoprops';
 import {Anaconda, Canopy, Eel, Hammock, Jaguar, JungleTree, Macaw, Mosquitoes, NutPod, Piranha, River} from './jungleprops';
@@ -2294,7 +2295,7 @@ export const PROPS: Record<string, PropFC> = {
   tardigrade: Tardigrade, worm: Worm, cryotank: CryoTank, icecrystal: IceCrystal, iceblock: IceBlock, cell: Cell,
   seismo: Seismo, plates: Plates, table: Table, damper: Damper, sinkbuilding: SinkBuilding, isobuilding: IsoBuilding, rubble: Rubble, seiswave: SeisWave,
   quicksand: QuickSand, sinkhole: Sinkhole, mammoth: Mammoth, clapper: Clapper, rover: Rover,
-  avalanche: Avalanche, binarypair: BinaryPair, orbitpath: OrbitPath, groundshadow: GroundShadow, sundial: Sundial, habzone: HabZone, snowlayers: SnowLayers, beacon: Beacon, probe: Probe, shovel: Shovel, airbag: Airbag, dangerscale: DangerScale, skis: Skis,
+  avalanche: Avalanche, binarypair: BinaryPair, orbitpath: OrbitPath, groundshadow: GroundShadow, sundial: Sundial, habzone: HabZone, bear: Bear, squirrel: Squirrel, lemur: Lemur, heartmonitor: HeartMonitor, torporpod: TorporPod, den: Den, mouse: Mouse, snowlayers: SnowLayers, beacon: Beacon, probe: Probe, shovel: Shovel, airbag: Airbag, dangerscale: DangerScale, skis: Skis,
   jungletree: JungleTree, canopy: Canopy, river: River, piranha: Piranha, jaguar: Jaguar, anaconda: Anaconda, eel: Eel, hammock: Hammock, mosquitoes: Mosquitoes, macaw: Macaw, nutpod: NutPod,
   gasgiant: GasGiant,
   pluto: Pluto,
