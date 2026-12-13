@@ -20,6 +20,7 @@ import {CatScale, Dropsonde, EyeWall, HunterPlane, Hurricane} from './hurricanep
 import {Baleen, Boat, Humpback, Kayak, Krill, SpermWhale, Spout, Stomach} from './whaleprops';
 import {Coconut, Crab, Goat, Island, MsgBottle, Palm, Shelter, SolarStill} from './islandprops';
 import {AltChart, Debris, Tether} from './suitprops';
+import {Hail, Overpass, Radar, Siren, Supercell, Tornado, Trailer} from './tornadoprops';
 import {Anaconda, Canopy, Eel, Hammock, Jaguar, JungleTree, Macaw, Mosquitoes, NutPod, Piranha, River} from './jungleprops';
 
 export type PropFC = React.FC<{it: Item; t: number; lt: number; k: number; accent: string; dark?: boolean}>;
@@ -2274,6 +2275,7 @@ export const PROPS: Record<string, PropFC> = {
   spermwhale: SpermWhale, humpback: Humpback, spout: Spout, krill: Krill, baleen: Baleen, stomach: Stomach, boat: Boat, kayak: Kayak,
   island: Island, palm: Palm, coconut: Coconut, shelter: Shelter, solarstill: SolarStill, crab: Crab, goat: Goat, msgbottle: MsgBottle,
   altchart: AltChart, tether: Tether, debris: Debris,
+  tornado: Tornado, supercell: Supercell, hail: Hail, radar: Radar, siren: Siren, trailer: Trailer, overpass: Overpass,
   jungletree: JungleTree, canopy: Canopy, river: River, piranha: Piranha, jaguar: Jaguar, anaconda: Anaconda, eel: Eel, hammock: Hammock, mosquitoes: Mosquitoes, macaw: Macaw, nutpod: NutPod,
   gasgiant: GasGiant,
   pluto: Pluto,

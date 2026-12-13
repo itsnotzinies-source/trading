@@ -143,20 +143,24 @@ export const CatScale: PropFC = ({it, lt}) => {
   const w = num(it.w, 900);
   const h = num(it.h, 420);
   const labels = (it.labels as string[]) ?? ['119+', '154+', '178+', '209+', '252+'];
-  const cols = ['#ffe082', '#ffca28', '#ffa726', '#f4511e', '#c62828'];
-  const bw = w / 5 - 24;
+  const base5 = ['#ffe082', '#ffca28', '#ffa726', '#f4511e', '#c62828'];
+  const cols = labels.length >= 6 ? ['#fff59d', ...base5] : base5.slice(0, Math.max(1, labels.length));
+  const nb = cols.length;
+  const start = num(it.start, 1);
+  const prefix = str(it.prefix, '');
+  const bw = w / nb - 24;
   const hl = num(it.highlight, 0); // 1-5: destaca uma categoria
   return (
     <g>
       {cols.map((c, i) => {
         const g = easeOut((lt - i * 0.25) / 0.6);
-        const bh = h * (0.3 + i * 0.175) * g;
-        const x = -w / 2 + i * (w / 5) + 12;
+        const bh = h * (0.3 + i * (0.7 / Math.max(1, nb - 1))) * g;
+        const x = -w / 2 + i * (w / nb) + 12;
         return (
-          <g key={i} opacity={hl && hl !== i + 1 ? 0.45 : 1}>
+          <g key={i} opacity={hl && hl !== i + start ? 0.45 : 1}>
             {bh > 2 && <RPoly pts={[[x, 0], [x, -bh], [x + bw, -bh], [x + bw, 0]]} o={SOLID(c, {strokeWidth: 5})} k={i + 1} />}
             <text x={x + bw / 2} y={-bh - 18} textAnchor="middle" fontFamily="Luckiest Guy" fontSize={52} fill="#ffffff" stroke={INK} strokeWidth={8} paintOrder="stroke" opacity={g}>
-              {i + 1}
+              {prefix}{i + start}
             </text>
             <text x={x + bw / 2} y={44} textAnchor="middle" fontFamily="Luckiest Guy" fontSize={30} fill={INK} opacity={g}>
               {labels[i]}

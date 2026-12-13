@@ -1,0 +1,3377 @@
+{
+ "id": "ep38-tornado",
+ "title": "What If You Got Caught in a Tornado?",
+ "voice": "am_michael",
+ "speed": 1.05,
+ "accent": "#78909c",
+ "captions": "long",
+ "music": {
+  "mood": "tense",
+  "seed": 338,
+  "vol": 0.07
+ },
+ "scenes": [
+  {
+   "id": "t01",
+   "bg": "storm",
+   "ground": 900,
+   "say": "It's a hot, sticky afternoon. Then the sky turns a strange, dark green. Hailstones the size of marbles start bouncing off the ground. Somewhere, a siren starts to wail. And then you hear it: a deep, steady roar, like a freight train that never ends. What if you got caught in a tornado?",
+   "cam": {
+    "z0": 1.1,
+    "z1": 1.0
+   },
+   "sfx": [
+    {
+     "at": "@hot",
+     "name": "chirp",
+     "vol": 0.3
+    },
+    {
+     "at": "@green",
+     "name": "rumble",
+     "vol": 0.4
+    },
+    {
+     "at": "@Hailstones",
+     "name": "knock",
+     "vol": 0.45
+    },
+    {
+     "at": "@bouncing",
+     "name": "knock",
+     "vol": 0.4
+    },
+    {
+     "at": "@siren",
+     "name": "alarm",
+     "vol": 0.45
+    },
+    {
+     "at": "@roar",
+     "name": "rumble",
+     "vol": 0.55
+    },
+    {
+     "at": "@train",
+     "name": "rumble",
+     "vol": 0.5
+    },
+    {
+     "at": "@tornado",
+     "name": "drumroll",
+     "vol": 0.35
+    }
+   ],
+   "items": [
+    {
+     "type": "supercell",
+     "x": 960,
+     "y": 190,
+     "w": 1500,
+     "in": "@green"
+    },
+    {
+     "type": "hail",
+     "x": 960,
+     "y": 260,
+     "w": 1800,
+     "h": 640,
+     "n": 26,
+     "in": "@Hailstones",
+     "out": "@roar"
+    },
+    {
+     "type": "siren",
+     "x": 1550,
+     "y": 900,
+     "in": "@siren"
+    },
+    {
+     "type": "guy",
+     "x": 700,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@green",
+       "pose": "pointUp",
+       "face": "worried"
+      },
+      {
+       "at": "@siren",
+       "pose": "stand",
+       "face": "scared"
+      },
+      {
+       "at": "@roar",
+       "pose": "scared",
+       "face": "shock"
+      }
+     ]
+    },
+    {
+     "type": "tornado",
+     "x": 1200,
+     "y": 900,
+     "h": 640,
+     "in": "@roar",
+     "to": [
+      {
+       "at": "@roar",
+       "s": 0.5
+      },
+      {
+       "at": "@tornado",
+       "s": 1.0
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "CAUGHT IN A TORNADO",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 470,
+     "in": "@tornado"
+    }
+   ]
+  },
+  {
+   "id": "t02",
+   "bg": "storm",
+   "ground": 900,
+   "say": "We'll find out what it's really like near a twister, the deadly myths that still get people hurt, and the story of a teenager who was carried four hundred meters through the air, and survived.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@twister",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@myths",
+     "name": "wrong",
+     "vol": 0.45
+    },
+    {
+     "at": "@teenager",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@four",
+     "name": "whoosh",
+     "vol": 0.5
+    },
+    {
+     "at": "@survived",
+     "name": "sparkle",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "supercell",
+     "x": 960,
+     "y": 190,
+     "w": 1500,
+     "in": 0
+    },
+    {
+     "type": "tornado",
+     "x": 1350,
+     "y": 900,
+     "h": 700,
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "WHAT IT IS REALLY LIKE",
+     "font": "title",
+     "size": 70,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 700,
+     "y": 400,
+     "in": "@twister",
+     "out": "@myths"
+    },
+    {
+     "type": "text",
+     "text": "DEADLY MYTHS",
+     "font": "title",
+     "size": 90,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 700,
+     "y": 400,
+     "in": "@myths",
+     "out": "@teenager"
+    },
+    {
+     "type": "guy",
+     "x": 600,
+     "y": 600,
+     "pose": "fly",
+     "face": "scared",
+     "in": "@teenager",
+     "to": [
+      {
+       "at": "@four",
+       "x": 600
+      },
+      {
+       "at": "@survived",
+       "x": 900
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "~400 M THROUGH THE AIR",
+     "font": "title",
+     "size": 70,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 700,
+     "y": 330,
+     "in": "@four"
+    }
+   ]
+  },
+  {
+   "id": "t03",
+   "bg": "storm",
+   "ground": 900,
+   "say": "A tornado is a violently spinning column of air that stretches from a thunderstorm all the way down to the ground. The most powerful ones are born from a special kind of storm called a supercell: a giant, rotating thunderstorm that can tower more than ten kilometers high.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@spinning",
+     "name": "whoosh",
+     "vol": 0.45
+    },
+    {
+     "at": "@ground",
+     "name": "thud",
+     "vol": 0.4
+    },
+    {
+     "at": "@supercell",
+     "name": "rumble",
+     "vol": 0.45
+    },
+    {
+     "at": "@rotating",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@ten",
+     "name": "ding",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "supercell",
+     "x": 960,
+     "y": 190,
+     "w": 1500,
+     "in": 0
+    },
+    {
+     "type": "tornado",
+     "x": 960,
+     "y": 900,
+     "h": 690,
+     "in": "@spinning"
+    },
+    {
+     "type": "text",
+     "text": "SPINNING AIR",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1500,
+     "y": 440,
+     "in": "@spinning",
+     "out": "@supercell"
+    },
+    {
+     "type": "text",
+     "text": "SUPERCELL",
+     "font": "title",
+     "size": 100,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1500,
+     "y": 440,
+     "in": "@supercell"
+    },
+    {
+     "type": "text",
+     "text": "10+ KM TALL",
+     "font": "title",
+     "size": 70,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1500,
+     "y": 560,
+     "in": "@ten"
+    }
+   ]
+  },
+  {
+   "id": "t04",
+   "bg": "sky",
+   "ground": 900,
+   "say": "It starts with warm, humid air near the ground, and cooler, drier air above. When the wind blows in different directions or speeds at different heights, it can set the air rolling sideways, like a giant invisible tube. A strong updraft then tips that tube upright, and the whole storm begins to rotate.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@warm",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@cooler",
+     "name": "freeze",
+     "vol": 0.4
+    },
+    {
+     "at": "@directions",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@rolling",
+     "name": "whoosh",
+     "vol": 0.45
+    },
+    {
+     "at": "@tube",
+     "name": "boing",
+     "vol": 0.4
+    },
+    {
+     "at": "@updraft",
+     "name": "whooshup",
+     "vol": 0.5
+    },
+    {
+     "at": "@rotate",
+     "name": "magic",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "text",
+     "text": "WARM + HUMID",
+     "font": "title",
+     "size": 70,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 760,
+     "in": "@warm"
+    },
+    {
+     "type": "text",
+     "text": "COOL + DRY",
+     "font": "title",
+     "size": 70,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 220,
+     "in": "@cooler"
+    },
+    {
+     "type": "arrow",
+     "x": 300,
+     "y": 640,
+     "x2": 500,
+     "y2": 0,
+     "bend": 0,
+     "color": "#ff7043",
+     "in": "@directions"
+    },
+    {
+     "type": "arrow",
+     "x": 1620,
+     "y": 380,
+     "x2": -500,
+     "y2": 0,
+     "bend": 0,
+     "color": "#4fc3f7",
+     "in": "@directions"
+    },
+    {
+     "type": "blob",
+     "x": 960,
+     "y": 510,
+     "r": 90,
+     "color": "#b0bec5",
+     "opacity": 0.8,
+     "in": "@rolling",
+     "out": "@updraft",
+     "to": [
+      {
+       "at": "@tube",
+       "s": 1.0
+      },
+      {
+       "at": "@tube+1",
+       "s": 1.4
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "ROLLING TUBE",
+     "font": "title",
+     "size": 70,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 380,
+     "in": "@tube",
+     "out": "@updraft"
+    },
+    {
+     "type": "arrow",
+     "x": 960,
+     "y": 700,
+     "x2": 0,
+     "y2": -360,
+     "bend": 0,
+     "color": "#ffffff",
+     "in": "@updraft"
+    },
+    {
+     "type": "text",
+     "text": "UPDRAFT TIPS IT UP",
+     "font": "title",
+     "size": 70,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 380,
+     "in": "@updraft"
+    }
+   ]
+  },
+  {
+   "id": "t05",
+   "bg": "space",
+   "say": "Tornadoes have been seen on every continent except Antarctica. But no country gets more than the United States, with around twelve hundred a year. Many hit a region of the central plains nicknamed Tornado Alley, where warm, wet air from the Gulf of Mexico crashes into cold, dry air from the north.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@continent",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@Antarctica",
+     "name": "freeze",
+     "vol": 0.4
+    },
+    {
+     "at": "@twelve",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@Alley",
+     "name": "pop",
+     "vol": 0.45
+    },
+    {
+     "at": "@Gulf",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@cold",
+     "name": "whoosh",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "globe",
+     "x": 620,
+     "y": 560,
+     "r": 330,
+     "speed": 0,
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "EVERY CONTINENT",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1380,
+     "y": 200,
+     "in": "@continent",
+     "out": "@twelve"
+    },
+    {
+     "type": "text",
+     "text": "(EXCEPT ANTARCTICA)",
+     "font": "title",
+     "size": 56,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 1380,
+     "y": 310,
+     "in": "@Antarctica",
+     "out": "@twelve"
+    },
+    {
+     "type": "bignum",
+     "x": 1380,
+     "y": 360,
+     "value": 1200,
+     "prefix": "~",
+     "size": 130,
+     "color": "#ffd54a",
+     "count": true,
+     "label": "PER YEAR IN THE USA",
+     "in": "@twelve",
+     "out": "@Alley"
+    },
+    {
+     "type": "text",
+     "text": "TORNADO ALLEY",
+     "font": "title",
+     "size": 90,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1380,
+     "y": 260,
+     "in": "@Alley"
+    },
+    {
+     "type": "text",
+     "text": "WARM + WET",
+     "font": "title",
+     "size": 60,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1380,
+     "y": 420,
+     "in": "@Gulf"
+    },
+    {
+     "type": "text",
+     "text": "MEETS COLD + DRY",
+     "font": "title",
+     "size": 60,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 1380,
+     "y": 520,
+     "in": "@cold"
+    }
+   ]
+  },
+  {
+   "id": "t06",
+   "bg": "storm",
+   "ground": 900,
+   "say": "There are often warning signs. The sky can take on a sickly greenish tint. Large hail is common. You might see a lowered, rotating patch of cloud called a wall cloud. And many survivors describe the same sound: a constant roar, like a train or a jet engine.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@signs",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@greenish",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@hail",
+     "name": "knock",
+     "vol": 0.45
+    },
+    {
+     "at": "@wall",
+     "name": "rumble",
+     "vol": 0.45
+    },
+    {
+     "at": "@roar",
+     "name": "rumble",
+     "vol": 0.5
+    },
+    {
+     "at": "@jet",
+     "name": "whoosh",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "supercell",
+     "x": 960,
+     "y": 190,
+     "w": 1500,
+     "in": 0
+    },
+    {
+     "type": "checklist",
+     "x": 1350,
+     "y": 520,
+     "w": 560,
+     "items": [
+      "Greenish sky",
+      "Large hail",
+      "Wall cloud",
+      "Loud roar"
+     ],
+     "step": 2.0,
+     "in": "@greenish"
+    },
+    {
+     "type": "hail",
+     "x": 600,
+     "y": 300,
+     "w": 800,
+     "h": 600,
+     "n": 14,
+     "in": "@hail",
+     "out": "@wall"
+    },
+    {
+     "type": "arrow",
+     "x": 780,
+     "y": 560,
+     "x2": 120,
+     "y2": -230,
+     "color": "#ffd54a",
+     "in": "@wall",
+     "out": "@roar"
+    },
+    {
+     "type": "guy",
+     "x": 560,
+     "y": 900,
+     "pose": "point",
+     "face": "worried",
+     "keys": [
+      {
+       "at": "@roar",
+       "pose": "scared",
+       "face": "scared"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t07",
+   "bg": "office",
+   "ground": 900,
+   "say": "Meteorologists watch for these storms on radar. A tornado-producing storm often shows a telltale hook shape. When a warning goes out, sirens sound and phones buzz. On average, people get only around ten minutes of warning, so every second counts.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@radar",
+     "name": "tick",
+     "vol": 0.4
+    },
+    {
+     "at": "@hook",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@sirens",
+     "name": "alarm",
+     "vol": 0.45
+    },
+    {
+     "at": "@phones",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@ten",
+     "name": "clock",
+     "vol": 0.5
+    },
+    {
+     "at": "@second",
+     "name": "tick",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "radar",
+     "x": 600,
+     "y": 480,
+     "r": 260,
+     "in": "@radar"
+    },
+    {
+     "type": "text",
+     "text": "HOOK ECHO",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 600,
+     "y": 140,
+     "in": "@hook"
+    },
+    {
+     "type": "phone",
+     "x": 1350,
+     "y": 520,
+     "in": "@phones"
+    },
+    {
+     "type": "text",
+     "text": "TORNADO WARNING",
+     "font": "title",
+     "size": 70,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 220,
+     "in": "@sirens"
+    },
+    {
+     "type": "bignum",
+     "x": 1350,
+     "y": 760,
+     "value": 10,
+     "prefix": "~",
+     "suffix": " min",
+     "size": 110,
+     "color": "#ff7043",
+     "count": true,
+     "in": "@ten"
+    }
+   ]
+  },
+  {
+   "id": "t07b",
+   "bg": "office",
+   "ground": 900,
+   "say": "It helps to know the difference between two words. A tornado watch means the conditions are right for tornadoes to form, so stay alert and have a plan. A tornado warning means one has been spotted, or detected on radar, near you. That's when you take shelter. Immediately.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@difference",
+     "name": "think",
+     "vol": 0.4
+    },
+    {
+     "at": "@watch",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@plan",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@warning",
+     "name": "alarm",
+     "vol": 0.5
+    },
+    {
+     "at": "@spotted",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@Immediately",
+     "name": "thud",
+     "vol": 0.5
+    }
+   ],
+   "items": [
+    {
+     "type": "box",
+     "x": 560,
+     "y": 700,
+     "w": 620,
+     "h": 380,
+     "color": "#fff59d",
+     "text": "WATCH",
+     "textColor": "#1f1d1a",
+     "size": 90,
+     "in": "@watch"
+    },
+    {
+     "type": "text",
+     "text": "BE READY",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 560,
+     "y": 200,
+     "in": "@plan"
+    },
+    {
+     "type": "box",
+     "x": 1360,
+     "y": 700,
+     "w": 620,
+     "h": 380,
+     "color": "#ef5350",
+     "text": "WARNING",
+     "textColor": "#ffffff",
+     "size": 90,
+     "in": "@warning"
+    },
+    {
+     "type": "text",
+     "text": "TAKE SHELTER NOW",
+     "font": "title",
+     "size": 80,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1360,
+     "y": 200,
+     "in": "@Immediately"
+    }
+   ]
+  },
+  {
+   "id": "t08",
+   "bg": "grassland",
+   "ground": 900,
+   "say": "Most tornadoes are fairly weak and short-lived: a few minutes on the ground, and a path maybe a few hundred meters wide. But the monsters are something else. In 2013, a tornado near El Reno, Oklahoma, grew to about four point two kilometers wide, the widest ever recorded.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@weak",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@minutes",
+     "name": "clock",
+     "vol": 0.4
+    },
+    {
+     "at": "@hundred",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@monsters",
+     "name": "rumble",
+     "vol": 0.5
+    },
+    {
+     "at": "@2013",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@widest",
+     "name": "boing",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "tornado",
+     "x": 700,
+     "y": 900,
+     "h": 500,
+     "w": 200,
+     "base": 40,
+     "debris": 4,
+     "in": 0,
+     "out": "@monsters"
+    },
+    {
+     "type": "text",
+     "text": "MOST ARE SMALL",
+     "font": "title",
+     "size": 80,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 260,
+     "in": "@weak",
+     "out": "@monsters"
+    },
+    {
+     "type": "tornado",
+     "x": 960,
+     "y": 900,
+     "h": 760,
+     "w": 1500,
+     "base": 700,
+     "debris": 18,
+     "color": "#757575",
+     "in": "@monsters"
+    },
+    {
+     "type": "text",
+     "text": "EL RENO, 2013",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 160,
+     "in": "@2013"
+    },
+    {
+     "type": "text",
+     "text": "~4.2 KM WIDE",
+     "font": "title",
+     "size": 100,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 280,
+     "in": "@four"
+    }
+   ]
+  },
+  {
+   "id": "t09",
+   "bg": "grassland",
+   "ground": 900,
+   "say": "And in 1925, the Tri-State tornado tore across Missouri, Illinois and Indiana, traveling around three hundred and fifty kilometers in three and a half hours. It's the deadliest tornado in American history, though some scientists think it may actually have been more than one twister.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@1925",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@Missouri",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@Illinois",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@Indiana",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@three",
+     "name": "whoosh",
+     "vol": 0.45
+    },
+    {
+     "at": "@deadliest",
+     "name": "chime",
+     "vol": 0.4
+    },
+    {
+     "at": "@more",
+     "name": "think",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "text",
+     "text": "1925",
+     "font": "title",
+     "size": 110,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 160,
+     "in": "@1925"
+    },
+    {
+     "type": "road",
+     "x": 960,
+     "y": 900,
+     "in": 0
+    },
+    {
+     "type": "tornado",
+     "x": 300,
+     "y": 900,
+     "h": 620,
+     "debris": 8,
+     "in": "@1925",
+     "to": [
+      {
+       "at": "@Missouri",
+       "x": 300
+      },
+      {
+       "at": "@deadliest",
+       "x": 1600
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "~350 KM",
+     "font": "title",
+     "size": 90,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 300,
+     "in": "@three",
+     "out": "@more"
+    },
+    {
+     "type": "text",
+     "text": "IN 3.5 HOURS",
+     "font": "title",
+     "size": 70,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 410,
+     "in": "@hours",
+     "out": "@more"
+    },
+    {
+     "type": "text",
+     "text": "MORE THAN ONE?",
+     "font": "title",
+     "size": 90,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 300,
+     "in": "@more"
+    }
+   ]
+  },
+  {
+   "id": "t10",
+   "bg": "paper",
+   "say": "Scientists rate tornadoes on the Enhanced Fujita scale, from EF zero to EF five. Surprisingly, it's based on the damage left behind, not on measured wind speed, because getting instruments inside a tornado is incredibly hard. An EF five can sweep a well-built house right off its foundation.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@Enhanced",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@zero",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@five",
+     "name": "pop",
+     "vol": 0.45
+    },
+    {
+     "at": "@damage",
+     "name": "thud",
+     "vol": 0.45
+    },
+    {
+     "at": "@instruments",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@foundation",
+     "name": "thud",
+     "vol": 0.5
+    }
+   ],
+   "items": [
+    {
+     "type": "catscale",
+     "x": 960,
+     "y": 760,
+     "w": 1300,
+     "h": 460,
+     "labels": [
+      "105+",
+      "138+",
+      "178+",
+      "219+",
+      "267+",
+      "322+"
+     ],
+     "start": 0,
+     "prefix": "EF",
+     "in": "@zero"
+    },
+    {
+     "type": "text",
+     "text": "ENHANCED FUJITA SCALE",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 150,
+     "in": "@Enhanced",
+     "out": "@damage"
+    },
+    {
+     "type": "text",
+     "text": "RATED BY DAMAGE",
+     "font": "title",
+     "size": 90,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 150,
+     "in": "@damage",
+     "out": "@foundation"
+    },
+    {
+     "type": "text",
+     "text": "EF5: HOUSES SWEPT AWAY",
+     "font": "title",
+     "size": 80,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 150,
+     "in": "@foundation"
+    }
+   ]
+  },
+  {
+   "id": "t11",
+   "bg": "sky",
+   "ground": 900,
+   "say": "The fastest winds ever measured on Earth came from a tornado. In 1999, scientists in a radar truck pointed at a twister near Moore, Oklahoma, and clocked winds of around four hundred and eighty kilometers per hour, faster than a Formula One car at full speed.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@fastest",
+     "name": "drumroll",
+     "vol": 0.35
+    },
+    {
+     "at": "@1999",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@truck",
+     "name": "honk",
+     "vol": 0.35
+    },
+    {
+     "at": "@clocked",
+     "name": "tick",
+     "vol": 0.45
+    },
+    {
+     "at": "@four",
+     "name": "ding",
+     "vol": 0.5
+    },
+    {
+     "at": "@Formula",
+     "name": "whoosh",
+     "vol": 0.5
+    }
+   ],
+   "items": [
+    {
+     "type": "text",
+     "text": "FASTEST WINDS EVER MEASURED",
+     "font": "title",
+     "size": 70,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 150,
+     "in": "@fastest"
+    },
+    {
+     "type": "tornado",
+     "x": 1450,
+     "y": 900,
+     "h": 660,
+     "in": 0
+    },
+    {
+     "type": "car",
+     "x": 560,
+     "y": 900,
+     "in": "@truck"
+    },
+    {
+     "type": "bignum",
+     "x": 760,
+     "y": 420,
+     "value": 480,
+     "prefix": "~",
+     "suffix": " km/h",
+     "size": 120,
+     "color": "#ff7043",
+     "count": true,
+     "in": "@four"
+    },
+    {
+     "type": "text",
+     "text": "> FORMULA 1 TOP SPEED",
+     "font": "title",
+     "size": 56,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 760,
+     "y": 600,
+     "in": "@Formula"
+    }
+   ]
+  },
+  {
+   "id": "t11b",
+   "bg": "storm",
+   "ground": 900,
+   "say": "Supercells can also drop enormous hail. The biggest hailstone ever recorded in the United States fell in Vivian, South Dakota, in 2010. It was about twenty centimeters across, roughly the size of a volleyball, and weighed almost a kilogram.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@enormous",
+     "name": "knock",
+     "vol": 0.5
+    },
+    {
+     "at": "@Vivian",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@2010",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@twenty",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@volleyball",
+     "name": "boing",
+     "vol": 0.45
+    },
+    {
+     "at": "@kilogram",
+     "name": "thud",
+     "vol": 0.5
+    }
+   ],
+   "items": [
+    {
+     "type": "supercell",
+     "x": 960,
+     "y": 190,
+     "w": 1500,
+     "in": 0
+    },
+    {
+     "type": "hail",
+     "x": 960,
+     "y": 260,
+     "w": 1800,
+     "h": 640,
+     "n": 18,
+     "size": 22,
+     "in": "@enormous"
+    },
+    {
+     "type": "text",
+     "text": "VIVIAN, SOUTH DAKOTA, 2010",
+     "font": "title",
+     "size": 70,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 400,
+     "in": "@Vivian",
+     "out": "@twenty"
+    },
+    {
+     "type": "blob",
+     "x": 960,
+     "y": 640,
+     "r": 130,
+     "color": "#eceff1",
+     "in": "@twenty"
+    },
+    {
+     "type": "text",
+     "text": "~20 CM ACROSS",
+     "font": "title",
+     "size": 90,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 400,
+     "in": "@twenty",
+     "out": "@kilogram"
+    },
+    {
+     "type": "text",
+     "text": "~1 KG OF ICE",
+     "font": "title",
+     "size": 100,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 400,
+     "in": "@kilogram"
+    }
+   ]
+  },
+  {
+   "id": "t12",
+   "bg": "storm",
+   "ground": 900,
+   "say": "Winds like that can peel off roofs, snap trees and toss cars like toys. But what injures most people isn't the wind itself. It's debris: pieces of wood, glass, metal and even gravel, flung around fast enough to act like bullets.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06,
+    "shake": 6
+   },
+   "sfx": [
+    {
+     "at": "@roofs",
+     "name": "snap",
+     "vol": 0.5
+    },
+    {
+     "at": "@trees",
+     "name": "snap",
+     "vol": 0.45
+    },
+    {
+     "at": "@cars",
+     "name": "thud",
+     "vol": 0.45
+    },
+    {
+     "at": "@debris",
+     "name": "whoosh",
+     "vol": 0.5
+    },
+    {
+     "at": "@glass",
+     "name": "snap",
+     "vol": 0.4
+    },
+    {
+     "at": "@bullets",
+     "name": "whoosh",
+     "vol": 0.5
+    }
+   ],
+   "items": [
+    {
+     "type": "tornado",
+     "x": 1500,
+     "y": 900,
+     "h": 700,
+     "debris": 16,
+     "in": 0
+    },
+    {
+     "type": "house",
+     "x": 640,
+     "y": 900,
+     "in": 0
+    },
+    {
+     "type": "tree",
+     "x": 300,
+     "y": 900,
+     "in": 0,
+     "to": [
+      {
+       "at": "@trees",
+       "rot": 0
+      },
+      {
+       "at": "@trees+0.4",
+       "rot": 70
+      }
+     ]
+    },
+    {
+     "type": "car",
+     "x": 1000,
+     "y": 900,
+     "in": 0,
+     "to": [
+      {
+       "at": "@cars",
+       "x": 1000,
+       "y": 900,
+       "rot": 0
+      },
+      {
+       "at": "@cars+1.2",
+       "x": 1200,
+       "y": 520,
+       "rot": 160
+      }
+     ]
+    },
+    {
+     "type": "debris",
+     "x": 960,
+     "y": 480,
+     "n": 14,
+     "w": 2200,
+     "h": 500,
+     "speed": 1800,
+     "in": "@debris"
+    },
+    {
+     "type": "text",
+     "text": "DEBRIS = THE REAL DANGER",
+     "font": "title",
+     "size": 80,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 900,
+     "y": 220,
+     "in": "@debris"
+    }
+   ]
+  },
+  {
+   "id": "t13",
+   "bg": "grassland",
+   "ground": 900,
+   "say": "Tornadoes have done some unbelievable things. In 1931, a tornado in Minnesota reportedly lifted a railway carriage carrying more than a hundred passengers off the tracks, and dropped it about twenty-five meters away.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@unbelievable",
+     "name": "magic",
+     "vol": 0.4
+    },
+    {
+     "at": "@1931",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@lifted",
+     "name": "whooshup",
+     "vol": 0.5
+    },
+    {
+     "at": "@hundred",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@dropped",
+     "name": "thud",
+     "vol": 0.55
+    }
+   ],
+   "items": [
+    {
+     "type": "text",
+     "text": "1931, MINNESOTA",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 160,
+     "in": "@1931"
+    },
+    {
+     "type": "box",
+     "x": 700,
+     "y": 900,
+     "w": 520,
+     "h": 160,
+     "color": "#a1887f",
+     "text": "RAILWAY CAR",
+     "textColor": "#1f1d1a",
+     "size": 40,
+     "in": 0,
+     "to": [
+      {
+       "at": "@lifted",
+       "x": 700,
+       "y": 900,
+       "rot": 0
+      },
+      {
+       "at": "@hundred",
+       "x": 960,
+       "y": 560,
+       "rot": -15
+      },
+      {
+       "at": "@dropped",
+       "x": 1300,
+       "y": 900,
+       "rot": 8
+      }
+     ]
+    },
+    {
+     "type": "tornado",
+     "x": 960,
+     "y": 900,
+     "h": 700,
+     "in": "@lifted",
+     "out": "@dropped"
+    },
+    {
+     "type": "text",
+     "text": "~25 M AWAY",
+     "font": "title",
+     "size": 80,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 400,
+     "in": "@twenty"
+    }
+   ]
+  },
+  {
+   "id": "t13b",
+   "bg": "dusk",
+   "ground": 900,
+   "say": "Tornadoes don't even need a thunderstorm every time. In 2018, the intense heat of the Carr Fire in California created a fire tornado, a spinning column of flame and smoke with winds estimated at over two hundred kilometers per hour, as strong as a powerful regular tornado.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@thunderstorm",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@2018",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@heat",
+     "name": "fire",
+     "vol": 0.45
+    },
+    {
+     "at": "@fire",
+     "name": "fire",
+     "vol": 0.5
+    },
+    {
+     "at": "@flame",
+     "name": "fire",
+     "vol": 0.45
+    },
+    {
+     "at": "@two",
+     "name": "ding",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "tornado",
+     "x": 1300,
+     "y": 900,
+     "h": 700,
+     "color": "#ff7043",
+     "debris": 6,
+     "in": "@fire"
+    },
+    {
+     "type": "fire",
+     "x": 1100,
+     "y": 900,
+     "s": 1.2,
+     "in": "@heat"
+    },
+    {
+     "type": "fire",
+     "x": 1500,
+     "y": 900,
+     "s": 1.0,
+     "in": "@heat"
+    },
+    {
+     "type": "text",
+     "text": "CARR FIRE, 2018",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 600,
+     "y": 220,
+     "in": "@2018"
+    },
+    {
+     "type": "text",
+     "text": "FIRE TORNADO",
+     "font": "title",
+     "size": 100,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 600,
+     "y": 340,
+     "in": "@fire#2"
+    },
+    {
+     "type": "text",
+     "text": "200+ KM/H",
+     "font": "title",
+     "size": 80,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 600,
+     "y": 470,
+     "in": "@two"
+    }
+   ]
+  },
+  {
+   "id": "t14",
+   "bg": "storm",
+   "ground": 900,
+   "say": "Being right next to a tornado would be terrifying. The air fills with dust and flying debris, it gets dark, and the roar is so loud you can barely think. As the air pressure drops, your ears might even pop, like in a plane coming in to land.",
+   "cam": {
+    "z0": 1.04,
+    "z1": 1.12,
+    "shake": 5
+   },
+   "sfx": [
+    {
+     "at": "@terrifying",
+     "name": "rumble",
+     "vol": 0.5
+    },
+    {
+     "at": "@dust",
+     "name": "whoosh",
+     "vol": 0.45
+    },
+    {
+     "at": "@dark",
+     "name": "wrong",
+     "vol": 0.35
+    },
+    {
+     "at": "@roar",
+     "name": "rumble",
+     "vol": 0.55
+    },
+    {
+     "at": "@pressure",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@pop",
+     "name": "pop",
+     "vol": 0.5
+    }
+   ],
+   "items": [
+    {
+     "type": "tornado",
+     "x": 1350,
+     "y": 900,
+     "h": 760,
+     "w": 900,
+     "base": 300,
+     "debris": 18,
+     "in": 0
+    },
+    {
+     "type": "debris",
+     "x": 960,
+     "y": 540,
+     "n": 16,
+     "w": 2200,
+     "h": 700,
+     "speed": 1600,
+     "in": "@dust"
+    },
+    {
+     "type": "guy",
+     "x": 600,
+     "y": 900,
+     "pose": "scared",
+     "face": "scared",
+     "keys": [
+      {
+       "at": "@roar",
+       "pose": "facepalm",
+       "face": "scared"
+      },
+      {
+       "at": "@pop",
+       "pose": "scared",
+       "face": "dizzy"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "DEAFENING ROAR",
+     "font": "title",
+     "size": 80,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 600,
+     "y": 300,
+     "in": "@roar",
+     "out": "@pressure"
+    },
+    {
+     "type": "text",
+     "text": "EARS POP",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 600,
+     "y": 300,
+     "in": "@pop"
+    }
+   ]
+  },
+  {
+   "id": "t15",
+   "bg": "storm",
+   "ground": 900,
+   "say": "In 2006, nineteen-year-old Matt Suter was inside his grandmother's mobile home in Missouri when a tornado hit. The walls exploded around him, something knocked him out, and he woke up in a field about four hundred meters away, with only cuts and bruises. It's believed to be the farthest anyone has been carried by a tornado and survived.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@2006",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@mobile",
+     "name": "knock",
+     "vol": 0.4
+    },
+    {
+     "at": "@walls",
+     "name": "snap",
+     "vol": 0.55
+    },
+    {
+     "at": "@knocked",
+     "name": "thud",
+     "vol": 0.5
+    },
+    {
+     "at": "@woke",
+     "name": "chime",
+     "vol": 0.4
+    },
+    {
+     "at": "@four",
+     "name": "whoosh",
+     "vol": 0.5
+    },
+    {
+     "at": "@farthest",
+     "name": "sparkle",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "trailer",
+     "x": 600,
+     "y": 900,
+     "in": 0,
+     "out": "@walls+0.6"
+    },
+    {
+     "type": "text",
+     "text": "MATT, 19",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 600,
+     "y": 520,
+     "in": "@nineteen",
+     "out": "@walls"
+    },
+    {
+     "type": "tornado",
+     "x": 900,
+     "y": 900,
+     "h": 720,
+     "debris": 14,
+     "in": "@tornado",
+     "out": "@woke"
+    },
+    {
+     "type": "burst",
+     "x": 600,
+     "y": 760,
+     "in": "@walls",
+     "out": "@woke"
+    },
+    {
+     "type": "guy",
+     "x": 1450,
+     "y": 900,
+     "pose": "lie",
+     "face": "dizzy",
+     "keys": [
+      {
+       "at": "@woke",
+       "pose": "sitThink",
+       "face": "dizzy"
+      }
+     ],
+     "in": "@woke"
+    },
+    {
+     "type": "arrow",
+     "x": 650,
+     "y": 600,
+     "x2": 700,
+     "y2": 0,
+     "bend": -0.2,
+     "color": "#ffd54a",
+     "in": "@four"
+    },
+    {
+     "type": "text",
+     "text": "~400 M",
+     "font": "title",
+     "size": 100,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1000,
+     "y": 420,
+     "in": "@four",
+     "out": "@farthest"
+    },
+    {
+     "type": "text",
+     "text": "A RECORD SURVIVAL",
+     "font": "title",
+     "size": 80,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 1000,
+     "y": 420,
+     "in": "@farthest"
+    }
+   ]
+  },
+  {
+   "id": "t16",
+   "bg": "underground",
+   "ground": 900,
+   "say": "But don't count on luck. If a tornado warning goes off, the safest place to be is underground: a basement, or a purpose-built storm shelter. Many homes in Tornado Alley have one in the yard.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@luck",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@warning",
+     "name": "alarm",
+     "vol": 0.45
+    },
+    {
+     "at": "@underground",
+     "name": "thud",
+     "vol": 0.45
+    },
+    {
+     "at": "@basement",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@shelter",
+     "name": "ding",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "text",
+     "text": "DON'T COUNT ON LUCK",
+     "font": "title",
+     "size": 80,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@luck",
+     "out": "@underground"
+    },
+    {
+     "type": "text",
+     "text": "GO UNDERGROUND",
+     "font": "title",
+     "size": 100,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@underground"
+    },
+    {
+     "type": "door",
+     "x": 1400,
+     "y": 900,
+     "s": 0.9,
+     "in": "@shelter"
+    },
+    {
+     "type": "guy",
+     "x": 800,
+     "y": 900,
+     "pose": "sit",
+     "face": "worried",
+     "keys": [
+      {
+       "at": "@shelter",
+       "pose": "sit",
+       "face": "neutral"
+      }
+     ]
+    },
+    {
+     "type": "lamp",
+     "x": 1050,
+     "y": 900,
+     "in": "@basement"
+    }
+   ]
+  },
+  {
+   "id": "t17",
+   "bg": "room",
+   "ground": 900,
+   "say": "No basement? Go to a small room in the middle of the lowest floor, with as many walls as possible between you and the outside, like a bathroom or a closet. Stay away from windows. Crouch down, and cover your head, with your arms, a mattress, or even a bike helmet.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@basement",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@middle",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@walls",
+     "name": "knock",
+     "vol": 0.4
+    },
+    {
+     "at": "@bathroom",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@windows",
+     "name": "snap",
+     "vol": 0.4
+    },
+    {
+     "at": "@Crouch",
+     "name": "thud",
+     "vol": 0.4
+    },
+    {
+     "at": "@helmet",
+     "name": "ding",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "text",
+     "text": "NO BASEMENT?",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 160,
+     "in": "@basement",
+     "out": "@middle"
+    },
+    {
+     "type": "checklist",
+     "x": 1350,
+     "y": 480,
+     "w": 560,
+     "items": [
+      "Lowest floor",
+      "Middle of the house",
+      "No windows",
+      "Cover your head"
+     ],
+     "step": 2.0,
+     "in": "@middle"
+    },
+    {
+     "type": "window",
+     "x": 500,
+     "y": 380,
+     "in": "@windows",
+     "out": "@Crouch"
+    },
+    {
+     "type": "text",
+     "text": "AWAY FROM WINDOWS",
+     "font": "title",
+     "size": 64,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 500,
+     "y": 160,
+     "in": "@windows",
+     "out": "@Crouch"
+    },
+    {
+     "type": "guy",
+     "x": 600,
+     "y": 900,
+     "pose": "stand",
+     "face": "worried",
+     "keys": [
+      {
+       "at": "@Crouch",
+       "pose": "kneel",
+       "face": "determined"
+      }
+     ],
+     "in": "@middle"
+    },
+    {
+     "type": "blanket",
+     "x": 600,
+     "y": 760,
+     "in": "@mattress"
+    },
+    {
+     "type": "text",
+     "text": "HELMET!",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 600,
+     "y": 360,
+     "in": "@helmet"
+    }
+   ]
+  },
+  {
+   "id": "t18",
+   "bg": "grassland",
+   "ground": 900,
+   "say": "If you live in a mobile home, even one that's tied down, don't stay inside. They can be flipped or torn apart by fairly weak tornadoes. When a storm is coming, head for a sturdy building or a community shelter, before it arrives.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@mobile",
+     "name": "knock",
+     "vol": 0.4
+    },
+    {
+     "at": "@tied",
+     "name": "zip",
+     "vol": 0.35
+    },
+    {
+     "at": "@flipped",
+     "name": "thud",
+     "vol": 0.5
+    },
+    {
+     "at": "@sturdy",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@arrives",
+     "name": "rumble",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "trailer",
+     "x": 700,
+     "y": 900,
+     "in": 0,
+     "to": [
+      {
+       "at": "@flipped",
+       "rot": 0,
+       "y": 900
+      },
+      {
+       "at": "@flipped+0.8",
+       "rot": 60,
+       "y": 860
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "MOBILE HOMES: NOT SAFE",
+     "font": "title",
+     "size": 80,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@mobile",
+     "out": "@sturdy"
+    },
+    {
+     "type": "house",
+     "x": 1450,
+     "y": 900,
+     "s": 1.1,
+     "in": "@sturdy"
+    },
+    {
+     "type": "guy",
+     "x": 1100,
+     "y": 900,
+     "pose": "run",
+     "face": "determined",
+     "in": "@sturdy",
+     "to": [
+      {
+       "at": "@sturdy",
+       "x": 1000
+      },
+      {
+       "at": "@arrives",
+       "x": 1300
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "GET TO A STURDY BUILDING",
+     "font": "title",
+     "size": 70,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@sturdy"
+    }
+   ]
+  },
+  {
+   "id": "t19",
+   "bg": "grassland",
+   "ground": 900,
+   "say": "And in a car? Trying to outrun a tornado in traffic is risky, because roads jam and tornadoes can change direction. If you get caught with no shelter, stay buckled, duck down below the windows, and cover your head. Or get out and lie flat in a ditch, away from the car.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@car",
+     "name": "honk",
+     "vol": 0.4
+    },
+    {
+     "at": "@outrun",
+     "name": "whoosh",
+     "vol": 0.45
+    },
+    {
+     "at": "@jam",
+     "name": "honk",
+     "vol": 0.4
+    },
+    {
+     "at": "@direction",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@buckled",
+     "name": "zip",
+     "vol": 0.4
+    },
+    {
+     "at": "@ditch",
+     "name": "thud",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "road",
+     "x": 960,
+     "y": 900,
+     "in": 0
+    },
+    {
+     "type": "car",
+     "x": 500,
+     "y": 900,
+     "in": 0
+    },
+    {
+     "type": "car",
+     "x": 800,
+     "y": 900,
+     "in": "@jam"
+    },
+    {
+     "type": "car",
+     "x": 1100,
+     "y": 900,
+     "in": "@jam"
+    },
+    {
+     "type": "tornado",
+     "x": 1600,
+     "y": 900,
+     "h": 600,
+     "in": "@outrun",
+     "to": [
+      {
+       "at": "@direction",
+       "x": 1600
+      },
+      {
+       "at": "@direction+1",
+       "x": 1350
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "DON'T TRY TO OUTRUN IT",
+     "font": "title",
+     "size": 70,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@outrun",
+     "out": "@buckled"
+    },
+    {
+     "type": "text",
+     "text": "DUCK + COVER",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@buckled",
+     "out": "@ditch"
+    },
+    {
+     "type": "text",
+     "text": "OR LIE FLAT IN A DITCH",
+     "font": "title",
+     "size": 70,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@ditch"
+    }
+   ]
+  },
+  {
+   "id": "t20",
+   "bg": "grassland",
+   "ground": 900,
+   "say": "Here's a deadly myth: hiding under a highway overpass. It looks like shelter, but the wind can actually speed up as it squeezes underneath, and it carries debris with it. During a big outbreak in Oklahoma in 1999, several people who sheltered under overpasses lost their lives.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@deadly",
+     "name": "alarm",
+     "vol": 0.4
+    },
+    {
+     "at": "@overpass",
+     "name": "thud",
+     "vol": 0.4
+    },
+    {
+     "at": "@shelter",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@speed",
+     "name": "whoosh",
+     "vol": 0.55
+    },
+    {
+     "at": "@debris",
+     "name": "whoosh",
+     "vol": 0.45
+    },
+    {
+     "at": "@1999",
+     "name": "chime",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "overpass",
+     "x": 960,
+     "y": 900,
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "MYTH",
+     "font": "title",
+     "size": 120,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 160,
+     "in": "@deadly",
+     "out": "@speed"
+    },
+    {
+     "type": "wind",
+     "x": 960,
+     "y": 760,
+     "w": 1200,
+     "h": 220,
+     "n": 8,
+     "speed": 2400,
+     "in": "@speed"
+    },
+    {
+     "type": "debris",
+     "x": 960,
+     "y": 760,
+     "n": 10,
+     "w": 1800,
+     "h": 240,
+     "speed": 2200,
+     "in": "@debris"
+    },
+    {
+     "type": "text",
+     "text": "THE WIND SPEEDS UP",
+     "font": "title",
+     "size": 90,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 160,
+     "in": "@speed",
+     "out": "@1999"
+    },
+    {
+     "type": "text",
+     "text": "NOT A SHELTER",
+     "font": "title",
+     "size": 110,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 160,
+     "in": "@1999"
+    }
+   ]
+  },
+  {
+   "id": "t21",
+   "bg": "room",
+   "ground": 900,
+   "say": "Another myth: open your windows to equalize the pressure, so the house doesn't explode. Houses don't burst from pressure. They're torn apart by wind and debris. Opening windows does nothing, except waste precious seconds and put you right next to the glass.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@myth",
+     "name": "wrong",
+     "vol": 0.45
+    },
+    {
+     "at": "@windows",
+     "name": "knock",
+     "vol": 0.4
+    },
+    {
+     "at": "@explode",
+     "name": "boing",
+     "vol": 0.4
+    },
+    {
+     "at": "@burst",
+     "name": "wrong",
+     "vol": 0.45
+    },
+    {
+     "at": "@wind#2",
+     "name": "whoosh",
+     "vol": 0.45
+    },
+    {
+     "at": "@seconds",
+     "name": "clock",
+     "vol": 0.45
+    },
+    {
+     "at": "@glass",
+     "name": "snap",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "window",
+     "x": 1300,
+     "y": 420,
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "MYTH: OPEN THE WINDOWS",
+     "font": "title",
+     "size": 70,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 900,
+     "y": 160,
+     "in": "@myth",
+     "out": "@burst"
+    },
+    {
+     "type": "guy",
+     "x": 1050,
+     "y": 900,
+     "pose": "push",
+     "face": "determined",
+     "keys": [
+      {
+       "at": "@burst",
+       "pose": "shrug",
+       "face": "neutral"
+      },
+      {
+       "at": "@seconds",
+       "pose": "run",
+       "face": "shock"
+      }
+     ],
+     "to": [
+      {
+       "at": "@seconds",
+       "x": 1050
+      },
+      {
+       "at": "@seconds+1",
+       "x": 500
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "WIND + DEBRIS DO THE DAMAGE",
+     "font": "title",
+     "size": 64,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 900,
+     "y": 160,
+     "in": "@burst",
+     "out": "@seconds"
+    },
+    {
+     "type": "text",
+     "text": "DON'T WASTE SECONDS",
+     "font": "title",
+     "size": 80,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 900,
+     "y": 160,
+     "in": "@seconds"
+    }
+   ]
+  },
+  {
+   "id": "t22",
+   "bg": "grassland",
+   "ground": 900,
+   "say": "After it passes, the danger isn't over. Watch out for downed power lines, broken glass, nails and gas leaks. Wear sturdy shoes, and send text messages instead of calling, to keep phone lines free for emergencies.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@passes",
+     "name": "whoosh",
+     "vol": 0.35
+    },
+    {
+     "at": "@power",
+     "name": "glitch",
+     "vol": 0.45
+    },
+    {
+     "at": "@glass",
+     "name": "snap",
+     "vol": 0.4
+    },
+    {
+     "at": "@gas",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@shoes",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@text",
+     "name": "typing",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "streetlight",
+     "x": 500,
+     "y": 900,
+     "in": 0,
+     "to": [
+      {
+       "at": "@power",
+       "rot": 0
+      },
+      {
+       "at": "@power+0.6",
+       "rot": 50
+      }
+     ]
+    },
+    {
+     "type": "checklist",
+     "x": 1300,
+     "y": 460,
+     "w": 560,
+     "items": [
+      "Downed power lines",
+      "Broken glass + nails",
+      "Gas leaks",
+      "Sturdy shoes",
+      "Text, don't call"
+     ],
+     "step": 1.6,
+     "in": "@power"
+    },
+    {
+     "type": "guy",
+     "x": 900,
+     "y": 900,
+     "pose": "walk",
+     "face": "worried",
+     "keys": [
+      {
+       "at": "@text",
+       "pose": "phone",
+       "face": "neutral"
+      }
+     ],
+     "in": "@passes"
+    }
+   ]
+  },
+  {
+   "id": "t23",
+   "bg": "storm",
+   "ground": 900,
+   "say": "Some people drive toward tornadoes on purpose. Storm-chasing scientists race ahead of twisters to drop instruments in their path and scan them with mobile radar. Their data has helped turn tornado warnings from almost nothing into precious minutes.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@toward",
+     "name": "whoosh",
+     "vol": 0.45
+    },
+    {
+     "at": "@scientists",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@instruments",
+     "name": "pop",
+     "vol": 0.45
+    },
+    {
+     "at": "@radar",
+     "name": "tick",
+     "vol": 0.45
+    },
+    {
+     "at": "@minutes",
+     "name": "sparkle",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "supercell",
+     "x": 960,
+     "y": 190,
+     "w": 1500,
+     "in": 0
+    },
+    {
+     "type": "tornado",
+     "x": 1500,
+     "y": 900,
+     "h": 640,
+     "in": 0
+    },
+    {
+     "type": "road",
+     "x": 960,
+     "y": 900,
+     "in": 0
+    },
+    {
+     "type": "car",
+     "x": 400,
+     "y": 900,
+     "in": 0,
+     "to": [
+      {
+       "at": "@toward",
+       "x": 300
+      },
+      {
+       "at": "@instruments",
+       "x": 900
+      }
+     ]
+    },
+    {
+     "type": "box",
+     "x": 1050,
+     "y": 900,
+     "w": 60,
+     "h": 60,
+     "color": "#ff7043",
+     "in": "@instruments"
+    },
+    {
+     "type": "text",
+     "text": "STORM CHASERS",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 700,
+     "y": 380,
+     "in": "@scientists",
+     "out": "@minutes"
+    },
+    {
+     "type": "text",
+     "text": "MINUTES THAT SAVE LIVES",
+     "font": "title",
+     "size": 70,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 700,
+     "y": 380,
+     "in": "@minutes"
+    }
+   ]
+  },
+  {
+   "id": "t24",
+   "bg": "office",
+   "ground": 900,
+   "say": "It's a big change. Back in the 1940s, forecasters were actually discouraged from even using the word tornado, to avoid panic. Then in 1948, two Air Force meteorologists in Oklahoma made the first successful tornado forecast, just in time to warn their base.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@change",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@1940s",
+     "name": "scratch",
+     "vol": 0.4
+    },
+    {
+     "at": "@discouraged",
+     "name": "wrong",
+     "vol": 0.45
+    },
+    {
+     "at": "@panic",
+     "name": "alarm",
+     "vol": 0.35
+    },
+    {
+     "at": "@1948",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@first",
+     "name": "sparkle",
+     "vol": 0.45
+    },
+    {
+     "at": "@warn",
+     "name": "alarm",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "text",
+     "text": "1940s",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 160,
+     "in": "@1940s",
+     "out": "@1948"
+    },
+    {
+     "type": "board",
+     "x": 1350,
+     "y": 520,
+     "lines": [
+      "\"TORNADO\""
+     ],
+     "in": "@discouraged",
+     "out": "@1948"
+    },
+    {
+     "type": "mark",
+     "x": 1350,
+     "y": 520,
+     "kind": "x",
+     "in": "@word",
+     "out": "@1948"
+    },
+    {
+     "type": "guy",
+     "x": 700,
+     "y": 900,
+     "pose": "present",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@first",
+       "pose": "cheer",
+       "face": "happy"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "1948: FIRST FORECAST",
+     "font": "title",
+     "size": 80,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 160,
+     "in": "@1948"
+    },
+    {
+     "type": "radar",
+     "x": 1350,
+     "y": 520,
+     "r": 200,
+     "in": "@1948"
+    }
+   ]
+  },
+  {
+   "id": "t25",
+   "bg": "storm",
+   "ground": 900,
+   "say": "So, if you got caught in a tornado, you'd hear a roar like a train, and see the air fill with debris. Your best chance is to get underground, or into a small room on the lowest floor, away from windows, with your head covered. Skip the overpass, forget the windows, and never count on luck.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@roar",
+     "name": "rumble",
+     "vol": 0.4
+    },
+    {
+     "at": "@debris",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@underground",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@small",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@head",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@overpass",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@luck",
+     "name": "ding",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "tornado",
+     "x": 1550,
+     "y": 900,
+     "h": 680,
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 500,
+     "y": 900,
+     "pose": "stand",
+     "face": "determined",
+     "keys": [
+      {
+       "at": "@head",
+       "pose": "kneel",
+       "face": "determined"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "GET UNDERGROUND",
+     "font": "title",
+     "size": 56,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 1000,
+     "y": 140,
+     "in": "@underground"
+    },
+    {
+     "type": "text",
+     "text": "LOWEST FLOOR, SMALL ROOM",
+     "font": "title",
+     "size": 56,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1000,
+     "y": 220,
+     "in": "@small"
+    },
+    {
+     "type": "text",
+     "text": "AWAY FROM WINDOWS",
+     "font": "title",
+     "size": 56,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1000,
+     "y": 300,
+     "in": "@windows"
+    },
+    {
+     "type": "text",
+     "text": "COVER YOUR HEAD",
+     "font": "title",
+     "size": 56,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1000,
+     "y": 380,
+     "in": "@head"
+    },
+    {
+     "type": "text",
+     "text": "NO OVERPASSES",
+     "font": "title",
+     "size": 56,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1000,
+     "y": 460,
+     "in": "@overpass"
+    }
+   ]
+  },
+  {
+   "id": "t26",
+   "bg": "storm",
+   "ground": 900,
+   "hold": 0.6,
+   "say": "Would you ever go storm chasing? Tell me in the comments. And if you like what-ifs like this, subscribe, so you don't miss the next one.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.04
+   },
+   "sfx": [
+    {
+     "at": "@storm",
+     "name": "rumble",
+     "vol": 0.4
+    },
+    {
+     "at": "@comments",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@subscribe",
+     "name": "sparkle",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "supercell",
+     "x": 960,
+     "y": 190,
+     "w": 1500,
+     "in": 0
+    },
+    {
+     "type": "tornado",
+     "x": 1450,
+     "y": 900,
+     "h": 640,
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 600,
+     "y": 900,
+     "pose": "point",
+     "face": "grin",
+     "keys": [
+      {
+       "at": "@subscribe",
+       "pose": "wave",
+       "face": "happy"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "WOULD YOU CHASE ONE?",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 900,
+     "y": 520,
+     "in": "@storm"
+    },
+    {
+     "type": "text",
+     "text": "TELL ME IN THE COMMENTS",
+     "font": "title",
+     "size": 56,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 900,
+     "y": 640,
+     "in": "@comments"
+    }
+   ]
+  }
+ ],
+ "chapters": [
+  [
+   "t01",
+   "Caught in a tornado"
+  ],
+  [
+   "t03",
+   "What is a tornado?"
+  ],
+  [
+   "t05",
+   "Where they happen"
+  ],
+  [
+   "t06",
+   "Warning signs"
+  ],
+  [
+   "t08",
+   "The monsters"
+  ],
+  [
+   "t12",
+   "What they can do"
+  ],
+  [
+   "t14",
+   "Up close"
+  ],
+  [
+   "t16",
+   "Where to shelter"
+  ],
+  [
+   "t20",
+   "Deadly myths"
+  ],
+  [
+   "t22",
+   "After the storm"
+  ],
+  [
+   "t23",
+   "Storm chasers"
+  ],
+  [
+   "t25",
+   "So what would happen?"
+  ]
+ ],
+ "short": {
+  "header": "What if you got caught in a tornado?",
+  "scenes": [
+   {
+    "id": "tx1",
+    "bg": "storm",
+    "ground": 900,
+    "say": "If a tornado is coming, never hide under a highway overpass. Here's why.",
+    "cam": {
+     "z0": 1.06,
+     "z1": 1.0
+    },
+    "sfx": [
+     {
+      "at": "@tornado",
+      "name": "rumble",
+      "vol": 0.4
+     },
+     {
+      "at": "@never",
+      "name": "alarm",
+      "vol": 0.45
+     }
+    ],
+    "items": [
+     {
+      "type": "overpass",
+      "x": 960,
+      "y": 900
+     },
+     {
+      "type": "tornado",
+      "x": 1500,
+      "y": 900,
+      "h": 600,
+      "in": 0
+     },
+     {
+      "type": "text",
+      "text": "NEVER HIDE HERE",
+      "font": "title",
+      "size": 100,
+      "color": "#e53935",
+      "outline": "#1f1d1a",
+      "x": 960,
+      "y": 200,
+      "in": "@never"
+     }
+    ]
+   },
+   "t20",
+   "t17",
+   {
+    "id": "to1",
+    "say": "Full video on the channel.",
+    "bg": "blue",
+    "ground": 900,
+    "hold": 0.6,
+    "items": [
+     {
+      "type": "guy",
+      "x": 960,
+      "y": 900,
+      "pose": "wave",
+      "face": "happy"
+     },
+     {
+      "type": "text",
+      "text": "FOLLOW FOR MORE\nWHAT-IFS",
+      "font": "title",
+      "size": 90,
+      "color": "#ffd54a",
+      "outline": "#1f1d1a",
+      "x": 960,
+      "y": 300,
+      "in": 0
+     }
+    ]
+   }
+  ]
+ },
+ "extra_shorts": [
+  {
+   "header": "Carried 400 m by a tornado 😳",
+   "title": "He was carried 400 meters by a tornado and survived 😳 #whatif #tornado",
+   "description": "In 2006, a 19-year-old was carried about 400 meters by a tornado and woke up in a field. Full video on the channel! #whatif #tornado #truestory #animation",
+   "scenes": [
+    "t14",
+    "t15",
+    {
+     "id": "to2",
+     "say": "Full video on the channel.",
+     "bg": "blue",
+     "ground": 900,
+     "hold": 0.6,
+     "items": [
+      {
+       "type": "guy",
+       "x": 960,
+       "y": 900,
+       "pose": "wave",
+       "face": "happy"
+      },
+      {
+       "type": "text",
+       "text": "FOLLOW FOR MORE\nWHAT-IFS",
+       "font": "title",
+       "size": 90,
+       "color": "#ffd54a",
+       "outline": "#1f1d1a",
+       "x": 960,
+       "y": 300,
+       "in": 0
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "thumb": {
+  "bg": "storm",
+  "ground": 900,
+  "items": [
+   {
+    "type": "supercell",
+    "x": 960,
+    "y": 170,
+    "w": 1600
+   },
+   {
+    "type": "tornado",
+    "x": 1350,
+    "y": 900,
+    "h": 740,
+    "w": 520,
+    "base": 110,
+    "debris": 14
+   },
+   {
+    "type": "trailer",
+    "x": 1450,
+    "y": 560,
+    "tip": 35,
+    "s": 0.5
+   },
+   {
+    "type": "guy",
+    "x": 520,
+    "y": 900,
+    "s": 1.1,
+    "pose": "scared",
+    "face": "scared"
+   },
+   {
+    "type": "text",
+    "text": "CAUGHT IN A",
+    "font": "title",
+    "size": 90,
+    "color": "#ffffff",
+    "outline": "#1f1d1a",
+    "x": 620,
+    "y": 360
+   },
+   {
+    "type": "text",
+    "text": "TORNADO",
+    "font": "title",
+    "size": 170,
+    "color": "#ffd54a",
+    "outline": "#1f1d1a",
+    "x": 620,
+    "y": 500
+   }
+  ]
+ },
+ "meta": {
+  "titles": [
+   "What If You Got Caught in a Tornado?",
+   "What Happens If You Get Caught in a Tornado? (Animated)",
+   "Caught in a Tornado: The Myths That Get People Hurt"
+  ],
+  "description": "What would really happen if you got caught in a tornado?\n\nIn this animated what-if, we find out how tornadoes form, the warning signs to watch for, the biggest and fastest twisters ever recorded, the teenager who was carried about 400 meters and survived, where you should actually shelter, and two deadly myths that still get people hurt.\n\nChapters\n0:00 Caught in a tornado\nThis is entertainment, not official safety advice: always follow your local weather service. Numbers are rounded estimates.\n\nWould you ever go storm chasing? Tell me in the comments!\n\n#whatif #tornado #weather #science #animation",
+  "tags": [
+   "what if",
+   "tornado",
+   "caught in a tornado",
+   "tornado safety",
+   "tornado alley",
+   "supercell",
+   "ef5 tornado",
+   "el reno tornado",
+   "tri-state tornado",
+   "storm chasers",
+   "overpass myth",
+   "weather",
+   "stick figure animation",
+   "hypothetical"
+  ],
+  "short_title": "Never hide under an overpass in a tornado ⚠️ #whatif #tornado",
+  "short_description": "If a tornado is coming, never hide under a highway overpass. Here's why, and where to go instead. Full video on the channel! #whatif #tornado #safety #animation",
+  "pinned_comment": "Fun fact: the fastest winds ever measured on Earth, around 480 km/h, were inside a tornado. Would you ever go storm chasing? 🌪️👇"
+ }
+}
