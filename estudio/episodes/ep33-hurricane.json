@@ -3582,7 +3582,7 @@
  },
  "extra_shorts": [
   {
-   "header": "The flight that almost didn't make it 😱",
+   "header": "This flight almost didn't make it 😱",
    "title": "The hurricane flight that almost didn't make it 😱 #whatif #hurricane",
    "description": "Hurricane hunters fly straight into the eyewall on purpose. In 1989, one crew nearly didn't come back. Full video on the channel! #whatif #hurricane #science #animation",
    "scenes": [
@@ -3658,8 +3658,8 @@
     "type": "text",
     "text": "345 KM/H",
     "font": "title",
-    "size": 90,
-    "color": "#ffffff",
+    "size": 110,
+    "color": "#ff7043",
     "outline": "#1f1d1a",
     "x": 560,
     "y": 380
