@@ -1,0 +1,3657 @@
+{
+ "id": "ep48-two-suns",
+ "title": "What If Earth Had Two Suns?",
+ "voice": "am_michael",
+ "speed": 1.05,
+ "accent": "#ffb74d",
+ "captions": "long",
+ "music": {
+  "mood": "wonder",
+  "seed": 348,
+  "vol": 0.07
+ },
+ "scenes": [
+  {
+   "id": "b01",
+   "bg": "sky",
+   "ground": 900,
+   "say": "You wake up, open the curtains, and freeze. There are two suns in the sky. Your shadow has split in two, and everything outside looks a little strange. It's not a dream, and it's not a movie. What if Earth had two suns?",
+   "cam": {
+    "z0": 1.12,
+    "z1": 1.0
+   },
+   "sfx": [
+    {
+     "at": "@curtains",
+     "name": "swish",
+     "vol": 0.4
+    },
+    {
+     "at": "@freeze",
+     "name": "freeze",
+     "vol": 0.4
+    },
+    {
+     "at": "@two",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@split",
+     "name": "magic",
+     "vol": 0.45
+    },
+    {
+     "at": "@strange",
+     "name": "think",
+     "vol": 0.35
+    },
+    {
+     "at": "@Earth",
+     "name": "drumroll",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "sun",
+     "r": 80,
+     "x": 640,
+     "y": 210,
+     "in": "@two"
+    },
+    {
+     "type": "sun",
+     "r": 55,
+     "color": "#ff8a65",
+     "ray": "#e64a19",
+     "x": 1280,
+     "y": 250,
+     "in": "@two+0.4"
+    },
+    {
+     "type": "groundshadow",
+     "x": 960,
+     "y": 900,
+     "len": -230,
+     "color": "#5d4f73",
+     "in": "@split"
+    },
+    {
+     "type": "groundshadow",
+     "x": 960,
+     "y": 900,
+     "len": 190,
+     "color": "#8d4f4f",
+     "in": "@split"
+    },
+    {
+     "type": "guy",
+     "x": 960,
+     "y": 900,
+     "pose": "stand",
+     "face": "sleepy",
+     "keys": [
+      {
+       "at": "@freeze",
+       "pose": "shock",
+       "face": "shock"
+      },
+      {
+       "at": "@strange",
+       "pose": "think",
+       "face": "worried"
+      },
+      {
+       "at": "@Earth",
+       "pose": "shrug",
+       "face": "wow"
+      }
+     ],
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "WHAT IF EARTH\nHAD TWO SUNS?",
+     "font": "title",
+     "size": 84,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 470,
+     "in": "@Earth"
+    }
+   ]
+  },
+  {
+   "id": "b02",
+   "bg": "blue",
+   "say": "In this video, we'll find out how common two-sun systems really are, the real planets that already orbit two stars, what would happen if our Sun suddenly got a twin, why your shadows would turn different colors, and whether our Sun might once have had a partner of its own.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@common",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@planets",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@twin",
+     "name": "magic",
+     "vol": 0.45
+    },
+    {
+     "at": "@shadows",
+     "name": "swish",
+     "vol": 0.4
+    },
+    {
+     "at": "@partner",
+     "name": "drumroll",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "guy",
+     "x": 450,
+     "y": 900,
+     "pose": "present",
+     "face": "excited",
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "HOW COMMON?",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 230,
+     "in": "@common",
+     "out": "@planets"
+    },
+    {
+     "type": "text",
+     "text": "REAL TWO-SUN\nPLANETS",
+     "font": "title",
+     "size": 86,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 250,
+     "in": "@planets",
+     "out": "@twin"
+    },
+    {
+     "type": "binarypair",
+     "x": 1300,
+     "y": 620,
+     "sep": 220,
+     "r1": 55,
+     "r2": 40,
+     "planet": "p",
+     "prx": 330,
+     "in": "@planets",
+     "out": "@twin"
+    },
+    {
+     "type": "text",
+     "text": "A TWIN SUN",
+     "font": "title",
+     "size": 110,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 230,
+     "in": "@twin",
+     "out": "@shadows"
+    },
+    {
+     "type": "sun",
+     "r": 80,
+     "x": 1180,
+     "y": 580,
+     "in": "@twin",
+     "out": "@shadows"
+    },
+    {
+     "type": "sun",
+     "r": 80,
+     "x": 1440,
+     "y": 600,
+     "in": "@twin+0.3",
+     "out": "@shadows",
+     "ray": "#f5a623",
+     "color": "#ffd54a"
+    },
+    {
+     "type": "text",
+     "text": "COLORED\nSHADOWS",
+     "font": "title",
+     "size": 100,
+     "color": "#ce93d8",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 250,
+     "in": "@shadows",
+     "out": "@partner"
+    },
+    {
+     "type": "text",
+     "text": "OUR SUN'S\nLOST PARTNER?",
+     "font": "title",
+     "size": 90,
+     "color": "#f48fb1",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 250,
+     "in": "@partner"
+    }
+   ]
+  },
+  {
+   "id": "b03",
+   "bg": "space",
+   "say": "First, this isn't science fiction. Out in the galaxy, two-star systems are everywhere. Astronomers estimate that nearly half of all stars like our Sun have at least one companion star. In that sense, our Sun, alone in the middle of the solar system, is a bit of a loner.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "sfx": [
+    {
+     "at": "@fiction",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@everywhere",
+     "name": "sparkle",
+     "vol": 0.4
+    },
+    {
+     "at": "@half",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@loner",
+     "name": "wrong",
+     "vol": 0.35
+    }
+   ],
+   "items": [
+    {
+     "type": "binarypair",
+     "x": 300,
+     "y": 260,
+     "sep": 110,
+     "r1": 24,
+     "r2": 18,
+     "speed": 60,
+     "orbits": false,
+     "c2": "#ff8a65",
+     "in": "@everywhere+0.0"
+    },
+    {
+     "type": "binarypair",
+     "x": 700,
+     "y": 180,
+     "sep": 110,
+     "r1": 24,
+     "r2": 18,
+     "speed": 69,
+     "orbits": false,
+     "c2": "#90caf9",
+     "in": "@everywhere+0.1"
+    },
+    {
+     "type": "binarypair",
+     "x": 1150,
+     "y": 300,
+     "sep": 110,
+     "r1": 24,
+     "r2": 18,
+     "speed": 78,
+     "orbits": false,
+     "c2": "#ff8a65",
+     "in": "@everywhere+0.3"
+    },
+    {
+     "type": "binarypair",
+     "x": 1600,
+     "y": 200,
+     "sep": 110,
+     "r1": 24,
+     "r2": 18,
+     "speed": 87,
+     "orbits": false,
+     "c2": "#fff59d",
+     "in": "@everywhere+0.4"
+    },
+    {
+     "type": "binarypair",
+     "x": 420,
+     "y": 640,
+     "sep": 110,
+     "r1": 24,
+     "r2": 18,
+     "speed": 96,
+     "orbits": false,
+     "c2": "#90caf9",
+     "in": "@everywhere+0.6"
+    },
+    {
+     "type": "binarypair",
+     "x": 1450,
+     "y": 680,
+     "sep": 110,
+     "r1": 24,
+     "r2": 18,
+     "speed": 105,
+     "orbits": false,
+     "c2": "#ff8a65",
+     "in": "@everywhere+0.8"
+    },
+    {
+     "type": "text",
+     "text": "~HALF OF\nSUN-LIKE STARS",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 470,
+     "in": "@half",
+     "out": "@loner"
+    },
+    {
+     "type": "sun",
+     "r": 70,
+     "x": 960,
+     "y": 520,
+     "in": "@loner"
+    },
+    {
+     "type": "text",
+     "text": "OUR SUN: A LONER",
+     "font": "title",
+     "size": 76,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 760,
+     "in": "@loner"
+    }
+   ]
+  },
+  {
+   "id": "b04",
+   "bg": "space",
+   "say": "In fact, the closest star system to us has more than one sun. Alpha Centauri is made of two bright stars that orbit each other about once every eighty years, plus a small red star called Proxima, the nearest single star to us, just over four light-years away.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@closest",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@Alpha",
+     "name": "chime",
+     "vol": 0.45
+    },
+    {
+     "at": "@eighty",
+     "name": "clock",
+     "vol": 0.4
+    },
+    {
+     "at": "@Proxima",
+     "name": "pop",
+     "vol": 0.45
+    },
+    {
+     "at": "@four",
+     "name": "whoosh",
+     "vol": 0.35
+    }
+   ],
+   "items": [
+    {
+     "type": "binarypair",
+     "x": 760,
+     "y": 520,
+     "sep": 300,
+     "r1": 62,
+     "r2": 52,
+     "c2": "#ffb74d",
+     "speed": 30,
+     "in": "@Alpha"
+    },
+    {
+     "type": "binarypair",
+     "x": 1580,
+     "y": 300,
+     "sep": 0,
+     "r1": 22,
+     "r2": 1,
+     "c1": "#ff7043",
+     "orbits": false,
+     "in": "@Proxima"
+    },
+    {
+     "type": "text",
+     "text": "ALPHA CENTAURI",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 760,
+     "y": 200,
+     "in": "@Alpha"
+    },
+    {
+     "type": "text",
+     "text": "~80-YEAR ORBIT",
+     "font": "title",
+     "size": 70,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 760,
+     "y": 820,
+     "in": "@eighty"
+    },
+    {
+     "type": "text",
+     "text": "PROXIMA",
+     "font": "title",
+     "size": 70,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1580,
+     "y": 420,
+     "in": "@Proxima"
+    },
+    {
+     "type": "text",
+     "text": "4.2 LIGHT-YEARS",
+     "font": "title",
+     "size": 70,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 1500,
+     "y": 820,
+     "in": "@four"
+    }
+   ]
+  },
+  {
+   "id": "b05",
+   "bg": "space",
+   "say": "A planet in a two-star system can orbit in two ways. It can circle just one of the stars, while the other one stays far away. Or it can circle both stars at once, from a safe distance. Astronomers call those circumbinary planets, which simply means they go around a pair.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@two",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@one",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@both",
+     "name": "pop",
+     "vol": 0.45
+    },
+    {
+     "at": "@circumbinary",
+     "name": "magic",
+     "vol": 0.45
+    },
+    {
+     "at": "@pair",
+     "name": "chime",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "binarypair",
+     "x": 520,
+     "y": 560,
+     "sep": 520,
+     "r1": 50,
+     "r2": 34,
+     "planet": "s",
+     "speed": 12,
+     "in": "@one"
+    },
+    {
+     "type": "binarypair",
+     "x": 1420,
+     "y": 560,
+     "sep": 170,
+     "r1": 46,
+     "r2": 34,
+     "planet": "p",
+     "prx": 300,
+     "in": "@both"
+    },
+    {
+     "type": "text",
+     "text": "ONE STAR",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 520,
+     "y": 220,
+     "in": "@one"
+    },
+    {
+     "type": "text",
+     "text": "BOTH STARS",
+     "font": "title",
+     "size": 80,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 1420,
+     "y": 220,
+     "in": "@both"
+    },
+    {
+     "type": "text",
+     "text": "\"CIRCUMBINARY\"",
+     "font": "title",
+     "size": 66,
+     "color": "#ce93d8",
+     "outline": "#1f1d1a",
+     "x": 1420,
+     "y": 860,
+     "in": "@circumbinary"
+    }
+   ]
+  },
+  {
+   "id": "b06",
+   "bg": "space",
+   "say": "And these planets are real. In 2011, NASA's Kepler space telescope found Kepler-16b, a cold planet about the size of Saturn, circling two stars that orbit each other every forty-one days. Since then, astronomers have found more than a dozen planets like it.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "sfx": [
+    {
+     "at": "@real",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@Kepler",
+     "name": "chime",
+     "vol": 0.4
+    },
+    {
+     "at": "@Saturn",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@forty",
+     "name": "tick",
+     "vol": 0.4
+    },
+    {
+     "at": "@dozen",
+     "name": "cheer",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "telescope",
+     "x": 360,
+     "y": 700,
+     "angle": -25,
+     "in": "@Kepler"
+    },
+    {
+     "type": "binarypair",
+     "x": 1180,
+     "y": 540,
+     "sep": 200,
+     "r1": 52,
+     "r2": 34,
+     "c2": "#ff8a65",
+     "planet": "p",
+     "prx": 420,
+     "pspeed": 14,
+     "speed": 70,
+     "in": "@Kepler"
+    },
+    {
+     "type": "text",
+     "text": "KEPLER-16b (2011)",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1180,
+     "y": 180,
+     "in": "@Kepler",
+     "out": "@dozen"
+    },
+    {
+     "type": "text",
+     "text": "A DOZEN+ FOUND",
+     "font": "title",
+     "size": 86,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 1180,
+     "y": 180,
+     "in": "@dozen"
+    }
+   ]
+  },
+  {
+   "id": "b06b",
+   "bg": "space",
+   "say": "Some of them have amazing stories. In 2019, a seventeen-year-old high school student, just three days into a summer internship at NASA, spotted a planet circling two stars in data from the TESS space telescope. That planet, now called TOI-1338b, is bigger than Neptune.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@stories",
+     "name": "chime",
+     "vol": 0.4
+    },
+    {
+     "at": "@seventeen",
+     "name": "pop",
+     "vol": 0.45
+    },
+    {
+     "at": "@three",
+     "name": "tick",
+     "vol": 0.4
+    },
+    {
+     "at": "@spotted",
+     "name": "ding",
+     "vol": 0.5
+    },
+    {
+     "at": "@TOI",
+     "name": "sparkle",
+     "vol": 0.4
+    },
+    {
+     "at": "@Neptune",
+     "name": "pop",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "guy",
+     "x": 480,
+     "y": 900,
+     "pose": "sit",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@spotted",
+       "pose": "cheer",
+       "face": "excited"
+      }
+     ],
+     "in": "@seventeen"
+    },
+    {
+     "type": "laptop",
+     "x": 640,
+     "y": 820,
+     "in": "@seventeen"
+    },
+    {
+     "type": "binarypair",
+     "x": 1340,
+     "y": 520,
+     "sep": 160,
+     "r1": 46,
+     "r2": 26,
+     "c2": "#ff8a65",
+     "planet": "p",
+     "prx": 330,
+     "pspeed": 18,
+     "speed": 80,
+     "in": "@spotted"
+    },
+    {
+     "type": "text",
+     "text": "DAY 3 OF HIS\nINTERNSHIP!",
+     "font": "title",
+     "size": 76,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1340,
+     "y": 200,
+     "in": "@three",
+     "out": "@TOI"
+    },
+    {
+     "type": "text",
+     "text": "TOI-1338b",
+     "font": "title",
+     "size": 96,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 1340,
+     "y": 200,
+     "in": "@TOI"
+    }
+   ]
+  },
+  {
+   "id": "b06c",
+   "bg": "space",
+   "say": "And some two-star systems have whole families of planets. Kepler-47 has at least three planets, all circling the same pair of stars. That tells astronomers that planets can form just fine around two suns, as long as they keep their distance.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@families",
+     "name": "chime",
+     "vol": 0.4
+    },
+    {
+     "at": "@Kepler",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@three",
+     "name": "pop",
+     "vol": 0.45
+    },
+    {
+     "at": "@form",
+     "name": "magic",
+     "vol": 0.4
+    },
+    {
+     "at": "@distance",
+     "name": "whoosh",
+     "vol": 0.35
+    }
+   ],
+   "items": [
+    {
+     "type": "binarypair",
+     "x": 960,
+     "y": 560,
+     "sep": 120,
+     "r1": 40,
+     "r2": 24,
+     "c2": "#ff8a65",
+     "speed": 90,
+     "orbits": false,
+     "in": 0
+    },
+    {
+     "type": "orbitpath",
+     "x": 960,
+     "y": 560,
+     "rx": 230,
+     "ry": 96.6,
+     "color": "#81d4fa",
+     "in": "@three+0.0"
+    },
+    {
+     "type": "orbitpath",
+     "x": 960,
+     "y": 560,
+     "rx": 380,
+     "ry": 159.6,
+     "color": "#81d4fa",
+     "in": "@three+0.3"
+    },
+    {
+     "type": "orbitpath",
+     "x": 960,
+     "y": 560,
+     "rx": 560,
+     "ry": 235.2,
+     "color": "#81d4fa",
+     "in": "@three+0.6"
+    },
+    {
+     "type": "planet",
+     "x": 960,
+     "y": 560,
+     "r": 16,
+     "color": "#4fc3f7",
+     "in": "@three+0.0",
+     "orbit": {
+      "cx": 960,
+      "cy": 560,
+      "rx": 230,
+      "ry": 96.6,
+      "a0": 30,
+      "speed": 40
+     }
+    },
+    {
+     "type": "planet",
+     "x": 960,
+     "y": 560,
+     "r": 24,
+     "color": "#a1887f",
+     "in": "@three+0.3",
+     "orbit": {
+      "cx": 960,
+      "cy": 560,
+      "rx": 380,
+      "ry": 159.6,
+      "a0": 200,
+      "speed": 22
+     }
+    },
+    {
+     "type": "planet",
+     "x": 960,
+     "y": 560,
+     "r": 22,
+     "color": "#90caf9",
+     "in": "@three+0.6",
+     "orbit": {
+      "cx": 960,
+      "cy": 560,
+      "rx": 560,
+      "ry": 235.2,
+      "a0": 300,
+      "speed": 12
+     }
+    },
+    {
+     "type": "text",
+     "text": "KEPLER-47: 3 PLANETS",
+     "font": "title",
+     "size": 86,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 160,
+     "in": "@Kepler"
+    }
+   ]
+  },
+  {
+   "id": "b07",
+   "bg": "space",
+   "say": "There's one important rule, though. A planet circling a pair has to stay far enough away, usually at least two to four times the distance between the two stars. Any closer, and the stars' changing pull can slowly push the planet off course, until it's flung out into space.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@rule",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@far",
+     "name": "whoosh",
+     "vol": 0.35
+    },
+    {
+     "at": "@closer",
+     "name": "wrong",
+     "vol": 0.45
+    },
+    {
+     "at": "@flung",
+     "name": "whoosh",
+     "vol": 0.55
+    }
+   ],
+   "items": [
+    {
+     "type": "binarypair",
+     "x": 760,
+     "y": 540,
+     "sep": 200,
+     "r1": 50,
+     "r2": 36,
+     "planet": "p",
+     "prx": 520,
+     "pspeed": 12,
+     "in": 0
+    },
+    {
+     "type": "orbitpath",
+     "x": 760,
+     "y": 540,
+     "rx": 180,
+     "ry": 76,
+     "color": "#e53935",
+     "in": "@closer"
+    },
+    {
+     "type": "planet",
+     "x": 940,
+     "y": 540,
+     "r": 20,
+     "color": "#4fc3f7",
+     "in": "@closer",
+     "to": [
+      {
+       "at": "@flung",
+       "x": 940,
+       "y": 540
+      },
+      {
+       "at": "@flung+1.5",
+       "x": 2200,
+       "y": 140
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "2–4× FARTHER\nTHAN THE STARS",
+     "font": "title",
+     "size": 70,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 1480,
+     "y": 260,
+     "in": "@far",
+     "out": "@closer"
+    },
+    {
+     "type": "text",
+     "text": "TOO CLOSE =\nFLUNG OUT",
+     "font": "title",
+     "size": 76,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1480,
+     "y": 260,
+     "in": "@closer"
+    }
+   ]
+  },
+  {
+   "id": "b08",
+   "bg": "space",
+   "say": "So let's try it. Version one: imagine our Sun suddenly gets an identical twin. The two suns orbit each other closely, every few weeks, and Earth now circles around both of them. It sounds beautiful. But there's a big problem.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@Version",
+     "name": "drumroll",
+     "vol": 0.4
+    },
+    {
+     "at": "@twin",
+     "name": "magic",
+     "vol": 0.5
+    },
+    {
+     "at": "@weeks",
+     "name": "tick",
+     "vol": 0.35
+    },
+    {
+     "at": "@Earth",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@problem",
+     "name": "wrong",
+     "vol": 0.5
+    }
+   ],
+   "items": [
+    {
+     "type": "binarypair",
+     "x": 960,
+     "y": 560,
+     "sep": 0,
+     "r1": 70,
+     "r2": 1,
+     "orbits": false,
+     "in": 0,
+     "out": "@twin",
+     "exit": "none"
+    },
+    {
+     "type": "binarypair",
+     "x": 960,
+     "y": 560,
+     "sep": 240,
+     "r1": 62,
+     "r2": 62,
+     "c2": "#ffd54a",
+     "speed": 60,
+     "planet": "p",
+     "prx": 470,
+     "pspeed": 14,
+     "in": "@twin",
+     "enter": "none"
+    },
+    {
+     "type": "text",
+     "text": "VERSION 1: A TWIN SUN",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 160,
+     "in": "@Version",
+     "out": "@problem"
+    },
+    {
+     "type": "text",
+     "text": "A BIG PROBLEM...",
+     "font": "title",
+     "size": 90,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 160,
+     "in": "@problem"
+    }
+   ]
+  },
+  {
+   "id": "b09",
+   "bg": "sky",
+   "ground": 900,
+   "say": "Two identical suns means twice as much sunlight hitting Earth. That's even more than Venus gets today. Summers would be brutal everywhere. Deserts would spread, ice caps would shrink fast, and in many places it would simply be too hot to go outside during the day.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "sfx": [
+    {
+     "at": "@twice",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@Venus",
+     "name": "chime",
+     "vol": 0.4
+    },
+    {
+     "at": "@brutal",
+     "name": "fire",
+     "vol": 0.45
+    },
+    {
+     "at": "@Deserts",
+     "name": "whoosh",
+     "vol": 0.35
+    },
+    {
+     "at": "@ice",
+     "name": "splash",
+     "vol": 0.35
+    },
+    {
+     "at": "@hot",
+     "name": "fire",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "sun",
+     "r": 90,
+     "x": 760,
+     "y": 200,
+     "in": 0
+    },
+    {
+     "type": "sun",
+     "r": 90,
+     "x": 1160,
+     "y": 200,
+     "in": 0
+    },
+    {
+     "type": "thermo",
+     "x": 1560,
+     "y": 760,
+     "from": 0.4,
+     "to": 0.97,
+     "dur": 9,
+     "in": "@twice"
+    },
+    {
+     "type": "guy",
+     "x": 700,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@brutal",
+       "pose": "tired",
+       "face": "tired"
+      },
+      {
+       "at": "@hot",
+       "pose": "facepalm",
+       "face": "worried"
+      }
+     ],
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "2× SUNLIGHT",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 440,
+     "in": "@twice",
+     "out": "@Venus"
+    },
+    {
+     "type": "text",
+     "text": "MORE THAN VENUS",
+     "font": "title",
+     "size": 90,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 440,
+     "in": "@Venus",
+     "out": "@brutal"
+    },
+    {
+     "type": "text",
+     "text": "TOO HOT!",
+     "font": "title",
+     "size": 120,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 440,
+     "in": "@hot"
+    }
+   ]
+  },
+  {
+   "id": "b10",
+   "bg": "venus",
+   "ground": 900,
+   "say": "And it could get much worse. As the oceans warm, more water evaporates. Water vapor traps heat, which warms the oceans even more. Scientists call this a runaway greenhouse effect. Given enough time, the oceans could boil away completely, and Earth could become a second Venus.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.08
+   },
+   "sfx": [
+    {
+     "at": "@worse",
+     "name": "drumroll",
+     "vol": 0.4
+    },
+    {
+     "at": "@evaporates",
+     "name": "bubble",
+     "vol": 0.45
+    },
+    {
+     "at": "@traps",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@runaway",
+     "name": "alarm",
+     "vol": 0.35
+    },
+    {
+     "at": "@boil",
+     "name": "bubble",
+     "vol": 0.5
+    },
+    {
+     "at": "@Venus",
+     "name": "rumble",
+     "vol": 0.5
+    }
+   ],
+   "items": [
+    {
+     "type": "sea",
+     "x": 960,
+     "y": 900,
+     "in": 0,
+     "out": "@boil",
+     "exit": "fade"
+    },
+    {
+     "type": "cloud",
+     "x": 600,
+     "y": 300,
+     "in": "@evaporates",
+     "fill": "#e0d6b8"
+    },
+    {
+     "type": "cloud",
+     "x": 1300,
+     "y": 260,
+     "in": "@traps",
+     "fill": "#e0d6b8"
+    },
+    {
+     "type": "arrow",
+     "x": 960,
+     "y": 820,
+     "x2": 0,
+     "y2": -330,
+     "bend": 0,
+     "color": "#ff7043",
+     "in": "@evaporates"
+    },
+    {
+     "type": "text",
+     "text": "RUNAWAY\nGREENHOUSE",
+     "font": "title",
+     "size": 100,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 520,
+     "in": "@runaway",
+     "out": "@Venus"
+    },
+    {
+     "type": "text",
+     "text": "A SECOND VENUS",
+     "font": "title",
+     "size": 110,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 520,
+     "in": "@Venus"
+    }
+   ]
+  },
+  {
+   "id": "b11",
+   "bg": "space",
+   "say": "The fix? Move Earth farther out. Every star has a habitable zone, the region where a planet is not too hot and not too cold for liquid water. With two suns, that zone shifts outward. Earth would need to orbit about one point four times farther away to feel just right.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@fix",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@habitable",
+     "name": "chime",
+     "vol": 0.4
+    },
+    {
+     "at": "@shifts",
+     "name": "whoosh",
+     "vol": 0.45
+    },
+    {
+     "at": "@four",
+     "name": "pop",
+     "vol": 0.45
+    },
+    {
+     "at": "@right",
+     "name": "cheer",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "habzone",
+     "x": 960,
+     "y": 560,
+     "r1": 190,
+     "r2": 290,
+     "r3": 440,
+     "planet": 240,
+     "in": "@habitable",
+     "out": "@shifts",
+     "exit": "none"
+    },
+    {
+     "type": "habzone",
+     "x": 960,
+     "y": 560,
+     "r1": 270,
+     "r2": 410,
+     "r3": 620,
+     "planet": 340,
+     "color": "#ffe082",
+     "sr": 74,
+     "in": "@shifts",
+     "enter": "none"
+    },
+    {
+     "type": "text",
+     "text": "HABITABLE ZONE",
+     "font": "title",
+     "size": 90,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 150,
+     "in": "@habitable",
+     "out": "@four"
+    },
+    {
+     "type": "text",
+     "text": "~1.4× FARTHER",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 150,
+     "in": "@four"
+    }
+   ]
+  },
+  {
+   "id": "b12",
+   "bg": "paper",
+   "ground": 900,
+   "say": "That would change our calendar. Two suns pull harder, so Earth would orbit faster, but it would also have a much longer path to travel. Put it all together, and a year would last about four hundred and thirty-four days. Birthdays would come around a bit less often.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@calendar",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@harder",
+     "name": "thud",
+     "vol": 0.35
+    },
+    {
+     "at": "@longer",
+     "name": "whoosh",
+     "vol": 0.35
+    },
+    {
+     "at": "@four",
+     "name": "drumroll",
+     "vol": 0.45
+    },
+    {
+     "at": "@Birthdays",
+     "name": "cheer",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "calendar",
+     "x": 560,
+     "y": 560,
+     "in": "@calendar"
+    },
+    {
+     "type": "bignum",
+     "x": 1300,
+     "y": 400,
+     "value": 434,
+     "suffix": " DAYS",
+     "size": 140,
+     "color": "#ff7043",
+     "label": "1 YEAR",
+     "in": "@four"
+    },
+    {
+     "type": "guy",
+     "x": 1300,
+     "y": 980,
+     "pose": "stand",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@Birthdays",
+       "pose": "sad",
+       "face": "sad"
+      }
+     ],
+     "s": 0.8,
+     "hold": "balloon",
+     "in": "@Birthdays"
+    }
+   ]
+  },
+  {
+   "id": "b13",
+   "bg": "dusk",
+   "ground": 900,
+   "say": "And the sky would look amazing. The two suns would stay close together, each looking a bit smaller than our Sun does today. They would rise one after the other, just minutes apart, and set the same way, giving you double sunrises and double sunsets. Every few weeks, they'd swap places.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "sfx": [
+    {
+     "at": "@amazing",
+     "name": "sparkle",
+     "vol": 0.45
+    },
+    {
+     "at": "@smaller",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@rise",
+     "name": "whooshup",
+     "vol": 0.4
+    },
+    {
+     "at": "@minutes",
+     "name": "tick",
+     "vol": 0.35
+    },
+    {
+     "at": "@double",
+     "name": "chime",
+     "vol": 0.45
+    },
+    {
+     "at": "@swap",
+     "name": "swish",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "sun",
+     "r": 62,
+     "x": 820,
+     "y": 1000,
+     "in": "@rise",
+     "to": [
+      {
+       "at": "@rise",
+       "y": 1000
+      },
+      {
+       "at": "@minutes+1",
+       "y": 420
+      },
+      {
+       "at": "@swap",
+       "x": 820,
+       "y": 420
+      },
+      {
+       "at": "@swap+1.5",
+       "x": 1060,
+       "y": 440
+      }
+     ]
+    },
+    {
+     "type": "sun",
+     "r": 62,
+     "x": 980,
+     "y": 1000,
+     "in": "@rise+0.6",
+     "to": [
+      {
+       "at": "@rise+0.6",
+       "y": 1000
+      },
+      {
+       "at": "@minutes+1.8",
+       "y": 440
+      },
+      {
+       "at": "@swap",
+       "x": 980,
+       "y": 440
+      },
+      {
+       "at": "@swap+1.5",
+       "x": 760,
+       "y": 420
+      }
+     ]
+    },
+    {
+     "type": "hill",
+     "x": 960,
+     "y": 900,
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 1500,
+     "y": 900,
+     "pose": "stand",
+     "face": "wow",
+     "keys": [
+      {
+       "at": "@double",
+       "pose": "point",
+       "face": "excited"
+      }
+     ],
+     "dir": -1,
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "DOUBLE SUNRISE",
+     "font": "title",
+     "size": 96,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@double"
+    }
+   ]
+  },
+  {
+   "id": "b14",
+   "bg": "sky",
+   "ground": 900,
+   "say": "If the pair lined up just right, the suns would also pass in front of each other, over and over. For a few hours, daylight would dim, as one sun blocked part of the other. That's exactly how Kepler-16 was discovered: by watching its two stars eclipse each other.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "sfx": [
+    {
+     "at": "@lined",
+     "name": "tick",
+     "vol": 0.35
+    },
+    {
+     "at": "@front",
+     "name": "swish",
+     "vol": 0.45
+    },
+    {
+     "at": "@dim",
+     "name": "freeze",
+     "vol": 0.4
+    },
+    {
+     "at": "@blocked",
+     "name": "thud",
+     "vol": 0.35
+    },
+    {
+     "at": "@Kepler",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@eclipse",
+     "name": "chime",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "sun",
+     "r": 90,
+     "x": 960,
+     "y": 320,
+     "in": 0
+    },
+    {
+     "type": "sun",
+     "r": 86,
+     "x": 560,
+     "y": 330,
+     "in": 0,
+     "color": "#ffe082",
+     "to": [
+      {
+       "at": "@front",
+       "x": 560
+      },
+      {
+       "at": "@dim",
+       "x": 990
+      }
+     ]
+    },
+    {
+     "type": "shade",
+     "opacity": 0.35,
+     "in": "@dim",
+     "out": "@Kepler"
+    },
+    {
+     "type": "guy",
+     "x": 1450,
+     "y": 900,
+     "pose": "stand",
+     "face": "wow",
+     "keys": [
+      {
+       "at": "@dim",
+       "pose": "point",
+       "face": "wow"
+      }
+     ],
+     "dir": -1,
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "SOLAR ECLIPSES\nALL THE TIME",
+     "font": "title",
+     "size": 76,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 640,
+     "in": "@front",
+     "out": "@Kepler"
+    },
+    {
+     "type": "text",
+     "text": "FOUND THIS WAY:\nKEPLER-16",
+     "font": "title",
+     "size": 76,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 640,
+     "in": "@Kepler"
+    }
+   ]
+  },
+  {
+   "id": "b15",
+   "bg": "space",
+   "say": "Now, version two, which is much more likely. Most stars in our galaxy aren't like the Sun at all. Around three out of four are red dwarfs: small, cool, dim stars that live for trillions of years. So the most likely second sun would be a little red one.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@version",
+     "name": "drumroll",
+     "vol": 0.4
+    },
+    {
+     "at": "@Most",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@three",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@trillions",
+     "name": "clock",
+     "vol": 0.4
+    },
+    {
+     "at": "@red",
+     "name": "pop",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "binarypair",
+     "x": 280,
+     "y": 520,
+     "sep": 0,
+     "r1": 46,
+     "r2": 1,
+     "c1": "#ff7043",
+     "orbits": false,
+     "in": "@three+0.0"
+    },
+    {
+     "type": "binarypair",
+     "x": 620,
+     "y": 520,
+     "sep": 0,
+     "r1": 46,
+     "r2": 1,
+     "c1": "#ff7043",
+     "orbits": false,
+     "in": "@three+0.2"
+    },
+    {
+     "type": "binarypair",
+     "x": 960,
+     "y": 520,
+     "sep": 0,
+     "r1": 46,
+     "r2": 1,
+     "c1": "#ff7043",
+     "orbits": false,
+     "in": "@three+0.4"
+    },
+    {
+     "type": "binarypair",
+     "x": 1300,
+     "y": 520,
+     "sep": 0,
+     "r1": 46,
+     "r2": 1,
+     "c1": "#ffd54a",
+     "orbits": false,
+     "in": "@three+0.6"
+    },
+    {
+     "type": "text",
+     "text": "VERSION 2: A RED DWARF",
+     "font": "title",
+     "size": 80,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 180,
+     "in": "@version",
+     "out": "@three"
+    },
+    {
+     "type": "text",
+     "text": "~3 IN 4 STARS",
+     "font": "title",
+     "size": 100,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@three",
+     "out": "@trillions"
+    },
+    {
+     "type": "text",
+     "text": "LIVE TRILLIONS\nOF YEARS",
+     "font": "title",
+     "size": 86,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 220,
+     "in": "@trillions"
+    }
+   ]
+  },
+  {
+   "id": "b16",
+   "bg": "night",
+   "ground": 900,
+   "say": "Let's put it far away, like the two main stars of Alpha Centauri. From Earth, it would look like a tiny, dazzling orange dot, hundreds of times brighter than a full Moon. But it would add almost no heat. Our climate would barely notice it.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@far",
+     "name": "whoosh",
+     "vol": 0.35
+    },
+    {
+     "at": "@dazzling",
+     "name": "sparkle",
+     "vol": 0.5
+    },
+    {
+     "at": "@hundreds",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@heat",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@barely",
+     "name": "chime",
+     "vol": 0.35
+    }
+   ],
+   "items": [
+    {
+     "type": "moon",
+     "x": 520,
+     "y": 260,
+     "r": 60,
+     "in": 0
+    },
+    {
+     "type": "binarypair",
+     "x": 1300,
+     "y": 240,
+     "sep": 0,
+     "r1": 18,
+     "r2": 1,
+     "c1": "#ffab76",
+     "orbits": false,
+     "in": "@dazzling"
+    },
+    {
+     "type": "burst",
+     "x": 1300,
+     "y": 240,
+     "r": 70,
+     "color": "#ffab76",
+     "in": "@dazzling",
+     "out": "@dazzling+1.2"
+    },
+    {
+     "type": "guy",
+     "x": 960,
+     "y": 900,
+     "pose": "stand",
+     "face": "wow",
+     "keys": [
+      {
+       "at": "@heat",
+       "pose": "shrug",
+       "face": "neutral"
+      }
+     ],
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "100s× A FULL MOON",
+     "font": "title",
+     "size": 86,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 470,
+     "in": "@hundreds",
+     "out": "@heat"
+    },
+    {
+     "type": "text",
+     "text": "ALMOST NO HEAT",
+     "font": "title",
+     "size": 90,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 470,
+     "in": "@heat"
+    }
+   ]
+  },
+  {
+   "id": "b17",
+   "bg": "night",
+   "ground": 900,
+   "say": "Nights, though, would be very different. For months at a time, the second sun would be up during our night, so it would never get fully dark. You could read a book outside at midnight. Starry skies would be rarer, and night animals would have to adapt.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@Nights",
+     "name": "chime",
+     "vol": 0.4
+    },
+    {
+     "at": "@months",
+     "name": "tick",
+     "vol": 0.35
+    },
+    {
+     "at": "@dark",
+     "name": "freeze",
+     "vol": 0.35
+    },
+    {
+     "at": "@midnight",
+     "name": "clock",
+     "vol": 0.4
+    },
+    {
+     "at": "@Starry",
+     "name": "sparkle",
+     "vol": 0.4
+    },
+    {
+     "at": "@animals",
+     "name": "chirp",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "binarypair",
+     "x": 1400,
+     "y": 220,
+     "sep": 0,
+     "r1": 26,
+     "r2": 1,
+     "c1": "#ffab76",
+     "orbits": false,
+     "in": "@months"
+    },
+    {
+     "type": "shade",
+     "color": "#ffab76",
+     "opacity": 0.12,
+     "in": "@dark"
+    },
+    {
+     "type": "guy",
+     "x": 700,
+     "y": 900,
+     "pose": "sit",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@midnight",
+       "pose": "read",
+       "face": "happy"
+      }
+     ],
+     "hold": "book",
+     "in": "@midnight"
+    },
+    {
+     "type": "owl",
+     "x": 1300,
+     "y": 900,
+     "in": "@animals"
+    },
+    {
+     "type": "text",
+     "text": "NO REAL DARKNESS",
+     "font": "title",
+     "size": 86,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 420,
+     "in": "@dark",
+     "out": "@midnight"
+    },
+    {
+     "type": "text",
+     "text": "READING AT\nMIDNIGHT",
+     "font": "title",
+     "size": 86,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 430,
+     "in": "@midnight"
+    }
+   ]
+  },
+  {
+   "id": "b17b",
+   "bg": "night",
+   "ground": 900,
+   "say": "That would be hard on us, too. Our bodies use darkness as a signal that it's time to sleep. Bright nights can delay that signal and mess with our sleep. On a two-sun Earth, blackout curtains might be one of the best-selling things in the world.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@hard",
+     "name": "wrong",
+     "vol": 0.35
+    },
+    {
+     "at": "@darkness",
+     "name": "freeze",
+     "vol": 0.35
+    },
+    {
+     "at": "@sleep",
+     "name": "snore",
+     "vol": 0.4
+    },
+    {
+     "at": "@mess",
+     "name": "glitch",
+     "vol": 0.35
+    },
+    {
+     "at": "@blackout",
+     "name": "swish",
+     "vol": 0.45
+    },
+    {
+     "at": "@best",
+     "name": "cash",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "bed",
+     "x": 760,
+     "y": 900,
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 760,
+     "y": 820,
+     "pose": "lieAwake",
+     "face": "tired",
+     "keys": [
+      {
+       "at": "@blackout",
+       "pose": "lie",
+       "face": "asleep"
+      }
+     ],
+     "in": 0
+    },
+    {
+     "type": "window",
+     "x": 1350,
+     "y": 480,
+     "sky": "dusk",
+     "in": 0
+    },
+    {
+     "type": "binarypair",
+     "x": 1350,
+     "y": 450,
+     "sep": 0,
+     "r1": 20,
+     "r2": 1,
+     "c1": "#ffab76",
+     "orbits": false,
+     "in": 0,
+     "out": "@blackout"
+    },
+    {
+     "type": "box",
+     "x": 1350,
+     "y": 615,
+     "w": 300,
+     "h": 270,
+     "color": "#3a3440",
+     "in": "@blackout"
+    },
+    {
+     "type": "text",
+     "text": "SLEEP SIGNAL: DARK",
+     "font": "title",
+     "size": 80,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@darkness",
+     "out": "@blackout"
+    },
+    {
+     "type": "text",
+     "text": "BLACKOUT CURTAINS!",
+     "font": "title",
+     "size": 86,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@blackout"
+    }
+   ]
+  },
+  {
+   "id": "b18",
+   "bg": "sky",
+   "ground": 900,
+   "say": "Here's one of the coolest effects. With a yellow sun and an orange sun, everything would cast two shadows, and they wouldn't be the same color. The shadow from the yellow sun is still lit by the orange one, so it looks orange. And the orange sun's shadow is lit by the yellow sun.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.1
+   },
+   "sfx": [
+    {
+     "at": "@coolest",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@yellow",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@two",
+     "name": "magic",
+     "vol": 0.45
+    },
+    {
+     "at": "@color",
+     "name": "sparkle",
+     "vol": 0.45
+    },
+    {
+     "at": "@lit",
+     "name": "chime",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "sun",
+     "r": 80,
+     "x": 560,
+     "y": 220,
+     "in": "@yellow"
+    },
+    {
+     "type": "sun",
+     "r": 55,
+     "color": "#ff8a65",
+     "ray": "#e64a19",
+     "x": 1360,
+     "y": 260,
+     "in": "@yellow+0.4"
+    },
+    {
+     "type": "groundshadow",
+     "x": 960,
+     "y": 900,
+     "len": 300,
+     "color": "#c46a3c",
+     "opacity": 0.65,
+     "in": "@two"
+    },
+    {
+     "type": "groundshadow",
+     "x": 960,
+     "y": 900,
+     "len": -240,
+     "color": "#b39a3a",
+     "opacity": 0.65,
+     "in": "@two+0.4"
+    },
+    {
+     "type": "guy",
+     "x": 960,
+     "y": 900,
+     "pose": "stand",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@color",
+       "pose": "point",
+       "face": "wow"
+      }
+     ],
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "2 SHADOWS,\n2 COLORS",
+     "font": "title",
+     "size": 86,
+     "color": "#ce93d8",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 460,
+     "in": "@color"
+    }
+   ]
+  },
+  {
+   "id": "b19",
+   "bg": "paper",
+   "ground": 900,
+   "say": "Telling time would get tricky, too. A sundial would show two shadows, pointing to two different times. People would probably choose one sun to set their clocks by, and treat the other one like a bright, wandering star that comes and goes over the years.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "sfx": [
+    {
+     "at": "@tricky",
+     "name": "think",
+     "vol": 0.4
+    },
+    {
+     "at": "@sundial",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@two",
+     "name": "tick",
+     "vol": 0.45
+    },
+    {
+     "at": "@choose",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@wandering",
+     "name": "sparkle",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "sundial",
+     "x": 760,
+     "y": 640,
+     "w": 720,
+     "a1": -55,
+     "a2": 50,
+     "c1": "#c46a3c",
+     "c2": "#b39a3a",
+     "in": "@sundial"
+    },
+    {
+     "type": "guy",
+     "x": 1480,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@two",
+       "pose": "shrug",
+       "face": "worried"
+      },
+      {
+       "at": "@choose",
+       "pose": "point",
+       "face": "think"
+      }
+     ],
+     "dir": -1,
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "TWO TIMES\nAT ONCE?",
+     "font": "title",
+     "size": 86,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 760,
+     "y": 250,
+     "in": "@two"
+    }
+   ]
+  },
+  {
+   "id": "b20",
+   "bg": "sky",
+   "ground": 900,
+   "say": "Lots of animals use the Sun as a compass. Honeybees use it to find flowers, and many birds use it to find their way when they migrate. On a two-sun Earth, these animals would have evolved differently, maybe learning to follow just one sun, or both at once.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@compass",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@Honeybees",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@birds",
+     "name": "chirp",
+     "vol": 0.45
+    },
+    {
+     "at": "@migrate",
+     "name": "whoosh",
+     "vol": 0.35
+    },
+    {
+     "at": "@evolved",
+     "name": "magic",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "sun",
+     "r": 80,
+     "x": 560,
+     "y": 210,
+     "in": 0
+    },
+    {
+     "type": "sun",
+     "r": 55,
+     "color": "#ff8a65",
+     "ray": "#e64a19",
+     "x": 1300,
+     "y": 240,
+     "in": 0
+    },
+    {
+     "type": "flower",
+     "x": 420,
+     "y": 900,
+     "in": "@Honeybees"
+    },
+    {
+     "type": "flower",
+     "x": 560,
+     "y": 900,
+     "in": "@Honeybees+0.2"
+    },
+    {
+     "type": "bee",
+     "x": 760,
+     "y": 620,
+     "in": "@Honeybees",
+     "to": [
+      {
+       "at": "@Honeybees",
+       "x": 760,
+       "y": 620
+      },
+      {
+       "at": "@birds",
+       "x": 520,
+       "y": 760
+      }
+     ]
+    },
+    {
+     "type": "bird",
+     "x": 1000,
+     "y": 420,
+     "in": "@birds+0.0",
+     "to": [
+      {
+       "at": "@migrate",
+       "x": 1000
+      },
+      {
+       "at": "@evolved+2",
+       "x": 1600
+      }
+     ]
+    },
+    {
+     "type": "bird",
+     "x": 1120,
+     "y": 470,
+     "in": "@birds+0.1",
+     "to": [
+      {
+       "at": "@migrate",
+       "x": 1120
+      },
+      {
+       "at": "@evolved+2",
+       "x": 1720
+      }
+     ]
+    },
+    {
+     "type": "bird",
+     "x": 1240,
+     "y": 420,
+     "in": "@birds+0.3",
+     "to": [
+      {
+       "at": "@migrate",
+       "x": 1240
+      },
+      {
+       "at": "@evolved+2",
+       "x": 1840
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "THE SUN = A COMPASS",
+     "font": "title",
+     "size": 76,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 470,
+     "in": "@compass",
+     "out": "@evolved"
+    },
+    {
+     "type": "text",
+     "text": "FOLLOW WHICH SUN?",
+     "font": "title",
+     "size": 80,
+     "color": "#ce93d8",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 470,
+     "in": "@evolved"
+    }
+   ]
+  },
+  {
+   "id": "b21",
+   "bg": "dusk",
+   "ground": 900,
+   "say": "Plants might change too. Red dwarfs give off most of their light as red and infrared. Some scientists think plants on planets that get lots of this kind of light could evolve darker leaves, maybe even black, to soak up as much of it as possible.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@Plants",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@infrared",
+     "name": "sparkle",
+     "vol": 0.4
+    },
+    {
+     "at": "@darker",
+     "name": "magic",
+     "vol": 0.45
+    },
+    {
+     "at": "@black",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@soak",
+     "name": "bubble",
+     "vol": 0.35
+    }
+   ],
+   "items": [
+    {
+     "type": "sun",
+     "r": 80,
+     "color": "#ff8a65",
+     "ray": "#e64a19",
+     "x": 1500,
+     "y": 230,
+     "in": 0
+    },
+    {
+     "type": "tree",
+     "x": 420,
+     "y": 900,
+     "in": "@Plants",
+     "out": "@darker",
+     "exit": "none"
+    },
+    {
+     "type": "tree",
+     "x": 420,
+     "y": 900,
+     "color": "#5a4a5e",
+     "in": "@darker",
+     "out": "@black",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "type": "tree",
+     "x": 420,
+     "y": 900,
+     "color": "#2e2a33",
+     "in": "@black",
+     "enter": "none"
+    },
+    {
+     "type": "tree",
+     "x": 760,
+     "y": 900,
+     "size": 0.8,
+     "color": "#2e2a33",
+     "in": "@black+0.3"
+    },
+    {
+     "type": "guy",
+     "x": 1150,
+     "y": 900,
+     "pose": "stand",
+     "face": "wow",
+     "keys": [
+      {
+       "at": "@black",
+       "pose": "point",
+       "face": "wow"
+      }
+     ],
+     "dir": -1,
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "BLACK PLANTS?",
+     "font": "title",
+     "size": 100,
+     "color": "#ce93d8",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 420,
+     "in": "@black"
+    }
+   ]
+  },
+  {
+   "id": "b22",
+   "bg": "space",
+   "say": "There's a dark side, too. Red dwarfs, especially young ones, are famous for violent flares, sudden blasts of radiation that can be far stronger, compared to their size, than anything our Sun does. A close red companion could bombard Earth with storms, damaging satellites and lighting up skies with auroras.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06,
+    "shake": [
+     {
+      "at": "@flares",
+      "dur": 1.2,
+      "amt": 10
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@dark",
+     "name": "drumroll",
+     "vol": 0.4
+    },
+    {
+     "at": "@flares",
+     "name": "fire",
+     "vol": 0.55
+    },
+    {
+     "at": "@radiation",
+     "name": "glitch",
+     "vol": 0.45
+    },
+    {
+     "at": "@bombard",
+     "name": "rumble",
+     "vol": 0.45
+    },
+    {
+     "at": "@satellites",
+     "name": "glitch",
+     "vol": 0.4
+    },
+    {
+     "at": "@auroras",
+     "name": "sparkle",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "sunstorm",
+     "x": 520,
+     "y": 540,
+     "r": 260,
+     "in": 0
+    },
+    {
+     "type": "sunstorm",
+     "x": 520,
+     "y": 540,
+     "r": 260,
+     "flare": true,
+     "cme": true,
+     "in": "@flares",
+     "enter": "none"
+    },
+    {
+     "type": "globe",
+     "x": 1520,
+     "y": 560,
+     "r": 150,
+     "in": 0
+    },
+    {
+     "type": "satellite",
+     "x": 1340,
+     "y": 300,
+     "in": "@satellites"
+    },
+    {
+     "type": "aurora",
+     "x": 1520,
+     "y": 410,
+     "w": 300,
+     "in": "@auroras"
+    },
+    {
+     "type": "text",
+     "text": "FLARES!",
+     "font": "title",
+     "size": 110,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 160,
+     "in": "@flares"
+    }
+   ]
+  },
+  {
+   "id": "b23",
+   "bg": "space",
+   "say": "What about the giant planet we already have? People sometimes call Jupiter a failed star. But to start nuclear fusion in its core and shine as a real red dwarf, Jupiter would need around eighty times more mass than it has. So no, it's not about to light up.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@Jupiter",
+     "name": "chime",
+     "vol": 0.4
+    },
+    {
+     "at": "@failed",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@fusion",
+     "name": "fire",
+     "vol": 0.4
+    },
+    {
+     "at": "@eighty",
+     "name": "ding",
+     "vol": 0.5
+    },
+    {
+     "at": "@light",
+     "name": "pop",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "gasgiant",
+     "x": 640,
+     "y": 560,
+     "r": 220,
+     "in": 0
+    },
+    {
+     "type": "binarypair",
+     "x": 1420,
+     "y": 560,
+     "sep": 0,
+     "r1": 120,
+     "r2": 1,
+     "c1": "#ff7043",
+     "orbits": false,
+     "in": "@eighty"
+    },
+    {
+     "type": "text",
+     "text": "\"FAILED STAR\"?",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 170,
+     "in": "@failed",
+     "out": "@eighty"
+    },
+    {
+     "type": "text",
+     "text": "×80 MASS NEEDED",
+     "font": "title",
+     "size": 96,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 170,
+     "in": "@eighty"
+    }
+   ]
+  },
+  {
+   "id": "b24",
+   "bg": "space",
+   "say": "And could our Sun have had a partner once? Stars are born in big clusters, and some astronomers think most stars, maybe even our Sun, start out in pairs that later drift apart. Others once searched for a hidden companion nicknamed Nemesis. But NASA's WISE telescope found no sign of it.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@partner",
+     "name": "think",
+     "vol": 0.4
+    },
+    {
+     "at": "@clusters",
+     "name": "sparkle",
+     "vol": 0.4
+    },
+    {
+     "at": "@pairs",
+     "name": "magic",
+     "vol": 0.4
+    },
+    {
+     "at": "@drift",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@Nemesis",
+     "name": "drumroll",
+     "vol": 0.4
+    },
+    {
+     "at": "@sign",
+     "name": "wrong",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "binarypair",
+     "x": 760,
+     "y": 400,
+     "sep": 0,
+     "r1": 20,
+     "r2": 1,
+     "c1": "#ffd54a",
+     "orbits": false,
+     "in": "@clusters+0.0",
+     "out": "@pairs"
+    },
+    {
+     "type": "binarypair",
+     "x": 880,
+     "y": 400,
+     "sep": 0,
+     "r1": 20,
+     "r2": 1,
+     "c1": "#90caf9",
+     "orbits": false,
+     "in": "@clusters+0.1",
+     "out": "@pairs"
+    },
+    {
+     "type": "binarypair",
+     "x": 1000,
+     "y": 400,
+     "sep": 0,
+     "r1": 20,
+     "r2": 1,
+     "c1": "#ff8a65",
+     "orbits": false,
+     "in": "@clusters+0.2",
+     "out": "@pairs"
+    },
+    {
+     "type": "binarypair",
+     "x": 1120,
+     "y": 400,
+     "sep": 0,
+     "r1": 20,
+     "r2": 1,
+     "c1": "#fff59d",
+     "orbits": false,
+     "in": "@clusters+0.3",
+     "out": "@pairs"
+    },
+    {
+     "type": "binarypair",
+     "x": 760,
+     "y": 530,
+     "sep": 0,
+     "r1": 20,
+     "r2": 1,
+     "c1": "#ff8a65",
+     "orbits": false,
+     "in": "@clusters+0.4",
+     "out": "@pairs"
+    },
+    {
+     "type": "binarypair",
+     "x": 880,
+     "y": 530,
+     "sep": 0,
+     "r1": 20,
+     "r2": 1,
+     "c1": "#ffd54a",
+     "orbits": false,
+     "in": "@clusters+0.5",
+     "out": "@pairs"
+    },
+    {
+     "type": "binarypair",
+     "x": 1000,
+     "y": 530,
+     "sep": 0,
+     "r1": 20,
+     "r2": 1,
+     "c1": "#90caf9",
+     "orbits": false,
+     "in": "@clusters+0.6",
+     "out": "@pairs"
+    },
+    {
+     "type": "binarypair",
+     "x": 1120,
+     "y": 530,
+     "sep": 0,
+     "r1": 20,
+     "r2": 1,
+     "c1": "#ff8a65",
+     "orbits": false,
+     "in": "@clusters+0.7",
+     "out": "@pairs"
+    },
+    {
+     "type": "sun",
+     "r": 60,
+     "x": 860,
+     "y": 540,
+     "in": "@pairs",
+     "to": [
+      {
+       "at": "@drift",
+       "x": 860
+      },
+      {
+       "at": "@drift+2",
+       "x": 700
+      }
+     ]
+    },
+    {
+     "type": "sun",
+     "r": 50,
+     "color": "#ff8a65",
+     "ray": "#e64a19",
+     "x": 1060,
+     "y": 540,
+     "in": "@pairs",
+     "to": [
+      {
+       "at": "@drift",
+       "x": 1060
+      },
+      {
+       "at": "@drift+2",
+       "x": 1700
+      }
+     ],
+     "out": "@Nemesis"
+    },
+    {
+     "type": "telescope",
+     "x": 1500,
+     "y": 760,
+     "angle": -30,
+     "in": "@sign"
+    },
+    {
+     "type": "text",
+     "text": "BORN IN PAIRS?",
+     "font": "title",
+     "size": 96,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 180,
+     "in": "@pairs",
+     "out": "@Nemesis"
+    },
+    {
+     "type": "text",
+     "text": "\"NEMESIS\"?",
+     "font": "title",
+     "size": 110,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 180,
+     "in": "@Nemesis",
+     "out": "@sign"
+    },
+    {
+     "type": "text",
+     "text": "NO SIGN OF IT",
+     "font": "title",
+     "size": 100,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 180,
+     "in": "@sign"
+    }
+   ]
+  },
+  {
+   "id": "b25",
+   "bg": "space",
+   "say": "Two suns isn't even the limit. Some star systems have three, four, or more. The bright star Castor, in the constellation Gemini, is actually six stars, in three pairs, all orbiting together. Imagine looking up at a sky with six suns.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "sfx": [
+    {
+     "at": "@limit",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@three",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@Castor",
+     "name": "chime",
+     "vol": 0.45
+    },
+    {
+     "at": "@six",
+     "name": "sparkle",
+     "vol": 0.5
+    },
+    {
+     "at": "@Imagine",
+     "name": "magic",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "binarypair",
+     "x": 560,
+     "y": 500,
+     "sep": 150,
+     "r1": 40,
+     "r2": 34,
+     "speed": 70,
+     "in": "@six"
+    },
+    {
+     "type": "binarypair",
+     "x": 960,
+     "y": 640,
+     "sep": 140,
+     "r1": 38,
+     "r2": 32,
+     "c2": "#fff59d",
+     "speed": 60,
+     "in": "@six+0.3"
+    },
+    {
+     "type": "binarypair",
+     "x": 1360,
+     "y": 480,
+     "sep": 120,
+     "r1": 26,
+     "r2": 24,
+     "c1": "#ff8a65",
+     "c2": "#ff7043",
+     "speed": 90,
+     "in": "@six+0.6"
+    },
+    {
+     "type": "text",
+     "text": "CASTOR = 6 STARS",
+     "font": "title",
+     "size": 96,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 180,
+     "in": "@six"
+    }
+   ]
+  },
+  {
+   "id": "b26",
+   "bg": "sky",
+   "ground": 900,
+   "say": "So what would happen if Earth had two suns? With a twin sun right next to ours, Earth would have to orbit much farther out, or slowly turn into a second Venus. With a small red sun far away, we'd mostly be fine, just with brighter nights, colorful shadows, and a very confusing sundial.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@happen",
+     "name": "drumroll",
+     "vol": 0.4
+    },
+    {
+     "at": "@twin",
+     "name": "magic",
+     "vol": 0.4
+    },
+    {
+     "at": "@Venus",
+     "name": "fire",
+     "vol": 0.4
+    },
+    {
+     "at": "@red",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@fine",
+     "name": "cheer",
+     "vol": 0.4
+    },
+    {
+     "at": "@sundial",
+     "name": "tick",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "sun",
+     "r": 80,
+     "x": 560,
+     "y": 220,
+     "in": "@twin"
+    },
+    {
+     "type": "sun",
+     "r": 80,
+     "x": 760,
+     "y": 230,
+     "in": "@twin+0.3"
+    },
+    {
+     "type": "sun",
+     "r": 55,
+     "color": "#ff8a65",
+     "ray": "#e64a19",
+     "x": 1360,
+     "y": 240,
+     "in": "@red"
+    },
+    {
+     "type": "groundshadow",
+     "x": 1150,
+     "y": 900,
+     "len": -200,
+     "color": "#c46a3c",
+     "in": "@fine"
+    },
+    {
+     "type": "groundshadow",
+     "x": 1150,
+     "y": 900,
+     "len": 170,
+     "color": "#b39a3a",
+     "in": "@fine"
+    },
+    {
+     "type": "guy",
+     "x": 1150,
+     "y": 900,
+     "pose": "stand",
+     "face": "think",
+     "keys": [
+      {
+       "at": "@fine",
+       "pose": "cheer",
+       "face": "happy"
+      }
+     ],
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "TWIN SUN: TOO HOT",
+     "font": "title",
+     "size": 70,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 660,
+     "y": 460,
+     "in": "@twin",
+     "out": "@red"
+    },
+    {
+     "type": "text",
+     "text": "RED SUN: MOSTLY FINE",
+     "font": "title",
+     "size": 70,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 460,
+     "in": "@red"
+    }
+   ]
+  },
+  {
+   "id": "b27",
+   "bg": "sky",
+   "ground": 900,
+   "say": "Would you rather live under two suns, or keep our one lonely Sun? Tell me in the comments. And if you enjoyed this, subscribe for more what-ifs. See you in the next one!",
+   "hold": 0.8,
+   "sfx": [
+    {
+     "at": "@rather",
+     "name": "think",
+     "vol": 0.4
+    },
+    {
+     "at": "@comments",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@subscribe",
+     "name": "ding",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "sun",
+     "r": 60,
+     "x": 1500,
+     "y": 220,
+     "in": 0
+    },
+    {
+     "type": "sun",
+     "r": 44,
+     "color": "#ff8a65",
+     "ray": "#e64a19",
+     "x": 1700,
+     "y": 260,
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 1350,
+     "y": 900,
+     "pose": "wave",
+     "face": "happy",
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "ONE SUN\nOR TWO?",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 620,
+     "y": 330,
+     "in": "@rather"
+    },
+    {
+     "type": "text",
+     "text": "SUBSCRIBE!",
+     "font": "title",
+     "size": 110,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 620,
+     "y": 620,
+     "in": "@subscribe"
+    }
+   ]
+  }
+ ],
+ "chapters": [
+  [
+   "b01",
+   "Two suns in the sky"
+  ],
+  [
+   "b03",
+   "Two-star systems are everywhere"
+  ],
+  [
+   "b04",
+   "Alpha Centauri"
+  ],
+  [
+   "b05",
+   "Two ways to orbit"
+  ],
+  [
+   "b06",
+   "Real planets with two suns"
+  ],
+  [
+   "b06b",
+   "Found by a student"
+  ],
+  [
+   "b07",
+   "The safe-distance rule"
+  ],
+  [
+   "b08",
+   "Version 1: a twin Sun"
+  ],
+  [
+   "b10",
+   "A second Venus?"
+  ],
+  [
+   "b11",
+   "Moving Earth farther out"
+  ],
+  [
+   "b12",
+   "A 434-day year"
+  ],
+  [
+   "b13",
+   "Double sunrises"
+  ],
+  [
+   "b14",
+   "Eclipses all the time"
+  ],
+  [
+   "b15",
+   "Version 2: a red dwarf"
+  ],
+  [
+   "b17",
+   "Nights without darkness"
+  ],
+  [
+   "b18",
+   "Two-colored shadows"
+  ],
+  [
+   "b19",
+   "A confusing sundial"
+  ],
+  [
+   "b20",
+   "Animals and plants"
+  ],
+  [
+   "b22",
+   "Red dwarf flares"
+  ],
+  [
+   "b23",
+   "Could Jupiter become a star?"
+  ],
+  [
+   "b24",
+   "Our Sun's lost partner?"
+  ],
+  [
+   "b25",
+   "Six suns"
+  ],
+  [
+   "b26",
+   "So what would happen?"
+  ]
+ ],
+ "short": {
+  "header": "Under two suns, your shadows change color ☀️☀️",
+  "scenes": [
+   {
+    "id": "bx1",
+    "bg": "sky",
+    "ground": 900,
+    "say": "If Earth had two suns, your shadow would split in two, and each one would be a different color.",
+    "cam": {
+     "z0": 1.06,
+     "z1": 1.0
+    },
+    "sfx": [
+     {
+      "at": "@split",
+      "name": "magic",
+      "vol": 0.45
+     },
+     {
+      "at": "@color",
+      "name": "sparkle",
+      "vol": 0.45
+     }
+    ],
+    "items": [
+     {
+      "type": "sun",
+      "r": 80,
+      "x": 700,
+      "y": 260,
+      "in": 0
+     },
+     {
+      "type": "sun",
+      "r": 55,
+      "color": "#ff8a65",
+      "ray": "#e64a19",
+      "x": 1250,
+      "y": 290,
+      "in": 0
+     },
+     {
+      "type": "groundshadow",
+      "x": 960,
+      "y": 900,
+      "len": -220,
+      "color": "#b39a3a",
+      "in": "@split"
+     },
+     {
+      "type": "groundshadow",
+      "x": 960,
+      "y": 900,
+      "len": 200,
+      "color": "#c46a3c",
+      "in": "@split"
+     },
+     {
+      "type": "guy",
+      "x": 960,
+      "y": 900,
+      "pose": "stand",
+      "face": "wow",
+      "in": 0
+     },
+     {
+      "type": "text",
+      "text": "TWO SHADOWS?",
+      "font": "title",
+      "size": 100,
+      "color": "#ffd54a",
+      "outline": "#1f1d1a",
+      "x": 960,
+      "y": 520,
+      "in": "@split"
+     }
+    ]
+   },
+   "b18",
+   "b19",
+   {
+    "id": "bo1",
+    "say": "Full video on the channel.",
+    "bg": "sky",
+    "ground": 900,
+    "hold": 0.6,
+    "items": [
+     {
+      "type": "guy",
+      "x": 960,
+      "y": 900,
+      "pose": "wave",
+      "face": "happy",
+      "in": 0
+     },
+     {
+      "type": "text",
+      "text": "FOLLOW FOR MORE\nWHAT-IFS",
+      "font": "title",
+      "size": 90,
+      "color": "#ffd54a",
+      "outline": "#1f1d1a",
+      "x": 960,
+      "y": 300,
+      "in": 0
+     }
+    ]
+   }
+  ]
+ },
+ "extra_shorts": [
+  {
+   "header": "What if the Sun got a twin? 🔥",
+   "title": "What if the Sun suddenly got a twin? 🔥 #whatif #space",
+   "description": "Two identical suns would give Earth twice the sunlight, more than Venus gets, and could trigger a runaway greenhouse effect. Full video on the channel! #whatif #space #science #animation",
+   "scenes": [
+    {
+     "id": "bx2",
+     "bg": "space",
+     "say": "What would happen if our Sun suddenly got an identical twin?",
+     "cam": {
+      "z0": 1.06,
+      "z1": 1.0
+     },
+     "sfx": [
+      {
+       "at": "@twin",
+       "name": "magic",
+       "vol": 0.5
+      }
+     ],
+     "items": [
+      {
+       "type": "binarypair",
+       "x": 960,
+       "y": 560,
+       "sep": 240,
+       "r1": 62,
+       "r2": 62,
+       "c2": "#ffd54a",
+       "speed": 60,
+       "orbits": false,
+       "in": 0
+      },
+      {
+       "type": "text",
+       "text": "A TWIN SUN?",
+       "font": "title",
+       "size": 110,
+       "color": "#ffd54a",
+       "outline": "#1f1d1a",
+       "x": 960,
+       "y": 260,
+       "in": "@twin"
+      }
+     ]
+    },
+    "b09",
+    "b10",
+    {
+     "id": "bo2",
+     "say": "Full video on the channel.",
+     "bg": "sky",
+     "ground": 900,
+     "hold": 0.6,
+     "items": [
+      {
+       "type": "guy",
+       "x": 960,
+       "y": 900,
+       "pose": "wave",
+       "face": "happy",
+       "in": 0
+      },
+      {
+       "type": "text",
+       "text": "FOLLOW FOR MORE\nWHAT-IFS",
+       "font": "title",
+       "size": 90,
+       "color": "#ffd54a",
+       "outline": "#1f1d1a",
+       "x": 960,
+       "y": 300,
+       "in": 0
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "thumb": {
+  "bg": "dusk",
+  "items": [
+   {
+    "type": "sun",
+    "x": 1180,
+    "y": 300,
+    "r": 150
+   },
+   {
+    "type": "sun",
+    "x": 1620,
+    "y": 360,
+    "r": 105,
+    "color": "#ff8a65",
+    "ray": "#e64a19"
+   },
+   {
+    "type": "groundshadow",
+    "x": 520,
+    "y": 900,
+    "len": -330,
+    "color": "#c46a3c",
+    "grow": 0
+   },
+   {
+    "type": "groundshadow",
+    "x": 520,
+    "y": 900,
+    "len": 300,
+    "color": "#b39a3a",
+    "grow": 0
+   },
+   {
+    "type": "guy",
+    "x": 520,
+    "y": 900,
+    "pose": "shock",
+    "face": "shock",
+    "s": 1.15
+   },
+   {
+    "type": "text",
+    "text": "TWO SUNS?!",
+    "font": "title",
+    "size": 150,
+    "color": "#ffd54a",
+    "outline": "#1f1d1a",
+    "x": 1240,
+    "y": 640
+   },
+   {
+    "type": "text",
+    "text": "COULD EARTH SURVIVE?",
+    "font": "title",
+    "size": 62,
+    "color": "#ffffff",
+    "outline": "#1f1d1a",
+    "x": 1240,
+    "y": 770
+   }
+  ]
+ },
+ "meta": {
+  "titles": [
+   "What If Earth Had Two Suns?",
+   "What If Our Sun Had a Twin? (Animated)",
+   "Life Under Two Suns: What Would Change?"
+  ],
+  "description": "What would really happen if Earth had two suns?\n\nIn this animated what-if, we look at how common two-star systems are, Alpha Centauri, real planets that orbit two stars like Kepler-16b, and the safe-distance rule. Then we try two versions: a twin Sun that could turn Earth into a second Venus, and a small red dwarf that would light up our nights, give everything two-colored shadows and confuse every sundial. Plus: black plants, red dwarf flares, why Jupiter isn't a failed star, the search for Nemesis, and a star system with six suns.\n\nChapters\n0:00 Two suns in the sky\nNumbers are rounded estimates and some ideas are scientific speculation.\n\nWould you rather have one sun or two? Tell me in the comments!\n\n#whatif #space #science #animation",
+  "tags": [
+   "what if",
+   "two suns",
+   "binary stars",
+   "earth with two suns",
+   "what if earth had two suns",
+   "circumbinary planet",
+   "kepler-16b",
+   "alpha centauri",
+   "red dwarf",
+   "habitable zone",
+   "space",
+   "astronomy",
+   "stick figure animation",
+   "hypothetical",
+   "science"
+  ],
+  "short_title": "Under two suns, your shadows change color ☀️☀️ #whatif #space",
+  "short_description": "With a yellow sun and an orange sun, every shadow would be lit by the other sun, so they'd be different colors. Full video on the channel! #whatif #space #science #animation",
+  "pinned_comment": "Fun fact: nearly half of all Sun-like stars have at least one companion star. Our Sun is a bit of a loner! Would you rather have one sun or two? ☀️☀️👇"
+ }
+}

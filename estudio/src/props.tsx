@@ -28,6 +28,7 @@ import {Pylons, SunStorm, Telegraph, Transformer} from './solarprops';
 import {Cell, CryoTank, IceBlock, IceCrystal, Tardigrade, Worm} from './coldprops';
 import {Damper, IsoBuilding, Plates, Rubble, SeisWave, Seismo, SinkBuilding, Table} from './quakeprops';
 import {Clapper, Mammoth, QuickSand, Rover, Sinkhole} from './sandprops';
+import {BinaryPair, GroundShadow, HabZone, OrbitPath, Sundial} from './binaryprops';
 import {Airbag, Avalanche, Beacon, DangerScale, Probe, Shovel, Skis, SnowLayers} from './avalancheprops';
 import {Hail, Overpass, Radar, Siren, Supercell, Tornado, Trailer} from './tornadoprops';
 import {Anaconda, Canopy, Eel, Hammock, Jaguar, JungleTree, Macaw, Mosquitoes, NutPod, Piranha, River} from './jungleprops';
@@ -435,10 +436,10 @@ const Sun: PropFC = ({it, t, k}) => {
       <g transform={`rotate(${t * 12})`}>
         {Array.from({length: 10}).map((_, i) => {
           const a = (i / 10) * Math.PI * 2;
-          return <RLine key={i} x1={Math.cos(a) * r * 1.25} y1={Math.sin(a) * r * 1.25} x2={Math.cos(a) * r * 1.65} y2={Math.sin(a) * r * 1.65} o={{stroke: '#f5a623', strokeWidth: 7}} k={k + i} />;
+          return <RLine key={i} x1={Math.cos(a) * r * 1.25} y1={Math.sin(a) * r * 1.25} x2={Math.cos(a) * r * 1.65} y2={Math.sin(a) * r * 1.65} o={{stroke: str(it.ray, '#f5a623'), strokeWidth: 7}} k={k + i} />;
         })}
       </g>
-      <RCircle cx={0} cy={0} d={r * 2} o={SOLID('#ffd54a', {strokeWidth: 5})} k={k + 20} />
+      <RCircle cx={0} cy={0} d={r * 2} o={SOLID(str(it.color, '#ffd54a'), {strokeWidth: 5})} k={k + 20} />
     </g>
   );
 };
@@ -481,9 +482,9 @@ const Tree: PropFC = ({it, k}) => {
   return (
     <g transform={`scale(${s})`}>
       <RRect x={-16} y={-150} w={32} h={150} o={SOLID('#8d6e63')} k={k} />
-      <RCircle cx={0} cy={-210} d={170} o={HACH('#66bb6a', {strokeWidth: 5})} k={k + 1} />
-      <RCircle cx={-60} cy={-160} d={110} o={HACH('#66bb6a', {strokeWidth: 5})} k={k + 2} />
-      <RCircle cx={60} cy={-165} d={110} o={HACH('#66bb6a', {strokeWidth: 5})} k={k + 3} />
+      <RCircle cx={0} cy={-210} d={170} o={HACH(str(it.color, '#66bb6a'), {strokeWidth: 5})} k={k + 1} />
+      <RCircle cx={-60} cy={-160} d={110} o={HACH(str(it.color, '#66bb6a'), {strokeWidth: 5})} k={k + 2} />
+      <RCircle cx={60} cy={-165} d={110} o={HACH(str(it.color, '#66bb6a'), {strokeWidth: 5})} k={k + 3} />
     </g>
   );
 };
@@ -2293,7 +2294,7 @@ export const PROPS: Record<string, PropFC> = {
   tardigrade: Tardigrade, worm: Worm, cryotank: CryoTank, icecrystal: IceCrystal, iceblock: IceBlock, cell: Cell,
   seismo: Seismo, plates: Plates, table: Table, damper: Damper, sinkbuilding: SinkBuilding, isobuilding: IsoBuilding, rubble: Rubble, seiswave: SeisWave,
   quicksand: QuickSand, sinkhole: Sinkhole, mammoth: Mammoth, clapper: Clapper, rover: Rover,
-  avalanche: Avalanche, snowlayers: SnowLayers, beacon: Beacon, probe: Probe, shovel: Shovel, airbag: Airbag, dangerscale: DangerScale, skis: Skis,
+  avalanche: Avalanche, binarypair: BinaryPair, orbitpath: OrbitPath, groundshadow: GroundShadow, sundial: Sundial, habzone: HabZone, snowlayers: SnowLayers, beacon: Beacon, probe: Probe, shovel: Shovel, airbag: Airbag, dangerscale: DangerScale, skis: Skis,
   jungletree: JungleTree, canopy: Canopy, river: River, piranha: Piranha, jaguar: Jaguar, anaconda: Anaconda, eel: Eel, hammock: Hammock, mosquitoes: Mosquitoes, macaw: Macaw, nutpod: NutPod,
   gasgiant: GasGiant,
   pluto: Pluto,
