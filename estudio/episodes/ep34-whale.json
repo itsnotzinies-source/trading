@@ -365,7 +365,7 @@
      "size": 100,
      "color": "#ffd54a",
      "outline": "#1f1d1a",
-     "x": 1300,
+     "x": 560,
      "y": 200,
      "in": "@spat",
      "out": "@2025"
@@ -377,7 +377,7 @@
      "size": 70,
      "color": "#66bb6a",
      "outline": "#1f1d1a",
-     "x": 1300,
+     "x": 560,
      "y": 330,
      "in": "@bruises",
      "out": "@2025"
