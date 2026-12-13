@@ -730,9 +730,9 @@
    "items": [
     {
      "type": "catscale",
-     "x": 760,
+     "x": 700,
      "y": 820,
-     "w": 1100,
+     "w": 1000,
      "h": 480,
      "in": "@ranked"
     },
@@ -743,7 +743,7 @@
      "size": 90,
      "color": "#ffd54a",
      "outline": "#1f1d1a",
-     "x": 760,
+     "x": 700,
      "y": 140,
      "in": "@ranked",
      "out": "@strongest"
@@ -752,20 +752,20 @@
      "type": "text",
      "text": "PATRICIA (2015)",
      "font": "title",
-     "size": 70,
+     "size": 64,
      "color": "#ff7043",
      "outline": "#1f1d1a",
-     "x": 1640,
+     "x": 1560,
      "y": 300,
      "in": "@Patricia"
     },
     {
      "type": "bignum",
-     "x": 1640,
+     "x": 1560,
      "y": 520,
      "value": 345,
      "suffix": " km/h",
-     "size": 110,
+     "size": 96,
      "color": "#e53935",
      "count": true,
      "in": "@forty"
@@ -1221,11 +1221,11 @@
      "type": "text",
      "text": "WINDS KEEP RISING",
      "font": "title",
-     "size": 70,
+     "size": 60,
      "color": "#ff7043",
      "outline": "#1f1d1a",
-     "x": 1350,
-     "y": 300,
+     "x": 1250,
+     "y": 340,
      "in": "@faster"
     }
    ]
@@ -1444,8 +1444,8 @@
      "size": 80,
      "color": "#ffd54a",
      "outline": "#1f1d1a",
-     "x": 960,
-     "y": 150,
+     "x": 1300,
+     "y": 120,
      "in": "@Hugo",
      "out": "@circled"
     },
@@ -1704,7 +1704,7 @@
      "color": "#ffd54a",
      "outline": "#1f1d1a",
      "x": 960,
-     "y": 360,
+     "y": 290,
      "in": "@shaking",
      "out": "@nothing"
     },
@@ -1807,7 +1807,7 @@
      "color": "#ffffff",
      "outline": "#1f1d1a",
      "x": 960,
-     "y": 380,
+     "y": 250,
      "in": "@effect"
     }
    ]
@@ -3162,7 +3162,7 @@
      "color": "#ffffff",
      "outline": "#1f1d1a",
      "x": 960,
-     "y": 860,
+     "y": 720,
      "in": "@ordinary"
     }
    ]
