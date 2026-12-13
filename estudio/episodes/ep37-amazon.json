@@ -734,11 +734,11 @@
      "type": "text",
      "text": "THEY KNOW WHERE YOU ARE: STAY",
      "font": "title",
-     "size": 60,
+     "size": 56,
      "color": "#9ccc65",
      "outline": "#1f1d1a",
      "x": 960,
-     "y": 480,
+     "y": 425,
      "in": "@crash",
      "out": "@nobody"
     },
@@ -746,11 +746,11 @@
      "type": "text",
      "text": "NOBODY COMING: MOVE",
      "font": "title",
-     "size": 70,
+     "size": 62,
      "color": "#e53935",
      "outline": "#1f1d1a",
      "x": 960,
-     "y": 480,
+     "y": 425,
      "in": "@nobody"
     }
    ]
@@ -1249,8 +1249,8 @@
     },
     {
      "type": "shoe",
-     "x": 1150,
-     "y": 880,
+     "x": 1480,
+     "y": 900,
      "in": "@boots#2"
     },
     {
@@ -2479,6 +2479,7 @@
      "type": "thought",
      "x": 1250,
      "y": 380,
+     "w": 480,
      "text": "FOLLOW THE WATER",
      "in": "@father"
     },
@@ -2995,7 +2996,7 @@
     },
     {
      "type": "guy",
-     "x": 960,
+     "x": 560,
      "y": 900,
      "pose": "wave",
      "face": "determined",
@@ -3122,9 +3123,9 @@
      "items": [
       "Stores carbon",
       "Makes rain",
-      "Home to huge biodiversity"
+      "Huge biodiversity"
      ],
-     "step": 1.4,
+     "step": 1.0,
      "in": "@carbon"
     }
    ]
@@ -3468,22 +3469,22 @@
     },
     {
      "type": "piranha",
-     "x": 560,
-     "y": 420,
+     "x": 420,
+     "y": 430,
      "size": 0.8,
      "bite": true,
      "in": "@piranhas"
     },
     {
      "type": "jaguar",
-     "x": 960,
+     "x": 820,
      "y": 520,
      "size": 0.6,
      "in": "@jaguars"
     },
     {
      "type": "ant",
-     "x": 1380,
+     "x": 1200,
      "y": 460,
      "s": 1.6,
      "color": "#3e2723",
@@ -3491,7 +3492,7 @@
     },
     {
      "type": "guy",
-     "x": 960,
+     "x": 1520,
      "y": 900,
      "pose": "point",
      "face": "grin",
