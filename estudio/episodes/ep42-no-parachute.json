@@ -1,0 +1,3907 @@
+{
+ "id": "ep42-no-parachute",
+ "title": "What If You Fell From a Plane Without a Parachute?",
+ "voice": "am_michael",
+ "speed": 1.05,
+ "accent": "#ef5350",
+ "captions": "long",
+ "music": {
+  "mood": "tense",
+  "seed": 342,
+  "vol": 0.07
+ },
+ "scenes": [
+  {
+   "id": "f01",
+   "bg": "sky",
+   "say": "You're on a plane, cruising eleven kilometers above the ground. You get up to stretch your legs, and then, somehow, you're outside. No parachute. No wingsuit. Just you, the roaring wind, and a very long way down. What if you fell from a plane without a parachute?",
+   "cam": {
+    "z0": 1.1,
+    "z1": 1.0
+   },
+   "sfx": [
+    {
+     "at": "@cruising",
+     "name": "whoosh",
+     "vol": 0.35
+    },
+    {
+     "at": "@outside",
+     "name": "whooshup",
+     "vol": 0.5
+    },
+    {
+     "at": "@parachute",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@roaring",
+     "name": "whoosh",
+     "vol": 0.5
+    },
+    {
+     "at": "@down",
+     "name": "drumroll",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "cloud",
+     "x": 300,
+     "y": 1150,
+     "w": 360,
+     "in": 0,
+     "to": [
+      {
+       "at": 0,
+       "y": 1150
+      },
+      {
+       "at": "@down+2",
+       "y": 500
+      }
+     ]
+    },
+    {
+     "type": "cloud",
+     "x": 1600,
+     "y": 1300,
+     "w": 300,
+     "in": 0,
+     "to": [
+      {
+       "at": 0,
+       "y": 1300
+      },
+      {
+       "at": "@down+2",
+       "y": 650
+      }
+     ]
+    },
+    {
+     "type": "plane",
+     "x": 500,
+     "y": 260,
+     "s": 1.4,
+     "in": 0,
+     "to": [
+      {
+       "at": 0,
+       "x": 500
+      },
+      {
+       "at": "@outside",
+       "x": 1100
+      },
+      {
+       "at": "@wingsuit",
+       "x": 2400
+      }
+     ]
+    },
+    {
+     "type": "guy",
+     "x": 960,
+     "y": 720,
+     "pose": "fall",
+     "face": "shock",
+     "keys": [
+      {
+       "at": "@roaring",
+       "pose": "fall",
+       "face": "scared"
+      }
+     ],
+     "in": "@outside"
+    },
+    {
+     "type": "text",
+     "text": "NO PARACHUTE",
+     "font": "title",
+     "size": 110,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@parachute",
+     "out": "@What"
+    },
+    {
+     "type": "text",
+     "text": "WHAT IF YOU FELL?",
+     "font": "title",
+     "size": 110,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@What"
+    }
+   ]
+  },
+  {
+   "id": "f02",
+   "bg": "sky",
+   "say": "In the next few minutes, we'll find out how fast you'd fall, how long it would take, and whether you'd even stay awake. We'll meet real people who fell from planes and lived, and we'll work out exactly what you could do to improve your chances.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@fast",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@long",
+     "name": "tick",
+     "vol": 0.4
+    },
+    {
+     "at": "@awake",
+     "name": "snore",
+     "vol": 0.35
+    },
+    {
+     "at": "@lived",
+     "name": "cheer",
+     "vol": 0.4
+    },
+    {
+     "at": "@chances",
+     "name": "ding",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "cloud",
+     "x": 250,
+     "y": 1200,
+     "w": 320,
+     "in": 0,
+     "to": [
+      {
+       "at": 0,
+       "y": 1200
+      },
+      {
+       "at": "@chances+2",
+       "y": 300
+      }
+     ]
+    },
+    {
+     "type": "cloud",
+     "x": 1700,
+     "y": 1300,
+     "w": 260,
+     "in": 0,
+     "to": [
+      {
+       "at": 0,
+       "y": 1300
+      },
+      {
+       "at": "@chances+2",
+       "y": 500
+      }
+     ]
+    },
+    {
+     "type": "guy",
+     "x": 480,
+     "y": 720,
+     "pose": "fall",
+     "face": "worried",
+     "keys": [
+      {
+       "at": "@lived",
+       "pose": "fall",
+       "face": "wow"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "HOW FAST?",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 260,
+     "in": "@fast",
+     "out": "@awake"
+    },
+    {
+     "type": "text",
+     "text": "HOW LONG?",
+     "font": "title",
+     "size": 90,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 400,
+     "in": "@long",
+     "out": "@awake"
+    },
+    {
+     "type": "text",
+     "text": "STAY AWAKE?",
+     "font": "title",
+     "size": 90,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 260,
+     "in": "@awake",
+     "out": "@real"
+    },
+    {
+     "type": "text",
+     "text": "REAL SURVIVORS",
+     "font": "title",
+     "size": 90,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 260,
+     "in": "@real",
+     "out": "@exactly"
+    },
+    {
+     "type": "text",
+     "text": "WHAT YOU CAN DO",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 260,
+     "in": "@exactly"
+    }
+   ]
+  },
+  {
+   "id": "f03",
+   "bg": "highalt",
+   "say": "First, where you start. Planes cruise at around eleven kilometers, or thirty-five thousand feet. That's higher than Mount Everest. Up there the air is about minus fifty degrees, and it's so thin that each breath holds only about a quarter of the oxygen you'd get at sea level.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.04
+   },
+   "sfx": [
+    {
+     "at": "@Planes",
+     "name": "whoosh",
+     "vol": 0.35
+    },
+    {
+     "at": "@Everest",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@minus",
+     "name": "freeze",
+     "vol": 0.45
+    },
+    {
+     "at": "@thin",
+     "name": "whoosh",
+     "vol": 0.35
+    },
+    {
+     "at": "@quarter",
+     "name": "wrong",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "altchart",
+     "x": 300,
+     "y": 960,
+     "h": 820,
+     "w": 800,
+     "max": 12,
+     "step": 1.4,
+     "marks": [
+      [
+       "MOUNT EVEREST: 8.8 KM",
+       8.8,
+       "#ffffff"
+      ],
+      [
+       "PLANE: 11 KM",
+       11,
+       "#ffd54a"
+      ]
+     ],
+     "in": "@Planes"
+    },
+    {
+     "type": "thermo",
+     "x": 1550,
+     "y": 800,
+     "from": 0.6,
+     "to": 0.08,
+     "dur": 2,
+     "in": "@minus"
+    },
+    {
+     "type": "text",
+     "text": "-50°C",
+     "font": "title",
+     "size": 110,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 1550,
+     "y": 320,
+     "in": "@minus",
+     "out": "@quarter"
+    },
+    {
+     "type": "text",
+     "text": "1/4 OF THE\nOXYGEN",
+     "font": "title",
+     "size": 80,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1550,
+     "y": 300,
+     "in": "@quarter"
+    }
+   ]
+  },
+  {
+   "id": "f04",
+   "bg": "highalt",
+   "say": "That's a big problem. Pilots learn about something called the time of useful consciousness: how long you can think clearly without extra oxygen. At thirty-five thousand feet, it's often less than a minute. So the first thing that might happen is that you simply black out.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.08
+   },
+   "sfx": [
+    {
+     "at": "@problem",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@useful",
+     "name": "think",
+     "vol": 0.4
+    },
+    {
+     "at": "@less",
+     "name": "tick",
+     "vol": 0.45
+    },
+    {
+     "at": "@black",
+     "name": "snore",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "cloud",
+     "x": 300,
+     "y": 1200,
+     "w": 260,
+     "in": 0,
+     "to": [
+      {
+       "at": 0,
+       "y": 1200
+      },
+      {
+       "at": "@black+2",
+       "y": 700
+      }
+     ]
+    },
+    {
+     "type": "cloud",
+     "x": 1650,
+     "y": 1250,
+     "w": 300,
+     "in": 0,
+     "to": [
+      {
+       "at": 0,
+       "y": 1250
+      },
+      {
+       "at": "@black+2",
+       "y": 600
+      }
+     ]
+    },
+    {
+     "type": "guy",
+     "x": 700,
+     "y": 720,
+     "pose": "fall",
+     "face": "worried",
+     "keys": [
+      {
+       "at": "@less",
+       "pose": "fall",
+       "face": "dizzy"
+      },
+      {
+       "at": "@black",
+       "pose": "float",
+       "face": "asleep"
+      }
+     ]
+    },
+    {
+     "type": "hourglass",
+     "x": 1400,
+     "y": 560,
+     "dur": 4,
+     "in": "@less",
+     "out": "@black"
+    },
+    {
+     "type": "text",
+     "text": "TIME OF USEFUL\nCONSCIOUSNESS",
+     "font": "title",
+     "size": 76,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1200,
+     "y": 230,
+     "in": "@useful",
+     "out": "@less"
+    },
+    {
+     "type": "text",
+     "text": "< 1 MINUTE",
+     "font": "title",
+     "size": 110,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1250,
+     "y": 260,
+     "in": "@less",
+     "out": "@black"
+    },
+    {
+     "type": "text",
+     "text": "BLACKOUT",
+     "font": "title",
+     "size": 120,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1250,
+     "y": 260,
+     "in": "@black"
+    }
+   ]
+  },
+  {
+   "id": "f05",
+   "bg": "sky",
+   "say": "The good news is that you keep falling into thicker air. As the oxygen comes back, there's a good chance you'd wake up again, confused, cold, and still falling, but with time left on the clock. And it turns out, there's quite a lot of time.",
+   "cam": {
+    "z0": 1.05,
+    "z1": 1.0
+   },
+   "sfx": [
+    {
+     "at": "@good",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@thicker",
+     "name": "whoosh",
+     "vol": 0.35
+    },
+    {
+     "at": "@wake",
+     "name": "alarm",
+     "vol": 0.35
+    },
+    {
+     "at": "@clock",
+     "name": "tick",
+     "vol": 0.45
+    },
+    {
+     "at": "@lot",
+     "name": "chime",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "cloud",
+     "x": 260,
+     "y": 1200,
+     "w": 320,
+     "in": 0,
+     "to": [
+      {
+       "at": 0,
+       "y": 1200
+      },
+      {
+       "at": "@lot+2",
+       "y": 200
+      }
+     ]
+    },
+    {
+     "type": "cloud",
+     "x": 1700,
+     "y": 1300,
+     "w": 280,
+     "in": 0,
+     "to": [
+      {
+       "at": 0,
+       "y": 1300
+      },
+      {
+       "at": "@lot+2",
+       "y": 300
+      }
+     ]
+    },
+    {
+     "type": "cloud",
+     "x": 1000,
+     "y": 1500,
+     "w": 240,
+     "in": 0,
+     "to": [
+      {
+       "at": 0,
+       "y": 1500
+      },
+      {
+       "at": "@lot+2",
+       "y": 700
+      }
+     ]
+    },
+    {
+     "type": "guy",
+     "x": 760,
+     "y": 760,
+     "pose": "float",
+     "face": "asleep",
+     "keys": [
+      {
+       "at": "@wake",
+       "pose": "fall",
+       "face": "dizzy"
+      },
+      {
+       "at": "@clock",
+       "pose": "fall",
+       "face": "shock"
+      },
+      {
+       "at": "@lot",
+       "pose": "fall",
+       "face": "wow"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "THICKER AIR",
+     "font": "title",
+     "size": 100,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 220,
+     "in": "@thicker",
+     "out": "@wake"
+    },
+    {
+     "type": "text",
+     "text": "WAKING UP...",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 220,
+     "in": "@wake",
+     "out": "@clock"
+    },
+    {
+     "type": "clock",
+     "x": 1400,
+     "y": 520,
+     "r": 130,
+     "spin": true,
+     "in": "@clock"
+    }
+   ]
+  },
+  {
+   "id": "f06",
+   "bg": "sky",
+   "say": "Gravity pulls you down faster and faster. After one second, you're falling at about thirty-five kilometers per hour. After two seconds, seventy. If there were no air, you'd keep speeding up like this all the way down. But there is air, and air pushes back.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@faster",
+     "name": "whoosh",
+     "vol": 0.45
+    },
+    {
+     "at": "@one",
+     "name": "tick",
+     "vol": 0.45
+    },
+    {
+     "at": "@two",
+     "name": "tick",
+     "vol": 0.45
+    },
+    {
+     "at": "@speeding",
+     "name": "whooshup",
+     "vol": 0.4
+    },
+    {
+     "at": "@pushes",
+     "name": "boing",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "cloud",
+     "x": 250,
+     "y": 1300,
+     "w": 300,
+     "in": 0,
+     "to": [
+      {
+       "at": 0,
+       "y": 1300
+      },
+      {
+       "at": "@pushes+2",
+       "y": -100
+      }
+     ]
+    },
+    {
+     "type": "cloud",
+     "x": 1750,
+     "y": 1450,
+     "w": 260,
+     "in": 0,
+     "to": [
+      {
+       "at": 0,
+       "y": 1450
+      },
+      {
+       "at": "@pushes+2",
+       "y": 0
+      }
+     ]
+    },
+    {
+     "type": "gauge",
+     "x": 560,
+     "y": 540,
+     "r": 220,
+     "from": 0,
+     "to": 0.35,
+     "dur": 4,
+     "label": "km/h",
+     "in": "@faster"
+    },
+    {
+     "type": "bignum",
+     "x": 1350,
+     "y": 260,
+     "value": 35,
+     "suffix": " km/h",
+     "size": 110,
+     "color": "#ffd54a",
+     "count": true,
+     "in": "@one",
+     "out": "@two"
+    },
+    {
+     "type": "bignum",
+     "x": 1350,
+     "y": 260,
+     "value": 70,
+     "suffix": " km/h",
+     "size": 110,
+     "color": "#ff7043",
+     "count": true,
+     "in": "@two",
+     "out": "@pushes"
+    },
+    {
+     "type": "guy",
+     "x": 1350,
+     "y": 800,
+     "pose": "fall",
+     "face": "shock"
+    },
+    {
+     "type": "text",
+     "text": "AIR PUSHES BACK",
+     "font": "title",
+     "size": 90,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 260,
+     "in": "@pushes"
+    },
+    {
+     "type": "arrow",
+     "x": 1180,
+     "y": 830,
+     "x2": 0,
+     "y2": -170,
+     "color": "#4fc3f7",
+     "in": "@pushes"
+    },
+    {
+     "type": "arrow",
+     "x": 1520,
+     "y": 830,
+     "x2": 0,
+     "y2": -170,
+     "color": "#4fc3f7",
+     "in": "@pushes"
+    }
+   ]
+  },
+  {
+   "id": "f07",
+   "bg": "sky",
+   "say": "The faster you go, the harder the air pushes against you. Eventually, the push of the air equals the pull of gravity, and you stop speeding up. This is called terminal velocity. For a person falling belly first, it's around two hundred kilometers per hour, reached after about twelve seconds.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "sfx": [
+    {
+     "at": "@harder",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@equals",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@terminal",
+     "name": "drumroll",
+     "vol": 0.4
+    },
+    {
+     "at": "@two",
+     "name": "ding",
+     "vol": 0.5
+    },
+    {
+     "at": "@twelve",
+     "name": "tick",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "cloud",
+     "x": 250,
+     "y": 1200,
+     "w": 300,
+     "in": 0,
+     "to": [
+      {
+       "at": 0,
+       "y": 1200
+      },
+      {
+       "at": "@twelve+2",
+       "y": 100
+      }
+     ]
+    },
+    {
+     "type": "cloud",
+     "x": 1700,
+     "y": 1300,
+     "w": 260,
+     "in": 0,
+     "to": [
+      {
+       "at": 0,
+       "y": 1300
+      },
+      {
+       "at": "@twelve+2",
+       "y": 200
+      }
+     ]
+    },
+    {
+     "type": "guy",
+     "x": 960,
+     "y": 700,
+     "pose": "fall",
+     "face": "determined"
+    },
+    {
+     "type": "arrow",
+     "x": 1130,
+     "y": 540,
+     "x2": 0,
+     "y2": 230,
+     "color": "#e53935",
+     "in": "@gravity"
+    },
+    {
+     "type": "text",
+     "text": "GRAVITY",
+     "font": "title",
+     "size": 60,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1330,
+     "y": 650,
+     "in": "@gravity"
+    },
+    {
+     "type": "arrow",
+     "x": 790,
+     "y": 800,
+     "x2": 0,
+     "y2": -230,
+     "color": "#4fc3f7",
+     "in": "@air"
+    },
+    {
+     "type": "text",
+     "text": "AIR",
+     "font": "title",
+     "size": 60,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 640,
+     "y": 650,
+     "in": "@air"
+    },
+    {
+     "type": "text",
+     "text": "TERMINAL VELOCITY",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@terminal",
+     "out": "@two"
+    },
+    {
+     "type": "bignum",
+     "x": 960,
+     "y": 210,
+     "value": 200,
+     "suffix": " km/h",
+     "size": 120,
+     "color": "#ffd54a",
+     "count": true,
+     "in": "@two"
+    },
+    {
+     "type": "text",
+     "text": "AFTER ~12 SECONDS",
+     "font": "title",
+     "size": 64,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 330,
+     "in": "@twelve"
+    }
+   ]
+  },
+  {
+   "id": "f08",
+   "bg": "sky",
+   "say": "Up high, where the air is thin, you'd actually fall even faster, well over three hundred kilometers per hour. And your body shape matters. Curl into a ball, or dive head first, and you speed up. Spread your arms and legs wide, like a starfish, and you catch more air and slow down.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.04
+   },
+   "sfx": [
+    {
+     "at": "@faster",
+     "name": "whoosh",
+     "vol": 0.45
+    },
+    {
+     "at": "@three",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@Curl",
+     "name": "swish",
+     "vol": 0.4
+    },
+    {
+     "at": "@dive",
+     "name": "whoosh",
+     "vol": 0.45
+    },
+    {
+     "at": "@Spread",
+     "name": "boing",
+     "vol": 0.4
+    },
+    {
+     "at": "@slow",
+     "name": "chime",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "cloud",
+     "x": 250,
+     "y": 1200,
+     "w": 280,
+     "in": 0,
+     "to": [
+      {
+       "at": 0,
+       "y": 1200
+      },
+      {
+       "at": "@slow+2",
+       "y": 0
+      }
+     ]
+    },
+    {
+     "type": "cloud",
+     "x": 1700,
+     "y": 1300,
+     "w": 260,
+     "in": 0,
+     "to": [
+      {
+       "at": 0,
+       "y": 1300
+      },
+      {
+       "at": "@slow+2",
+       "y": 100
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "300+ km/h UP HIGH",
+     "font": "title",
+     "size": 100,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 220,
+     "in": "@three",
+     "out": "@Curl"
+    },
+    {
+     "type": "guy",
+     "x": 1400,
+     "y": 820,
+     "pose": "fly",
+     "face": "wow",
+     "in": "@dive"
+    },
+    {
+     "type": "arrow",
+     "x": 1400,
+     "y": 450,
+     "x2": 0,
+     "y2": 180,
+     "color": "#e53935",
+     "in": "@dive"
+    },
+    {
+     "type": "text",
+     "text": "FASTER",
+     "font": "title",
+     "size": 90,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 300,
+     "in": "@Curl"
+    },
+    {
+     "type": "guy",
+     "x": 520,
+     "y": 760,
+     "pose": "fall",
+     "face": "happy",
+     "in": "@Spread"
+    },
+    {
+     "type": "text",
+     "text": "SLOWER",
+     "font": "title",
+     "size": 90,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 520,
+     "y": 300,
+     "in": "@Spread"
+    }
+   ]
+  },
+  {
+   "id": "f09",
+   "bg": "sky",
+   "say": "So how long is the fall? From eleven kilometers, it would take roughly three minutes to reach the ground. That's about the length of a song. Three minutes is a long time to think, and if you're awake, it's also enough time to actually do something useful.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@long",
+     "name": "tick",
+     "vol": 0.4
+    },
+    {
+     "at": "@three",
+     "name": "ding",
+     "vol": 0.5
+    },
+    {
+     "at": "@song",
+     "name": "chime",
+     "vol": 0.4
+    },
+    {
+     "at": "@think",
+     "name": "think",
+     "vol": 0.4
+    },
+    {
+     "at": "@useful",
+     "name": "ding",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "cloud",
+     "x": 250,
+     "y": 1200,
+     "w": 300,
+     "in": 0,
+     "to": [
+      {
+       "at": 0,
+       "y": 1200
+      },
+      {
+       "at": "@useful+2",
+       "y": 0
+      }
+     ]
+    },
+    {
+     "type": "cloud",
+     "x": 1700,
+     "y": 1300,
+     "w": 260,
+     "in": 0,
+     "to": [
+      {
+       "at": 0,
+       "y": 1300
+      },
+      {
+       "at": "@useful+2",
+       "y": 100
+      }
+     ]
+    },
+    {
+     "type": "hourglass",
+     "x": 500,
+     "y": 560,
+     "dur": 8,
+     "in": "@long"
+    },
+    {
+     "type": "bignum",
+     "x": 1300,
+     "y": 260,
+     "value": 3,
+     "suffix": " MINUTES",
+     "size": 120,
+     "color": "#ffd54a",
+     "in": "@three"
+    },
+    {
+     "type": "text",
+     "text": "≈ ONE SONG",
+     "font": "title",
+     "size": 80,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 400,
+     "in": "@song"
+    },
+    {
+     "type": "guy",
+     "x": 1300,
+     "y": 840,
+     "pose": "fall",
+     "face": "think",
+     "keys": [
+      {
+       "at": "@useful",
+       "pose": "fall",
+       "face": "determined"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f10",
+   "bg": "sky",
+   "say": "And what would those minutes feel like? Mostly loud. The wind would roar in your ears like a jet engine. Your eyes would water, your cheeks would flap, and the freezing air would sting. Skydivers say that once you reach terminal velocity, it feels less like falling and more like lying on a cushion of air.",
+   "cam": {
+    "z0": 1.08,
+    "z1": 1.0
+   },
+   "sfx": [
+    {
+     "at": "@loud",
+     "name": "whoosh",
+     "vol": 0.55
+    },
+    {
+     "at": "@jet",
+     "name": "rumble",
+     "vol": 0.45
+    },
+    {
+     "at": "@cheeks",
+     "name": "boing",
+     "vol": 0.35
+    },
+    {
+     "at": "@freezing",
+     "name": "freeze",
+     "vol": 0.4
+    },
+    {
+     "at": "@cushion",
+     "name": "chime",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "cloud",
+     "x": 250,
+     "y": 1200,
+     "w": 300,
+     "in": 0,
+     "to": [
+      {
+       "at": 0,
+       "y": 1200
+      },
+      {
+       "at": "@cushion+2",
+       "y": -100
+      }
+     ]
+    },
+    {
+     "type": "cloud",
+     "x": 1700,
+     "y": 1300,
+     "w": 260,
+     "in": 0,
+     "to": [
+      {
+       "at": 0,
+       "y": 1300
+      },
+      {
+       "at": "@cushion+2",
+       "y": 0
+      }
+     ]
+    },
+    {
+     "type": "wind",
+     "x": 960,
+     "y": 560,
+     "w": 1500,
+     "h": 700,
+     "n": 10,
+     "in": "@loud",
+     "out": "@cushion"
+    },
+    {
+     "type": "guy",
+     "x": 960,
+     "y": 760,
+     "pose": "fall",
+     "face": "scared",
+     "keys": [
+      {
+       "at": "@cheeks",
+       "pose": "fall",
+       "face": "wow"
+      },
+      {
+       "at": "@cushion",
+       "pose": "fall",
+       "face": "happy"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "LOUD!",
+     "font": "title",
+     "size": 140,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 220,
+     "in": "@loud",
+     "out": "@jet"
+    },
+    {
+     "type": "text",
+     "text": "LIKE A JET ENGINE",
+     "font": "title",
+     "size": 90,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 220,
+     "in": "@jet",
+     "out": "@freezing"
+    },
+    {
+     "type": "text",
+     "text": "FREEZING",
+     "font": "title",
+     "size": 100,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 220,
+     "in": "@freezing",
+     "out": "@Skydivers"
+    },
+    {
+     "type": "text",
+     "text": "A CUSHION OF AIR",
+     "font": "title",
+     "size": 100,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 220,
+     "in": "@cushion"
+    }
+   ]
+  },
+  {
+   "id": "f11",
+   "bg": "sky",
+   "say": "Here's something surprising: you can steer. Skydivers use a move called tracking. They straighten their legs, sweep their arms back, and turn their whole body into a wing. A skilled tracker can glide forward almost as far as they fall, so from high up, you could travel several kilometers sideways.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@steer",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@tracking",
+     "name": "whoosh",
+     "vol": 0.45
+    },
+    {
+     "at": "@wing",
+     "name": "swish",
+     "vol": 0.4
+    },
+    {
+     "at": "@glide",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@several",
+     "name": "chime",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "cloud",
+     "x": 400,
+     "y": 1200,
+     "w": 300,
+     "in": 0,
+     "to": [
+      {
+       "at": 0,
+       "y": 1200
+      },
+      {
+       "at": "@several+2",
+       "y": 200
+      }
+     ]
+    },
+    {
+     "type": "cloud",
+     "x": 1500,
+     "y": 1400,
+     "w": 260,
+     "in": 0,
+     "to": [
+      {
+       "at": 0,
+       "y": 1400
+      },
+      {
+       "at": "@several+2",
+       "y": 300
+      }
+     ]
+    },
+    {
+     "type": "guy",
+     "x": 380,
+     "y": 760,
+     "pose": "fly",
+     "face": "determined",
+     "to": [
+      {
+       "at": "@glide",
+       "x": 380
+      },
+      {
+       "at": "@several+1",
+       "x": 1450
+      }
+     ]
+    },
+    {
+     "type": "arrow",
+     "x": 450,
+     "y": 780,
+     "x2": 1000,
+     "y2": 0,
+     "color": "#4fc3f7",
+     "in": "@glide"
+    },
+    {
+     "type": "text",
+     "text": "TRACKING",
+     "font": "title",
+     "size": 120,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 220,
+     "in": "@tracking",
+     "out": "@skilled"
+    },
+    {
+     "type": "text",
+     "text": "ALMOST 1 : 1 GLIDE",
+     "font": "title",
+     "size": 90,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 220,
+     "in": "@skilled",
+     "out": "@several"
+    },
+    {
+     "type": "text",
+     "text": "SEVERAL KM SIDEWAYS",
+     "font": "title",
+     "size": 90,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 220,
+     "in": "@several"
+    }
+   ]
+  },
+  {
+   "id": "f12",
+   "bg": "paper",
+   "ground": 900,
+   "say": "That matters, because where you land is everything. What hurts you isn't the falling, it's the stopping. Stop in one centimeter, and the force is enormous. Stop over one meter, and the force is about a hundred times smaller. Your goal is to stop as slowly as possible.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.04
+   },
+   "sfx": [
+    {
+     "at": "@everything",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@stopping",
+     "name": "thud",
+     "vol": 0.5
+    },
+    {
+     "at": "@enormous",
+     "name": "thud",
+     "vol": 0.6
+    },
+    {
+     "at": "@hundred",
+     "name": "chime",
+     "vol": 0.45
+    },
+    {
+     "at": "@goal",
+     "name": "ding",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "text",
+     "text": "IT'S THE STOPPING",
+     "font": "title",
+     "size": 100,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 220,
+     "in": "@stopping",
+     "out": "@centimeter"
+    },
+    {
+     "type": "text",
+     "text": "STOP IN 1 CM",
+     "font": "title",
+     "size": 80,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 520,
+     "y": 230,
+     "in": "@centimeter",
+     "out": "@goal"
+    },
+    {
+     "type": "burst",
+     "x": 520,
+     "y": 560,
+     "r": 220,
+     "color": "#e53935",
+     "in": "@enormous",
+     "out": "@goal"
+    },
+    {
+     "type": "text",
+     "text": "STOP OVER 1 M",
+     "font": "title",
+     "size": 80,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 230,
+     "in": "@meter",
+     "out": "@goal"
+    },
+    {
+     "type": "burst",
+     "x": 1400,
+     "y": 600,
+     "r": 80,
+     "color": "#9ccc65",
+     "in": "@hundred",
+     "out": "@goal"
+    },
+    {
+     "type": "text",
+     "text": "100x LESS FORCE",
+     "font": "title",
+     "size": 70,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 380,
+     "in": "@hundred",
+     "out": "@goal"
+    },
+    {
+     "type": "text",
+     "text": "GOAL: STOP SLOWLY",
+     "font": "title",
+     "size": 110,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 400,
+     "in": "@goal"
+    },
+    {
+     "type": "guy",
+     "x": 960,
+     "y": 900,
+     "pose": "point",
+     "face": "determined",
+     "in": "@goal"
+    }
+   ]
+  },
+  {
+   "id": "f13",
+   "bg": "paper",
+   "ground": 900,
+   "say": "So hard ground, roads and rooftops are the worst. And sadly, water isn't the soft option it looks like. At two hundred kilometers per hour, water can't get out of your way fast enough, and hitting it is almost as bad as hitting concrete.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@hard",
+     "name": "thud",
+     "vol": 0.5
+    },
+    {
+     "at": "@worst",
+     "name": "wrong",
+     "vol": 0.45
+    },
+    {
+     "at": "@water",
+     "name": "splash",
+     "vol": 0.5
+    },
+    {
+     "at": "@concrete",
+     "name": "thud",
+     "vol": 0.55
+    }
+   ],
+   "items": [
+    {
+     "type": "skyline",
+     "x": 960,
+     "y": 900,
+     "w": 1900,
+     "n": 8,
+     "in": 0,
+     "out": "@water"
+    },
+    {
+     "type": "text",
+     "text": "WORST: HARD GROUND",
+     "font": "title",
+     "size": 100,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@worst",
+     "out": "@water"
+    },
+    {
+     "type": "sea",
+     "x": 960,
+     "y": 640,
+     "in": "@water"
+    },
+    {
+     "type": "text",
+     "text": "WATER?",
+     "font": "title",
+     "size": 110,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 220,
+     "in": "@water",
+     "out": "@concrete"
+    },
+    {
+     "type": "text",
+     "text": "ALMOST LIKE CONCRETE",
+     "font": "title",
+     "size": 100,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 220,
+     "in": "@concrete"
+    },
+    {
+     "type": "mark",
+     "kind": "x",
+     "x": 960,
+     "y": 460,
+     "in": "@concrete"
+    }
+   ]
+  },
+  {
+   "id": "f14",
+   "bg": "snow",
+   "ground": 900,
+   "say": "The best places are things that give way slowly. Deep snow, especially on a steep slope, where you slide instead of stopping dead. Thick bushes and pine trees, whose branches snap one by one and slow you down. Or a soft, muddy swamp. Every extra meter of stopping helps.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@best",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@snow",
+     "name": "freeze",
+     "vol": 0.4
+    },
+    {
+     "at": "@slide",
+     "name": "swish",
+     "vol": 0.45
+    },
+    {
+     "at": "@pine",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@snap",
+     "name": "snap",
+     "vol": 0.5
+    },
+    {
+     "at": "@swamp",
+     "name": "splash",
+     "vol": 0.4
+    },
+    {
+     "at": "@Every",
+     "name": "chime",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "text",
+     "text": "DEEP SNOW",
+     "font": "title",
+     "size": 90,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 520,
+     "y": 230,
+     "in": "@snow",
+     "out": "@Every"
+    },
+    {
+     "type": "guy",
+     "x": 520,
+     "y": 1035,
+     "pose": "lie",
+     "face": "dizzy",
+     "in": "@slide"
+    },
+    {
+     "type": "pine",
+     "x": 1250,
+     "y": 900,
+     "h": 420,
+     "snow": true,
+     "in": "@pine"
+    },
+    {
+     "type": "pine",
+     "x": 1520,
+     "y": 900,
+     "h": 360,
+     "snow": true,
+     "in": "@pine"
+    },
+    {
+     "type": "pine",
+     "x": 1760,
+     "y": 900,
+     "h": 460,
+     "snow": true,
+     "in": "@pine"
+    },
+    {
+     "type": "text",
+     "text": "PINE TREES",
+     "font": "title",
+     "size": 80,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 1500,
+     "y": 230,
+     "in": "@pine",
+     "out": "@swamp"
+    },
+    {
+     "type": "text",
+     "text": "A MUDDY SWAMP",
+     "font": "title",
+     "size": 80,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1500,
+     "y": 230,
+     "in": "@swamp",
+     "out": "@Every"
+    },
+    {
+     "type": "text",
+     "text": "EVERY METER HELPS",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 230,
+     "in": "@Every"
+    }
+   ]
+  },
+  {
+   "id": "f15",
+   "bg": "paper",
+   "ground": 900,
+   "say": "And then there's how you land. Experts suggest feet first, with your feet and knees pressed together and slightly bent, so your legs act like springs. Then you roll, to spread the impact along your body. Paratroopers practice this landing over and over. And protect your head with your arms.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@feet",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@springs",
+     "name": "boing",
+     "vol": 0.5
+    },
+    {
+     "at": "@roll",
+     "name": "swish",
+     "vol": 0.45
+    },
+    {
+     "at": "@Paratroopers",
+     "name": "chime",
+     "vol": 0.4
+    },
+    {
+     "at": "@head",
+     "name": "ding",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "guy",
+     "x": 600,
+     "y": 900,
+     "pose": "stand",
+     "face": "determined",
+     "keys": [
+      {
+       "at": "@springs",
+       "pose": "kneel",
+       "face": "determined"
+      },
+      {
+       "at": "@roll",
+       "pose": "sit",
+       "face": "dizzy"
+      },
+      {
+       "at": "@Paratroopers",
+       "pose": "stand",
+       "face": "happy"
+      },
+      {
+       "at": "@head",
+       "pose": "scared",
+       "face": "worried"
+      }
+     ]
+    },
+    {
+     "type": "checklist",
+     "x": 1320,
+     "y": 470,
+     "w": 600,
+     "items": [
+      "Feet first",
+      "Knees together, bent",
+      "Roll",
+      "Protect your head"
+     ],
+     "step": 2.6,
+     "in": "@feet"
+    }
+   ]
+  },
+  {
+   "id": "f16",
+   "bg": "paper",
+   "ground": 900,
+   "say": "Let's be honest, though. A fall like this is almost always fatal. But almost always isn't always. Over the years, a small number of people have fallen from incredible heights without a parachute, and survived. Their stories show exactly how luck and physics can work together.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "sfx": [
+    {
+     "at": "@honest",
+     "name": "think",
+     "vol": 0.4
+    },
+    {
+     "at": "@fatal",
+     "name": "wrong",
+     "vol": 0.45
+    },
+    {
+     "at": "@isn",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@survived",
+     "name": "cheer",
+     "vol": 0.45
+    },
+    {
+     "at": "@luck",
+     "name": "magic",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "guy",
+     "x": 960,
+     "y": 900,
+     "pose": "think",
+     "face": "worried",
+     "keys": [
+      {
+       "at": "@isn",
+       "pose": "shrug",
+       "face": "think"
+      },
+      {
+       "at": "@survived",
+       "pose": "cheer",
+       "face": "wow"
+      },
+      {
+       "at": "@luck",
+       "pose": "present",
+       "face": "happy"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "ALMOST ALWAYS FATAL",
+     "font": "title",
+     "size": 100,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 220,
+     "in": "@fatal",
+     "out": "@isn"
+    },
+    {
+     "type": "text",
+     "text": "...BUT NOT ALWAYS",
+     "font": "title",
+     "size": 100,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 220,
+     "in": "@isn",
+     "out": "@luck"
+    },
+    {
+     "type": "text",
+     "text": "LUCK + PHYSICS",
+     "font": "title",
+     "size": 110,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 220,
+     "in": "@luck"
+    }
+   ]
+  },
+  {
+   "id": "f17",
+   "bg": "sky",
+   "say": "In 1972, a flight attendant named Vesna Vulović was aboard a plane that broke apart high over what was then Czechoslovakia. According to the record books, she fell more than ten kilometers, trapped inside a piece of the plane, which landed on a snowy, wooded mountainside.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@1972",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@broke",
+     "name": "thud",
+     "vol": 0.5
+    },
+    {
+     "at": "@record",
+     "name": "drumroll",
+     "vol": 0.4
+    },
+    {
+     "at": "@ten",
+     "name": "whoosh",
+     "vol": 0.45
+    },
+    {
+     "at": "@landed",
+     "name": "thud",
+     "vol": 0.5
+    }
+   ],
+   "items": [
+    {
+     "type": "plane",
+     "x": 650,
+     "y": 330,
+     "s": 1.3,
+     "in": 0,
+     "out": "@broke+0.4"
+    },
+    {
+     "type": "burst",
+     "x": 650,
+     "y": 330,
+     "r": 170,
+     "color": "#ff7043",
+     "in": "@broke",
+     "out": "@record"
+    },
+    {
+     "type": "text",
+     "text": "VESNA VULOVIĆ, 1972",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@1972",
+     "out": "@ten"
+    },
+    {
+     "type": "text",
+     "text": "10+ KM",
+     "font": "title",
+     "size": 120,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@ten"
+    },
+    {
+     "type": "mountain",
+     "x": 1300,
+     "y": 1000,
+     "w": 1000,
+     "h": 520,
+     "snow": true,
+     "in": "@snowy"
+    },
+    {
+     "type": "pine",
+     "x": 1000,
+     "y": 960,
+     "h": 220,
+     "snow": true,
+     "in": "@wooded"
+    },
+    {
+     "type": "pine",
+     "x": 1620,
+     "y": 960,
+     "h": 260,
+     "snow": true,
+     "in": "@wooded"
+    }
+   ]
+  },
+  {
+   "id": "f18",
+   "bg": "paper",
+   "ground": 900,
+   "say": "She was badly hurt and spent days in a coma, but she survived. She even learned to walk again, and went back to work for the airline. She still holds the world record for the highest fall survived without a parachute, although some researchers think the plane was lower than reported.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@coma",
+     "name": "heartbeat",
+     "vol": 0.45
+    },
+    {
+     "at": "@survived",
+     "name": "cheer",
+     "vol": 0.4
+    },
+    {
+     "at": "@walk",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@record",
+     "name": "drumroll",
+     "vol": 0.4
+    },
+    {
+     "at": "@although",
+     "name": "think",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "guy",
+     "x": 600,
+     "y": 900,
+     "pose": "sad",
+     "face": "sleepy",
+     "keys": [
+      {
+       "at": "@survived",
+       "pose": "stand",
+       "face": "happy"
+      },
+      {
+       "at": "@walk",
+       "pose": "walk",
+       "face": "determined"
+      },
+      {
+       "at": "@work",
+       "pose": "wave",
+       "face": "proud"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "COMA",
+     "font": "title",
+     "size": 100,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 600,
+     "y": 240,
+     "in": "@coma",
+     "out": "@walk"
+    },
+    {
+     "type": "text",
+     "text": "BACK AT WORK",
+     "font": "title",
+     "size": 90,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 600,
+     "y": 240,
+     "in": "@work",
+     "out": "@although"
+    },
+    {
+     "type": "trophy",
+     "x": 1400,
+     "y": 640,
+     "in": "@record"
+    },
+    {
+     "type": "text",
+     "text": "WORLD RECORD",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 240,
+     "in": "@record",
+     "out": "@although"
+    },
+    {
+     "type": "text",
+     "text": "MAYBE LOWER?",
+     "font": "title",
+     "size": 90,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1150,
+     "y": 240,
+     "in": "@although"
+    }
+   ]
+  },
+  {
+   "id": "f19",
+   "bg": "snownight",
+   "ground": 900,
+   "say": "In 1944, a British tail gunner named Nicholas Alkemade was trapped in a burning bomber over Germany. His parachute had burned, so he jumped anyway, from about five and a half kilometers. He crashed through pine branches into deep snow, and survived with only a sprained leg.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@1944",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@burning",
+     "name": "fire",
+     "vol": 0.45
+    },
+    {
+     "at": "@jumped",
+     "name": "whoosh",
+     "vol": 0.5
+    },
+    {
+     "at": "@crashed",
+     "name": "snap",
+     "vol": 0.55
+    },
+    {
+     "at": "@snow",
+     "name": "thud",
+     "vol": 0.45
+    },
+    {
+     "at": "@survived",
+     "name": "cheer",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "plane",
+     "x": 560,
+     "y": 260,
+     "s": 1.2,
+     "in": 0,
+     "out": "@jumped+0.5"
+    },
+    {
+     "type": "fire",
+     "x": 600,
+     "y": 240,
+     "s": 0.5,
+     "in": "@burning",
+     "out": "@jumped+0.5"
+    },
+    {
+     "type": "pine",
+     "x": 1200,
+     "y": 900,
+     "h": 400,
+     "snow": true,
+     "in": 0
+    },
+    {
+     "type": "pine",
+     "x": 1460,
+     "y": 900,
+     "h": 460,
+     "snow": true,
+     "in": 0
+    },
+    {
+     "type": "pine",
+     "x": 1720,
+     "y": 900,
+     "h": 380,
+     "snow": true,
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 1460,
+     "y": 300,
+     "pose": "fall",
+     "face": "scared",
+     "keys": [
+      {
+       "at": "@survived",
+       "pose": "stand",
+       "face": "dizzy"
+      }
+     ],
+     "in": "@jumped",
+     "to": [
+      {
+       "at": "@jumped",
+       "y": 300
+      },
+      {
+       "at": "@snow",
+       "y": 900
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "NICHOLAS ALKEMADE, 1944",
+     "font": "title",
+     "size": 70,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 170,
+     "in": "@1944",
+     "out": "@five"
+    },
+    {
+     "type": "text",
+     "text": "5.5 KM",
+     "font": "title",
+     "size": 110,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 560,
+     "y": 420,
+     "in": "@five",
+     "out": "@survived"
+    },
+    {
+     "type": "text",
+     "text": "JUST A SPRAINED LEG",
+     "font": "title",
+     "size": 80,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 640,
+     "y": 420,
+     "in": "@survived"
+    }
+   ]
+  },
+  {
+   "id": "f20",
+   "bg": "paper",
+   "ground": 900,
+   "say": "A year earlier, in 1943, an American gunner named Alan Magee fell almost seven kilometers over France without a parachute. He smashed through the glass roof of a railway station, and the glass slowed him just enough. He was badly injured, but he survived, and lived for another sixty years.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@1943",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@fell",
+     "name": "whoosh",
+     "vol": 0.5
+    },
+    {
+     "at": "@smashed",
+     "name": "snap",
+     "vol": 0.6
+    },
+    {
+     "at": "@slowed",
+     "name": "thud",
+     "vol": 0.45
+    },
+    {
+     "at": "@survived",
+     "name": "cheer",
+     "vol": 0.45
+    },
+    {
+     "at": "@sixty",
+     "name": "chime",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "glassroof",
+     "x": 1250,
+     "y": 700,
+     "w": 760,
+     "in": 0,
+     "out": "@smashed"
+    },
+    {
+     "type": "glassroof",
+     "x": 1250,
+     "y": 700,
+     "w": 760,
+     "broken": true,
+     "in": "@smashed"
+    },
+    {
+     "type": "guy",
+     "x": 1250,
+     "y": 200,
+     "pose": "fall",
+     "face": "scared",
+     "keys": [
+      {
+       "at": "@survived",
+       "pose": "stand",
+       "face": "happy"
+      }
+     ],
+     "in": "@fell",
+     "to": [
+      {
+       "at": "@fell",
+       "y": 200
+      },
+      {
+       "at": "@smashed",
+       "y": 640
+      },
+      {
+       "at": "@slowed+0.5",
+       "y": 900
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "ALAN MAGEE, 1943",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 560,
+     "y": 220,
+     "in": "@1943",
+     "out": "@seven"
+    },
+    {
+     "type": "text",
+     "text": "~7 KM",
+     "font": "title",
+     "size": 120,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 560,
+     "y": 220,
+     "in": "@seven",
+     "out": "@smashed"
+    },
+    {
+     "type": "text",
+     "text": "A GLASS ROOF",
+     "font": "title",
+     "size": 90,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 560,
+     "y": 220,
+     "in": "@smashed",
+     "out": "@survived"
+    },
+    {
+     "type": "text",
+     "text": "LIVED 60 MORE YEARS",
+     "font": "title",
+     "size": 76,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 560,
+     "y": 220,
+     "in": "@sixty"
+    }
+   ]
+  },
+  {
+   "id": "f21",
+   "bg": "jungle",
+   "ground": 900,
+   "say": "Then there's Juliane Koepcke. In 1971, when she was seventeen, her plane broke up in a storm over the Amazon rainforest. She fell about three kilometers, still strapped into her row of seats, which may have spun like a sycamore seed. She landed in the trees with a broken collarbone.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@1971",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@storm",
+     "name": "rumble",
+     "vol": 0.5
+    },
+    {
+     "at": "@three",
+     "name": "whoosh",
+     "vol": 0.45
+    },
+    {
+     "at": "@spun",
+     "name": "swish",
+     "vol": 0.45
+    },
+    {
+     "at": "@trees",
+     "name": "snap",
+     "vol": 0.5
+    },
+    {
+     "at": "@collarbone",
+     "name": "thud",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "storm",
+     "x": 960,
+     "y": 130,
+     "in": "@storm",
+     "out": "@trees"
+    },
+    {
+     "type": "jungletree",
+     "x": 1150,
+     "y": 900,
+     "h": 520,
+     "in": 0
+    },
+    {
+     "type": "jungletree",
+     "x": 1650,
+     "y": 900,
+     "h": 600,
+     "in": 0
+    },
+    {
+     "type": "chair",
+     "x": 1400,
+     "y": 330,
+     "in": "@strapped",
+     "to": [
+      {
+       "at": "@strapped",
+       "y": 330
+      },
+      {
+       "at": "@trees",
+       "y": 720
+      }
+     ]
+    },
+    {
+     "type": "guy",
+     "x": 1400,
+     "y": 330,
+     "pose": "sit",
+     "face": "scared",
+     "keys": [
+      {
+       "at": "@trees",
+       "pose": "sit",
+       "face": "dizzy"
+      }
+     ],
+     "in": "@strapped",
+     "to": [
+      {
+       "at": "@strapped",
+       "y": 330
+      },
+      {
+       "at": "@trees",
+       "y": 720
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "JULIANE KOEPCKE, 1971",
+     "font": "title",
+     "size": 76,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 600,
+     "y": 220,
+     "in": "@Juliane",
+     "out": "@three"
+    },
+    {
+     "type": "text",
+     "text": "3 KM",
+     "font": "title",
+     "size": 120,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 560,
+     "y": 220,
+     "in": "@three",
+     "out": "@sycamore"
+    },
+    {
+     "type": "text",
+     "text": "SPINNING SEATS?",
+     "font": "title",
+     "size": 90,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 600,
+     "y": 220,
+     "in": "@sycamore",
+     "out": "@collarbone"
+    },
+    {
+     "type": "text",
+     "text": "A BROKEN COLLARBONE",
+     "font": "title",
+     "size": 76,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 600,
+     "y": 220,
+     "in": "@collarbone"
+    }
+   ]
+  },
+  {
+   "id": "f22",
+   "bg": "jungle",
+   "ground": 900,
+   "say": "Alone and injured, she remembered her father's advice: if you're lost in the jungle, find a stream and follow it downhill, because water leads to people. She walked and waded for eleven days, until she found a hut, where loggers found her. Her story became a famous documentary.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@father",
+     "name": "think",
+     "vol": 0.4
+    },
+    {
+     "at": "@stream",
+     "name": "splash",
+     "vol": 0.4
+    },
+    {
+     "at": "@people",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@eleven",
+     "name": "tick",
+     "vol": 0.45
+    },
+    {
+     "at": "@hut",
+     "name": "knock",
+     "vol": 0.45
+    },
+    {
+     "at": "@loggers",
+     "name": "cheer",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "river",
+     "x": 960,
+     "y": 900,
+     "w": 1920,
+     "h": 120,
+     "in": "@stream"
+    },
+    {
+     "type": "jungletree",
+     "x": 250,
+     "y": 900,
+     "h": 480,
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 450,
+     "y": 900,
+     "pose": "walk",
+     "face": "tired",
+     "keys": [
+      {
+       "at": "@loggers",
+       "pose": "cheer",
+       "face": "happy"
+      }
+     ],
+     "to": [
+      {
+       "at": "@walked",
+       "x": 450
+      },
+      {
+       "at": "@hut",
+       "x": 1250
+      }
+     ]
+    },
+    {
+     "type": "house",
+     "x": 1620,
+     "y": 900,
+     "s": 0.55,
+     "in": "@hut"
+    },
+    {
+     "type": "text",
+     "text": "FOLLOW WATER DOWNHILL",
+     "font": "title",
+     "size": 84,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 220,
+     "in": "@stream",
+     "out": "@eleven"
+    },
+    {
+     "type": "bignum",
+     "x": 960,
+     "y": 230,
+     "value": 11,
+     "suffix": " DAYS",
+     "size": 120,
+     "color": "#ffd54a",
+     "count": true,
+     "in": "@eleven",
+     "out": "@loggers"
+    },
+    {
+     "type": "text",
+     "text": "RESCUED!",
+     "font": "title",
+     "size": 110,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 230,
+     "in": "@loggers"
+    }
+   ]
+  },
+  {
+   "id": "f23",
+   "bg": "paper",
+   "ground": 900,
+   "say": "Notice what all these survivors had in common. Something stopped them slowly: snow, branches, glass, a piece of the plane, or a row of seats. And every single one of them was also extraordinarily lucky. Physics gave them a chance, but luck did the rest.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@slowly",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@snow",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@glass",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@piece",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@seats",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@lucky",
+     "name": "magic",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "text",
+     "text": "SOMETHING STOPPED THEM SLOWLY",
+     "font": "title",
+     "size": 70,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@slowly",
+     "out": "@lucky"
+    },
+    {
+     "type": "pine",
+     "x": 280,
+     "y": 720,
+     "h": 300,
+     "snow": true,
+     "in": "@snow"
+    },
+    {
+     "type": "glassroof",
+     "x": 730,
+     "y": 660,
+     "w": 380,
+     "in": "@glass"
+    },
+    {
+     "type": "plane",
+     "x": 1190,
+     "y": 620,
+     "in": "@piece"
+    },
+    {
+     "type": "chair",
+     "x": 1620,
+     "y": 720,
+     "in": "@seats"
+    },
+    {
+     "type": "text",
+     "text": "+ EXTRAORDINARY LUCK",
+     "font": "title",
+     "size": 86,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@lucky"
+    }
+   ]
+  },
+  {
+   "id": "f24",
+   "bg": "sky",
+   "ground": 900,
+   "say": "And then, one man did it on purpose. In 2016, skydiver Luke Aikins jumped from more than seven kilometers up, with no parachute and no wingsuit. He steered using lights on the ground, and after about two minutes, he landed on his back in a giant net, thirty meters wide.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@purpose",
+     "name": "drumroll",
+     "vol": 0.4
+    },
+    {
+     "at": "@jumped",
+     "name": "whoosh",
+     "vol": 0.5
+    },
+    {
+     "at": "@lights",
+     "name": "sparkle",
+     "vol": 0.4
+    },
+    {
+     "at": "@landed",
+     "name": "boing",
+     "vol": 0.6
+    },
+    {
+     "at": "@thirty",
+     "name": "cheer",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "net",
+     "x": 1350,
+     "y": 720,
+     "w": 700,
+     "in": "@net"
+    },
+    {
+     "type": "guy",
+     "x": 1350,
+     "y": 150,
+     "pose": "fall",
+     "face": "determined",
+     "keys": [
+      {
+       "at": "@landed",
+       "pose": "float",
+       "face": "happy"
+      }
+     ],
+     "in": "@jumped",
+     "to": [
+      {
+       "at": "@jumped",
+       "y": 150
+      },
+      {
+       "at": "@landed",
+       "y": 860
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "LUKE AIKINS, 2016",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 560,
+     "y": 220,
+     "in": "@2016",
+     "out": "@seven"
+    },
+    {
+     "type": "text",
+     "text": "7.6 KM",
+     "font": "title",
+     "size": 120,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 560,
+     "y": 220,
+     "in": "@seven",
+     "out": "@no"
+    },
+    {
+     "type": "text",
+     "text": "NO PARACHUTE!",
+     "font": "title",
+     "size": 100,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 560,
+     "y": 220,
+     "in": "@no",
+     "out": "@net"
+    },
+    {
+     "type": "text",
+     "text": "A 30 M NET",
+     "font": "title",
+     "size": 110,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 560,
+     "y": 220,
+     "in": "@net"
+    }
+   ]
+  },
+  {
+   "id": "f25",
+   "bg": "paper",
+   "ground": 900,
+   "say": "It took years of planning, an oxygen mask for the first part of the fall, and a whole team of experts. Right before landing, he flipped onto his back so the net could catch him safely. Then he stood up, smiling. Please don't try this at home, or anywhere else.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@years",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@oxygen",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@team",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@flipped",
+     "name": "swish",
+     "vol": 0.45
+    },
+    {
+     "at": "@smiling",
+     "name": "cheer",
+     "vol": 0.45
+    },
+    {
+     "at": "@Please",
+     "name": "wrong",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "guy",
+     "x": 500,
+     "y": 900,
+     "pose": "stand",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@smiling",
+       "pose": "cheer",
+       "face": "grin"
+      },
+      {
+       "at": "@Please",
+       "pose": "point",
+       "face": "worried"
+      }
+     ]
+    },
+    {
+     "type": "checklist",
+     "x": 1320,
+     "y": 470,
+     "w": 600,
+     "items": [
+      "Years of planning",
+      "Oxygen mask",
+      "A team of experts",
+      "Flip onto back"
+     ],
+     "step": 2.4,
+     "in": "@years",
+     "out": "@Please"
+    },
+    {
+     "type": "text",
+     "text": "DON'T TRY THIS!",
+     "font": "title",
+     "size": 120,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1250,
+     "y": 300,
+     "in": "@Please"
+    }
+   ]
+  },
+  {
+   "id": "f26",
+   "bg": "highalt",
+   "say": "Want to know the fastest anyone has ever fallen? In 2012, Felix Baumgartner jumped from a balloon thirty-nine kilometers up, at the edge of space. In the thin air, he reached one thousand three hundred and fifty-seven kilometers per hour, faster than the speed of sound. He wore a pressure suit and, of course, a parachute.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "sfx": [
+    {
+     "at": "@fastest",
+     "name": "drumroll",
+     "vol": 0.4
+    },
+    {
+     "at": "@2012",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@jumped",
+     "name": "whoosh",
+     "vol": 0.5
+    },
+    {
+     "at": "@one",
+     "name": "ding",
+     "vol": 0.5
+    },
+    {
+     "at": "@sound",
+     "name": "whooshup",
+     "vol": 0.5
+    },
+    {
+     "at": "@parachute",
+     "name": "chime",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "globe",
+     "x": 960,
+     "y": 1650,
+     "r": 900,
+     "in": 0
+    },
+    {
+     "type": "stars",
+     "x": 960,
+     "y": 300,
+     "w": 1900,
+     "h": 560,
+     "n": 40,
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 1400,
+     "y": 760,
+     "pose": "fly",
+     "face": "determined",
+     "acc": [
+      "helmet"
+     ],
+     "in": "@jumped"
+    },
+    {
+     "type": "parachute",
+     "x": 1400,
+     "y": 520,
+     "w": 360,
+     "in": "@parachute"
+    },
+    {
+     "type": "text",
+     "text": "FELIX BAUMGARTNER, 2012",
+     "font": "title",
+     "size": 70,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@2012",
+     "out": "@thirty"
+    },
+    {
+     "type": "text",
+     "text": "39 KM UP",
+     "font": "title",
+     "size": 120,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@thirty",
+     "out": "@one"
+    },
+    {
+     "type": "bignum",
+     "x": 800,
+     "y": 220,
+     "value": 1357,
+     "suffix": " km/h",
+     "size": 110,
+     "color": "#ffd54a",
+     "count": true,
+     "in": "@one"
+    },
+    {
+     "type": "text",
+     "text": "FASTER THAN SOUND",
+     "font": "title",
+     "size": 70,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 800,
+     "y": 350,
+     "in": "@sound"
+    }
+   ]
+  },
+  {
+   "id": "f27",
+   "bg": "paper",
+   "ground": 900,
+   "say": "Size makes a huge difference too. An ant has so little weight for its size that its terminal velocity is just a few kilometers per hour, so it can fall from any height and walk away. Cats often survive long falls by twisting to land feet first, and spreading out like a furry parachute.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@Size",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@ant",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@walk",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@Cats",
+     "name": "boing",
+     "vol": 0.45
+    },
+    {
+     "at": "@twisting",
+     "name": "swish",
+     "vol": 0.45
+    },
+    {
+     "at": "@furry",
+     "name": "chime",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "ant",
+     "x": 520,
+     "y": 880,
+     "walk": true,
+     "s": 1.6,
+     "in": "@ant"
+    },
+    {
+     "type": "text",
+     "text": "ANT: A FEW KM/H",
+     "font": "title",
+     "size": 76,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 520,
+     "y": 300,
+     "in": "@ant"
+    },
+    {
+     "type": "cat",
+     "x": 1400,
+     "y": 480,
+     "spread": true,
+     "in": "@Cats",
+     "out": "@furry+1.5",
+     "to": [
+      {
+       "at": "@Cats",
+       "y": 380
+      },
+      {
+       "at": "@furry+1.5",
+       "y": 600
+      }
+     ]
+    },
+    {
+     "type": "cat",
+     "x": 1400,
+     "y": 900,
+     "in": "@furry+1.5"
+    },
+    {
+     "type": "text",
+     "text": "CATS: TWIST + SPREAD OUT",
+     "font": "title",
+     "size": 70,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 220,
+     "in": "@Cats"
+    }
+   ]
+  },
+  {
+   "id": "f28",
+   "bg": "sky",
+   "say": "And here's the good news for your next flight: you can't just fall out of a plane. At cruising height, the air pressure inside the cabin pushes the doors into their frames with a force of several tonnes. No one can pull a door open in flight. Flying is one of the safest ways to travel.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@good",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@pressure",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@several",
+     "name": "thud",
+     "vol": 0.5
+    },
+    {
+     "at": "@No",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@safest",
+     "name": "cheer",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "plane",
+     "x": 960,
+     "y": 560,
+     "s": 2.6,
+     "in": 0,
+     "out": "@pressure"
+    },
+    {
+     "type": "door",
+     "x": 760,
+     "y": 760,
+     "in": "@pressure",
+     "out": "@safest"
+    },
+    {
+     "type": "arrow",
+     "x": 1300,
+     "y": 460,
+     "x2": -330,
+     "y2": 0,
+     "color": "#ff7043",
+     "in": "@pushes"
+    },
+    {
+     "type": "arrow",
+     "x": 1300,
+     "y": 600,
+     "x2": -330,
+     "y2": 0,
+     "color": "#ff7043",
+     "in": "@pushes",
+     "out": "@safest"
+    },
+    {
+     "type": "text",
+     "text": "SEVERAL TONNES",
+     "font": "title",
+     "size": 90,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 240,
+     "in": "@several",
+     "out": "@No"
+    },
+    {
+     "type": "text",
+     "text": "CAN'T OPEN IN FLIGHT",
+     "font": "title",
+     "size": 84,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1200,
+     "y": 240,
+     "in": "@No",
+     "out": "@safest"
+    },
+    {
+     "type": "plane",
+     "x": 960,
+     "y": 560,
+     "s": 2.2,
+     "in": "@safest"
+    },
+    {
+     "type": "text",
+     "text": "ONE OF THE SAFEST WAYS TO TRAVEL",
+     "font": "title",
+     "size": 70,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 220,
+     "in": "@safest"
+    }
+   ]
+  },
+  {
+   "id": "f29",
+   "bg": "sky",
+   "say": "So what would really happen? You'd probably black out in the thin air, then wake up as you fell, at around two hundred kilometers per hour. You'd have about three minutes to steer towards snow or trees, and land feet first. And then, you'd need a miracle.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@really",
+     "name": "drumroll",
+     "vol": 0.4
+    },
+    {
+     "at": "@black",
+     "name": "snore",
+     "vol": 0.35
+    },
+    {
+     "at": "@wake",
+     "name": "alarm",
+     "vol": 0.35
+    },
+    {
+     "at": "@two",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@steer",
+     "name": "swish",
+     "vol": 0.4
+    },
+    {
+     "at": "@feet",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@miracle",
+     "name": "magic",
+     "vol": 0.5
+    }
+   ],
+   "items": [
+    {
+     "type": "cloud",
+     "x": 250,
+     "y": 1200,
+     "w": 280,
+     "in": 0,
+     "to": [
+      {
+       "at": 0,
+       "y": 1200
+      },
+      {
+       "at": "@miracle+2",
+       "y": 0
+      }
+     ]
+    },
+    {
+     "type": "cloud",
+     "x": 1100,
+     "y": 1500,
+     "w": 240,
+     "in": 0,
+     "to": [
+      {
+       "at": 0,
+       "y": 1500
+      },
+      {
+       "at": "@miracle+2",
+       "y": 300
+      }
+     ]
+    },
+    {
+     "type": "guy",
+     "x": 450,
+     "y": 780,
+     "pose": "fall",
+     "face": "worried",
+     "keys": [
+      {
+       "at": "@black",
+       "pose": "float",
+       "face": "asleep"
+      },
+      {
+       "at": "@wake",
+       "pose": "fall",
+       "face": "dizzy"
+      },
+      {
+       "at": "@steer",
+       "pose": "fly",
+       "face": "determined"
+      },
+      {
+       "at": "@miracle",
+       "pose": "fall",
+       "face": "shock"
+      }
+     ]
+    },
+    {
+     "type": "checklist",
+     "x": 1320,
+     "y": 470,
+     "w": 640,
+     "items": [
+      "Black out",
+      "Wake up",
+      "200 km/h",
+      "~3 minutes",
+      "Steer: snow or trees",
+      "Feet first"
+     ],
+     "step": 1.9,
+     "in": "@black"
+    },
+    {
+     "type": "text",
+     "text": "+ A MIRACLE",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 450,
+     "y": 260,
+     "in": "@miracle"
+    }
+   ]
+  },
+  {
+   "id": "f30",
+   "bg": "sky",
+   "say": "Would you ever go skydiving, with a parachute, of course? Tell me in the comments. And if you enjoyed this, subscribe for more what-ifs. See you in the next one!",
+   "hold": 0.8,
+   "sfx": [
+    {
+     "at": "@skydiving",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@comments",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@subscribe",
+     "name": "ding",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "parachute",
+     "x": 1350,
+     "y": 380,
+     "w": 460,
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 1350,
+     "y": 640,
+     "pose": "hold",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@subscribe",
+       "pose": "wave",
+       "face": "happy"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "SKYDIVING?\n(WITH A PARACHUTE!)",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 620,
+     "y": 300,
+     "in": "@skydiving"
+    },
+    {
+     "type": "text",
+     "text": "SUBSCRIBE!",
+     "font": "title",
+     "size": 110,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 620,
+     "y": 560,
+     "in": "@subscribe"
+    }
+   ]
+  }
+ ],
+ "chapters": [
+  [
+   "f01",
+   "Falling out of a plane"
+  ],
+  [
+   "f03",
+   "Too high to breathe"
+  ],
+  [
+   "f06",
+   "How fast you fall"
+  ],
+  [
+   "f09",
+   "Three minutes"
+  ],
+  [
+   "f11",
+   "Can you steer?"
+  ],
+  [
+   "f12",
+   "Where to land"
+  ],
+  [
+   "f15",
+   "How to land"
+  ],
+  [
+   "f16",
+   "People who survived"
+  ],
+  [
+   "f24",
+   "The man who did it on purpose"
+  ],
+  [
+   "f26",
+   "The fastest fall ever"
+  ],
+  [
+   "f27",
+   "Ants and cats"
+  ],
+  [
+   "f28",
+   "Why you can't fall out"
+  ],
+  [
+   "f29",
+   "So what would happen?"
+  ]
+ ],
+ "short": {
+  "header": "What if you fell without a parachute?",
+  "scenes": [
+   {
+    "id": "px1",
+    "bg": "sky",
+    "say": "You just fell out of a plane, with no parachute. Here's where you'd want to land.",
+    "cam": {
+     "z0": 1.06,
+     "z1": 1.0
+    },
+    "sfx": [
+     {
+      "at": "@fell",
+      "name": "whooshup",
+      "vol": 0.5
+     },
+     {
+      "at": "@land",
+      "name": "ding",
+      "vol": 0.45
+     }
+    ],
+    "items": [
+     {
+      "type": "cloud",
+      "x": 300,
+      "y": 1200,
+      "w": 320,
+      "in": 0,
+      "to": [
+       {
+        "at": 0,
+        "y": 1200
+       },
+       {
+        "at": "@land+2",
+        "y": 300
+       }
+      ]
+     },
+     {
+      "type": "cloud",
+      "x": 1600,
+      "y": 1300,
+      "w": 260,
+      "in": 0,
+      "to": [
+       {
+        "at": 0,
+        "y": 1300
+       },
+       {
+        "at": "@land+2",
+        "y": 400
+       }
+      ]
+     },
+     {
+      "type": "guy",
+      "x": 960,
+      "y": 760,
+      "pose": "fall",
+      "face": "scared"
+     },
+     {
+      "type": "text",
+      "text": "NO PARACHUTE!",
+      "font": "title",
+      "size": 110,
+      "color": "#e53935",
+      "outline": "#1f1d1a",
+      "x": 960,
+      "y": 260,
+      "in": "@parachute"
+     }
+    ]
+   },
+   "f12",
+   "f14",
+   {
+    "id": "po1",
+    "say": "Full video on the channel.",
+    "bg": "sky",
+    "hold": 0.6,
+    "items": [
+     {
+      "type": "parachute",
+      "x": 960,
+      "y": 520,
+      "w": 440,
+      "in": 0
+     },
+     {
+      "type": "guy",
+      "x": 960,
+      "y": 780,
+      "pose": "wave",
+      "face": "happy"
+     },
+     {
+      "type": "text",
+      "text": "FOLLOW FOR MORE\nWHAT-IFS",
+      "font": "title",
+      "size": 90,
+      "color": "#ffd54a",
+      "outline": "#1f1d1a",
+      "x": 960,
+      "y": 230,
+      "in": 0
+     }
+    ]
+   }
+  ]
+ },
+ "extra_shorts": [
+  {
+   "header": "He jumped with NO parachute 😱",
+   "title": "He jumped from 7 km with no parachute 😱 #whatif #skydiving",
+   "description": "In 2016, Luke Aikins jumped from more than 7 km up with no parachute and landed in a giant net. Full video on the channel! #whatif #skydiving #science #animation",
+   "scenes": [
+    "f24",
+    "f25",
+    {
+     "id": "po2",
+     "say": "Full video on the channel.",
+     "bg": "sky",
+     "hold": 0.6,
+     "items": [
+      {
+       "type": "parachute",
+       "x": 960,
+       "y": 520,
+       "w": 440,
+       "in": 0
+      },
+      {
+       "type": "guy",
+       "x": 960,
+       "y": 780,
+       "pose": "wave",
+       "face": "happy"
+      },
+      {
+       "type": "text",
+       "text": "FOLLOW FOR MORE\nWHAT-IFS",
+       "font": "title",
+       "size": 90,
+       "color": "#ffd54a",
+       "outline": "#1f1d1a",
+       "x": 960,
+       "y": 230,
+       "in": 0
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "thumb": {
+  "bg": "sky",
+  "items": [
+   {
+    "type": "cloud",
+    "x": 300,
+    "y": 820,
+    "w": 380
+   },
+   {
+    "type": "cloud",
+    "x": 1650,
+    "y": 900,
+    "w": 320
+   },
+   {
+    "type": "plane",
+    "x": 1500,
+    "y": 330,
+    "s": 1.1
+   },
+   {
+    "type": "guy",
+    "x": 760,
+    "y": 860,
+    "s": 1.4,
+    "pose": "fall",
+    "face": "shock"
+   },
+   {
+    "type": "text",
+    "text": "NO PARACHUTE?!",
+    "font": "title",
+    "size": 130,
+    "color": "#ffd54a",
+    "outline": "#1f1d1a",
+    "x": 960,
+    "y": 170
+   }
+  ]
+ },
+ "meta": {
+  "titles": [
+   "What If You Fell From a Plane Without a Parachute?",
+   "Could You Survive a Fall From a Plane? (Animated)",
+   "Falling From 11 km With No Parachute: What Would Happen?"
+  ],
+  "description": "What would really happen if you fell from a plane without a parachute?\n\nIn this animated what-if, we look at how thin the air is at cruising height, how fast you'd fall, how long it would take, whether you could steer, where and how to land, and the incredible true stories of people who fell from planes and survived.\n\nChapters\n0:00 Falling out of a plane\nThis is entertainment, not safety advice. Numbers are rounded estimates. Flying is one of the safest ways to travel!\n\nWould you ever go skydiving? Tell me in the comments!\n\n#whatif #skydiving #science #physics #animation",
+  "tags": [
+   "what if",
+   "falling from a plane",
+   "no parachute",
+   "terminal velocity",
+   "skydiving",
+   "vesna vulovic",
+   "juliane koepcke",
+   "alan magee",
+   "luke aikins",
+   "felix baumgartner",
+   "free fall",
+   "physics",
+   "stick figure animation",
+   "hypothetical"
+  ],
+  "short_title": "Falling with no parachute? Here's where to land 🪂 #whatif #skydiving",
+  "short_description": "What hurts you isn't the falling, it's the stopping. Here's why snow and trees beat water. Full video on the channel! #whatif #skydiving #physics #animation",
+  "pinned_comment": "Fun fact: Vesna Vulović survived a fall of more than 10 km in 1972, a world record. Would you ever go skydiving? 🪂👇"
+ }
+}
