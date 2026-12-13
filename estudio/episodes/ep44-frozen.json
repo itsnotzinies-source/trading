@@ -1,0 +1,4237 @@
+{
+ "id": "ep44-frozen",
+ "title": "What If You Were Frozen Solid?",
+ "voice": "am_michael",
+ "speed": 1.05,
+ "accent": "#4fc3f7",
+ "captions": "long",
+ "music": {
+  "mood": "curious",
+  "seed": 344,
+  "vol": 0.07
+ },
+ "scenes": [
+  {
+   "id": "z01",
+   "bg": "snow",
+   "ground": 900,
+   "say": "You step outside into a blizzard at minus forty degrees. Within minutes, your fingers go numb, your teeth chatter, and your eyelashes start to freeze together. Now imagine you never made it back inside, and you just kept getting colder and colder. What if you were frozen solid, and then thawed out?",
+   "cam": {
+    "z0": 1.1,
+    "z1": 1.0
+   },
+   "sfx": [
+    {
+     "at": "@blizzard",
+     "name": "whoosh",
+     "vol": 0.45
+    },
+    {
+     "at": "@forty",
+     "name": "freeze",
+     "vol": 0.4
+    },
+    {
+     "at": "@numb",
+     "name": "tick",
+     "vol": 0.35
+    },
+    {
+     "at": "@chatter",
+     "name": "tock",
+     "vol": 0.4
+    },
+    {
+     "at": "@colder",
+     "name": "freeze",
+     "vol": 0.4
+    },
+    {
+     "at": "@solid",
+     "name": "freeze",
+     "vol": 0.55
+    },
+    {
+     "at": "@thawed",
+     "name": "unfreeze",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "snowfall",
+     "x": 960,
+     "y": 540,
+     "in": 0,
+     "wind": 160
+    },
+    {
+     "type": "pine",
+     "x": 1560,
+     "y": 900,
+     "h": 420,
+     "snow": true,
+     "in": 0
+    },
+    {
+     "type": "pine",
+     "x": 1800,
+     "y": 900,
+     "h": 300,
+     "snow": true,
+     "in": 0
+    },
+    {
+     "type": "thermo",
+     "x": 980,
+     "y": 760,
+     "from": 0.3,
+     "to": 0.05,
+     "in": "@forty"
+    },
+    {
+     "type": "guy",
+     "x": 520,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@numb",
+       "pose": "scared",
+       "face": "worried"
+      },
+      {
+       "at": "@chatter",
+       "pose": "scared",
+       "face": "scared"
+      },
+      {
+       "at": "@colder",
+       "pose": "tired",
+       "face": "tired"
+      },
+      {
+       "at": "@solid",
+       "pose": "tired",
+       "face": "blank"
+      }
+     ]
+    },
+    {
+     "type": "iceblock",
+     "x": 520,
+     "y": 900,
+     "w": 320,
+     "h": 430,
+     "in": "@solid"
+    },
+    {
+     "type": "text",
+     "text": "-40°",
+     "font": "title",
+     "size": 100,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 980,
+     "y": 360,
+     "in": "@forty",
+     "out": "@solid"
+    },
+    {
+     "type": "text",
+     "text": "WHAT IF YOU WERE\nFROZEN SOLID?",
+     "font": "title",
+     "size": 90,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 1180,
+     "y": 230,
+     "in": "@solid"
+    }
+   ]
+  },
+  {
+   "id": "z02",
+   "bg": "blue",
+   "say": "In this video, we'll follow your body as it cools, degree by degree. We'll meet a woman who survived a body temperature below fourteen degrees, frogs that freeze solid every winter, tiny animals that survived space, and people who've paid to be frozen. And we'll see if you could ever wake up again.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@degree",
+     "name": "tick",
+     "vol": 0.4
+    },
+    {
+     "at": "@woman",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@frogs",
+     "name": "chirp",
+     "vol": 0.45
+    },
+    {
+     "at": "@tiny",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@paid",
+     "name": "cash",
+     "vol": 0.4
+    },
+    {
+     "at": "@wake",
+     "name": "drumroll",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "guy",
+     "x": 450,
+     "y": 900,
+     "pose": "present",
+     "face": "excited"
+    },
+    {
+     "type": "text",
+     "text": "DEGREE BY DEGREE",
+     "font": "title",
+     "size": 76,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 250,
+     "in": "@degree",
+     "out": "@woman"
+    },
+    {
+     "type": "text",
+     "text": "SHE SURVIVED 13.7°C",
+     "font": "title",
+     "size": 70,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 250,
+     "in": "@woman",
+     "out": "@frogs"
+    },
+    {
+     "type": "text",
+     "text": "FROZEN FROGS",
+     "font": "title",
+     "size": 90,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 250,
+     "in": "@frogs",
+     "out": "@tiny"
+    },
+    {
+     "type": "frog",
+     "x": 1300,
+     "y": 800,
+     "s": 1.4,
+     "in": "@frogs",
+     "out": "@tiny"
+    },
+    {
+     "type": "text",
+     "text": "WATER BEARS IN SPACE",
+     "font": "title",
+     "size": 70,
+     "color": "#ce93d8",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 250,
+     "in": "@tiny",
+     "out": "@paid"
+    },
+    {
+     "type": "tardigrade",
+     "x": 1300,
+     "y": 820,
+     "size": 1.2,
+     "walk": true,
+     "in": "@tiny",
+     "out": "@paid"
+    },
+    {
+     "type": "text",
+     "text": "FROZEN ON PURPOSE",
+     "font": "title",
+     "size": 76,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 250,
+     "in": "@paid",
+     "out": "@wake"
+    },
+    {
+     "type": "cryotank",
+     "x": 1300,
+     "y": 900,
+     "h": 420,
+     "vapor": true,
+     "in": "@paid",
+     "out": "@wake"
+    },
+    {
+     "type": "text",
+     "text": "COULD YOU\nWAKE UP?",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 330,
+     "in": "@wake"
+    }
+   ]
+  },
+  {
+   "id": "z03",
+   "bg": "paper",
+   "ground": 900,
+   "say": "First, a normal day. Your body is like a furnace, kept at about thirty-seven degrees Celsius, and your brain watches that number very closely. When you start to get cold, it squeezes the blood vessels in your skin, to keep warm blood around your heart and brain. And it makes you shiver.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@normal",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@thirty",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@brain",
+     "name": "think",
+     "vol": 0.4
+    },
+    {
+     "at": "@squeezes",
+     "name": "zip",
+     "vol": 0.4
+    },
+    {
+     "at": "@heart",
+     "name": "heartbeat",
+     "vol": 0.4
+    },
+    {
+     "at": "@shiver",
+     "name": "freeze",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "guy",
+     "x": 450,
+     "y": 900,
+     "pose": "stand",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@cold",
+       "pose": "scared",
+       "face": "worried"
+      },
+      {
+       "at": "@shiver",
+       "pose": "scared",
+       "face": "scared"
+      }
+     ]
+    },
+    {
+     "type": "bignum",
+     "x": 1400,
+     "y": 280,
+     "value": 37,
+     "suffix": "°C",
+     "size": 140,
+     "color": "#e53935",
+     "label": "NORMAL",
+     "in": "@thirty",
+     "out": "@squeezes"
+    },
+    {
+     "type": "brain",
+     "x": 1400,
+     "y": 640,
+     "s": 0.8,
+     "in": "@brain",
+     "out": "@heart"
+    },
+    {
+     "type": "text",
+     "text": "WARM BLOOD STAYS\nIN THE CORE",
+     "font": "title",
+     "size": 66,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 280,
+     "in": "@squeezes",
+     "out": "@shiver"
+    },
+    {
+     "type": "heart",
+     "x": 1400,
+     "y": 620,
+     "s": 0.6,
+     "in": "@heart",
+     "out": "@shiver"
+    },
+    {
+     "type": "text",
+     "text": "SHIVER!",
+     "font": "title",
+     "size": 120,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 300,
+     "in": "@shiver"
+    }
+   ]
+  },
+  {
+   "id": "z04",
+   "bg": "snow",
+   "ground": 900,
+   "say": "Shivering is your muscles twitching many times a second, just to make heat. It can boost your body's heat by up to five times. But it burns a lot of energy, and it can't last forever. When the temperature deep inside you drops below thirty-five degrees, you have hypothermia.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "sfx": [
+    {
+     "at": "@twitching",
+     "name": "tick",
+     "vol": 0.4
+    },
+    {
+     "at": "@five",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@burns",
+     "name": "fire",
+     "vol": 0.35
+    },
+    {
+     "at": "@forever",
+     "name": "tock",
+     "vol": 0.35
+    },
+    {
+     "at": "@hypothermia",
+     "name": "wrong",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "snowfall",
+     "x": 960,
+     "y": 540,
+     "in": 0,
+     "wind": 60,
+     "n": 40
+    },
+    {
+     "type": "guy",
+     "x": 600,
+     "y": 900,
+     "pose": "scared",
+     "face": "scared",
+     "keys": [
+      {
+       "at": "@forever",
+       "pose": "tired",
+       "face": "tired"
+      }
+     ]
+    },
+    {
+     "type": "bignum",
+     "x": 1350,
+     "y": 300,
+     "prefix": "x",
+     "value": 5,
+     "size": 170,
+     "label": "BODY HEAT",
+     "color": "#ff7043",
+     "in": "@five",
+     "out": "@burns"
+    },
+    {
+     "type": "text",
+     "text": "BURNS ENERGY",
+     "font": "title",
+     "size": 90,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 300,
+     "in": "@burns",
+     "out": "@thirty"
+    },
+    {
+     "type": "thermo",
+     "x": 1000,
+     "y": 780,
+     "from": 0.45,
+     "to": 0.28,
+     "in": "@thirty",
+     "dur": 2
+    },
+    {
+     "type": "text",
+     "text": "BELOW 35°C =\nHYPOTHERMIA",
+     "font": "title",
+     "size": 80,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 300,
+     "in": "@thirty"
+    }
+   ]
+  },
+  {
+   "id": "z05",
+   "bg": "snow",
+   "ground": 900,
+   "say": "Between thirty-five and thirty-two degrees, things go wrong. You shiver hard, your hands get clumsy, and even doing up a zip feels impossible. Your thinking slows down, and you make bad decisions, like sitting down for a quick rest in the snow. This is when people get into real trouble.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@Between",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@shiver",
+     "name": "freeze",
+     "vol": 0.4
+    },
+    {
+     "at": "@zip",
+     "name": "zip",
+     "vol": 0.45
+    },
+    {
+     "at": "@slows",
+     "name": "tock",
+     "vol": 0.4
+    },
+    {
+     "at": "@sitting",
+     "name": "thud",
+     "vol": 0.35
+    },
+    {
+     "at": "@trouble",
+     "name": "wrong",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "snowfall",
+     "x": 960,
+     "y": 540,
+     "in": 0,
+     "wind": 120,
+     "n": 50
+    },
+    {
+     "type": "text",
+     "text": "35°C TO 32°C",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 190,
+     "in": "@Between"
+    },
+    {
+     "type": "guy",
+     "x": 700,
+     "y": 900,
+     "pose": "scared",
+     "face": "worried",
+     "keys": [
+      {
+       "at": "@clumsy",
+       "pose": "hold",
+       "face": "worried"
+      },
+      {
+       "at": "@thinking",
+       "pose": "think",
+       "face": "dizzy"
+      },
+      {
+       "at": "@sitting",
+       "pose": "sit",
+       "face": "sleepy"
+      },
+      {
+       "at": "@trouble",
+       "pose": "sitSad",
+       "face": "tired"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "CLUMSY HANDS",
+     "font": "title",
+     "size": 72,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1380,
+     "y": 400,
+     "in": "@clumsy",
+     "out": "@thinking"
+    },
+    {
+     "type": "text",
+     "text": "SLOW THINKING",
+     "font": "title",
+     "size": 72,
+     "color": "#ce93d8",
+     "outline": "#1f1d1a",
+     "x": 1380,
+     "y": 400,
+     "in": "@thinking",
+     "out": "@decisions"
+    },
+    {
+     "type": "text",
+     "text": "BAD DECISIONS",
+     "font": "title",
+     "size": 72,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1380,
+     "y": 400,
+     "in": "@decisions"
+    }
+   ]
+  },
+  {
+   "id": "z06",
+   "bg": "snownight",
+   "ground": 900,
+   "say": "Below thirty-two degrees, the shivering stops. That sounds like good news, but it's actually very bad. It means your body has run out of fuel to fight the cold. You become confused and very sleepy, and your heart starts to slow down. And then, something really strange can happen.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@stops",
+     "name": "freeze",
+     "vol": 0.4
+    },
+    {
+     "at": "@bad",
+     "name": "wrong",
+     "vol": 0.45
+    },
+    {
+     "at": "@fuel",
+     "name": "glitch",
+     "vol": 0.35
+    },
+    {
+     "at": "@sleepy",
+     "name": "snore",
+     "vol": 0.35
+    },
+    {
+     "at": "@heart",
+     "name": "heartbeat",
+     "vol": 0.5
+    },
+    {
+     "at": "@strange",
+     "name": "magic",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "snowfall",
+     "x": 960,
+     "y": 540,
+     "in": 0,
+     "wind": 60,
+     "n": 30
+    },
+    {
+     "type": "guy",
+     "x": 600,
+     "y": 900,
+     "pose": "tired",
+     "face": "tired",
+     "keys": [
+      {
+       "at": "@sleepy",
+       "pose": "sit",
+       "face": "sleepy"
+      },
+      {
+       "at": "@strange",
+       "pose": "sit",
+       "face": "dizzy"
+      }
+     ]
+    },
+    {
+     "type": "zzz",
+     "x": 720,
+     "y": 560,
+     "in": "@sleepy",
+     "out": "@strange"
+    },
+    {
+     "type": "text",
+     "text": "SHIVERING STOPS",
+     "font": "title",
+     "size": 76,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 250,
+     "in": "@stops",
+     "out": "@bad"
+    },
+    {
+     "type": "text",
+     "text": "VERY BAD",
+     "font": "title",
+     "size": 110,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 250,
+     "in": "@bad",
+     "out": "@fuel"
+    },
+    {
+     "type": "text",
+     "text": "OUT OF FUEL",
+     "font": "title",
+     "size": 96,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 250,
+     "in": "@fuel",
+     "out": "@heart"
+    },
+    {
+     "type": "text",
+     "text": "HEART SLOWS",
+     "font": "title",
+     "size": 90,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 250,
+     "in": "@heart",
+     "out": "@strange"
+    },
+    {
+     "type": "heart",
+     "x": 1350,
+     "y": 580,
+     "s": 0.6,
+     "bpm": 35,
+     "in": "@heart",
+     "out": "@strange"
+    },
+    {
+     "type": "text",
+     "text": "SOMETHING\nSTRANGE...",
+     "font": "title",
+     "size": 90,
+     "color": "#ce93d8",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 300,
+     "in": "@strange"
+    }
+   ]
+  },
+  {
+   "id": "z07",
+   "bg": "snownight",
+   "ground": 900,
+   "say": "A surprising number of people found frozen to death were missing some of their clothes. Doctors call it paradoxical undressing. One idea is that the muscles squeezing the blood vessels in your skin get exhausted, and suddenly relax. Warm blood rushes to your skin, and your confused brain thinks you're burning hot.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@frozen",
+     "name": "freeze",
+     "vol": 0.4
+    },
+    {
+     "at": "@clothes",
+     "name": "swish",
+     "vol": 0.4
+    },
+    {
+     "at": "@paradoxical",
+     "name": "think",
+     "vol": 0.4
+    },
+    {
+     "at": "@relax",
+     "name": "unfreeze",
+     "vol": 0.4
+    },
+    {
+     "at": "@rushes",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@burning",
+     "name": "fire",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "snowfall",
+     "x": 960,
+     "y": 540,
+     "in": 0,
+     "wind": 60,
+     "n": 30
+    },
+    {
+     "type": "guy",
+     "x": 600,
+     "y": 900,
+     "pose": "stand",
+     "face": "dizzy",
+     "keys": [
+      {
+       "at": "@rushes",
+       "pose": "shrug",
+       "face": "dizzy"
+      },
+      {
+       "at": "@burning",
+       "pose": "shock",
+       "face": "shock"
+      }
+     ]
+    },
+    {
+     "type": "shirt",
+     "x": 1000,
+     "y": 880,
+     "in": "@clothes"
+    },
+    {
+     "type": "text",
+     "text": "PARADOXICAL\nUNDRESSING",
+     "font": "title",
+     "size": 80,
+     "color": "#ce93d8",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 280,
+     "in": "@paradoxical",
+     "out": "@rushes"
+    },
+    {
+     "type": "text",
+     "text": "WARM BLOOD\nRUSHES TO THE SKIN",
+     "font": "title",
+     "size": 66,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 280,
+     "in": "@rushes",
+     "out": "@burning"
+    },
+    {
+     "type": "text",
+     "text": "\"I'M BURNING HOT!\"",
+     "font": "title",
+     "size": 70,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 300,
+     "in": "@burning"
+    }
+   ]
+  },
+  {
+   "id": "z08",
+   "bg": "snownight",
+   "ground": 900,
+   "say": "Below twenty-eight degrees, you pass out. Your heartbeat becomes very slow and irregular, and your breathing gets so shallow that you might look dead. Somewhere below twenty degrees, the heart usually stops completely. In most cases, that's the end of the story. But not always.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@pass",
+     "name": "thud",
+     "vol": 0.4
+    },
+    {
+     "at": "@heartbeat",
+     "name": "heartbeat",
+     "vol": 0.45
+    },
+    {
+     "at": "@shallow",
+     "name": "snore",
+     "vol": 0.3
+    },
+    {
+     "at": "@stops",
+     "name": "freeze",
+     "vol": 0.45
+    },
+    {
+     "at": "@end",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@not",
+     "name": "ding",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "snowfall",
+     "x": 960,
+     "y": 540,
+     "in": 0,
+     "wind": 60,
+     "n": 25
+    },
+    {
+     "type": "guy",
+     "x": 600,
+     "y": 1038,
+     "pose": "lie",
+     "face": "asleep"
+    },
+    {
+     "type": "text",
+     "text": "28°C: YOU PASS OUT",
+     "font": "title",
+     "size": 70,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 230,
+     "in": "@twenty",
+     "out": "@heartbeat"
+    },
+    {
+     "type": "text",
+     "text": "SLOW + IRREGULAR",
+     "font": "title",
+     "size": 76,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 230,
+     "in": "@heartbeat",
+     "out": "@twenty#2"
+    },
+    {
+     "type": "heart",
+     "x": 1350,
+     "y": 560,
+     "s": 0.6,
+     "bpm": 25,
+     "in": "@heartbeat",
+     "out": "@stops"
+    },
+    {
+     "type": "text",
+     "text": "~20°C:\nTHE HEART STOPS",
+     "font": "title",
+     "size": 76,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 250,
+     "in": "@twenty#2",
+     "out": "@not"
+    },
+    {
+     "type": "text",
+     "text": "BUT NOT ALWAYS...",
+     "font": "title",
+     "size": 84,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 260,
+     "in": "@not"
+    }
+   ]
+  },
+  {
+   "id": "z09",
+   "bg": "snow",
+   "ground": 900,
+   "say": "In 1999, a young Swedish doctor named Anna Bagenholm was skiing in northern Norway, when she fell head first through the ice of a frozen stream. Her friends grabbed her ski boots, but couldn't pull her out. She found a pocket of air under the ice, and breathed there for about forty minutes.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@1999",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@skiing",
+     "name": "swish",
+     "vol": 0.45
+    },
+    {
+     "at": "@fell",
+     "name": "splash",
+     "vol": 0.55
+    },
+    {
+     "at": "@grabbed",
+     "name": "scratch",
+     "vol": 0.4
+    },
+    {
+     "at": "@pocket",
+     "name": "bubble",
+     "vol": 0.45
+    },
+    {
+     "at": "@forty",
+     "name": "tick",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "mountain",
+     "x": 1450,
+     "y": 900,
+     "w": 1000,
+     "h": 520,
+     "snow": true,
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 500,
+     "y": 900,
+     "pose": "walk",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@fell",
+       "pose": "fall",
+       "face": "shock"
+      },
+      {
+       "at": "@pocket",
+       "pose": "float",
+       "face": "scared"
+      }
+     ],
+     "acc": [
+      "hair",
+      "goggles"
+     ],
+     "to": [
+      {
+       "at": "@fell",
+       "x": 500,
+       "y": 900
+      },
+      {
+       "at": "@fell+0.6",
+       "x": 520,
+       "y": 1230
+      }
+     ]
+    },
+    {
+     "type": "crack",
+     "x": 520,
+     "y": 905,
+     "w": 360,
+     "in": "@fell"
+    },
+    {
+     "type": "text",
+     "text": "NORWAY, 1999",
+     "font": "title",
+     "size": 84,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 200,
+     "in": "@1999",
+     "out": "@pocket"
+    },
+    {
+     "type": "text",
+     "text": "ANNA BAGENHOLM",
+     "font": "title",
+     "size": 70,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 320,
+     "in": "@Anna",
+     "out": "@pocket"
+    },
+    {
+     "type": "text",
+     "text": "AN AIR POCKET",
+     "font": "title",
+     "size": 84,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 230,
+     "in": "@pocket",
+     "out": "@forty"
+    },
+    {
+     "type": "bignum",
+     "x": 1300,
+     "y": 260,
+     "prefix": "~",
+     "value": 40,
+     "suffix": " MIN",
+     "size": 130,
+     "color": "#ffd54a",
+     "label": "UNDER THE ICE",
+     "in": "@forty"
+    }
+   ]
+  },
+  {
+   "id": "z10",
+   "bg": "snow",
+   "ground": 900,
+   "say": "Then her heart stopped. By the time rescuers finally cut a hole and pulled her out, she had been in the icy water for about eighty minutes. When she reached the hospital, her body temperature was just thirteen point seven degrees. She had no heartbeat. By any normal standard, she was dead.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@stopped",
+     "name": "freeze",
+     "vol": 0.5
+    },
+    {
+     "at": "@rescuers",
+     "name": "scratch",
+     "vol": 0.4
+    },
+    {
+     "at": "@eighty",
+     "name": "tick",
+     "vol": 0.45
+    },
+    {
+     "at": "@thirteen",
+     "name": "ding",
+     "vol": 0.5
+    },
+    {
+     "at": "@heartbeat",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@dead",
+     "name": "thud",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "guy",
+     "x": 600,
+     "y": 1038,
+     "pose": "lie",
+     "face": "asleep",
+     "acc": [
+      "hair"
+     ]
+    },
+    {
+     "type": "heart",
+     "x": 1350,
+     "y": 560,
+     "s": 0.6,
+     "bpm": 20,
+     "in": 0,
+     "out": "@stopped+0.5"
+    },
+    {
+     "type": "text",
+     "text": "HER HEART STOPPED",
+     "font": "title",
+     "size": 76,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 250,
+     "in": "@stopped",
+     "out": "@eighty"
+    },
+    {
+     "type": "bignum",
+     "x": 1350,
+     "y": 300,
+     "prefix": "~",
+     "value": 80,
+     "suffix": " MIN",
+     "size": 140,
+     "color": "#4fc3f7",
+     "label": "IN ICY WATER",
+     "in": "@eighty",
+     "out": "@thirteen"
+    },
+    {
+     "type": "bignum",
+     "x": 1350,
+     "y": 300,
+     "value": 13.7,
+     "decimals": 1,
+     "suffix": "°C",
+     "size": 150,
+     "color": "#4fc3f7",
+     "label": "BODY TEMPERATURE",
+     "in": "@thirteen",
+     "out": "@standard"
+    },
+    {
+     "type": "thermo",
+     "x": 1700,
+     "y": 800,
+     "from": 0.2,
+     "to": 0.06,
+     "in": "@thirteen"
+    },
+    {
+     "type": "text",
+     "text": "BY ANY NORMAL\nSTANDARD: DEAD",
+     "font": "title",
+     "size": 76,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 300,
+     "in": "@standard"
+    }
+   ]
+  },
+  {
+   "id": "z11",
+   "bg": "room",
+   "ground": 900,
+   "say": "But the doctors didn't give up. They knew an old saying: nobody is dead until they're warm and dead. They hooked her up to a machine that pumped her blood out, warmed it, and pumped it back in. Slowly, degree by degree, her body warmed up, and her heart started beating again.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@give",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@nobody",
+     "name": "think",
+     "vol": 0.4
+    },
+    {
+     "at": "@machine",
+     "name": "typing",
+     "vol": 0.4
+    },
+    {
+     "at": "@warmed",
+     "name": "fire",
+     "vol": 0.35
+    },
+    {
+     "at": "@Slowly",
+     "name": "tick",
+     "vol": 0.35
+    },
+    {
+     "at": "@beating",
+     "name": "heartbeat",
+     "vol": 0.6
+    }
+   ],
+   "items": [
+    {
+     "type": "bed",
+     "x": 560,
+     "y": 900,
+     "blanket": false,
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 560,
+     "y": 900,
+     "pose": "lie",
+     "face": "asleep",
+     "keys": [
+      {
+       "at": "@beating",
+       "pose": "lie",
+       "face": "tired"
+      }
+     ],
+     "acc": [
+      "hair"
+     ]
+    },
+    {
+     "type": "box",
+     "x": 1120,
+     "y": 900,
+     "w": 240,
+     "h": 320,
+     "text": "WARMER",
+     "color": "#b0bec5",
+     "in": "@machine"
+    },
+    {
+     "type": "arrow",
+     "x": 990,
+     "y": 700,
+     "x2": -170,
+     "y2": 30,
+     "color": "#e53935",
+     "in": "@pumped"
+    },
+    {
+     "type": "text",
+     "text": "\"NOT DEAD UNTIL\nWARM AND DEAD\"",
+     "font": "title",
+     "size": 70,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 230,
+     "in": "@nobody",
+     "out": "@hooked"
+    },
+    {
+     "type": "text",
+     "text": "WARMING HER BLOOD",
+     "font": "title",
+     "size": 72,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 230,
+     "in": "@warmed",
+     "out": "@Slowly"
+    },
+    {
+     "type": "thermo",
+     "x": 1600,
+     "y": 820,
+     "from": 0.08,
+     "to": 0.6,
+     "in": "@Slowly",
+     "dur": 5
+    },
+    {
+     "type": "text",
+     "text": "DEGREE BY DEGREE",
+     "font": "title",
+     "size": 72,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 230,
+     "in": "@Slowly",
+     "out": "@beating"
+    },
+    {
+     "type": "heart",
+     "x": 1600,
+     "y": 380,
+     "s": 0.45,
+     "bpm": 70,
+     "in": "@beating"
+    },
+    {
+     "type": "text",
+     "text": "HER HEART\nRESTARTED!",
+     "font": "title",
+     "size": 84,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 250,
+     "in": "@beating"
+    }
+   ]
+  },
+  {
+   "id": "z12",
+   "bg": "room",
+   "ground": 900,
+   "say": "She spent weeks in intensive care, and months learning to move again, but she survived. Later, she went back to work as a doctor at the same hospital that saved her life. The cold had nearly killed her, but it may also have saved her, because a cold brain needs much less oxygen.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@weeks",
+     "name": "tick",
+     "vol": 0.4
+    },
+    {
+     "at": "@months",
+     "name": "tick",
+     "vol": 0.4
+    },
+    {
+     "at": "@survived",
+     "name": "cheer",
+     "vol": 0.45
+    },
+    {
+     "at": "@Later",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@cold",
+     "name": "freeze",
+     "vol": 0.4
+    },
+    {
+     "at": "@oxygen",
+     "name": "think",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "guy",
+     "x": 560,
+     "y": 900,
+     "pose": "stand",
+     "face": "tired",
+     "keys": [
+      {
+       "at": "@survived",
+       "pose": "cheer",
+       "face": "proud"
+      },
+      {
+       "at": "@Later",
+       "pose": "present",
+       "face": "happy"
+      },
+      {
+       "at": "@cold",
+       "pose": "think",
+       "face": "think"
+      }
+     ],
+     "acc": [
+      "hair"
+     ]
+    },
+    {
+     "type": "calendar",
+     "x": 1350,
+     "y": 560,
+     "day": 1,
+     "pages": 12,
+     "flipDur": 3,
+     "in": "@weeks",
+     "out": "@Later"
+    },
+    {
+     "type": "text",
+     "text": "SHE SURVIVED!",
+     "font": "title",
+     "size": 90,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 230,
+     "in": "@survived",
+     "out": "@Later"
+    },
+    {
+     "type": "text",
+     "text": "BACK AT WORK\nAS A DOCTOR",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 250,
+     "in": "@Later",
+     "out": "@cold"
+    },
+    {
+     "type": "brain",
+     "x": 1350,
+     "y": 580,
+     "s": 0.8,
+     "in": "@brain"
+    },
+    {
+     "type": "text",
+     "text": "COLD BRAIN =\nLESS OXYGEN",
+     "font": "title",
+     "size": 76,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 250,
+     "in": "@brain"
+    }
+   ]
+  },
+  {
+   "id": "z13",
+   "bg": "blue",
+   "say": "Normally, if your brain goes without oxygen for about five minutes, it starts to suffer permanent damage. But for every degree your brain cools down, it needs about five to seven percent less oxygen. That's why some children have survived after being trapped in icy water for a surprisingly long time.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@oxygen",
+     "name": "think",
+     "vol": 0.4
+    },
+    {
+     "at": "@five",
+     "name": "tick",
+     "vol": 0.45
+    },
+    {
+     "at": "@damage",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@every",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@children",
+     "name": "cheer",
+     "vol": 0.35
+    }
+   ],
+   "items": [
+    {
+     "type": "brain",
+     "x": 560,
+     "y": 540,
+     "s": 1.2,
+     "in": 0
+    },
+    {
+     "type": "bignum",
+     "x": 1360,
+     "y": 330,
+     "prefix": "~",
+     "value": 5,
+     "suffix": " MIN",
+     "size": 140,
+     "color": "#e53935",
+     "label": "WITHOUT OXYGEN",
+     "in": "@five",
+     "out": "@every"
+    },
+    {
+     "type": "text",
+     "text": "EACH DEGREE COLDER:\n5-7% LESS OXYGEN",
+     "font": "title",
+     "size": 60,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 1360,
+     "y": 330,
+     "in": "@every",
+     "out": "@children"
+    },
+    {
+     "type": "text",
+     "text": "KIDS WHO SURVIVED\nICY WATER",
+     "font": "title",
+     "size": 70,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 1360,
+     "y": 330,
+     "in": "@children"
+    }
+   ]
+  },
+  {
+   "id": "z14",
+   "bg": "paper",
+   "ground": 900,
+   "say": "So if cold can protect you, why not freeze people on purpose, and keep them for later? Here's the problem. Your body is about sixty percent water. And when water freezes, it turns into hard, sharp ice crystals, and it grows by about nine percent.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@protect",
+     "name": "ding",
+     "vol": 0.35
+    },
+    {
+     "at": "@freeze",
+     "name": "freeze",
+     "vol": 0.45
+    },
+    {
+     "at": "@problem",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@sixty",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@crystals",
+     "name": "freeze",
+     "vol": 0.5
+    },
+    {
+     "at": "@nine",
+     "name": "ding",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "guy",
+     "x": 450,
+     "y": 900,
+     "pose": "think",
+     "face": "think",
+     "keys": [
+      {
+       "at": "@problem",
+       "pose": "shrug",
+       "face": "worried"
+      },
+      {
+       "at": "@crystals",
+       "pose": "shock",
+       "face": "shock"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "FREEZE PEOPLE\nFOR LATER?",
+     "font": "title",
+     "size": 80,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 260,
+     "in": "@freeze",
+     "out": "@sixty"
+    },
+    {
+     "type": "bignum",
+     "x": 1350,
+     "y": 260,
+     "prefix": "~",
+     "value": 60,
+     "suffix": "%",
+     "size": 150,
+     "color": "#4fc3f7",
+     "label": "OF YOU IS WATER",
+     "in": "@sixty",
+     "out": "@crystals"
+    },
+    {
+     "type": "drop",
+     "x": 1350,
+     "y": 600,
+     "r": 110,
+     "in": "@water",
+     "out": "@crystals"
+    },
+    {
+     "type": "icecrystal",
+     "x": 1350,
+     "y": 580,
+     "r": 150,
+     "spin": true,
+     "in": "@crystals"
+    },
+    {
+     "type": "text",
+     "text": "+9% BIGGER",
+     "font": "title",
+     "size": 100,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 250,
+     "in": "@nine"
+    }
+   ]
+  },
+  {
+   "id": "z15",
+   "bg": "flesh",
+   "say": "When you freeze, ice forms first in the spaces between your cells. That pulls water out of the cells, so they shrivel up like raisins. Then sharp ice crystals grow and stab through their thin walls. When you thaw out, the cells burst and leak, like a strawberry that's been in the freezer.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "sfx": [
+    {
+     "at": "@ice",
+     "name": "freeze",
+     "vol": 0.45
+    },
+    {
+     "at": "@pulls",
+     "name": "zip",
+     "vol": 0.4
+    },
+    {
+     "at": "@shrivel",
+     "name": "scratch",
+     "vol": 0.35
+    },
+    {
+     "at": "@stab",
+     "name": "snap",
+     "vol": 0.5
+    },
+    {
+     "at": "@burst",
+     "name": "pop",
+     "vol": 0.5
+    },
+    {
+     "at": "@strawberry",
+     "name": "splash",
+     "vol": 0.35
+    }
+   ],
+   "items": [
+    {
+     "type": "cell",
+     "x": 600,
+     "y": 560,
+     "r": 170,
+     "in": 0,
+     "out": "@pulls"
+    },
+    {
+     "type": "cell",
+     "x": 600,
+     "y": 560,
+     "r": 170,
+     "state": "shrunk",
+     "in": "@pulls",
+     "out": "@stab"
+    },
+    {
+     "type": "cell",
+     "x": 600,
+     "y": 560,
+     "r": 170,
+     "state": "pierced",
+     "in": "@stab"
+    },
+    {
+     "type": "icecrystal",
+     "x": 880,
+     "y": 330,
+     "r": 70,
+     "in": "@ice"
+    },
+    {
+     "type": "icecrystal",
+     "x": 320,
+     "y": 800,
+     "r": 60,
+     "in": "@ice+0.3"
+    },
+    {
+     "type": "text",
+     "text": "ICE BETWEEN\nTHE CELLS",
+     "font": "title",
+     "size": 76,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 1380,
+     "y": 280,
+     "in": "@ice",
+     "out": "@pulls"
+    },
+    {
+     "type": "text",
+     "text": "CELLS SHRIVEL",
+     "font": "title",
+     "size": 80,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1380,
+     "y": 280,
+     "in": "@shrivel",
+     "out": "@stab"
+    },
+    {
+     "type": "text",
+     "text": "ICE STABS\nTHROUGH",
+     "font": "title",
+     "size": 84,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1380,
+     "y": 280,
+     "in": "@stab",
+     "out": "@thaw"
+    },
+    {
+     "type": "text",
+     "text": "THEY BURST\nAND LEAK",
+     "font": "title",
+     "size": 84,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1380,
+     "y": 280,
+     "in": "@burst"
+    }
+   ]
+  },
+  {
+   "id": "z16",
+   "bg": "snow",
+   "ground": 900,
+   "say": "You can see this damage on a small scale with frostbite. When fingers, toes, noses or ears freeze, the skin can turn white, then purple, then black. In bad cases, the frozen parts die, and doctors have to remove them. Now imagine that happening to your whole body, including your brain.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@frostbite",
+     "name": "freeze",
+     "vol": 0.45
+    },
+    {
+     "at": "@white",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@purple",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@black",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@die",
+     "name": "wrong",
+     "vol": 0.45
+    },
+    {
+     "at": "@whole",
+     "name": "drumroll",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "snowfall",
+     "x": 960,
+     "y": 540,
+     "in": 0,
+     "wind": 60,
+     "n": 30
+    },
+    {
+     "type": "guy",
+     "x": 500,
+     "y": 900,
+     "pose": "hold",
+     "face": "worried",
+     "keys": [
+      {
+       "at": "@black",
+       "pose": "shock",
+       "face": "shock"
+      },
+      {
+       "at": "@imagine",
+       "pose": "scared",
+       "face": "scared"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "FROSTBITE",
+     "font": "title",
+     "size": 110,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 230,
+     "in": "@frostbite",
+     "out": "@white"
+    },
+    {
+     "type": "text",
+     "text": "WHITE",
+     "font": "title",
+     "size": 84,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1080,
+     "y": 330,
+     "in": "@white",
+     "out": "@bad"
+    },
+    {
+     "type": "text",
+     "text": "PURPLE",
+     "font": "title",
+     "size": 84,
+     "color": "#ce93d8",
+     "outline": "#1f1d1a",
+     "x": 1380,
+     "y": 450,
+     "in": "@purple",
+     "out": "@bad"
+    },
+    {
+     "type": "text",
+     "text": "BLACK",
+     "font": "title",
+     "size": 84,
+     "color": "#5d4037",
+     "outline": "#1f1d1a",
+     "x": 1680,
+     "y": 570,
+     "in": "@black",
+     "out": "@bad"
+    },
+    {
+     "type": "text",
+     "text": "THE PARTS DIE",
+     "font": "title",
+     "size": 90,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 230,
+     "in": "@die",
+     "out": "@whole"
+    },
+    {
+     "type": "text",
+     "text": "YOUR WHOLE\nBODY?!",
+     "font": "title",
+     "size": 96,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 260,
+     "in": "@whole"
+    }
+   ]
+  },
+  {
+   "id": "z17",
+   "bg": "snow",
+   "ground": 900,
+   "say": "And yet, some animals freeze solid every single winter, and survive. The wood frog of North America lets up to two thirds of the water in its body turn to ice. Its heart stops, it stops breathing, and it sits frozen under a pile of leaves, sometimes for months.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "sfx": [
+    {
+     "at": "@survive",
+     "name": "cheer",
+     "vol": 0.35
+    },
+    {
+     "at": "@wood",
+     "name": "chirp",
+     "vol": 0.45
+    },
+    {
+     "at": "@two",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@ice",
+     "name": "freeze",
+     "vol": 0.5
+    },
+    {
+     "at": "@heart",
+     "name": "heartbeat",
+     "vol": 0.4
+    },
+    {
+     "at": "@leaves",
+     "name": "swish",
+     "vol": 0.35
+    },
+    {
+     "at": "@months",
+     "name": "tick",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "pine",
+     "x": 1600,
+     "y": 900,
+     "h": 380,
+     "snow": true,
+     "in": 0
+    },
+    {
+     "type": "pine",
+     "x": 300,
+     "y": 900,
+     "h": 320,
+     "snow": true,
+     "in": 0
+    },
+    {
+     "type": "frog",
+     "x": 960,
+     "y": 880,
+     "s": 1.3,
+     "in": "@wood",
+     "out": "@ice"
+    },
+    {
+     "type": "frog",
+     "x": 960,
+     "y": 880,
+     "s": 1.3,
+     "sleep": true,
+     "color": "#a5d6a7",
+     "in": "@ice"
+    },
+    {
+     "type": "iceblock",
+     "x": 960,
+     "y": 890,
+     "w": 460,
+     "h": 270,
+     "in": "@ice"
+    },
+    {
+     "type": "leaf",
+     "x": 800,
+     "y": 880,
+     "w": 170,
+     "color": "#8d6e63",
+     "in": "@leaves"
+    },
+    {
+     "type": "leaf",
+     "x": 1120,
+     "y": 870,
+     "w": 190,
+     "color": "#a1887f",
+     "in": "@leaves+0.2"
+    },
+    {
+     "type": "text",
+     "text": "THE WOOD FROG",
+     "font": "title",
+     "size": 96,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 250,
+     "in": "@wood",
+     "out": "@two"
+    },
+    {
+     "type": "text",
+     "text": "2/3 OF ITS WATER\nTURNS TO ICE",
+     "font": "title",
+     "size": 76,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 260,
+     "in": "@two",
+     "out": "@heart"
+    },
+    {
+     "type": "text",
+     "text": "NO HEARTBEAT",
+     "font": "title",
+     "size": 96,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 250,
+     "in": "@heart",
+     "out": "@months"
+    },
+    {
+     "type": "text",
+     "text": "FOR MONTHS!",
+     "font": "title",
+     "size": 110,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 250,
+     "in": "@months"
+    }
+   ]
+  },
+  {
+   "id": "z18",
+   "bg": "paper",
+   "ground": 900,
+   "say": "Its secret is sugar. As the frog starts to freeze, its liver floods its body with glucose. The sugar stays inside its cells, so they don't dry out, and it helps stop ice from forming inside them. In spring, the frog thaws, its heart starts beating again, and it hops away to find a mate.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@sugar",
+     "name": "sparkle",
+     "vol": 0.45
+    },
+    {
+     "at": "@liver",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@glucose",
+     "name": "sparkle",
+     "vol": 0.4
+    },
+    {
+     "at": "@ice",
+     "name": "freeze",
+     "vol": 0.35
+    },
+    {
+     "at": "@spring",
+     "name": "chirp",
+     "vol": 0.45
+    },
+    {
+     "at": "@beating",
+     "name": "heartbeat",
+     "vol": 0.45
+    },
+    {
+     "at": "@hops",
+     "name": "boing",
+     "vol": 0.5
+    }
+   ],
+   "items": [
+    {
+     "type": "frog",
+     "x": 640,
+     "y": 880,
+     "s": 1.4,
+     "sleep": true,
+     "color": "#a5d6a7",
+     "in": 0,
+     "out": "@spring"
+    },
+    {
+     "type": "cube",
+     "x": 1400,
+     "y": 600,
+     "w": 220,
+     "text": "SUGAR",
+     "color": "#fff8e1",
+     "in": "@sugar",
+     "out": "@spring"
+    },
+    {
+     "type": "text",
+     "text": "SUGAR =\nANTIFREEZE",
+     "font": "title",
+     "size": 84,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 250,
+     "in": "@sugar",
+     "out": "@spring"
+    },
+    {
+     "type": "frog",
+     "x": 640,
+     "y": 880,
+     "s": 1.4,
+     "in": "@spring",
+     "to": [
+      {
+       "at": "@hops",
+       "x": 640,
+       "y": 880
+      },
+      {
+       "at": "@hops+0.35",
+       "x": 980,
+       "y": 700
+      },
+      {
+       "at": "@hops+0.7",
+       "x": 1320,
+       "y": 880
+      }
+     ]
+    },
+    {
+     "type": "flower",
+     "x": 300,
+     "y": 900,
+     "in": "@spring"
+    },
+    {
+     "type": "flower",
+     "x": 1650,
+     "y": 900,
+     "in": "@spring+0.2"
+    },
+    {
+     "type": "text",
+     "text": "SPRING:\nIT WAKES UP!",
+     "font": "title",
+     "size": 84,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 260,
+     "in": "@spring"
+    }
+   ]
+  },
+  {
+   "id": "z19",
+   "bg": "blue",
+   "say": "Other animals cheat the cold in other ways. The Arctic ground squirrel cools its body to almost minus three degrees while it hibernates, colder than any other known mammal, without freezing. And fish around Antarctica make antifreeze proteins, which grab tiny ice crystals and stop them from growing.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@cheat",
+     "name": "magic",
+     "vol": 0.4
+    },
+    {
+     "at": "@squirrel",
+     "name": "chirp",
+     "vol": 0.4
+    },
+    {
+     "at": "@minus",
+     "name": "freeze",
+     "vol": 0.45
+    },
+    {
+     "at": "@colder",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@fish",
+     "name": "bubble",
+     "vol": 0.45
+    },
+    {
+     "at": "@antifreeze",
+     "name": "sparkle",
+     "vol": 0.45
+    },
+    {
+     "at": "@stop",
+     "name": "snap",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "text",
+     "text": "ARCTIC GROUND\nSQUIRREL",
+     "font": "title",
+     "size": 84,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 230,
+     "in": "@squirrel",
+     "out": "@minus"
+    },
+    {
+     "type": "bignum",
+     "x": 960,
+     "y": 300,
+     "prefix": "-",
+     "value": 2.9,
+     "decimals": 1,
+     "suffix": "°C",
+     "size": 160,
+     "color": "#4fc3f7",
+     "label": "COLDEST MAMMAL",
+     "in": "@minus",
+     "out": "@fish"
+    },
+    {
+     "type": "zzz",
+     "x": 960,
+     "y": 600,
+     "in": "@hibernates",
+     "out": "@fish"
+    },
+    {
+     "type": "fish",
+     "x": 760,
+     "y": 600,
+     "s": 1.4,
+     "color": "#90caf9",
+     "in": "@fish"
+    },
+    {
+     "type": "fish",
+     "x": 1160,
+     "y": 760,
+     "s": 1.1,
+     "color": "#81d4fa",
+     "in": "@fish+0.3"
+    },
+    {
+     "type": "text",
+     "text": "ANTIFREEZE\nPROTEINS",
+     "font": "title",
+     "size": 90,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 260,
+     "in": "@antifreeze"
+    },
+    {
+     "type": "icecrystal",
+     "x": 1450,
+     "y": 600,
+     "r": 70,
+     "in": "@crystals"
+    },
+    {
+     "type": "mark",
+     "kind": "x",
+     "x": 1450,
+     "y": 600,
+     "in": "@stop"
+    }
+   ]
+  },
+  {
+   "id": "z20",
+   "bg": "mint",
+   "ground": 900,
+   "say": "But the real champions are tardigrades, also called water bears: eight-legged animals about half a millimeter long. They've survived being cooled almost to absolute zero, and even a trip into space. Scientists in Japan revived tardigrades that had been frozen in Antarctic moss for more than thirty years.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "sfx": [
+    {
+     "at": "@champions",
+     "name": "cheer",
+     "vol": 0.4
+    },
+    {
+     "at": "@tardigrades",
+     "name": "pop",
+     "vol": 0.45
+    },
+    {
+     "at": "@half",
+     "name": "ding",
+     "vol": 0.35
+    },
+    {
+     "at": "@absolute",
+     "name": "freeze",
+     "vol": 0.5
+    },
+    {
+     "at": "@space",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@revived",
+     "name": "magic",
+     "vol": 0.45
+    },
+    {
+     "at": "@thirty",
+     "name": "ding",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "tardigrade",
+     "x": 960,
+     "y": 880,
+     "size": 1.6,
+     "walk": true,
+     "in": "@tardigrades"
+    },
+    {
+     "type": "text",
+     "text": "TARDIGRADES",
+     "font": "title",
+     "size": 110,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 230,
+     "in": "@tardigrades",
+     "out": "@half"
+    },
+    {
+     "type": "text",
+     "text": "~0.5 MM LONG",
+     "font": "title",
+     "size": 96,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 230,
+     "in": "@half",
+     "out": "@absolute"
+    },
+    {
+     "type": "text",
+     "text": "ALMOST\nABSOLUTE ZERO",
+     "font": "title",
+     "size": 84,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 250,
+     "in": "@absolute",
+     "out": "@space"
+    },
+    {
+     "type": "text",
+     "text": "SURVIVED SPACE",
+     "font": "title",
+     "size": 90,
+     "color": "#ce93d8",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 230,
+     "in": "@space",
+     "out": "@revived"
+    },
+    {
+     "type": "text",
+     "text": "FROZEN FOR\n30+ YEARS",
+     "font": "title",
+     "size": 90,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 250,
+     "in": "@revived"
+    }
+   ]
+  },
+  {
+   "id": "z21",
+   "bg": "underground",
+   "say": "And in 2023, scientists announced they had brought tiny worms back to life from the frozen ground of Siberia. Those worms had been frozen for about forty-six thousand years, since the time of woolly mammoths and Neanderthals. After thawing, they started wriggling, eating, and having babies.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@2023",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@Siberia",
+     "name": "freeze",
+     "vol": 0.4
+    },
+    {
+     "at": "@forty",
+     "name": "drumroll",
+     "vol": 0.4
+    },
+    {
+     "at": "@mammoths",
+     "name": "thud",
+     "vol": 0.4
+    },
+    {
+     "at": "@thawing",
+     "name": "unfreeze",
+     "vol": 0.5
+    },
+    {
+     "at": "@wriggling",
+     "name": "boing",
+     "vol": 0.4
+    },
+    {
+     "at": "@babies",
+     "name": "pop",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "worm",
+     "x": 960,
+     "y": 640,
+     "size": 1.5,
+     "in": 0,
+     "out": "@thawing"
+    },
+    {
+     "type": "iceblock",
+     "x": 960,
+     "y": 800,
+     "w": 640,
+     "h": 320,
+     "in": 0,
+     "out": "@thawing"
+    },
+    {
+     "type": "worm",
+     "x": 960,
+     "y": 640,
+     "size": 1.5,
+     "wiggle": true,
+     "in": "@thawing"
+    },
+    {
+     "type": "worm",
+     "x": 560,
+     "y": 780,
+     "size": 0.6,
+     "wiggle": true,
+     "in": "@babies"
+    },
+    {
+     "type": "worm",
+     "x": 1380,
+     "y": 790,
+     "size": 0.5,
+     "wiggle": true,
+     "in": "@babies+0.2"
+    },
+    {
+     "type": "text",
+     "text": "2023 · SIBERIA",
+     "font": "title",
+     "size": 84,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 240,
+     "in": "@2023",
+     "out": "@forty"
+    },
+    {
+     "type": "bignum",
+     "x": 960,
+     "y": 260,
+     "prefix": "~",
+     "value": 46000,
+     "suffix": " YEARS",
+     "size": 120,
+     "color": "#4fc3f7",
+     "label": "FROZEN",
+     "in": "@forty",
+     "out": "@mammoths"
+    },
+    {
+     "type": "text",
+     "text": "THE AGE OF\nWOOLLY MAMMOTHS",
+     "font": "title",
+     "size": 76,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 260,
+     "in": "@mammoths",
+     "out": "@thawing"
+    },
+    {
+     "type": "text",
+     "text": "ALIVE AGAIN!",
+     "font": "title",
+     "size": 110,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 240,
+     "in": "@thawing"
+    }
+   ]
+  },
+  {
+   "id": "z22",
+   "bg": "room",
+   "ground": 900,
+   "say": "For humans, freezing works too, but only for very small things. Doctors routinely freeze human eggs and embryos in liquid nitrogen, at minus one hundred and ninety-six degrees. Babies have been born from embryos that were frozen for about thirty years, back when the parents who raised them were still little kids.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@small",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@eggs",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@nitrogen",
+     "name": "freeze",
+     "vol": 0.45
+    },
+    {
+     "at": "@minus",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@Babies",
+     "name": "cheer",
+     "vol": 0.4
+    },
+    {
+     "at": "@thirty",
+     "name": "tick",
+     "vol": 0.4
+    },
+    {
+     "at": "@kids",
+     "name": "pop",
+     "vol": 0.35
+    }
+   ],
+   "items": [
+    {
+     "type": "cryotank",
+     "x": 620,
+     "y": 900,
+     "h": 480,
+     "vapor": true,
+     "in": "@nitrogen"
+    },
+    {
+     "type": "text",
+     "text": "ONLY TINY THINGS",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 250,
+     "in": "@small",
+     "out": "@minus"
+    },
+    {
+     "type": "text",
+     "text": "-196°C",
+     "font": "title",
+     "size": 130,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 260,
+     "in": "@minus",
+     "out": "@Babies"
+    },
+    {
+     "type": "bignum",
+     "x": 1350,
+     "y": 260,
+     "prefix": "~",
+     "value": 30,
+     "suffix": " YEARS",
+     "size": 120,
+     "color": "#9ccc65",
+     "label": "FROZEN, THEN BORN",
+     "in": "@thirty"
+    },
+    {
+     "type": "guy",
+     "x": 1350,
+     "y": 900,
+     "pose": "stand",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@kids",
+       "pose": "cheer",
+       "face": "wow"
+      }
+     ],
+     "in": "@Babies"
+    }
+   ]
+  },
+  {
+   "id": "z23",
+   "bg": "paper",
+   "ground": 900,
+   "say": "Tiny things work because they cool and warm up fast, and evenly. A human body is huge. The outside freezes long before the inside, and when you warm it back up, the outside thaws while the inside is still solid ice. That uneven stress can crack organs, like an ice cube dropped into a warm drink.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@fast",
+     "name": "whoosh",
+     "vol": 0.35
+    },
+    {
+     "at": "@huge",
+     "name": "thud",
+     "vol": 0.45
+    },
+    {
+     "at": "@outside",
+     "name": "freeze",
+     "vol": 0.4
+    },
+    {
+     "at": "@thaws",
+     "name": "unfreeze",
+     "vol": 0.4
+    },
+    {
+     "at": "@crack",
+     "name": "snap",
+     "vol": 0.55
+    },
+    {
+     "at": "@cube",
+     "name": "splash",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "guy",
+     "x": 480,
+     "y": 900,
+     "pose": "stand",
+     "face": "blank"
+    },
+    {
+     "type": "iceblock",
+     "x": 480,
+     "y": 900,
+     "w": 320,
+     "h": 430,
+     "in": 0
+    },
+    {
+     "type": "crack",
+     "x": 480,
+     "y": 640,
+     "w": 220,
+     "in": "@crack"
+    },
+    {
+     "type": "text",
+     "text": "FAST + EVEN",
+     "font": "title",
+     "size": 96,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 250,
+     "in": "@evenly",
+     "out": "@huge"
+    },
+    {
+     "type": "text",
+     "text": "HUMANS ARE HUGE",
+     "font": "title",
+     "size": 84,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 250,
+     "in": "@huge",
+     "out": "@outside"
+    },
+    {
+     "type": "text",
+     "text": "OUTSIDE FIRST,\nINSIDE LAST",
+     "font": "title",
+     "size": 80,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 260,
+     "in": "@outside",
+     "out": "@uneven"
+    },
+    {
+     "type": "text",
+     "text": "UNEVEN = CRACKS",
+     "font": "title",
+     "size": 84,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 250,
+     "in": "@uneven"
+    },
+    {
+     "type": "cube",
+     "x": 1350,
+     "y": 620,
+     "w": 220,
+     "color": "#b3e5fc",
+     "in": "@cube"
+    },
+    {
+     "type": "crack",
+     "x": 1350,
+     "y": 620,
+     "w": 180,
+     "in": "@cube+0.6"
+    }
+   ]
+  },
+  {
+   "id": "z24",
+   "bg": "blue",
+   "say": "So scientists are trying a trick called vitrification. Instead of letting water turn into ice, they replace much of it with antifreeze chemicals, and cool it so fast that it turns into a kind of glass, with no crystals at all. The catch: in large amounts, those chemicals are poisonous.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@vitrification",
+     "name": "magic",
+     "vol": 0.45
+    },
+    {
+     "at": "@ice",
+     "name": "freeze",
+     "vol": 0.4
+    },
+    {
+     "at": "@antifreeze",
+     "name": "bubble",
+     "vol": 0.4
+    },
+    {
+     "at": "@fast",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@glass",
+     "name": "sparkle",
+     "vol": 0.45
+    },
+    {
+     "at": "@crystals",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@poisonous",
+     "name": "wrong",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "text",
+     "text": "VITRIFICATION",
+     "font": "title",
+     "size": 110,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 230,
+     "in": "@vitrification",
+     "out": "@antifreeze"
+    },
+    {
+     "type": "icecrystal",
+     "x": 560,
+     "y": 600,
+     "r": 150,
+     "in": "@ice"
+    },
+    {
+     "type": "mark",
+     "kind": "x",
+     "x": 560,
+     "y": 600,
+     "in": "@crystals"
+    },
+    {
+     "type": "text",
+     "text": "ANTIFREEZE\nCHEMICALS",
+     "font": "title",
+     "size": 84,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 250,
+     "in": "@antifreeze",
+     "out": "@glass"
+    },
+    {
+     "type": "cube",
+     "x": 1360,
+     "y": 600,
+     "w": 260,
+     "color": "#e1f5fe",
+     "text": "GLASS",
+     "in": "@glass"
+    },
+    {
+     "type": "text",
+     "text": "NO CRYSTALS",
+     "font": "title",
+     "size": 100,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 230,
+     "in": "@crystals",
+     "out": "@poisonous"
+    },
+    {
+     "type": "text",
+     "text": "BUT: TOXIC",
+     "font": "title",
+     "size": 110,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 230,
+     "in": "@poisonous"
+    }
+   ]
+  },
+  {
+   "id": "z25",
+   "bg": "paper",
+   "ground": 900,
+   "say": "But there's real progress. In 2023, a team in the United States vitrified rat kidneys, and stored them at about minus one hundred and fifty degrees for up to a hundred days. Then they rewarmed them evenly, using tiny magnetic particles heated by a magnetic field. They transplanted the kidneys into rats, and the kidneys worked.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@progress",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@kidneys",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@stored",
+     "name": "freeze",
+     "vol": 0.4
+    },
+    {
+     "at": "@rewarmed",
+     "name": "fire",
+     "vol": 0.35
+    },
+    {
+     "at": "@magnetic",
+     "name": "magic",
+     "vol": 0.45
+    },
+    {
+     "at": "@transplanted",
+     "name": "zip",
+     "vol": 0.4
+    },
+    {
+     "at": "@worked",
+     "name": "cheer",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "kidney",
+     "x": 600,
+     "y": 540,
+     "s": 0.9,
+     "drip": false,
+     "in": "@kidneys"
+    },
+    {
+     "type": "magfield",
+     "x": 600,
+     "y": 540,
+     "r": 170,
+     "color": "#ce93d8",
+     "in": "@magnetic"
+    },
+    {
+     "type": "text",
+     "text": "2023: RAT KIDNEYS",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 230,
+     "in": "@2023",
+     "out": "@stored"
+    },
+    {
+     "type": "text",
+     "text": "-150°C\nUP TO 100 DAYS",
+     "font": "title",
+     "size": 84,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 260,
+     "in": "@stored",
+     "out": "@rewarmed"
+    },
+    {
+     "type": "text",
+     "text": "TINY MAGNETIC\nPARTICLES",
+     "font": "title",
+     "size": 80,
+     "color": "#ce93d8",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 260,
+     "in": "@magnetic",
+     "out": "@transplanted"
+    },
+    {
+     "type": "text",
+     "text": "TRANSPLANTED",
+     "font": "title",
+     "size": 90,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 230,
+     "in": "@transplanted",
+     "out": "@worked"
+    },
+    {
+     "type": "text",
+     "text": "THEY WORKED!",
+     "font": "title",
+     "size": 110,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 230,
+     "in": "@worked"
+    },
+    {
+     "type": "mark",
+     "kind": "check",
+     "x": 1350,
+     "y": 560,
+     "in": "@worked"
+    }
+   ]
+  },
+  {
+   "id": "z26",
+   "bg": "room",
+   "ground": 900,
+   "say": "Some people are betting this will one day work for whole bodies. Since 1967, a few hundred people have been frozen after death, and stored upside down in tanks of liquid nitrogen. It's called cryonics. They hope future doctors can repair them and bring them back. So far, not one has been revived.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@betting",
+     "name": "cash",
+     "vol": 0.35
+    },
+    {
+     "at": "@1967",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@upside",
+     "name": "boing",
+     "vol": 0.4
+    },
+    {
+     "at": "@cryonics",
+     "name": "freeze",
+     "vol": 0.45
+    },
+    {
+     "at": "@future",
+     "name": "magic",
+     "vol": 0.4
+    },
+    {
+     "at": "@revived",
+     "name": "wrong",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "cryotank",
+     "x": 380,
+     "y": 900,
+     "h": 460,
+     "vapor": true,
+     "label": "",
+     "in": 0
+    },
+    {
+     "type": "cryotank",
+     "x": 680,
+     "y": 900,
+     "h": 460,
+     "vapor": true,
+     "label": "",
+     "in": 0
+    },
+    {
+     "type": "cryotank",
+     "x": 980,
+     "y": 900,
+     "h": 460,
+     "vapor": true,
+     "label": "",
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 1500,
+     "y": 900,
+     "pose": "stand",
+     "face": "think",
+     "keys": [
+      {
+       "at": "@hope",
+       "pose": "think",
+       "face": "think"
+      },
+      {
+       "at": "@revived",
+       "pose": "shrug",
+       "face": "worried"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "SINCE 1967",
+     "font": "title",
+     "size": 96,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 230,
+     "in": "@1967",
+     "out": "@upside"
+    },
+    {
+     "type": "text",
+     "text": "STORED\nUPSIDE DOWN",
+     "font": "title",
+     "size": 84,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 250,
+     "in": "@upside",
+     "out": "@cryonics"
+    },
+    {
+     "type": "text",
+     "text": "CRYONICS",
+     "font": "title",
+     "size": 110,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 230,
+     "in": "@cryonics",
+     "out": "@future"
+    },
+    {
+     "type": "text",
+     "text": "FUTURE DOCTORS?",
+     "font": "title",
+     "size": 80,
+     "color": "#ce93d8",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 230,
+     "in": "@future",
+     "out": "@revived"
+    },
+    {
+     "type": "text",
+     "text": "REVIVED: 0",
+     "font": "title",
+     "size": 110,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 230,
+     "in": "@revived"
+    }
+   ]
+  },
+  {
+   "id": "z27",
+   "bg": "room",
+   "ground": 900,
+   "say": "Doctors already use cold to save lives. After some cardiac arrests, patients are cooled for a day or so, to protect their brain. And in a trial in the United States, surgeons have cooled badly injured patients to around ten degrees, by swapping their blood for ice-cold salt water, to buy time for surgery.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@save",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@cardiac",
+     "name": "heartbeat",
+     "vol": 0.45
+    },
+    {
+     "at": "@cooled",
+     "name": "freeze",
+     "vol": 0.4
+    },
+    {
+     "at": "@trial",
+     "name": "think",
+     "vol": 0.35
+    },
+    {
+     "at": "@ten",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@swapping",
+     "name": "zip",
+     "vol": 0.4
+    },
+    {
+     "at": "@surgery",
+     "name": "tick",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "bed",
+     "x": 600,
+     "y": 900,
+     "blanket": false,
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 600,
+     "y": 900,
+     "pose": "lie",
+     "face": "asleep"
+    },
+    {
+     "type": "blanket",
+     "x": 520,
+     "y": 760,
+     "w": 300,
+     "color": "#4fc3f7",
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "COLD SAVES LIVES",
+     "font": "title",
+     "size": 84,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 230,
+     "in": "@save",
+     "out": "@trial"
+    },
+    {
+     "type": "thermo",
+     "x": 1650,
+     "y": 820,
+     "from": 0.5,
+     "to": 0.35,
+     "in": "@cooled",
+     "dur": 3
+    },
+    {
+     "type": "text",
+     "text": "~33°C FOR A DAY",
+     "font": "title",
+     "size": 80,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 230,
+     "in": "@cooled",
+     "out": "@trial"
+    },
+    {
+     "type": "text",
+     "text": "A TRIAL IN THE USA",
+     "font": "title",
+     "size": 76,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 230,
+     "in": "@trial",
+     "out": "@ten"
+    },
+    {
+     "type": "text",
+     "text": "COOLED TO ~10°C",
+     "font": "title",
+     "size": 84,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 230,
+     "in": "@ten",
+     "out": "@surgery"
+    },
+    {
+     "type": "text",
+     "text": "TIME FOR SURGERY",
+     "font": "title",
+     "size": 80,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 230,
+     "in": "@surgery"
+    }
+   ]
+  },
+  {
+   "id": "z28",
+   "bg": "snow",
+   "ground": 900,
+   "say": "So what should you do if you're ever dangerously cold? Get out of the wind and the wet, and swap wet clothes for dry ones. Cover your head, and get off the cold ground. Huddle with others, and have warm, sugary drinks. And skip the alcohol: it makes you feel warmer, but you lose heat faster.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@dangerously",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@wind",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@dry",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@head",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@Huddle",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@sugary",
+     "name": "sparkle",
+     "vol": 0.35
+    },
+    {
+     "at": "@alcohol",
+     "name": "wrong",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "guy",
+     "x": 460,
+     "y": 900,
+     "pose": "present",
+     "face": "determined",
+     "keys": [
+      {
+       "at": "@sugary",
+       "pose": "stand",
+       "face": "happy",
+       "hold": "mug"
+      },
+      {
+       "at": "@alcohol",
+       "pose": "shrug",
+       "face": "worried"
+      }
+     ],
+     "acc": [
+      "beanie"
+     ]
+    },
+    {
+     "type": "checklist",
+     "x": 1250,
+     "y": 250,
+     "w": 700,
+     "items": [
+      "Out of the wind + wet",
+      "Dry clothes",
+      "Cover your head",
+      "Off the cold ground",
+      "Huddle together",
+      "Warm, sugary drinks",
+      "NO alcohol!"
+     ],
+     "step": 2.2,
+     "in": "@wind"
+    }
+   ]
+  },
+  {
+   "id": "z29",
+   "bg": "snow",
+   "ground": 900,
+   "say": "And if you ever fall into icy water, remember one, ten, one. You have about one minute to control your breathing after the cold shock, about ten minutes of useful movement to get out, and about one hour before the cold makes you pass out. So don't panic. Breathe first, then act.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@icy",
+     "name": "splash",
+     "vol": 0.5
+    },
+    {
+     "at": "@remember",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@minute",
+     "name": "tick",
+     "vol": 0.4
+    },
+    {
+     "at": "@ten#2",
+     "name": "tick",
+     "vol": 0.4
+    },
+    {
+     "at": "@hour",
+     "name": "tick",
+     "vol": 0.4
+    },
+    {
+     "at": "@panic",
+     "name": "wrong",
+     "vol": 0.35
+    },
+    {
+     "at": "@Breathe",
+     "name": "ding",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "guy",
+     "x": 1500,
+     "y": 1060,
+     "pose": "stand",
+     "face": "scared",
+     "keys": [
+      {
+       "at": "@panic",
+       "pose": "stand",
+       "face": "determined"
+      }
+     ]
+    },
+    {
+     "type": "sea",
+     "x": 960,
+     "y": 890,
+     "w": 2000,
+     "color": "#81d4fa",
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "1 · 10 · 1",
+     "font": "title",
+     "size": 120,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 190,
+     "in": "@remember"
+    },
+    {
+     "type": "text",
+     "text": "1 MIN: BREATHE",
+     "font": "title",
+     "size": 68,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 600,
+     "y": 400,
+     "in": "@minute"
+    },
+    {
+     "type": "text",
+     "text": "10 MIN: GET OUT",
+     "font": "title",
+     "size": 68,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 600,
+     "y": 520,
+     "in": "@ten#2"
+    },
+    {
+     "type": "text",
+     "text": "1 HOUR: PASS OUT",
+     "font": "title",
+     "size": 68,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 600,
+     "y": 640,
+     "in": "@hour"
+    },
+    {
+     "type": "text",
+     "text": "DON'T PANIC.\nBREATHE FIRST.",
+     "font": "title",
+     "size": 64,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1420,
+     "y": 420,
+     "in": "@panic"
+    }
+   ]
+  },
+  {
+   "id": "z30",
+   "bg": "snow",
+   "ground": 900,
+   "say": "So what would happen if you were frozen solid? With today's technology, the ice would tear your cells apart, and you wouldn't wake up again. But your body is tougher than you think when it gets really cold. And one day, scientists might learn the wood frog's trick, and press pause on a human.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@frozen",
+     "name": "freeze",
+     "vol": 0.45
+    },
+    {
+     "at": "@tear",
+     "name": "snap",
+     "vol": 0.45
+    },
+    {
+     "at": "@wake",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@tougher",
+     "name": "unfreeze",
+     "vol": 0.45
+    },
+    {
+     "at": "@frog",
+     "name": "boing",
+     "vol": 0.4
+    },
+    {
+     "at": "@pause",
+     "name": "ding",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "guy",
+     "x": 620,
+     "y": 900,
+     "pose": "stand",
+     "face": "blank",
+     "keys": [
+      {
+       "at": "@tougher",
+       "pose": "cheer",
+       "face": "proud"
+      },
+      {
+       "at": "@pause",
+       "pose": "think",
+       "face": "smirk"
+      }
+     ]
+    },
+    {
+     "type": "iceblock",
+     "x": 620,
+     "y": 900,
+     "w": 320,
+     "h": 430,
+     "in": 0,
+     "out": "@tougher"
+    },
+    {
+     "type": "text",
+     "text": "ICE TEARS CELLS",
+     "font": "title",
+     "size": 84,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 230,
+     "in": "@tear",
+     "out": "@tougher"
+    },
+    {
+     "type": "text",
+     "text": "TOUGHER THAN\nYOU THINK",
+     "font": "title",
+     "size": 84,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 250,
+     "in": "@tougher",
+     "out": "@frog"
+    },
+    {
+     "type": "frog",
+     "x": 1350,
+     "y": 880,
+     "s": 1.1,
+     "in": "@frog"
+    },
+    {
+     "type": "text",
+     "text": "THE FROG'S TRICK?",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 230,
+     "in": "@frog",
+     "out": "@pause"
+    },
+    {
+     "type": "text",
+     "text": "PAUSE BUTTON\nFOR HUMANS?",
+     "font": "title",
+     "size": 80,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 250,
+     "in": "@pause"
+    }
+   ]
+  },
+  {
+   "id": "z31",
+   "bg": "snow",
+   "ground": 900,
+   "say": "Would you sign up to be frozen and woken up in a hundred years? Tell me in the comments. And if you enjoyed this, subscribe for more what-ifs. See you in the next one!",
+   "hold": 0.8,
+   "sfx": [
+    {
+     "at": "@frozen",
+     "name": "freeze",
+     "vol": 0.4
+    },
+    {
+     "at": "@comments",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@subscribe",
+     "name": "ding",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "snowfall",
+     "x": 960,
+     "y": 540,
+     "in": 0,
+     "wind": 60,
+     "n": 30
+    },
+    {
+     "type": "guy",
+     "x": 1300,
+     "y": 900,
+     "pose": "wave",
+     "face": "happy"
+    },
+    {
+     "type": "cryotank",
+     "x": 1680,
+     "y": 900,
+     "h": 400,
+     "vapor": true,
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "FREEZE ME FOR\n100 YEARS?",
+     "font": "title",
+     "size": 84,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 620,
+     "y": 330,
+     "in": "@frozen"
+    },
+    {
+     "type": "text",
+     "text": "SUBSCRIBE!",
+     "font": "title",
+     "size": 110,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 620,
+     "y": 600,
+     "in": "@subscribe"
+    }
+   ]
+  }
+ ],
+ "chapters": [
+  [
+   "z01",
+   "Into the blizzard"
+  ],
+  [
+   "z03",
+   "How your body fights the cold"
+  ],
+  [
+   "z05",
+   "The stages of hypothermia"
+  ],
+  [
+   "z07",
+   "Paradoxical undressing"
+  ],
+  [
+   "z09",
+   "The woman under the ice"
+  ],
+  [
+   "z13",
+   "Why cold protects the brain"
+  ],
+  [
+   "z14",
+   "Why freezing destroys cells"
+  ],
+  [
+   "z16",
+   "Frostbite"
+  ],
+  [
+   "z17",
+   "The frog that freezes solid"
+  ],
+  [
+   "z19",
+   "Squirrels and antifreeze fish"
+  ],
+  [
+   "z20",
+   "Tardigrades"
+  ],
+  [
+   "z21",
+   "46,000-year-old worms"
+  ],
+  [
+   "z22",
+   "Frozen embryos"
+  ],
+  [
+   "z23",
+   "Why big bodies crack"
+  ],
+  [
+   "z24",
+   "Vitrification"
+  ],
+  [
+   "z26",
+   "Cryonics"
+  ],
+  [
+   "z27",
+   "Cold that saves lives"
+  ],
+  [
+   "z28",
+   "How to survive the cold"
+  ],
+  [
+   "z30",
+   "So what would happen?"
+  ]
+ ],
+ "short": {
+  "header": "This frog freezes solid every winter 🐸",
+  "scenes": [
+   {
+    "id": "zx1",
+    "bg": "snow",
+    "ground": 900,
+    "say": "This frog freezes solid, and then comes back to life. Here's how.",
+    "cam": {
+     "z0": 1.06,
+     "z1": 1.0
+    },
+    "sfx": [
+     {
+      "at": "@freezes",
+      "name": "freeze",
+      "vol": 0.5
+     },
+     {
+      "at": "@life",
+      "name": "unfreeze",
+      "vol": 0.45
+     }
+    ],
+    "items": [
+     {
+      "type": "frog",
+      "x": 960,
+      "y": 820,
+      "s": 1.6,
+      "sleep": true,
+      "color": "#a5d6a7",
+      "in": 0,
+      "out": "@life"
+     },
+     {
+      "type": "iceblock",
+      "x": 960,
+      "y": 830,
+      "w": 560,
+      "h": 330,
+      "in": 0,
+      "out": "@life"
+     },
+     {
+      "type": "frog",
+      "x": 960,
+      "y": 820,
+      "s": 1.6,
+      "in": "@life"
+     },
+     {
+      "type": "text",
+      "text": "FROZEN SOLID?!",
+      "font": "title",
+      "size": 110,
+      "color": "#4fc3f7",
+      "outline": "#1f1d1a",
+      "x": 960,
+      "y": 260,
+      "in": "@freezes"
+     }
+    ]
+   },
+   "z17",
+   "z18",
+   {
+    "id": "zo1",
+    "say": "Full video on the channel.",
+    "bg": "snow",
+    "ground": 900,
+    "hold": 0.6,
+    "items": [
+     {
+      "type": "snowfall",
+      "x": 960,
+      "y": 540,
+      "in": 0,
+      "wind": 60,
+      "n": 30
+     },
+     {
+      "type": "guy",
+      "x": 960,
+      "y": 900,
+      "pose": "wave",
+      "face": "happy"
+     },
+     {
+      "type": "text",
+      "text": "FOLLOW FOR MORE\nWHAT-IFS",
+      "font": "title",
+      "size": 90,
+      "color": "#4fc3f7",
+      "outline": "#1f1d1a",
+      "x": 960,
+      "y": 300,
+      "in": 0
+     }
+    ]
+   }
+  ]
+ },
+ "extra_shorts": [
+  {
+   "header": "She survived a body temperature of 13.7°C 🥶",
+   "title": "Her body hit 13.7°C and she survived 🥶 #whatif #science",
+   "description": "In 1999, a skier was trapped under the ice for 80 minutes. Her body temperature fell to 13.7°C, and doctors still brought her back. Full video on the channel! #whatif #science #cold #animation",
+   "scenes": [
+    {
+     "id": "zx2",
+     "bg": "snow",
+     "ground": 900,
+     "say": "In 1999, a skier fell through the ice of a frozen stream, and got trapped underneath. Here's how she survived.",
+     "cam": {
+      "z0": 1.06,
+      "z1": 1.0
+     },
+     "sfx": [
+      {
+       "at": "@fell",
+       "name": "splash",
+       "vol": 0.5
+      },
+      {
+       "at": "@survived",
+       "name": "ding",
+       "vol": 0.45
+      }
+     ],
+     "items": [
+      {
+       "type": "crack",
+       "x": 960,
+       "y": 905,
+       "w": 420,
+       "in": "@fell"
+      },
+      {
+       "type": "guy",
+       "x": 960,
+       "y": 900,
+       "pose": "walk",
+       "face": "happy",
+       "keys": [
+        {
+         "at": "@fell",
+         "pose": "fall",
+         "face": "shock"
+        }
+       ],
+       "acc": [
+        "hair",
+        "goggles"
+       ],
+       "to": [
+        {
+         "at": "@fell",
+         "x": 960,
+         "y": 900
+        },
+        {
+         "at": "@fell+0.6",
+         "x": 960,
+         "y": 1230
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "text": "TRAPPED\nUNDER ICE",
+       "font": "title",
+       "size": 110,
+       "color": "#4fc3f7",
+       "outline": "#1f1d1a",
+       "x": 960,
+       "y": 300,
+       "in": "@trapped"
+      }
+     ]
+    },
+    "z10",
+    "z11",
+    {
+     "id": "zo2",
+     "say": "Full video on the channel.",
+     "bg": "snow",
+     "ground": 900,
+     "hold": 0.6,
+     "items": [
+      {
+       "type": "snowfall",
+       "x": 960,
+       "y": 540,
+       "in": 0,
+       "wind": 60,
+       "n": 30
+      },
+      {
+       "type": "guy",
+       "x": 960,
+       "y": 900,
+       "pose": "wave",
+       "face": "happy"
+      },
+      {
+       "type": "text",
+       "text": "FOLLOW FOR MORE\nWHAT-IFS",
+       "font": "title",
+       "size": 90,
+       "color": "#4fc3f7",
+       "outline": "#1f1d1a",
+       "x": 960,
+       "y": 300,
+       "in": 0
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "thumb": {
+  "bg": "snow",
+  "items": [
+   {
+    "type": "snowfall",
+    "x": 960,
+    "y": 540,
+    "wind": 120
+   },
+   {
+    "type": "guy",
+    "x": 560,
+    "y": 1000,
+    "pose": "shock",
+    "face": "shock",
+    "s": 1.35
+   },
+   {
+    "type": "iceblock",
+    "x": 560,
+    "y": 1000,
+    "w": 480,
+    "h": 600,
+    "grow": 0
+   },
+   {
+    "type": "icecrystal",
+    "x": 1600,
+    "y": 760,
+    "r": 150,
+    "grow": 0
+   },
+   {
+    "type": "text",
+    "text": "FROZEN\nSOLID?!",
+    "font": "title",
+    "size": 160,
+    "color": "#4fc3f7",
+    "outline": "#1f1d1a",
+    "x": 1300,
+    "y": 330
+   }
+  ]
+ },
+ "meta": {
+  "titles": [
+   "What If You Were Frozen Solid?",
+   "Could You Survive Being Frozen? (Animated)",
+   "What Happens to Your Body When You Freeze?"
+  ],
+  "description": "What would really happen if you were frozen solid, and then thawed out?\n\nIn this animated what-if, we follow your body through every stage of hypothermia, meet the woman who survived a body temperature of 13.7°C, find out why ice destroys cells, and meet the champions of the cold: wood frogs that freeze every winter, antifreeze fish, tardigrades and 46,000-year-old worms. Then we look at frozen embryos, vitrified kidneys, cryonics, how doctors use cold to save lives, and what you should do if you're ever dangerously cold.\n\nChapters\n0:00 Into the blizzard\nThis is entertainment, not medical advice. Numbers are rounded estimates.\n\nWould you sign up to be frozen for 100 years? Tell me in the comments!\n\n#whatif #science #cold #animation",
+  "tags": [
+   "what if",
+   "frozen solid",
+   "hypothermia",
+   "freezing",
+   "cryonics",
+   "cryogenic",
+   "wood frog",
+   "tardigrade",
+   "water bear",
+   "anna bagenholm",
+   "frostbite",
+   "vitrification",
+   "survival",
+   "stick figure animation",
+   "hypothetical"
+  ],
+  "short_title": "This frog freezes solid every winter, and survives 🐸 #whatif #science",
+  "short_description": "The wood frog lets up to two thirds of its body water turn to ice, then thaws out in spring. Full video on the channel! #whatif #science #animals #animation",
+  "pinned_comment": "Fun fact: people stored by cryonics companies are kept upside down, so their heads stay covered by liquid nitrogen if the level ever drops. Would you sign up? 🧊👇"
+ }
+}
