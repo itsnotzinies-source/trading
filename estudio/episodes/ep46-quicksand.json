@@ -1,0 +1,4238 @@
+{
+ "id": "ep46-quicksand",
+ "title": "What If You Fell Into Quicksand?",
+ "voice": "am_michael",
+ "speed": 1.05,
+ "accent": "#e6cfa3",
+ "captions": "long",
+ "music": {
+  "mood": "quirky",
+  "seed": 346,
+  "vol": 0.07
+ },
+ "scenes": [
+  {
+   "id": "q01",
+   "bg": "wild",
+   "ground": 900,
+   "say": "You're hiking along a quiet riverbank when the ground under your feet suddenly turns soft. One step, and your foot sinks. Two steps, and you're in up to your knees. The more you wriggle, the deeper you go. What if you fell into quicksand?",
+   "cam": {
+    "z0": 1.1,
+    "z1": 1.0
+   },
+   "sfx": [
+    {
+     "at": "@soft",
+     "name": "swish",
+     "vol": 0.35
+    },
+    {
+     "at": "@sinks",
+     "name": "bubble",
+     "vol": 0.45
+    },
+    {
+     "at": "@knees",
+     "name": "bubble",
+     "vol": 0.45
+    },
+    {
+     "at": "@wriggle",
+     "name": "splash",
+     "vol": 0.35
+    },
+    {
+     "at": "@quicksand",
+     "name": "drumroll",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "tree",
+     "x": 260,
+     "y": 900,
+     "in": 0
+    },
+    {
+     "type": "quicksand",
+     "x": 1250,
+     "y": 900,
+     "w": 760,
+     "kind": "sand",
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 420,
+     "y": 900,
+     "pose": "walk",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@soft",
+       "pose": "shock",
+       "face": "shock"
+      },
+      {
+       "at": "@knees",
+       "pose": "scared",
+       "face": "scared"
+      },
+      {
+       "at": "@wriggle",
+       "pose": "scared",
+       "face": "scared"
+      }
+     ],
+     "to": [
+      {
+       "at": 0,
+       "x": 420,
+       "y": 900
+      },
+      {
+       "at": "@soft",
+       "x": 1180,
+       "y": 900
+      },
+      {
+       "at": "@sinks",
+       "x": 1200,
+       "y": 920
+      },
+      {
+       "at": "@sinks+0.6",
+       "x": 1200,
+       "y": 960
+      },
+      {
+       "at": "@knees",
+       "x": 1200,
+       "y": 990
+      },
+      {
+       "at": "@deeper",
+       "x": 1200,
+       "y": 1010
+      },
+      {
+       "at": "@deeper+1",
+       "x": 1200,
+       "y": 1040
+      }
+     ],
+     "in": 0
+    },
+    {
+     "type": "quicksand",
+     "x": 1250,
+     "y": 900,
+     "w": 760,
+     "kind": "sand",
+     "in": 0,
+     "front": true
+    },
+    {
+     "type": "text",
+     "text": "WHAT IF YOU FELL\nINTO QUICKSAND?",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 210,
+     "in": "@quicksand"
+    }
+   ]
+  },
+  {
+   "id": "q02",
+   "bg": "blue",
+   "say": "In this video, we'll find out what quicksand really is, whether it can actually swallow you whole, the surprising way to escape, the tar pits that trapped mammoths, the robot that got stuck on Mars, and the holes that can suddenly open up under a city.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@really",
+     "name": "think",
+     "vol": 0.4
+    },
+    {
+     "at": "@swallow",
+     "name": "bubble",
+     "vol": 0.4
+    },
+    {
+     "at": "@escape",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@tar",
+     "name": "thud",
+     "vol": 0.4
+    },
+    {
+     "at": "@robot",
+     "name": "glitch",
+     "vol": 0.4
+    },
+    {
+     "at": "@holes",
+     "name": "rumble",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "guy",
+     "x": 450,
+     "y": 900,
+     "pose": "present",
+     "face": "excited",
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "WHAT IS QUICKSAND?",
+     "font": "title",
+     "size": 76,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 250,
+     "in": "@really",
+     "out": "@swallow"
+    },
+    {
+     "type": "text",
+     "text": "CAN IT SWALLOW YOU?",
+     "font": "title",
+     "size": 72,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 250,
+     "in": "@swallow",
+     "out": "@escape"
+    },
+    {
+     "type": "text",
+     "text": "HOW TO ESCAPE",
+     "font": "title",
+     "size": 86,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 250,
+     "in": "@escape",
+     "out": "@tar"
+    },
+    {
+     "type": "text",
+     "text": "TAR PITS",
+     "font": "title",
+     "size": 100,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 250,
+     "in": "@tar",
+     "out": "@robot"
+    },
+    {
+     "type": "mammoth",
+     "x": 1250,
+     "y": 900,
+     "size": 0.75,
+     "in": "@tar",
+     "out": "@robot"
+    },
+    {
+     "type": "text",
+     "text": "STUCK ON MARS",
+     "font": "title",
+     "size": 86,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 250,
+     "in": "@robot",
+     "out": "@holes"
+    },
+    {
+     "type": "rover",
+     "x": 1300,
+     "y": 880,
+     "in": "@robot",
+     "out": "@holes"
+    },
+    {
+     "type": "text",
+     "text": "SINKHOLES",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 250,
+     "in": "@holes"
+    },
+    {
+     "type": "sinkhole",
+     "x": 1300,
+     "y": 820,
+     "w": 560,
+     "in": "@holes"
+    }
+   ]
+  },
+  {
+   "id": "q03",
+   "bg": "paper",
+   "ground": 900,
+   "say": "So what is quicksand? It's not a special kind of sand. It's ordinary sand, mixed with so much water that the grains barely touch each other. It looks solid, but it's really a fragile, sandy soup. It forms where water seeps up through sand: riverbanks, beaches, marshes, and near underground springs.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@ordinary",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@water",
+     "name": "bubble",
+     "vol": 0.4
+    },
+    {
+     "at": "@solid",
+     "name": "knock",
+     "vol": 0.4
+    },
+    {
+     "at": "@soup",
+     "name": "splash",
+     "vol": 0.4
+    },
+    {
+     "at": "@riverbanks",
+     "name": "ding",
+     "vol": 0.35
+    }
+   ],
+   "items": [
+    {
+     "type": "guy",
+     "x": 400,
+     "y": 900,
+     "pose": "think",
+     "face": "think",
+     "keys": [
+      {
+       "at": "@ordinary",
+       "pose": "present",
+       "face": "happy"
+      },
+      {
+       "at": "@soup",
+       "pose": "shrug",
+       "face": "wow"
+      },
+      {
+       "at": "@riverbanks",
+       "pose": "point",
+       "face": "happy"
+      }
+     ],
+     "in": 0
+    },
+    {
+     "type": "quicksand",
+     "x": 1300,
+     "y": 900,
+     "w": 680,
+     "kind": "sand",
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "ORDINARY SAND",
+     "font": "title",
+     "size": 90,
+     "color": "#e6cfa3",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 250,
+     "in": "@ordinary",
+     "out": "@water"
+    },
+    {
+     "type": "text",
+     "text": "+ LOTS OF WATER",
+     "font": "title",
+     "size": 86,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 250,
+     "in": "@water",
+     "out": "@solid"
+    },
+    {
+     "type": "text",
+     "text": "LOOKS SOLID...",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 250,
+     "in": "@solid",
+     "out": "@soup"
+    },
+    {
+     "type": "text",
+     "text": "...BUT IT'S SOUP!",
+     "font": "title",
+     "size": 90,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 250,
+     "in": "@soup",
+     "out": "@seeps"
+    },
+    {
+     "type": "checklist",
+     "x": 1050,
+     "y": 200,
+     "w": 560,
+     "items": [
+      "Riverbanks",
+      "Beaches",
+      "Marshes",
+      "Springs"
+     ],
+     "step": 1.0,
+     "in": "@riverbanks"
+    }
+   ]
+  },
+  {
+   "id": "q04",
+   "bg": "blue",
+   "say": "The name is a clue. In old English, quick meant alive, and quicksand is sand that seems to come alive. When water flows upward through it, it pushes the grains apart, and the sand loses its grip. Step on it, and it suddenly acts like a liquid.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@alive",
+     "name": "magic",
+     "vol": 0.45
+    },
+    {
+     "at": "@flows",
+     "name": "bubble",
+     "vol": 0.4
+    },
+    {
+     "at": "@pushes",
+     "name": "whooshup",
+     "vol": 0.4
+    },
+    {
+     "at": "@grip",
+     "name": "wrong",
+     "vol": 0.35
+    },
+    {
+     "at": "@Step",
+     "name": "splash",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "quicksand",
+     "x": 960,
+     "y": 900,
+     "w": 1100,
+     "kind": "sand",
+     "in": 0
+    },
+    {
+     "type": "arrow",
+     "x": 720,
+     "y": 1060,
+     "x2": 720,
+     "y2": 930,
+     "color": "#4fc3f7",
+     "in": "@flows"
+    },
+    {
+     "type": "arrow",
+     "x": 960,
+     "y": 1060,
+     "x2": 960,
+     "y2": 930,
+     "color": "#4fc3f7",
+     "in": "@flows+0.2"
+    },
+    {
+     "type": "arrow",
+     "x": 1200,
+     "y": 1060,
+     "x2": 1200,
+     "y2": 930,
+     "color": "#4fc3f7",
+     "in": "@flows+0.4"
+    },
+    {
+     "type": "text",
+     "text": "\"QUICK\" = ALIVE",
+     "font": "title",
+     "size": 110,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 240,
+     "in": "@alive",
+     "out": "@flows"
+    },
+    {
+     "type": "text",
+     "text": "WATER PUSHES\nGRAINS APART",
+     "font": "title",
+     "size": 86,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 260,
+     "in": "@pushes",
+     "out": "@Step"
+    },
+    {
+     "type": "text",
+     "text": "IT ACTS LIKE\nA LIQUID!",
+     "font": "title",
+     "size": 90,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 260,
+     "in": "@liquid"
+    },
+    {
+     "type": "guy",
+     "x": 1600,
+     "y": 930,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@Step",
+       "pose": "shock",
+       "face": "shock"
+      }
+     ],
+     "in": 0
+    }
+   ]
+  },
+  {
+   "id": "q05",
+   "bg": "wild",
+   "ground": 900,
+   "say": "Here's the tricky part. When you step in, your weight shakes the mixture, it turns runny, and you sink. But then the sand grains settle back down around your legs, and pack together tightly, almost like wet concrete. The sand that let you in won't let you out.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "sfx": [
+    {
+     "at": "@runny",
+     "name": "splash",
+     "vol": 0.45
+    },
+    {
+     "at": "@sink",
+     "name": "bubble",
+     "vol": 0.45
+    },
+    {
+     "at": "@settle",
+     "name": "thud",
+     "vol": 0.4
+    },
+    {
+     "at": "@pack",
+     "name": "thud",
+     "vol": 0.4
+    },
+    {
+     "at": "@won",
+     "name": "wrong",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "quicksand",
+     "x": 1250,
+     "y": 900,
+     "w": 760,
+     "kind": "sand",
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 1250,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@runny",
+       "pose": "shock",
+       "face": "shock"
+      },
+      {
+       "at": "@settle",
+       "pose": "scared",
+       "face": "worried"
+      },
+      {
+       "at": "@won",
+       "pose": "scared",
+       "face": "scared"
+      }
+     ],
+     "to": [
+      {
+       "at": "@sink",
+       "x": 1250,
+       "y": 900
+      },
+      {
+       "at": "@sink+1.2",
+       "x": 1250,
+       "y": 1010
+      }
+     ],
+     "in": 0
+    },
+    {
+     "type": "quicksand",
+     "x": 1250,
+     "y": 900,
+     "w": 760,
+     "kind": "sand",
+     "in": 0,
+     "front": true
+    },
+    {
+     "type": "text",
+     "text": "RUNNY!",
+     "font": "title",
+     "size": 120,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 520,
+     "y": 280,
+     "in": "@runny",
+     "out": "@settle"
+    },
+    {
+     "type": "text",
+     "text": "PACKS TIGHT",
+     "font": "title",
+     "size": 100,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 520,
+     "y": 280,
+     "in": "@pack",
+     "out": "@won"
+    },
+    {
+     "type": "text",
+     "text": "WON'T LET\nYOU OUT!",
+     "font": "title",
+     "size": 96,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 520,
+     "y": 300,
+     "in": "@won"
+    }
+   ]
+  },
+  {
+   "id": "q06",
+   "bg": "paper",
+   "ground": 900,
+   "say": "Scientists in the Netherlands worked out just how stuck you'd be. Yanking a trapped foot out quickly would take about as much force as lifting a car. That's why pulling hard is a terrible idea. You could hurt yourself long before the sand lets go.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@Netherlands",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@Yanking",
+     "name": "scratch",
+     "vol": 0.4
+    },
+    {
+     "at": "@car",
+     "name": "honk",
+     "vol": 0.45
+    },
+    {
+     "at": "@terrible",
+     "name": "wrong",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "quicksand",
+     "x": 520,
+     "y": 900,
+     "w": 560,
+     "kind": "sand",
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 520,
+     "y": 1000,
+     "pose": "push",
+     "face": "determined",
+     "keys": [
+      {
+       "at": "@terrible",
+       "pose": "facepalm",
+       "face": "sad"
+      }
+     ],
+     "in": 0
+    },
+    {
+     "type": "quicksand",
+     "x": 520,
+     "y": 900,
+     "w": 560,
+     "kind": "sand",
+     "in": 0,
+     "front": true
+    },
+    {
+     "type": "car",
+     "x": 1380,
+     "y": 900,
+     "in": "@car"
+    },
+    {
+     "type": "arrow",
+     "x": 1380,
+     "y": 690,
+     "x2": 1380,
+     "y2": 440,
+     "color": "#e53935",
+     "in": "@lifting"
+    },
+    {
+     "type": "text",
+     "text": "= LIFTING A CAR!",
+     "font": "title",
+     "size": 86,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1380,
+     "y": 290,
+     "in": "@car",
+     "out": "@terrible"
+    },
+    {
+     "type": "text",
+     "text": "DON'T PULL HARD",
+     "font": "title",
+     "size": 86,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 290,
+     "in": "@terrible"
+    }
+   ]
+  },
+  {
+   "id": "q07",
+   "bg": "blue",
+   "say": "But here's the good news. Can quicksand swallow you whole, like in the movies? No! Quicksand is about twice as dense as water, and your body is roughly as dense as water. So you can't sink all the way under. You'd float, usually somewhere around your waist.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@good",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@swallow",
+     "name": "bubble",
+     "vol": 0.4
+    },
+    {
+     "at": "@No",
+     "name": "boing",
+     "vol": 0.5
+    },
+    {
+     "at": "@twice",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@float",
+     "name": "cheer",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "text",
+     "text": "SWALLOW YOU?",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 600,
+     "y": 230,
+     "in": "@swallow",
+     "out": "@No"
+    },
+    {
+     "type": "text",
+     "text": "NO!",
+     "font": "title",
+     "size": 160,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 600,
+     "y": 240,
+     "in": "@No",
+     "out": "@twice"
+    },
+    {
+     "type": "chart",
+     "x": 600,
+     "y": 860,
+     "w": 640,
+     "h": 420,
+     "bars": [
+      1,
+      1,
+      2
+     ],
+     "labels": [
+      "WATER",
+      "YOU",
+      "QUICKSAND"
+     ],
+     "colors": [
+      "#4fc3f7",
+      "#ffcc80",
+      "#e6cfa3"
+     ],
+     "in": "@twice",
+     "out": "@float"
+    },
+    {
+     "type": "text",
+     "text": "2× AS DENSE",
+     "font": "title",
+     "size": 90,
+     "color": "#e6cfa3",
+     "outline": "#1f1d1a",
+     "x": 600,
+     "y": 300,
+     "in": "@twice",
+     "out": "@float"
+    },
+    {
+     "type": "text",
+     "text": "YOU FLOAT!",
+     "font": "title",
+     "size": 120,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 600,
+     "y": 240,
+     "in": "@float"
+    },
+    {
+     "type": "quicksand",
+     "x": 1450,
+     "y": 900,
+     "w": 640,
+     "kind": "sand",
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 1450,
+     "y": 1040,
+     "pose": "scared",
+     "face": "scared",
+     "keys": [
+      {
+       "at": "@No",
+       "pose": "cheer",
+       "face": "excited"
+      },
+      {
+       "at": "@float",
+       "pose": "shrug",
+       "face": "happy"
+      }
+     ],
+     "in": 0
+    },
+    {
+     "type": "quicksand",
+     "x": 1450,
+     "y": 900,
+     "w": 640,
+     "kind": "sand",
+     "in": 0,
+     "front": true
+    }
+   ]
+  },
+  {
+   "id": "q08",
+   "bg": "paper",
+   "ground": 900,
+   "say": "In 2005, physicist Daniel Bonn tested this with real quicksand from a salt lake in Iran. He placed beads with the same density as a human body on top, and then shook the sand. The beads sank, but only about halfway, and then they stopped. They never went under.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@physicist",
+     "name": "think",
+     "vol": 0.4
+    },
+    {
+     "at": "@beads",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@shook",
+     "name": "rumble",
+     "vol": 0.4
+    },
+    {
+     "at": "@sank",
+     "name": "bubble",
+     "vol": 0.45
+    },
+    {
+     "at": "@never",
+     "name": "ding",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "guy",
+     "x": 400,
+     "y": 900,
+     "pose": "think",
+     "face": "think",
+     "keys": [
+      {
+       "at": "@shook",
+       "pose": "point",
+       "face": "excited"
+      },
+      {
+       "at": "@never",
+       "pose": "cheer",
+       "face": "happy"
+      }
+     ],
+     "acc": [
+      "glasses"
+     ],
+     "in": 0
+    },
+    {
+     "type": "quicksand",
+     "x": 1300,
+     "y": 900,
+     "w": 560,
+     "kind": "sand",
+     "in": 0,
+     "ripples": true
+    },
+    {
+     "type": "ball",
+     "x": 1180,
+     "y": 862,
+     "d": 64,
+     "color": "#ef9a9a",
+     "in": "@beads+0.0",
+     "to": [
+      {
+       "at": "@shook",
+       "y": 862
+      },
+      {
+       "at": "@halfway",
+       "y": 900
+      }
+     ]
+    },
+    {
+     "type": "ball",
+     "x": 1300,
+     "y": 862,
+     "d": 64,
+     "color": "#a5d6a7",
+     "in": "@beads+0.2",
+     "to": [
+      {
+       "at": "@shook",
+       "y": 862
+      },
+      {
+       "at": "@halfway",
+       "y": 900
+      }
+     ]
+    },
+    {
+     "type": "ball",
+     "x": 1420,
+     "y": 862,
+     "d": 64,
+     "color": "#90caf9",
+     "in": "@beads+0.4",
+     "to": [
+      {
+       "at": "@shook",
+       "y": 862
+      },
+      {
+       "at": "@halfway",
+       "y": 900
+      }
+     ]
+    },
+    {
+     "type": "quicksand",
+     "x": 1300,
+     "y": 900,
+     "w": 560,
+     "kind": "sand",
+     "in": 0,
+     "ripples": true,
+     "front": true
+    },
+    {
+     "type": "text",
+     "text": "DANIEL BONN, 2005",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 250,
+     "in": "@physicist",
+     "out": "@beads"
+    },
+    {
+     "type": "text",
+     "text": "HUMAN-DENSITY\nBEADS",
+     "font": "title",
+     "size": 80,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 270,
+     "in": "@beads",
+     "out": "@halfway"
+    },
+    {
+     "type": "text",
+     "text": "ONLY HALFWAY!",
+     "font": "title",
+     "size": 96,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 260,
+     "in": "@halfway"
+    }
+   ]
+  },
+  {
+   "id": "q09",
+   "bg": "beach",
+   "ground": 900,
+   "say": "So that classic movie scene, where the villain slowly disappears until only a hand is left waving above the sand? That basically can't happen. And Hollywood loved that scene. One analysis found that in the 1960s, almost three percent of all films showed someone sinking in quicksand.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@classic",
+     "name": "tick",
+     "vol": 0.35
+    },
+    {
+     "at": "@hand",
+     "name": "bubble",
+     "vol": 0.45
+    },
+    {
+     "at": "@basically",
+     "name": "wrong",
+     "vol": 0.45
+    },
+    {
+     "at": "@Hollywood",
+     "name": "chime",
+     "vol": 0.4
+    },
+    {
+     "at": "@percent",
+     "name": "ding",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "clapper",
+     "x": 480,
+     "y": 520,
+     "size": 1.2,
+     "text": "SCENE 1",
+     "clap": 0.6,
+     "in": 0
+    },
+    {
+     "type": "quicksand",
+     "x": 1350,
+     "y": 900,
+     "w": 620,
+     "kind": "sand",
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 1350,
+     "y": 1250,
+     "pose": "pointUp",
+     "face": "scared",
+     "in": "@villain"
+    },
+    {
+     "type": "quicksand",
+     "x": 1350,
+     "y": 900,
+     "w": 620,
+     "kind": "sand",
+     "in": 0,
+     "front": true
+    },
+    {
+     "type": "text",
+     "text": "CAN'T HAPPEN!",
+     "font": "title",
+     "size": 96,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 260,
+     "in": "@basically",
+     "out": "@percent"
+    },
+    {
+     "type": "text",
+     "text": "~3% OF 1960s FILMS!",
+     "font": "title",
+     "size": 86,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 230,
+     "in": "@percent"
+    }
+   ]
+  },
+  {
+   "id": "q10",
+   "bg": "wild",
+   "ground": 900,
+   "say": "So if you ever do get stuck, what should you do? First, stay calm and stop thrashing. Panic is your worst enemy, because every frantic kick makes the sand runnier and pulls you deeper. Then drop anything heavy, like a backpack, so you're as light as possible.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@stuck",
+     "name": "bubble",
+     "vol": 0.4
+    },
+    {
+     "at": "@calm",
+     "name": "chime",
+     "vol": 0.4
+    },
+    {
+     "at": "@Panic",
+     "name": "wrong",
+     "vol": 0.45
+    },
+    {
+     "at": "@frantic",
+     "name": "splash",
+     "vol": 0.4
+    },
+    {
+     "at": "@drop",
+     "name": "thud",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "quicksand",
+     "x": 1250,
+     "y": 900,
+     "w": 760,
+     "kind": "sand",
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 1250,
+     "y": 1000,
+     "pose": "scared",
+     "face": "scared",
+     "keys": [
+      {
+       "at": "@calm",
+       "pose": "stand",
+       "face": "determined"
+      },
+      {
+       "at": "@frantic",
+       "pose": "scared",
+       "face": "scared"
+      },
+      {
+       "at": "@drop",
+       "pose": "stand",
+       "face": "neutral"
+      }
+     ],
+     "in": 0
+    },
+    {
+     "type": "quicksand",
+     "x": 1250,
+     "y": 900,
+     "w": 760,
+     "kind": "sand",
+     "in": 0,
+     "front": true
+    },
+    {
+     "type": "text",
+     "text": "1. STAY CALM",
+     "font": "title",
+     "size": 90,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 520,
+     "y": 280,
+     "in": "@calm",
+     "out": "@Panic"
+    },
+    {
+     "type": "text",
+     "text": "PANIC = DEEPER",
+     "font": "title",
+     "size": 86,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 520,
+     "y": 280,
+     "in": "@Panic",
+     "out": "@drop"
+    },
+    {
+     "type": "text",
+     "text": "2. DROP HEAVY\nSTUFF",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 520,
+     "y": 300,
+     "in": "@drop"
+    },
+    {
+     "type": "box",
+     "x": 1000,
+     "y": 900,
+     "in": "@backpack"
+    }
+   ]
+  },
+  {
+   "id": "q11",
+   "bg": "wild",
+   "ground": 900,
+   "say": "Next, wiggle your legs, gently, in small circles. This lets water flow back into the packed sand around you and loosens its grip. It's like working a stuck boot out of mud. Little by little, never yanking. Slow movements are the secret to beating quicksand.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@wiggle",
+     "name": "swish",
+     "vol": 0.4
+    },
+    {
+     "at": "@water",
+     "name": "bubble",
+     "vol": 0.4
+    },
+    {
+     "at": "@loosens",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@boot",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@movements",
+     "name": "ding",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "quicksand",
+     "x": 1250,
+     "y": 900,
+     "w": 760,
+     "kind": "sand",
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 1250,
+     "y": 1000,
+     "pose": "stand",
+     "face": "determined",
+     "keys": [
+      {
+       "at": "@movements",
+       "pose": "cheer",
+       "face": "happy"
+      }
+     ],
+     "in": 0
+    },
+    {
+     "type": "quicksand",
+     "x": 1250,
+     "y": 900,
+     "w": 760,
+     "kind": "sand",
+     "in": 0,
+     "front": true
+    },
+    {
+     "type": "arrow",
+     "x": 1130,
+     "y": 1000,
+     "x2": 1180,
+     "y2": 950,
+     "bend": 40,
+     "color": "#4fc3f7",
+     "in": "@water"
+    },
+    {
+     "type": "arrow",
+     "x": 1370,
+     "y": 1000,
+     "x2": 1320,
+     "y2": 950,
+     "bend": -40,
+     "color": "#4fc3f7",
+     "in": "@water+0.2"
+    },
+    {
+     "type": "text",
+     "text": "3. WIGGLE\nGENTLY",
+     "font": "title",
+     "size": 96,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 520,
+     "y": 300,
+     "in": "@wiggle",
+     "out": "@boot"
+    },
+    {
+     "type": "shoe",
+     "x": 520,
+     "y": 640,
+     "in": "@boot",
+     "out": "@movements"
+    },
+    {
+     "type": "text",
+     "text": "LIKE A BOOT\nIN MUD",
+     "font": "title",
+     "size": 86,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 520,
+     "y": 300,
+     "in": "@boot",
+     "out": "@movements"
+    },
+    {
+     "type": "text",
+     "text": "SLOW = SECRET",
+     "font": "title",
+     "size": 90,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 520,
+     "y": 280,
+     "in": "@movements"
+    }
+   ]
+  },
+  {
+   "id": "q12",
+   "bg": "wild",
+   "ground": 900,
+   "say": "Then, lean back, as if you're lying down in a pool. Spreading your weight over a bigger area stops you sinking any further, and lets your legs slowly float up toward the surface. Remember, quicksand is denser than you are. If you let it, it will hold you up.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@lean",
+     "name": "swish",
+     "vol": 0.4
+    },
+    {
+     "at": "@Spreading",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@float",
+     "name": "magic",
+     "vol": 0.4
+    },
+    {
+     "at": "@denser",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@hold",
+     "name": "cheer",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "quicksand",
+     "x": 1150,
+     "y": 900,
+     "w": 900,
+     "kind": "sand",
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 1150,
+     "y": 1000,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@lean",
+       "pose": "lie",
+       "face": "neutral"
+      },
+      {
+       "at": "@hold",
+       "pose": "lie",
+       "face": "happy"
+      }
+     ],
+     "to": [
+      {
+       "at": "@lean",
+       "x": 1150,
+       "y": 1000
+      },
+      {
+       "at": "@lean+0.2",
+       "x": 1150,
+       "y": 1075
+      },
+      {
+       "at": "@float",
+       "x": 1150,
+       "y": 1075
+      },
+      {
+       "at": "@float+1.5",
+       "x": 1150,
+       "y": 1058
+      }
+     ],
+     "in": 0
+    },
+    {
+     "type": "quicksand",
+     "x": 1150,
+     "y": 900,
+     "w": 900,
+     "kind": "sand",
+     "in": 0,
+     "front": true
+    },
+    {
+     "type": "text",
+     "text": "4. LEAN BACK",
+     "font": "title",
+     "size": 96,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 250,
+     "in": "@lean",
+     "out": "@denser"
+    },
+    {
+     "type": "text",
+     "text": "DENSER THAN YOU",
+     "font": "title",
+     "size": 90,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 250,
+     "in": "@denser",
+     "out": "@hold"
+    },
+    {
+     "type": "text",
+     "text": "IT HOLDS YOU UP!",
+     "font": "title",
+     "size": 96,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 250,
+     "in": "@hold"
+    }
+   ]
+  },
+  {
+   "id": "q13",
+   "bg": "wild",
+   "ground": 900,
+   "say": "Finally, once you're floating, use your arms to paddle, and inch your way toward solid ground, like a slow-motion backstroke. It might take a while, but with patience, you can get yourself out. And if a friend is nearby, holding out a branch makes it much easier.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@paddle",
+     "name": "splash",
+     "vol": 0.35
+    },
+    {
+     "at": "@backstroke",
+     "name": "swish",
+     "vol": 0.35
+    },
+    {
+     "at": "@patience",
+     "name": "clock",
+     "vol": 0.35
+    },
+    {
+     "at": "@friend",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@branch",
+     "name": "cheer",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "quicksand",
+     "x": 1150,
+     "y": 900,
+     "w": 900,
+     "kind": "sand",
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 1300,
+     "y": 1058,
+     "pose": "lie",
+     "face": "determined",
+     "keys": [
+      {
+       "at": "@patience",
+       "pose": "lie",
+       "face": "happy"
+      }
+     ],
+     "to": [
+      {
+       "at": "@paddle",
+       "x": 1300,
+       "y": 1058
+      },
+      {
+       "at": "@friend",
+       "x": 900,
+       "y": 1058
+      }
+     ],
+     "in": 0
+    },
+    {
+     "type": "quicksand",
+     "x": 1150,
+     "y": 900,
+     "w": 900,
+     "kind": "sand",
+     "in": 0,
+     "front": true
+    },
+    {
+     "type": "guy",
+     "x": 420,
+     "y": 900,
+     "pose": "point",
+     "face": "happy",
+     "hold": "cane",
+     "in": "@friend"
+    },
+    {
+     "type": "text",
+     "text": "5. PADDLE TO\nTHE EDGE",
+     "font": "title",
+     "size": 86,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 270,
+     "in": "@paddle",
+     "out": "@patience"
+    },
+    {
+     "type": "text",
+     "text": "PATIENCE!",
+     "font": "title",
+     "size": 110,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 250,
+     "in": "@patience",
+     "out": "@friend"
+    },
+    {
+     "type": "text",
+     "text": "A FRIEND HELPS",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1150,
+     "y": 250,
+     "in": "@friend"
+    }
+   ]
+  },
+  {
+   "id": "q14",
+   "bg": "beach",
+   "ground": 900,
+   "say": "So quicksand on its own rarely kills anyone. The real danger is what comes next. On some beaches and river mouths, people stuck in mud or sand have been caught by the rising tide. The quicksand doesn't drown you. The sea does, if you can't get out in time.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@rarely",
+     "name": "ding",
+     "vol": 0.35
+    },
+    {
+     "at": "@danger",
+     "name": "drumroll",
+     "vol": 0.4
+    },
+    {
+     "at": "@tide",
+     "name": "splash",
+     "vol": 0.45
+    },
+    {
+     "at": "@sea",
+     "name": "splash",
+     "vol": 0.45
+    },
+    {
+     "at": "@time",
+     "name": "clock",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "quicksand",
+     "x": 960,
+     "y": 900,
+     "w": 700,
+     "kind": "mud",
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 960,
+     "y": 1030,
+     "pose": "scared",
+     "face": "worried",
+     "keys": [
+      {
+       "at": "@tide",
+       "pose": "scared",
+       "face": "scared"
+      }
+     ],
+     "in": 0
+    },
+    {
+     "type": "quicksand",
+     "x": 960,
+     "y": 900,
+     "w": 700,
+     "kind": "mud",
+     "in": 0,
+     "front": true
+    },
+    {
+     "type": "sea",
+     "x": 960,
+     "y": 1120,
+     "w": 2400,
+     "color": "#64b5f6",
+     "in": "@tide",
+     "to": [
+      {
+       "at": "@tide",
+       "y": 1120
+      },
+      {
+       "at": "@time",
+       "y": 1000
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "RARELY DEADLY",
+     "font": "title",
+     "size": 96,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 230,
+     "in": "@rarely",
+     "out": "@danger"
+    },
+    {
+     "type": "text",
+     "text": "THE REAL DANGER:",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 230,
+     "in": "@danger",
+     "out": "@tide"
+    },
+    {
+     "type": "text",
+     "text": "THE TIDE!",
+     "font": "title",
+     "size": 130,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 230,
+     "in": "@tide"
+    }
+   ]
+  },
+  {
+   "id": "q15",
+   "bg": "beach",
+   "ground": 900,
+   "say": "One famous place for this is Morecambe Bay, in England. At low tide, it's a huge, flat plain of sand and mud, dotted with patches of quicksand. But when the tide turns, it's said to come in as fast as a galloping horse, filling channels in minutes and cutting people off.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@Morecambe",
+     "name": "chime",
+     "vol": 0.4
+    },
+    {
+     "at": "@low",
+     "name": "swish",
+     "vol": 0.35
+    },
+    {
+     "at": "@patches",
+     "name": "bubble",
+     "vol": 0.4
+    },
+    {
+     "at": "@galloping",
+     "name": "drumroll",
+     "vol": 0.45
+    },
+    {
+     "at": "@cutting",
+     "name": "wrong",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "quicksand",
+     "x": 500,
+     "y": 900,
+     "w": 420,
+     "kind": "mud",
+     "in": "@patches"
+    },
+    {
+     "type": "quicksand",
+     "x": 1450,
+     "y": 900,
+     "w": 520,
+     "kind": "sand",
+     "in": "@patches+0.3"
+    },
+    {
+     "type": "sea",
+     "x": 960,
+     "y": 1200,
+     "w": 2400,
+     "color": "#64b5f6",
+     "in": "@galloping",
+     "to": [
+      {
+       "at": "@galloping",
+       "y": 1200
+      },
+      {
+       "at": "@cutting",
+       "y": 960
+      }
+     ]
+    },
+    {
+     "type": "guy",
+     "x": 960,
+     "y": 900,
+     "pose": "stand",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@galloping",
+       "pose": "run",
+       "face": "scared"
+      }
+     ],
+     "to": [
+      {
+       "at": "@galloping",
+       "x": 960,
+       "y": 900
+      },
+      {
+       "at": "@cutting",
+       "x": 1500,
+       "y": 900
+      }
+     ],
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "MORECAMBE BAY,\nENGLAND",
+     "font": "title",
+     "size": 86,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 260,
+     "in": "@Morecambe",
+     "out": "@low"
+    },
+    {
+     "type": "text",
+     "text": "SAND + MUD + QUICKSAND",
+     "font": "title",
+     "size": 70,
+     "color": "#e6cfa3",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 240,
+     "in": "@low",
+     "out": "@galloping"
+    },
+    {
+     "type": "text",
+     "text": "FAST AS A HORSE?!",
+     "font": "title",
+     "size": 90,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 240,
+     "in": "@galloping"
+    }
+   ]
+  },
+  {
+   "id": "q16",
+   "bg": "beach",
+   "ground": 900,
+   "say": "That's why, since 1548, the bay has had an official Guide to the Sands, appointed by the Crown. The guide reads the shifting sands, and leads walkers safely across the bay. Without one, even people who know the area well can get into serious trouble.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@official",
+     "name": "chime",
+     "vol": 0.4
+    },
+    {
+     "at": "@Crown",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@shifting",
+     "name": "swish",
+     "vol": 0.4
+    },
+    {
+     "at": "@leads",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@Without",
+     "name": "wrong",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "guy",
+     "x": 300,
+     "y": 900,
+     "pose": "walk",
+     "face": "proud",
+     "acc": [
+      "cap"
+     ],
+     "hold": "cane",
+     "to": [
+      {
+       "at": 0,
+       "x": 300
+      },
+      {
+       "at": "@Without",
+       "x": 1100
+      }
+     ],
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 80,
+     "y": 900,
+     "pose": "walk",
+     "face": "happy",
+     "s": 0.9,
+     "to": [
+      {
+       "at": 0,
+       "x": 80
+      },
+      {
+       "at": "@Without",
+       "x": 860
+      }
+     ],
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": -120,
+     "y": 900,
+     "pose": "walk",
+     "face": "happy",
+     "s": 0.9,
+     "to": [
+      {
+       "at": 0,
+       "x": -120
+      },
+      {
+       "at": "@Without",
+       "x": 640
+      }
+     ],
+     "in": 0
+    },
+    {
+     "type": "quicksand",
+     "x": 1550,
+     "y": 900,
+     "w": 460,
+     "kind": "sand",
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "GUIDE TO THE SANDS",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 230,
+     "in": "@Guide",
+     "out": "@Crown"
+    },
+    {
+     "type": "text",
+     "text": "SINCE 1548!",
+     "font": "title",
+     "size": 110,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 230,
+     "in": "@Crown",
+     "out": "@Without"
+    },
+    {
+     "type": "text",
+     "text": "DON'T GO ALONE",
+     "font": "title",
+     "size": 96,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 230,
+     "in": "@Without"
+    }
+   ]
+  },
+  {
+   "id": "q17",
+   "bg": "beach",
+   "ground": 900,
+   "say": "Across the Channel, in France, the famous island abbey of Mont-Saint-Michel sits in a bay with some of the biggest tides in Europe, and patches of quicksand. Every year, thousands of visitors walk across the sand to the island, and the safe way to do it is with a trained guide.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@France",
+     "name": "chime",
+     "vol": 0.4
+    },
+    {
+     "at": "@biggest",
+     "name": "splash",
+     "vol": 0.4
+    },
+    {
+     "at": "@quicksand",
+     "name": "bubble",
+     "vol": 0.4
+    },
+    {
+     "at": "@Every",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@safe",
+     "name": "ding",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "castle",
+     "x": 1400,
+     "y": 900,
+     "in": 0
+    },
+    {
+     "type": "quicksand",
+     "x": 560,
+     "y": 900,
+     "w": 460,
+     "kind": "sand",
+     "in": "@quicksand"
+    },
+    {
+     "type": "text",
+     "text": "MONT-SAINT-MICHEL",
+     "font": "title",
+     "size": 86,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 220,
+     "in": "@Mont",
+     "out": "@biggest"
+    },
+    {
+     "type": "text",
+     "text": "HUGE TIDES",
+     "font": "title",
+     "size": 110,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 220,
+     "in": "@biggest",
+     "out": "@Every"
+    },
+    {
+     "type": "text",
+     "text": "GO WITH A GUIDE",
+     "font": "title",
+     "size": 90,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 700,
+     "y": 230,
+     "in": "@safe"
+    },
+    {
+     "type": "guy",
+     "x": 300,
+     "y": 900,
+     "pose": "walk",
+     "face": "happy",
+     "acc": [
+      "cap"
+     ],
+     "hold": "cane",
+     "to": [
+      {
+       "at": "@Every",
+       "x": 300
+      },
+      {
+       "at": "@safe+2",
+       "x": 900
+      }
+     ],
+     "in": "@Every"
+    }
+   ]
+  },
+  {
+   "id": "q18",
+   "bg": "paper",
+   "ground": 900,
+   "say": "Quicksand doesn't even need water. In 2004, Dutch scientists made dry quicksand in the lab, using super-fine, fluffy sand. When they dropped a ball onto it, the ball vanished, and a jet of sand shot up into the air. Some scientists think it could exist in deserts, or even on other planets.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@dry",
+     "name": "swish",
+     "vol": 0.4
+    },
+    {
+     "at": "@dropped",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@vanished",
+     "name": "pop",
+     "vol": 0.45
+    },
+    {
+     "at": "@jet",
+     "name": "whooshup",
+     "vol": 0.5
+    },
+    {
+     "at": "@planets",
+     "name": "magic",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "guy",
+     "x": 400,
+     "y": 900,
+     "pose": "think",
+     "face": "wow",
+     "keys": [
+      {
+       "at": "@jet",
+       "pose": "shock",
+       "face": "shock"
+      },
+      {
+       "at": "@planets",
+       "pose": "pointUp",
+       "face": "excited"
+      }
+     ],
+     "acc": [
+      "glasses"
+     ],
+     "in": 0
+    },
+    {
+     "type": "quicksand",
+     "x": 1300,
+     "y": 900,
+     "w": 560,
+     "kind": "sand",
+     "in": 0
+    },
+    {
+     "type": "ball",
+     "x": 1300,
+     "y": 420,
+     "d": 70,
+     "color": "#e53935",
+     "in": "@dropped",
+     "out": "@jet+1",
+     "to": [
+      {
+       "at": "@dropped",
+       "y": 420
+      },
+      {
+       "at": "@dropped+0.5",
+       "y": 880
+      },
+      {
+       "at": "@vanished",
+       "y": 980
+      }
+     ]
+    },
+    {
+     "type": "quicksand",
+     "x": 1300,
+     "y": 900,
+     "w": 560,
+     "kind": "sand",
+     "in": 0,
+     "front": true
+    },
+    {
+     "type": "burst",
+     "x": 1300,
+     "y": 760,
+     "r": 140,
+     "color": "#e6cfa3",
+     "in": "@jet",
+     "out": "@jet+1.2"
+    },
+    {
+     "type": "text",
+     "text": "DRY QUICKSAND!",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 230,
+     "in": "@dry",
+     "out": "@jet"
+    },
+    {
+     "type": "text",
+     "text": "SAND JET!",
+     "font": "title",
+     "size": 110,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 230,
+     "in": "@jet",
+     "out": "@planets"
+    },
+    {
+     "type": "text",
+     "text": "ON OTHER PLANETS?",
+     "font": "title",
+     "size": 80,
+     "color": "#ce93d8",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 230,
+     "in": "@planets"
+    }
+   ]
+  },
+  {
+   "id": "q19",
+   "bg": "mars",
+   "ground": 900,
+   "say": "And on Mars, soft sand has already claimed a victim. In 2009, NASA's Spirit rover broke through a crust of soil into soft, loose sand hiding underneath. Its wheels spun, and spun, and dug themselves in deeper. For months, engineers on Earth tried everything to drive it out.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "sfx": [
+    {
+     "at": "@claimed",
+     "name": "drumroll",
+     "vol": 0.4
+    },
+    {
+     "at": "@Spirit",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@broke",
+     "name": "snap",
+     "vol": 0.45
+    },
+    {
+     "at": "@spun",
+     "name": "glitch",
+     "vol": 0.4
+    },
+    {
+     "at": "@months",
+     "name": "clock",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "quicksand",
+     "x": 960,
+     "y": 900,
+     "w": 800,
+     "kind": "sand",
+     "in": 0
+    },
+    {
+     "type": "rover",
+     "x": 960,
+     "y": 900,
+     "spin": true,
+     "in": 0,
+     "to": [
+      {
+       "at": "@broke",
+       "y": 900
+      },
+      {
+       "at": "@broke+0.8",
+       "y": 930
+      },
+      {
+       "at": "@deeper",
+       "y": 930
+      },
+      {
+       "at": "@deeper+1.5",
+       "y": 955
+      }
+     ]
+    },
+    {
+     "type": "quicksand",
+     "x": 960,
+     "y": 900,
+     "w": 800,
+     "kind": "sand",
+     "in": 0,
+     "front": true
+    },
+    {
+     "type": "text",
+     "text": "SPIRIT ROVER, 2009",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 220,
+     "in": "@Spirit",
+     "out": "@spun"
+    },
+    {
+     "type": "text",
+     "text": "STUCK!",
+     "font": "title",
+     "size": 130,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 220,
+     "in": "@spun",
+     "out": "@months"
+    },
+    {
+     "type": "text",
+     "text": "MONTHS OF TRYING",
+     "font": "title",
+     "size": 90,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 220,
+     "in": "@months"
+    }
+   ]
+  },
+  {
+   "id": "q20",
+   "bg": "mars",
+   "ground": 900,
+   "say": "They even built a copy of Spirit in a sandbox on Earth, to practice escape moves. Nothing worked. In 2010, NASA turned Spirit into a stationary science station, and after a long, cold Martian winter, it never called home again. A robot worth millions, stopped by sand on another planet.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@copy",
+     "name": "typing",
+     "vol": 0.35
+    },
+    {
+     "at": "@Nothing",
+     "name": "wrong",
+     "vol": 0.45
+    },
+    {
+     "at": "@stationary",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@winter",
+     "name": "freeze",
+     "vol": 0.4
+    },
+    {
+     "at": "@robot",
+     "name": "chime",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "quicksand",
+     "x": 1250,
+     "y": 900,
+     "w": 760,
+     "kind": "sand",
+     "in": 0
+    },
+    {
+     "type": "rover",
+     "x": 1250,
+     "y": 955,
+     "in": 0
+    },
+    {
+     "type": "quicksand",
+     "x": 1250,
+     "y": 900,
+     "w": 760,
+     "kind": "sand",
+     "in": 0,
+     "front": true
+    },
+    {
+     "type": "guy",
+     "x": 420,
+     "y": 900,
+     "pose": "think",
+     "face": "think",
+     "keys": [
+      {
+       "at": "@Nothing",
+       "pose": "facepalm",
+       "face": "sad"
+      },
+      {
+       "at": "@robot",
+       "pose": "sad",
+       "face": "sad"
+      }
+     ],
+     "acc": [
+      "headset"
+     ],
+     "in": 0
+    },
+    {
+     "type": "zzz",
+     "x": 1420,
+     "y": 600,
+     "in": "@winter"
+    },
+    {
+     "type": "text",
+     "text": "NOTHING WORKED",
+     "font": "title",
+     "size": 90,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 220,
+     "in": "@Nothing",
+     "out": "@stationary"
+    },
+    {
+     "type": "text",
+     "text": "A STATIONARY\nSCIENCE STATION",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 240,
+     "in": "@stationary",
+     "out": "@robot"
+    },
+    {
+     "type": "text",
+     "text": "STOPPED BY SAND",
+     "font": "title",
+     "size": 96,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 220,
+     "in": "@robot"
+    }
+   ]
+  },
+  {
+   "id": "q21",
+   "bg": "wild",
+   "ground": 900,
+   "say": "Back on Earth, there's another kind of trap: bogs. These soggy wetlands are full of wet, spongy peat that can grab your boots and make every step a struggle. And bogs have an amazing talent: they preserve things. The water is cold, acidic, and has almost no oxygen, so things barely rot.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@bogs",
+     "name": "bubble",
+     "vol": 0.45
+    },
+    {
+     "at": "@spongy",
+     "name": "bubble",
+     "vol": 0.4
+    },
+    {
+     "at": "@talent",
+     "name": "magic",
+     "vol": 0.4
+    },
+    {
+     "at": "@preserve",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@cold",
+     "name": "freeze",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "quicksand",
+     "x": 1250,
+     "y": 900,
+     "w": 860,
+     "kind": "bog",
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 1250,
+     "y": 960,
+     "pose": "stand",
+     "face": "worried",
+     "keys": [
+      {
+       "at": "@preserve",
+       "pose": "think",
+       "face": "wow"
+      }
+     ],
+     "in": 0
+    },
+    {
+     "type": "quicksand",
+     "x": 1250,
+     "y": 900,
+     "w": 860,
+     "kind": "bog",
+     "in": 0,
+     "front": true
+    },
+    {
+     "type": "text",
+     "text": "BOGS",
+     "font": "title",
+     "size": 140,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 560,
+     "y": 260,
+     "in": "@bogs",
+     "out": "@talent"
+    },
+    {
+     "type": "text",
+     "text": "THEY PRESERVE\nTHINGS",
+     "font": "title",
+     "size": 86,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 560,
+     "y": 280,
+     "in": "@preserve",
+     "out": "@cold"
+    },
+    {
+     "type": "text",
+     "text": "COLD + ACIDIC\n+ NO OXYGEN",
+     "font": "title",
+     "size": 80,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 560,
+     "y": 290,
+     "in": "@cold"
+    }
+   ]
+  },
+  {
+   "id": "q22",
+   "bg": "wild",
+   "ground": 900,
+   "say": "In 1950, two brothers cutting peat in Denmark found a man's face looking up at them. He looked so fresh, they thought it was a recent crime. But he'd been lying there for about two thousand four hundred years. Today, he's known as the Tollund Man.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@Denmark",
+     "name": "chime",
+     "vol": 0.4
+    },
+    {
+     "at": "@face",
+     "name": "thud",
+     "vol": 0.45
+    },
+    {
+     "at": "@fresh",
+     "name": "think",
+     "vol": 0.35
+    },
+    {
+     "at": "@thousand",
+     "name": "drumroll",
+     "vol": 0.45
+    },
+    {
+     "at": "@Tollund",
+     "name": "ding",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "guy",
+     "x": 380,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@face",
+       "pose": "shock",
+       "face": "shock"
+      },
+      {
+       "at": "@thousand",
+       "pose": "shock",
+       "face": "wow"
+      }
+     ],
+     "in": 0
+    },
+    {
+     "type": "quicksand",
+     "x": 1250,
+     "y": 900,
+     "w": 760,
+     "kind": "bog",
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 1250,
+     "y": 1058,
+     "pose": "lie",
+     "face": "asleep",
+     "in": "@face"
+    },
+    {
+     "type": "quicksand",
+     "x": 1250,
+     "y": 900,
+     "w": 760,
+     "kind": "bog",
+     "in": 0,
+     "front": true
+    },
+    {
+     "type": "text",
+     "text": "DENMARK, 1950",
+     "font": "title",
+     "size": 96,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1150,
+     "y": 240,
+     "in": "@Denmark",
+     "out": "@thousand"
+    },
+    {
+     "type": "text",
+     "text": "~2,400 YEARS OLD!",
+     "font": "title",
+     "size": 90,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1150,
+     "y": 240,
+     "in": "@thousand",
+     "out": "@Tollund"
+    },
+    {
+     "type": "text",
+     "text": "THE TOLLUND MAN",
+     "font": "title",
+     "size": 96,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 1150,
+     "y": 240,
+     "in": "@Tollund"
+    }
+   ]
+  },
+  {
+   "id": "q23",
+   "bg": "dusk",
+   "ground": 900,
+   "say": "Now for the stickiest trap of all. Right in Los Angeles, natural asphalt has been oozing out of the ground for tens of thousands of years, forming the La Brea Tar Pits. Rainwater and leaves often covered the sticky surface, so to an animal, it looked like solid ground, or a nice place to drink.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@stickiest",
+     "name": "drumroll",
+     "vol": 0.4
+    },
+    {
+     "at": "@asphalt",
+     "name": "bubble",
+     "vol": 0.45
+    },
+    {
+     "at": "@Brea",
+     "name": "chime",
+     "vol": 0.4
+    },
+    {
+     "at": "@Rainwater",
+     "name": "splash",
+     "vol": 0.35
+    },
+    {
+     "at": "@drink",
+     "name": "pop",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "quicksand",
+     "x": 1150,
+     "y": 900,
+     "w": 1000,
+     "kind": "tar",
+     "in": 0,
+     "out": "@Rainwater",
+     "exit": "none"
+    },
+    {
+     "type": "quicksand",
+     "x": 1150,
+     "y": 900,
+     "w": 1000,
+     "kind": "bog",
+     "in": "@Rainwater",
+     "enter": "none"
+    },
+    {
+     "type": "leaf",
+     "x": 820,
+     "y": 905,
+     "in": "@leaves+0.0"
+    },
+    {
+     "type": "leaf",
+     "x": 1000,
+     "y": 905,
+     "in": "@leaves+0.1"
+    },
+    {
+     "type": "leaf",
+     "x": 1180,
+     "y": 905,
+     "in": "@leaves+0.3"
+    },
+    {
+     "type": "leaf",
+     "x": 1360,
+     "y": 905,
+     "in": "@leaves+0.4"
+    },
+    {
+     "type": "leaf",
+     "x": 1500,
+     "y": 905,
+     "in": "@leaves+0.6"
+    },
+    {
+     "type": "text",
+     "text": "LA BREA TAR PITS",
+     "font": "title",
+     "size": 96,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 230,
+     "in": "@Brea",
+     "out": "@Rainwater"
+    },
+    {
+     "type": "text",
+     "text": "LOOKS LIKE GROUND...",
+     "font": "title",
+     "size": 86,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 230,
+     "in": "@solid",
+     "out": "@drink"
+    },
+    {
+     "type": "text",
+     "text": "...OR WATER!",
+     "font": "title",
+     "size": 100,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 230,
+     "in": "@drink"
+    },
+    {
+     "type": "deer",
+     "x": 300,
+     "y": 900,
+     "in": "@animal"
+    }
+   ]
+  },
+  {
+   "id": "q24",
+   "bg": "dusk",
+   "ground": 900,
+   "say": "A thirsty mammoth wades in, and gets stuck. Its cries attract hungry predators, like dire wolves and saber-toothed cats, who rush in for an easy meal, and get stuck too. That's why the tar pits are packed with predators. Scientists have pulled out more than three and a half million fossils.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@mammoth",
+     "name": "thud",
+     "vol": 0.45
+    },
+    {
+     "at": "@stuck",
+     "name": "bubble",
+     "vol": 0.45
+    },
+    {
+     "at": "@cries",
+     "name": "honk",
+     "vol": 0.4
+    },
+    {
+     "at": "@dire",
+     "name": "bark",
+     "vol": 0.4
+    },
+    {
+     "at": "@rush",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@million",
+     "name": "ding",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "quicksand",
+     "x": 1250,
+     "y": 900,
+     "w": 900,
+     "kind": "tar",
+     "in": 0
+    },
+    {
+     "type": "mammoth",
+     "x": 1300,
+     "y": 900,
+     "size": 0.9,
+     "in": 0,
+     "to": [
+      {
+       "at": "@stuck",
+       "y": 900
+      },
+      {
+       "at": "@stuck+1.2",
+       "y": 960
+      }
+     ]
+    },
+    {
+     "type": "dog",
+     "x": 150,
+     "y": 900,
+     "color": "#8d8d8d",
+     "walk": true,
+     "in": "@dire",
+     "to": [
+      {
+       "at": "@dire",
+       "x": 150,
+       "y": 900
+      },
+      {
+       "at": "@rush",
+       "x": 600,
+       "y": 900
+      },
+      {
+       "at": "@too",
+       "x": 900,
+       "y": 945
+      }
+     ]
+    },
+    {
+     "type": "jaguar",
+     "x": -100,
+     "y": 900,
+     "color": "#c8a165",
+     "size": 0.8,
+     "walk": true,
+     "in": "@saber",
+     "to": [
+      {
+       "at": "@saber",
+       "x": -100,
+       "y": 900
+      },
+      {
+       "at": "@too",
+       "x": 420,
+       "y": 900
+      }
+     ]
+    },
+    {
+     "type": "quicksand",
+     "x": 1250,
+     "y": 900,
+     "w": 900,
+     "kind": "tar",
+     "in": 0,
+     "front": true
+    },
+    {
+     "type": "text",
+     "text": "STUCK!",
+     "font": "title",
+     "size": 130,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 220,
+     "in": "@stuck",
+     "out": "@predators"
+    },
+    {
+     "type": "text",
+     "text": "PREDATORS GET\nSTUCK TOO",
+     "font": "title",
+     "size": 86,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 250,
+     "in": "@too",
+     "out": "@million"
+    },
+    {
+     "type": "text",
+     "text": "3.5 MILLION+\nFOSSILS!",
+     "font": "title",
+     "size": 96,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 250,
+     "in": "@million"
+    }
+   ]
+  },
+  {
+   "id": "q25",
+   "bg": "street",
+   "ground": 900,
+   "say": "Sometimes, the ground itself just disappears. In 2010, a giant sinkhole opened up in Guatemala City, about twenty meters wide and deeper than a ten-story building. It swallowed a three-story building, and left a hole so round it looked like someone had punched straight down into the Earth.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06,
+    "shake": [
+     {
+      "at": "@swallowed",
+      "dur": 2.0,
+      "amt": 16
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@disappears",
+     "name": "rumble",
+     "vol": 0.45
+    },
+    {
+     "at": "@sinkhole",
+     "name": "rumble",
+     "vol": 0.5
+    },
+    {
+     "at": "@twenty",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@swallowed",
+     "name": "thud",
+     "vol": 0.55
+    },
+    {
+     "at": "@punched",
+     "name": "snap",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "house",
+     "x": 960,
+     "y": 900,
+     "in": 0,
+     "out": "@swallowed",
+     "exit": "none"
+    },
+    {
+     "type": "sinkhole",
+     "x": 960,
+     "y": 900,
+     "w": 640,
+     "grow": 1.5,
+     "in": "@swallowed"
+    },
+    {
+     "type": "burst",
+     "x": 960,
+     "y": 820,
+     "r": 160,
+     "color": "#a1887f",
+     "in": "@swallowed",
+     "out": "@swallowed+1"
+    },
+    {
+     "type": "car",
+     "x": 1600,
+     "y": 900,
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "GUATEMALA CITY, 2010",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 220,
+     "in": "@Guatemala",
+     "out": "@twenty"
+    },
+    {
+     "type": "text",
+     "text": "~20 M WIDE",
+     "font": "title",
+     "size": 110,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 220,
+     "in": "@twenty",
+     "out": "@swallowed"
+    },
+    {
+     "type": "text",
+     "text": "GONE!",
+     "font": "title",
+     "size": 140,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 220,
+     "in": "@swallowed"
+    }
+   ]
+  },
+  {
+   "id": "q26",
+   "bg": "cavelit",
+   "say": "Most sinkholes form where the ground is made of limestone. Rainwater is slightly acidic, and over thousands of years it slowly dissolves the rock, carving out hidden caves. When the roof of a cave gets too thin, it collapses. Florida is built on limestone, and it has more sinkholes than any other US state.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05,
+    "shake": [
+     {
+      "at": "@collapses",
+      "dur": 1.8,
+      "amt": 18
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@limestone",
+     "name": "knock",
+     "vol": 0.4
+    },
+    {
+     "at": "@acidic",
+     "name": "bubble",
+     "vol": 0.4
+    },
+    {
+     "at": "@dissolves",
+     "name": "sparkle",
+     "vol": 0.35
+    },
+    {
+     "at": "@collapses",
+     "name": "rumble",
+     "vol": 0.55
+    },
+    {
+     "at": "@Florida",
+     "name": "chime",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "stalactites",
+     "x": 960,
+     "y": 0,
+     "w": 1920,
+     "in": 0
+    },
+    {
+     "type": "rain",
+     "x": 960,
+     "y": 140,
+     "w": 1200,
+     "n": 30,
+     "color": "#4fc3f7",
+     "in": "@Rainwater",
+     "out": "@collapses"
+    },
+    {
+     "type": "rubble",
+     "x": 960,
+     "y": 900,
+     "w": 700,
+     "in": "@collapses"
+    },
+    {
+     "type": "text",
+     "text": "LIMESTONE",
+     "font": "title",
+     "size": 110,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 300,
+     "in": "@limestone",
+     "out": "@acidic"
+    },
+    {
+     "type": "text",
+     "text": "ACID RAIN\nDISSOLVES ROCK",
+     "font": "title",
+     "size": 86,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 320,
+     "in": "@acidic",
+     "out": "@collapses"
+    },
+    {
+     "type": "text",
+     "text": "COLLAPSE!",
+     "font": "title",
+     "size": 130,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 300,
+     "in": "@collapses",
+     "out": "@Florida"
+    },
+    {
+     "type": "text",
+     "text": "FLORIDA:\nSINKHOLE STATE",
+     "font": "title",
+     "size": 90,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 320,
+     "in": "@Florida"
+    }
+   ]
+  },
+  {
+   "id": "q27",
+   "bg": "wild",
+   "ground": 900,
+   "say": "And in Indonesia, in 2006, the ground near a gas drilling site started erupting mud. The mud volcano, nicknamed Lusi, kept gushing for years. It buried whole villages under a lake of hot mud, and forced tens of thousands of people to leave their homes.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05,
+    "shake": [
+     {
+      "at": "@erupting",
+      "dur": 2.0,
+      "amt": 12
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@Indonesia",
+     "name": "chime",
+     "vol": 0.4
+    },
+    {
+     "at": "@erupting",
+     "name": "rumble",
+     "vol": 0.5
+    },
+    {
+     "at": "@Lusi",
+     "name": "bubble",
+     "vol": 0.45
+    },
+    {
+     "at": "@buried",
+     "name": "thud",
+     "vol": 0.45
+    },
+    {
+     "at": "@tens",
+     "name": "wrong",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "quicksand",
+     "x": 960,
+     "y": 900,
+     "w": 1500,
+     "kind": "mud",
+     "in": 0
+    },
+    {
+     "type": "house",
+     "x": 520,
+     "y": 900,
+     "in": 0,
+     "to": [
+      {
+       "at": "@buried",
+       "y": 900
+      },
+      {
+       "at": "@buried+2",
+       "y": 1010
+      }
+     ]
+    },
+    {
+     "type": "house",
+     "x": 1400,
+     "y": 900,
+     "in": 0,
+     "to": [
+      {
+       "at": "@buried",
+       "y": 900
+      },
+      {
+       "at": "@buried+2",
+       "y": 1010
+      }
+     ]
+    },
+    {
+     "type": "quicksand",
+     "x": 960,
+     "y": 900,
+     "w": 1500,
+     "kind": "mud",
+     "in": 0,
+     "front": true
+    },
+    {
+     "type": "burst",
+     "x": 960,
+     "y": 840,
+     "r": 130,
+     "color": "#8d6e63",
+     "in": "@erupting",
+     "out": "@Lusi+1"
+    },
+    {
+     "type": "text",
+     "text": "LUSI MUD VOLCANO",
+     "font": "title",
+     "size": 90,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 220,
+     "in": "@Lusi",
+     "out": "@buried"
+    },
+    {
+     "type": "text",
+     "text": "VILLAGES BURIED",
+     "font": "title",
+     "size": 96,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 220,
+     "in": "@buried",
+     "out": "@tens"
+    },
+    {
+     "type": "text",
+     "text": "TENS OF THOUSANDS\nHAD TO LEAVE",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 250,
+     "in": "@tens"
+    }
+   ]
+  },
+  {
+   "id": "q28",
+   "bg": "grassland",
+   "ground": 900,
+   "say": "There's even quick clay, found in places like Norway, Sweden and Canada. It's clay that formed under the sea long ago. It can sit firm for centuries, but when it's disturbed, it can suddenly turn to liquid, and whole hillsides can flow away like a river.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05,
+    "shake": [
+     {
+      "at": "@disturbed",
+      "dur": 2.5,
+      "amt": 14
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@clay",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@sea",
+     "name": "splash",
+     "vol": 0.35
+    },
+    {
+     "at": "@firm",
+     "name": "knock",
+     "vol": 0.4
+    },
+    {
+     "at": "@disturbed",
+     "name": "rumble",
+     "vol": 0.5
+    },
+    {
+     "at": "@river",
+     "name": "splash",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "tree",
+     "x": 1200,
+     "y": 900,
+     "in": 0,
+     "to": [
+      {
+       "at": "@hillsides",
+       "x": 1200
+      },
+      {
+       "at": "@river",
+       "x": 780
+      }
+     ]
+    },
+    {
+     "type": "tree",
+     "x": 1650,
+     "y": 900,
+     "in": 0,
+     "to": [
+      {
+       "at": "@hillsides",
+       "x": 1650
+      },
+      {
+       "at": "@river",
+       "x": 1230
+      }
+     ]
+    },
+    {
+     "type": "house",
+     "x": 1450,
+     "y": 900,
+     "in": 0,
+     "to": [
+      {
+       "at": "@hillsides",
+       "x": 1450
+      },
+      {
+       "at": "@river",
+       "x": 1030
+      }
+     ]
+    },
+    {
+     "type": "guy",
+     "x": 380,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@disturbed",
+       "pose": "shock",
+       "face": "shock"
+      },
+      {
+       "at": "@hillsides",
+       "pose": "scared",
+       "face": "scared"
+      }
+     ],
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "QUICK CLAY",
+     "font": "title",
+     "size": 120,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 230,
+     "in": "@clay",
+     "out": "@firm"
+    },
+    {
+     "type": "text",
+     "text": "FIRM FOR CENTURIES...",
+     "font": "title",
+     "size": 86,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 230,
+     "in": "@firm",
+     "out": "@liquid"
+    },
+    {
+     "type": "text",
+     "text": "...THEN LIQUID!",
+     "font": "title",
+     "size": 100,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 230,
+     "in": "@liquid"
+    }
+   ]
+  },
+  {
+   "id": "q29",
+   "bg": "paper",
+   "ground": 900,
+   "say": "So how do you avoid all this in the first place? Watch out for ground that looks wet and smooth, or ripples when you step. Carry a walking stick to test the ground ahead. Check tide times before exploring beaches and mudflats. And never go out alone.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@avoid",
+     "name": "think",
+     "vol": 0.4
+    },
+    {
+     "at": "@Watch",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@Carry",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@tide",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@never",
+     "name": "ding",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "guy",
+     "x": 420,
+     "y": 900,
+     "pose": "present",
+     "face": "determined",
+     "keys": [
+      {
+       "at": "@never",
+       "pose": "point",
+       "face": "determined"
+      }
+     ],
+     "hold": "cane",
+     "in": 0
+    },
+    {
+     "type": "checklist",
+     "x": 1250,
+     "y": 250,
+     "w": 700,
+     "items": [
+      "Wet, smooth ground?",
+      "Test with a stick",
+      "Check tide times",
+      "Never go alone"
+     ],
+     "step": 3.0,
+     "in": "@Watch"
+    }
+   ]
+  },
+  {
+   "id": "q30",
+   "bg": "wild",
+   "ground": 900,
+   "say": "So what would happen if you fell into quicksand? You'd sink, maybe up to your waist, and you'd feel very stuck. But you wouldn't vanish beneath the surface. Stay calm, lean back, float, and wiggle your way out slowly. The sand isn't the enemy. Panic is.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@happen",
+     "name": "drumroll",
+     "vol": 0.4
+    },
+    {
+     "at": "@waist",
+     "name": "bubble",
+     "vol": 0.4
+    },
+    {
+     "at": "@vanish",
+     "name": "wrong",
+     "vol": 0.35
+    },
+    {
+     "at": "@calm",
+     "name": "chime",
+     "vol": 0.4
+    },
+    {
+     "at": "@enemy",
+     "name": "cheer",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "quicksand",
+     "x": 1250,
+     "y": 900,
+     "w": 800,
+     "kind": "sand",
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 1250,
+     "y": 1040,
+     "pose": "scared",
+     "face": "scared",
+     "keys": [
+      {
+       "at": "@calm",
+       "pose": "stand",
+       "face": "determined"
+      },
+      {
+       "at": "@lean",
+       "pose": "lie",
+       "face": "neutral"
+      },
+      {
+       "at": "@enemy",
+       "pose": "cheer",
+       "face": "proud"
+      }
+     ],
+     "to": [
+      {
+       "at": "@lean",
+       "x": 1250,
+       "y": 1040
+      },
+      {
+       "at": "@lean+0.2",
+       "x": 1250,
+       "y": 1058
+      },
+      {
+       "at": "@enemy",
+       "x": 1250,
+       "y": 1058
+      },
+      {
+       "at": "@enemy+0.6",
+       "x": 1760,
+       "y": 900
+      }
+     ],
+     "in": 0
+    },
+    {
+     "type": "quicksand",
+     "x": 1250,
+     "y": 900,
+     "w": 800,
+     "kind": "sand",
+     "in": 0,
+     "front": true
+    },
+    {
+     "type": "text",
+     "text": "WAIST-DEEP,\nNOT GONE",
+     "font": "title",
+     "size": 86,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 560,
+     "y": 260,
+     "in": "@waist",
+     "out": "@calm"
+    },
+    {
+     "type": "text",
+     "text": "CALM · LEAN\nFLOAT · WIGGLE",
+     "font": "title",
+     "size": 76,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 560,
+     "y": 270,
+     "in": "@calm",
+     "out": "@enemy"
+    },
+    {
+     "type": "text",
+     "text": "PANIC IS\nTHE ENEMY",
+     "font": "title",
+     "size": 96,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 560,
+     "y": 270,
+     "in": "@enemy"
+    }
+   ]
+  },
+  {
+   "id": "q31",
+   "bg": "sky",
+   "ground": 900,
+   "say": "Would you know what to do if you got stuck in quicksand? Tell me in the comments. And if you enjoyed this, subscribe for more what-ifs. See you in the next one!",
+   "hold": 0.8,
+   "sfx": [
+    {
+     "at": "@stuck",
+     "name": "bubble",
+     "vol": 0.35
+    },
+    {
+     "at": "@comments",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@subscribe",
+     "name": "ding",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "guy",
+     "x": 1350,
+     "y": 900,
+     "pose": "wave",
+     "face": "happy",
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "WOULD YOU\nKNOW WHAT TO DO?",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 620,
+     "y": 330,
+     "in": "@stuck"
+    },
+    {
+     "type": "text",
+     "text": "SUBSCRIBE!",
+     "font": "title",
+     "size": 110,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 620,
+     "y": 600,
+     "in": "@subscribe"
+    }
+   ]
+  }
+ ],
+ "chapters": [
+  [
+   "q01",
+   "The ground turns soft"
+  ],
+  [
+   "q03",
+   "What quicksand really is"
+  ],
+  [
+   "q05",
+   "Why you get stuck"
+  ],
+  [
+   "q07",
+   "Can it swallow you?"
+  ],
+  [
+   "q09",
+   "The Hollywood myth"
+  ],
+  [
+   "q10",
+   "How to escape"
+  ],
+  [
+   "q14",
+   "The real danger: tides"
+  ],
+  [
+   "q15",
+   "Morecambe Bay"
+  ],
+  [
+   "q17",
+   "Mont-Saint-Michel"
+  ],
+  [
+   "q18",
+   "Dry quicksand"
+  ],
+  [
+   "q19",
+   "Stuck on Mars"
+  ],
+  [
+   "q21",
+   "Bogs and the Tollund Man"
+  ],
+  [
+   "q23",
+   "The La Brea Tar Pits"
+  ],
+  [
+   "q25",
+   "Sinkholes"
+  ],
+  [
+   "q27",
+   "A mud volcano"
+  ],
+  [
+   "q28",
+   "Quick clay"
+  ],
+  [
+   "q29",
+   "How to stay safe"
+  ],
+  [
+   "q30",
+   "So what would happen?"
+  ]
+ ],
+ "short": {
+  "header": "Can quicksand swallow you? 🏖️",
+  "scenes": [
+   {
+    "id": "qx1",
+    "bg": "wild",
+    "ground": 900,
+    "say": "Hollywood got quicksand completely wrong. Here's what really happens.",
+    "cam": {
+     "z0": 1.06,
+     "z1": 1.0
+    },
+    "sfx": [
+     {
+      "at": "@Hollywood",
+      "name": "chime",
+      "vol": 0.4
+     },
+     {
+      "at": "@wrong",
+      "name": "wrong",
+      "vol": 0.45
+     }
+    ],
+    "items": [
+     {
+      "type": "quicksand",
+      "x": 960,
+      "y": 900,
+      "w": 700,
+      "kind": "sand",
+      "in": 0
+     },
+     {
+      "type": "guy",
+      "x": 960,
+      "y": 1250,
+      "pose": "pointUp",
+      "face": "scared",
+      "in": 0
+     },
+     {
+      "type": "quicksand",
+      "x": 960,
+      "y": 900,
+      "w": 700,
+      "kind": "sand",
+      "in": 0,
+      "front": true
+     },
+     {
+      "type": "text",
+      "text": "HOLLYWOOD\nGOT IT WRONG",
+      "font": "title",
+      "size": 100,
+      "color": "#ffd54a",
+      "outline": "#1f1d1a",
+      "x": 960,
+      "y": 300,
+      "in": "@wrong"
+     }
+    ]
+   },
+   "q07",
+   "q08",
+   {
+    "id": "qo1",
+    "say": "Full video on the channel.",
+    "bg": "sky",
+    "ground": 900,
+    "hold": 0.6,
+    "items": [
+     {
+      "type": "guy",
+      "x": 960,
+      "y": 900,
+      "pose": "wave",
+      "face": "happy",
+      "in": 0
+     },
+     {
+      "type": "text",
+      "text": "FOLLOW FOR MORE\nWHAT-IFS",
+      "font": "title",
+      "size": 90,
+      "color": "#ffd54a",
+      "outline": "#1f1d1a",
+      "x": 960,
+      "y": 300,
+      "in": 0
+     }
+    ]
+   }
+  ]
+ },
+ "extra_shorts": [
+  {
+   "header": "The sticky trap that caught mammoths 🦣",
+   "title": "This sticky trap in Los Angeles caught mammoths 🦣 #whatif #science",
+   "description": "For tens of thousands of years, natural asphalt at the La Brea Tar Pits trapped mammoths, dire wolves and saber-toothed cats. Full video on the channel! #whatif #science #fossils #animation",
+   "scenes": [
+    {
+     "id": "qx2",
+     "bg": "dusk",
+     "ground": 900,
+     "say": "There's a sticky trap in the middle of Los Angeles that caught mammoths.",
+     "cam": {
+      "z0": 1.06,
+      "z1": 1.0
+     },
+     "sfx": [
+      {
+       "at": "@sticky",
+       "name": "bubble",
+       "vol": 0.45
+      },
+      {
+       "at": "@mammoths",
+       "name": "thud",
+       "vol": 0.45
+      }
+     ],
+     "items": [
+      {
+       "type": "quicksand",
+       "x": 960,
+       "y": 900,
+       "w": 900,
+       "kind": "tar",
+       "in": 0
+      },
+      {
+       "type": "mammoth",
+       "x": 960,
+       "y": 960,
+       "size": 0.9,
+       "in": 0
+      },
+      {
+       "type": "quicksand",
+       "x": 960,
+       "y": 900,
+       "w": 900,
+       "kind": "tar",
+       "in": 0,
+       "front": true
+      },
+      {
+       "type": "text",
+       "text": "A TRAP FOR\nMAMMOTHS?!",
+       "font": "title",
+       "size": 100,
+       "color": "#ffd54a",
+       "outline": "#1f1d1a",
+       "x": 960,
+       "y": 260,
+       "in": "@mammoths"
+      }
+     ]
+    },
+    "q23",
+    "q24",
+    {
+     "id": "qo2",
+     "say": "Full video on the channel.",
+     "bg": "sky",
+     "ground": 900,
+     "hold": 0.6,
+     "items": [
+      {
+       "type": "guy",
+       "x": 960,
+       "y": 900,
+       "pose": "wave",
+       "face": "happy",
+       "in": 0
+      },
+      {
+       "type": "text",
+       "text": "FOLLOW FOR MORE\nWHAT-IFS",
+       "font": "title",
+       "size": 90,
+       "color": "#ffd54a",
+       "outline": "#1f1d1a",
+       "x": 960,
+       "y": 300,
+       "in": 0
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "thumb": {
+  "bg": "wild",
+  "items": [
+   {
+    "type": "tree",
+    "x": 230,
+    "y": 900
+   },
+   {
+    "type": "quicksand",
+    "x": 1000,
+    "y": 900,
+    "w": 1100,
+    "kind": "sand"
+   },
+   {
+    "type": "guy",
+    "x": 1000,
+    "y": 1075,
+    "pose": "scared",
+    "face": "scared"
+   },
+   {
+    "type": "quicksand",
+    "x": 1000,
+    "y": 900,
+    "w": 1100,
+    "kind": "sand",
+    "front": true
+   },
+   {
+    "type": "text",
+    "text": "STUCK IN\nQUICKSAND!",
+    "font": "title",
+    "size": 150,
+    "color": "#ffd54a",
+    "outline": "#1f1d1a",
+    "x": 960,
+    "y": 250
+   }
+  ]
+ },
+ "meta": {
+  "titles": [
+   "What If You Fell Into Quicksand?",
+   "Can Quicksand Really Swallow You? (Animated)",
+   "How to Escape Quicksand, Explained"
+  ],
+  "description": "What would really happen if you fell into quicksand?\n\nIn this animated what-if, we find out what quicksand actually is, why it grips your legs so tightly, whether it can swallow you whole, and the surprising, slow way to escape. Then we visit the real dangers: racing tides at Morecambe Bay and Mont-Saint-Michel, dry quicksand made in a lab, the Mars rover that got stuck in soft sand, the 2,400-year-old Tollund Man, the La Brea Tar Pits, giant sinkholes, a mud volcano and quick clay.\n\nChapters\n0:00 The ground turns soft\nThis is entertainment, not official safety advice. Follow local guidance near beaches, mudflats and tides. Numbers are rounded estimates.\n\nWould you know what to do if you got stuck in quicksand? Tell me in the comments!\n\n#whatif #quicksand #science #animation",
+  "tags": [
+   "what if",
+   "quicksand",
+   "how to escape quicksand",
+   "can quicksand kill you",
+   "tar pits",
+   "la brea",
+   "sinkhole",
+   "spirit rover",
+   "tollund man",
+   "bog",
+   "morecambe bay",
+   "mont saint michel",
+   "survival",
+   "stick figure animation",
+   "hypothetical"
+  ],
+  "short_title": "Hollywood got quicksand completely wrong 🏖️ #whatif #science",
+  "short_description": "Quicksand is about twice as dense as your body, so it can't swallow you whole. You'd float around your waist. Full video on the channel! #whatif #quicksand #science #animation",
+  "pinned_comment": "Fun fact: in the 1960s, almost 3% of all films showed someone sinking in quicksand. Would you know what to do if you got stuck? 🏖️👇"
+ }
+}

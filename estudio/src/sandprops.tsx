@@ -157,3 +157,40 @@ export const Clapper: PropFC = ({it, lt, k}) => {
     </g>
   );
 };
+
+// ---------------- rover de Marte (6 rodas, mastro com câmara, painel solar); (0,0) = chão ao centro.
+// size, dir, sink (px que as rodas estão enterradas), spin (rodas a girar, bool) ----------------
+export const Rover: PropFC = ({it, t, k}) => {
+  const s = num(it.size, 1);
+  const dir = num(it.dir, 1) < 0 ? -1 : 1;
+  const sink = num(it.sink, 0);
+  const spin = it.spin ? t * 400 : 0;
+  const wheel = (x: number, i: number) => (
+    <g key={i} transform={`translate(${x} ${-38 + sink})`}>
+      <RCircle cx={0} cy={0} d={76} o={SOLID('#455a64', {strokeWidth: 5})} k={k + i} />
+      <g transform={`rotate(${spin})`}>
+        {[0, 60, 120].map((a) => (
+          <line key={a} x1={0} y1={0} x2={30 * Math.cos((a * Math.PI) / 180)} y2={30 * Math.sin((a * Math.PI) / 180)} stroke="#b0bec5" strokeWidth={5} />
+        ))}
+      </g>
+      <circle cx={0} cy={0} r={8} fill="#b0bec5" />
+    </g>
+  );
+  return (
+    <g transform={`scale(${s * dir} ${s})`}>
+      <path d={`M -150 ${-38 + sink} L -60 ${-110 + sink} L 0 ${-38 + sink} M -60 ${-110 + sink} L 60 ${-110 + sink} L 150 ${-38 + sink}`} fill="none" stroke={INK} strokeWidth={7} strokeLinecap="round" />
+      {[-150, 0, 150].map((x, i) => wheel(x, i))}
+      <RRect x={-130} y={-190 + sink} w={260} h={80} o={SOLID('#eceff1', {strokeWidth: 5})} k={k + 4} />
+      <RRect x={-190} y={-210 + sink} w={300} h={22} o={SOLID('#3949ab', {strokeWidth: 4})} k={k + 5} />
+      {[-150, -90, -30, 30, 90].map((x) => (
+        <line key={x} x1={x} y1={-209 + sink} x2={x} y2={-189 + sink} stroke="#c5cae9" strokeWidth={3} />
+      ))}
+      <path d={`M 90 ${-190 + sink} L 90 ${-300 + sink}`} stroke={INK} strokeWidth={9} strokeLinecap="round" />
+      <RRect x={60} y={-345 + sink} w={80} h={46} o={SOLID('#cfd8dc', {strokeWidth: 4.5})} k={k + 6} />
+      <circle cx={122} cy={-322 + sink} r={11} fill={INK} />
+      <circle cx={126} cy={-326 + sink} r={4} fill="#ffffff" />
+      <path d={`M -100 ${-190 + sink} L -110 ${-270 + sink}`} stroke={INK} strokeWidth={5} strokeLinecap="round" />
+      <circle cx={-110} cy={-276 + sink} r={8} fill="#ffd54a" stroke={INK} strokeWidth={3} />
+    </g>
+  );
+};
