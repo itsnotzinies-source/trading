@@ -110,10 +110,10 @@
      "type": "text",
      "text": "NO SPACESUIT",
      "font": "title",
-     "size": 100,
+     "size": 90,
      "color": "#e53935",
      "outline": "#1f1d1a",
-     "x": 900,
+     "x": 430,
      "y": 160,
      "in": "@forgot",
      "out": "@spacesuit#2"
@@ -122,10 +122,10 @@
      "type": "text",
      "text": "NO SPACESUIT?!",
      "font": "title",
-     "size": 110,
+     "size": 90,
      "color": "#ffd54a",
      "outline": "#1f1d1a",
-     "x": 960,
+     "x": 430,
      "y": 160,
      "in": "@spacesuit#2"
     }
@@ -215,7 +215,7 @@
      "color": "#66bb6a",
      "outline": "#1f1d1a",
      "x": 960,
-     "y": 900,
+     "y": 760,
      "in": "@survive"
     }
    ]
@@ -798,7 +798,7 @@
      "size": 80,
      "color": "#ff7043",
      "outline": "#1f1d1a",
-     "x": 960,
+     "x": 1340,
      "y": 160,
      "in": "@backwards",
      "out": "@fifteen"
@@ -931,8 +931,8 @@
      "size": 56,
      "color": "#ff7043",
      "outline": "#1f1d1a",
-     "x": 700,
-     "y": 300,
+     "x": 1200,
+     "y": 420,
      "in": "@infrared"
     }
    ]
@@ -1106,7 +1106,7 @@
     {
      "type": "heart",
      "x": 1400,
-     "y": 480,
+     "y": 620,
      "in": "@heartbeat"
     },
     {
@@ -1509,7 +1509,7 @@
     {
      "type": "checklist",
      "x": 1350,
-     "y": 300,
+     "y": 560,
      "w": 560,
      "items": [
       "Air",
@@ -2581,7 +2581,7 @@
      "size": 64,
      "color": "#66bb6a",
      "outline": "#1f1d1a",
-     "x": 1450,
+     "x": 1300,
      "y": 200,
      "in": "@epoxy"
     }
