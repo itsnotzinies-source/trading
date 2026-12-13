@@ -21,6 +21,7 @@ import {Baleen, Boat, Humpback, Kayak, Krill, SpermWhale, Spout, Stomach} from '
 import {Coconut, Crab, Goat, Island, MsgBottle, Palm, Shelter, SolarStill} from './islandprops';
 import {AltChart, Debris, Tether} from './suitprops';
 import {Bat, Olm, Rope, Stalactites} from './caveprops';
+import {Camel, Dunes, Fennec, Hippo, Mirage, Pool, RockArt, Sandstorm, Scorpion} from './desertprops';
 import {Hail, Overpass, Radar, Siren, Supercell, Tornado, Trailer} from './tornadoprops';
 import {Anaconda, Canopy, Eel, Hammock, Jaguar, JungleTree, Macaw, Mosquitoes, NutPod, Piranha, River} from './jungleprops';
 
@@ -2278,6 +2279,7 @@ export const PROPS: Record<string, PropFC> = {
   altchart: AltChart, tether: Tether, debris: Debris,
   tornado: Tornado, supercell: Supercell, hail: Hail, radar: Radar, siren: Siren, trailer: Trailer, overpass: Overpass,
   stalactites: Stalactites, bat: Bat, olm: Olm, rope: Rope,
+  dunes: Dunes, camel: Camel, fennec: Fennec, mirage: Mirage, sandstorm: Sandstorm, scorpion: Scorpion, hippo: Hippo, rockart: RockArt, pool: Pool,
   jungletree: JungleTree, canopy: Canopy, river: River, piranha: Piranha, jaguar: Jaguar, anaconda: Anaconda, eel: Eel, hammock: Hammock, mosquitoes: Mosquitoes, macaw: Macaw, nutpod: NutPod,
   gasgiant: GasGiant,
   pluto: Pluto,
