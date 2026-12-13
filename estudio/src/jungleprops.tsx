@@ -181,7 +181,7 @@ export const Anaconda: PropFC = ({it, t, k}) => {
 // ---------------- enguia elétrica; (0,0) = centro. len, zap: faíscas à volta ----------------
 export const Eel: PropFC = ({it, t, k}) => {
   const len = num(it.len, 520);
-  const col = str(it.color, '#5d4037');
+  const col = str(it.color, '#5f6b45');
   const n = 18;
   const pts: [number, number][] = [];
   for (let i = 0; i <= n; i++) {
@@ -201,7 +201,8 @@ export const Eel: PropFC = ({it, t, k}) => {
       <path d={d} stroke={INK} strokeWidth={44} fill="none" strokeLinecap="round" />
       <path d={d} stroke={col} strokeWidth={36} fill="none" strokeLinecap="round" />
       <path d={pts.map(([x, y], i) => `${i ? 'L' : 'M'} ${x.toFixed(1)} ${(y + 12).toFixed(1)}`).join(' ')} stroke="#ffb74d" strokeWidth={8} fill="none" strokeLinecap="round" opacity={0.8} />
-      <circle cx={hx - 4} cy={hy - 6} r={5} fill={INK} />
+      <circle cx={hx - 2} cy={hy - 6} r={8} fill="#ffffff" stroke={INK} strokeWidth={2.5} />
+      <circle cx={hx - 4} cy={hy - 6} r={4} fill={INK} />
       <RLine x1={hx - 18} y1={hy + 8} x2={hx - 2} y2={hy + 10} o={{strokeWidth: 3}} k={k} />
     </g>
   );
