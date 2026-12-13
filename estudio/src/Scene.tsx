@@ -82,9 +82,11 @@ export const BG: Record<string, {top: string; bottom?: string; floor?: string; s
   snownight: {top: '#0f1938', bottom: '#2a3966', floor: '#c9d4e6', stars: true},
   jungle: {top: '#2f6b3f', bottom: '#9ccc80', floor: '#a5865a'},
   junglenight: {top: '#0d2015', bottom: '#1f3a26', floor: '#2e2416'},
+  cave: {top: '#2b2420', bottom: '#4a3d33', floor: '#5d4e40'},
+  cavelit: {top: '#4a3d33', bottom: '#7a6553', floor: '#8d7b68'},
 };
 
-const DARK = new Set(['night', 'space', 'underground', 'tdark', 'bluesunset', 'deep', 'abyss', 'moon', 'mercury', 'jupiterdeep', 'neptune', 'pluto', 'mantle', 'outercore', 'blood', 'brain', 'storm', 'highalt', 'snownight', 'junglenight']);
+const DARK = new Set(['night', 'space', 'underground', 'tdark', 'bluesunset', 'deep', 'abyss', 'moon', 'mercury', 'jupiterdeep', 'neptune', 'pluto', 'mantle', 'outercore', 'blood', 'brain', 'storm', 'highalt', 'snownight', 'junglenight', 'cave', 'cavelit']);
 
 function hash(s: string) {
   let h = 7;
