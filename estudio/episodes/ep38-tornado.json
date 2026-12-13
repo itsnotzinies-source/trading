@@ -241,7 +241,7 @@
      "color": "#ffd54a",
      "outline": "#1f1d1a",
      "x": 700,
-     "y": 330,
+     "y": 520,
      "in": "@four"
     }
    ]
@@ -468,11 +468,11 @@
      "type": "text",
      "text": "UPDRAFT TIPS IT UP",
      "font": "title",
-     "size": 70,
+     "size": 66,
      "color": "#ffd54a",
      "outline": "#1f1d1a",
-     "x": 960,
-     "y": 380,
+     "x": 1420,
+     "y": 560,
      "in": "@updraft"
     }
    ]
@@ -1032,8 +1032,8 @@
      "size": 110,
      "color": "#ffd54a",
      "outline": "#1f1d1a",
-     "x": 960,
-     "y": 160,
+     "x": 520,
+     "y": 170,
      "in": "@1925"
     },
     {
@@ -1044,7 +1044,7 @@
     },
     {
      "type": "tornado",
-     "x": 300,
+     "x": 1050,
      "y": 900,
      "h": 620,
      "debris": 8,
@@ -1052,11 +1052,11 @@
      "to": [
       {
        "at": "@Missouri",
-       "x": 300
+       "x": 1050
       },
       {
        "at": "@deadliest",
-       "x": 1600
+       "x": 1700
       }
      ]
     },
@@ -1067,10 +1067,11 @@
      "size": 90,
      "color": "#ff7043",
      "outline": "#1f1d1a",
-     "x": 960,
-     "y": 300,
+     "x": 520,
+     "y": 310,
      "in": "@three",
-     "out": "@more"
+     "out": "@more",
+     "exit": "none"
     },
     {
      "type": "text",
@@ -1079,8 +1080,8 @@
      "size": 70,
      "color": "#ffffff",
      "outline": "#1f1d1a",
-     "x": 960,
-     "y": 410,
+     "x": 520,
+     "y": 420,
      "in": "@hours",
      "out": "@more"
     },
@@ -1088,11 +1089,11 @@
      "type": "text",
      "text": "MORE THAN ONE?",
      "font": "title",
-     "size": 90,
+     "size": 80,
      "color": "#4fc3f7",
      "outline": "#1f1d1a",
-     "x": 960,
-     "y": 300,
+     "x": 520,
+     "y": 310,
      "in": "@more"
     }
    ]
@@ -1353,7 +1354,8 @@
      "x": 960,
      "y": 400,
      "in": "@Vivian",
-     "out": "@twenty"
+     "out": "@twenty",
+     "exit": "none"
     },
     {
      "type": "blob",
@@ -1373,7 +1375,8 @@
      "x": 960,
      "y": 400,
      "in": "@twenty",
-     "out": "@kilogram"
+     "out": "@kilogram",
+     "exit": "none"
     },
     {
      "type": "text",
@@ -1396,7 +1399,58 @@
    "cam": {
     "z0": 1.0,
     "z1": 1.06,
-    "shake": 6
+    "shake": [
+     {
+      "at": 0.0,
+      "dur": 2.5,
+      "amt": 6
+     },
+     {
+      "at": 2.5,
+      "dur": 2.5,
+      "amt": 6
+     },
+     {
+      "at": 5.0,
+      "dur": 2.5,
+      "amt": 6
+     },
+     {
+      "at": 7.5,
+      "dur": 2.5,
+      "amt": 6
+     },
+     {
+      "at": 10.0,
+      "dur": 2.5,
+      "amt": 6
+     },
+     {
+      "at": 12.5,
+      "dur": 2.5,
+      "amt": 6
+     },
+     {
+      "at": 15.0,
+      "dur": 2.5,
+      "amt": 6
+     },
+     {
+      "at": 17.5,
+      "dur": 2.5,
+      "amt": 6
+     },
+     {
+      "at": 20.0,
+      "dur": 2.5,
+      "amt": 6
+     },
+     {
+      "at": 22.5,
+      "dur": 2.5,
+      "amt": 6
+     }
+    ]
    },
    "sfx": [
     {
@@ -1713,7 +1767,58 @@
    "cam": {
     "z0": 1.04,
     "z1": 1.12,
-    "shake": 5
+    "shake": [
+     {
+      "at": 0.0,
+      "dur": 2.5,
+      "amt": 5
+     },
+     {
+      "at": 2.5,
+      "dur": 2.5,
+      "amt": 5
+     },
+     {
+      "at": 5.0,
+      "dur": 2.5,
+      "amt": 5
+     },
+     {
+      "at": 7.5,
+      "dur": 2.5,
+      "amt": 5
+     },
+     {
+      "at": 10.0,
+      "dur": 2.5,
+      "amt": 5
+     },
+     {
+      "at": 12.5,
+      "dur": 2.5,
+      "amt": 5
+     },
+     {
+      "at": 15.0,
+      "dur": 2.5,
+      "amt": 5
+     },
+     {
+      "at": 17.5,
+      "dur": 2.5,
+      "amt": 5
+     },
+     {
+      "at": 20.0,
+      "dur": 2.5,
+      "amt": 5
+     },
+     {
+      "at": 22.5,
+      "dur": 2.5,
+      "amt": 5
+     }
+    ]
    },
    "sfx": [
     {
@@ -2010,6 +2115,12 @@
      "y": 900,
      "s": 0.9,
      "in": "@shelter"
+    },
+    {
+     "type": "chair",
+     "x": 800,
+     "y": 900,
+     "in": 0
     },
     {
      "type": "guy",
@@ -3178,22 +3289,22 @@
      "type": "text",
      "text": "WOULD YOU CHASE ONE?",
      "font": "title",
-     "size": 80,
+     "size": 76,
      "color": "#ffd54a",
      "outline": "#1f1d1a",
-     "x": 900,
-     "y": 520,
+     "x": 760,
+     "y": 330,
      "in": "@storm"
     },
     {
      "type": "text",
      "text": "TELL ME IN THE COMMENTS",
      "font": "title",
-     "size": 56,
+     "size": 54,
      "color": "#ffffff",
      "outline": "#1f1d1a",
-     "x": 900,
-     "y": 640,
+     "x": 760,
+     "y": 425,
      "in": "@comments"
     }
    ]
@@ -3396,7 +3507,7 @@
    },
    {
     "type": "guy",
-    "x": 520,
+    "x": 175,
     "y": 900,
     "s": 1.1,
     "pose": "scared",
@@ -3409,7 +3520,7 @@
     "size": 90,
     "color": "#ffffff",
     "outline": "#1f1d1a",
-    "x": 620,
+    "x": 660,
     "y": 360
    },
    {
@@ -3419,7 +3530,7 @@
     "size": 170,
     "color": "#ffd54a",
     "outline": "#1f1d1a",
-    "x": 620,
+    "x": 660,
     "y": 500
    }
   ]
