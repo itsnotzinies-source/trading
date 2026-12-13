@@ -1086,6 +1086,112 @@
    ]
   },
   {
+   "id": "c09b",
+   "bg": "bedroom",
+   "ground": 900,
+   "say": "This isn't only a cave problem. Many people who are completely blind, with no light reaching the brain's clock at all, experience the same drift. Their sleep slowly slides around the clock, week after week. Doctors call it non-twenty-four-hour sleep-wake disorder. Light really is the master switch.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@cave",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@blind",
+     "name": "chime",
+     "vol": 0.4
+    },
+    {
+     "at": "@drift",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@slides",
+     "name": "clock",
+     "vol": 0.45
+    },
+    {
+     "at": "@Doctors",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@master",
+     "name": "sparkle",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "clock",
+     "x": 1350,
+     "y": 500,
+     "r": 150,
+     "h": 2,
+     "m": 0,
+     "spin": true,
+     "in": "@slides"
+    },
+    {
+     "type": "guy",
+     "x": 650,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@slides",
+       "pose": "lie",
+       "face": "asleep"
+      }
+     ],
+     "acc": [
+      "glasses"
+     ]
+    },
+    {
+     "type": "text",
+     "text": "NOT JUST IN CAVES",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 200,
+     "in": "@cave",
+     "out": "@slides"
+    },
+    {
+     "type": "text",
+     "text": "SLEEP SLIDES AROUND THE CLOCK",
+     "font": "title",
+     "size": 64,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 200,
+     "in": "@slides",
+     "out": "@master"
+    },
+    {
+     "type": "text",
+     "text": "LIGHT = MASTER SWITCH",
+     "font": "title",
+     "size": 80,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 200,
+     "in": "@master"
+    }
+   ]
+  },
+  {
    "id": "c10",
    "bg": "cavelit",
    "ground": 900,

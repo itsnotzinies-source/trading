@@ -1385,6 +1385,102 @@
    ]
   },
   {
+   "id": "s13b",
+   "bg": "desertnight",
+   "ground": 900,
+   "say": "But look up. With no city lights and dry, clear air, the Sahara has some of the darkest night skies on Earth, and the Milky Way stretches from horizon to horizon. If you can find the North Star, you can keep walking in a straight line at night, instead of going in circles.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@look",
+     "name": "chime",
+     "vol": 0.4
+    },
+    {
+     "at": "@darkest",
+     "name": "magic",
+     "vol": 0.4
+    },
+    {
+     "at": "@Milky",
+     "name": "sparkle",
+     "vol": 0.5
+    },
+    {
+     "at": "@North",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@straight",
+     "name": "swish",
+     "vol": 0.4
+    },
+    {
+     "at": "@circles",
+     "name": "boing",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "stars",
+     "x": 960,
+     "y": 300,
+     "w": 1900,
+     "h": 520,
+     "n": 120,
+     "color": "#ffffff",
+     "in": 0
+    },
+    {
+     "type": "galaxy",
+     "x": 960,
+     "y": 260,
+     "s": 0.9,
+     "in": "@Milky"
+    },
+    {
+     "type": "dunes",
+     "x": 0,
+     "y": 640,
+     "h": 300,
+     "in": 0,
+     "color": "#a88a5c"
+    },
+    {
+     "type": "burst",
+     "x": 1500,
+     "y": 160,
+     "r": 30,
+     "color": "#ffd54a",
+     "in": "@North"
+    },
+    {
+     "type": "text",
+     "text": "NORTH STAR",
+     "font": "title",
+     "size": 70,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1500,
+     "y": 260,
+     "in": "@North"
+    },
+    {
+     "type": "guy",
+     "x": 600,
+     "y": 900,
+     "pose": "pointUp",
+     "face": "wow",
+     "shirt": "#f5f5f5"
+    }
+   ]
+  },
+  {
    "id": "s14",
    "bg": "desert",
    "ground": 900,
@@ -2539,6 +2635,92 @@
       }
      ],
      "shirt": "#f5f5f5"
+    }
+   ]
+  },
+  {
+   "id": "s24b",
+   "bg": "desert",
+   "ground": 900,
+   "say": "And the dunes themselves are on the move. Pushed by the wind, grain by grain, some dunes creep forward by tens of meters every year, slowly burying roads, fields, and sometimes even whole villages in their path.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@move",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@wind",
+     "name": "swish",
+     "vol": 0.45
+    },
+    {
+     "at": "@tens",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@burying",
+     "name": "rumble",
+     "vol": 0.4
+    },
+    {
+     "at": "@villages",
+     "name": "wrong",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "dunes",
+     "x": 0,
+     "y": 560,
+     "h": 340,
+     "in": 0,
+     "to": [
+      {
+       "at": "@move",
+       "x": 0
+      },
+      {
+       "at": "@villages+1",
+       "x": -260
+      }
+     ]
+    },
+    {
+     "type": "house",
+     "x": 1500,
+     "y": 900,
+     "s": 0.7,
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "MOVING DUNES",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 700,
+     "y": 300,
+     "in": "@move",
+     "out": "@tens"
+    },
+    {
+     "type": "text",
+     "text": "TENS OF METERS A YEAR",
+     "font": "title",
+     "size": 80,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 700,
+     "y": 300,
+     "in": "@tens"
     }
    ]
   },

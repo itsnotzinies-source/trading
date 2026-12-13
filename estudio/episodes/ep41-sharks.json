@@ -2333,6 +2333,93 @@
    ]
   },
   {
+   "id": "h25b",
+   "bg": "deep",
+   "say": "Some sharks are just plain weird. The cookiecutter shark is only about half a meter long, but it bites round, cookie-shaped plugs of flesh out of whales, dolphins and big fish. It once even took bites out of the rubber covers on submarines.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "sfx": [
+    {
+     "at": "@weird",
+     "name": "magic",
+     "vol": 0.4
+    },
+    {
+     "at": "@cookiecutter",
+     "name": "pop",
+     "vol": 0.45
+    },
+    {
+     "at": "@half",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@plugs",
+     "name": "snap",
+     "vol": 0.45
+    },
+    {
+     "at": "@submarines",
+     "name": "boing",
+     "vol": 0.5
+    }
+   ],
+   "items": [
+    {
+     "type": "shark",
+     "x": 800,
+     "y": 600,
+     "in": 0,
+     "size": 0.35,
+     "color": "#6d6258"
+    },
+    {
+     "type": "sub",
+     "x": 1350,
+     "y": 560,
+     "in": "@submarines"
+    },
+    {
+     "type": "text",
+     "text": "COOKIECUTTER SHARK",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@cookiecutter",
+     "out": "@plugs"
+    },
+    {
+     "type": "text",
+     "text": "COOKIE-SHAPED BITES",
+     "font": "title",
+     "size": 90,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@plugs",
+     "out": "@submarines"
+    },
+    {
+     "type": "text",
+     "text": "EVEN SUBMARINES!",
+     "font": "title",
+     "size": 100,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@submarines"
+    }
+   ]
+  },
+  {
    "id": "h26",
    "bg": "deep",
    "say": "And in the freezing Arctic lives the Greenland shark. It swims at about one kilometer per hour, and scientists estimate it may live for around four hundred years, longer than any other known animal with a backbone. Some alive today may have been born before the United States existed.",
@@ -2425,6 +2512,101 @@
      "x": 960,
      "y": 200,
      "in": "@existed"
+    }
+   ]
+  },
+  {
+   "id": "h26b",
+   "bg": "deep",
+   "say": "And millions of years ago, the oceans had something far bigger: megalodon. Scientists estimate it grew to around fifteen meters or more, with teeth bigger than your hand. It died out around three and a half million years ago, so you'd never meet one, no matter what the movies say.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@millions",
+     "name": "rumble",
+     "vol": 0.4
+    },
+    {
+     "at": "@megalodon",
+     "name": "drumroll",
+     "vol": 0.45
+    },
+    {
+     "at": "@fifteen",
+     "name": "ding",
+     "vol": 0.5
+    },
+    {
+     "at": "@teeth",
+     "name": "snap",
+     "vol": 0.45
+    },
+    {
+     "at": "@died",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@movies",
+     "name": "boing",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "shark",
+     "x": 1050,
+     "y": 620,
+     "in": 0,
+     "size": 2.6,
+     "color": "#546e7a",
+     "bite": 0.3
+    },
+    {
+     "type": "guy",
+     "x": 300,
+     "y": 680,
+     "pose": "float",
+     "face": "shock",
+     "s": 0.5
+    },
+    {
+     "type": "text",
+     "text": "MEGALODON",
+     "font": "title",
+     "size": 110,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 160,
+     "in": "@megalodon",
+     "out": "@fifteen"
+    },
+    {
+     "type": "text",
+     "text": "~15 M OR MORE",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 160,
+     "in": "@fifteen",
+     "out": "@died"
+    },
+    {
+     "type": "text",
+     "text": "EXTINCT FOR 3.5 MILLION YEARS",
+     "font": "title",
+     "size": 64,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 160,
+     "in": "@died"
     }
    ]
   },
