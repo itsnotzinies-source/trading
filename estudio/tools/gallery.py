@@ -33,7 +33,7 @@ ONLY = set(sys.argv[1].split(',')) if len(sys.argv) > 1 else None
 BUSY = rendering()  # episódios a renderizar agora: não se mexe nos ficheiros deles
 # A galeria tem um limite de 256 MiB no total: cada pré-visualização tem um orçamento fixo de bytes.
 # Os ficheiros HD para publicar seguem pela conversa; aqui ficam só versões leves para ver no telemóvel.
-LONG_BUDGET, LONG_CLIP = 2.6e6, 60   # vídeo longo: o primeiro minuto, 960x540
+LONG_BUDGET, LONG_CLIP = 1.35e6, 30  # vídeo longo: os primeiros 30 segundos, 960x540 (cabem ~50 episódios nos 256 MB)
 SHORT_BUDGET = 1.75e6                # Short inteiro, 540x960
 TOTAL_LIMIT = 256 * 2**20
 QV = 'v3'                            # muda isto para refazer todas as pré-visualizações

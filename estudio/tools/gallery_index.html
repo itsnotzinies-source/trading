@@ -117,7 +117,7 @@ details summary{cursor:pointer;font-weight:800;min-height:32px}
   <div class="wrap">
     <div>
       <h1>Estúdio Beanie Ponders</h1>
-      <p style="margin:6px 0 0;font-weight:700">Aqui vês versões leves para rever no telemóvel: o primeiro minuto de cada vídeo longo e os Shorts inteiros. A galeria só aceita 256 MB no total, por isso estão comprimidas. Publica sempre os ficheiros HD (1440p os longos, 1080x1920 os Shorts), que seguiram na conversa com o dia no nome: D01_12dez_…_HD.mp4.</p>
+      <p style="margin:6px 0 0;font-weight:700">Aqui vês versões leves para rever no telemóvel: os primeiros 30 segundos de cada vídeo longo e os Shorts inteiros. A galeria só aceita 256 MB no total, por isso estão comprimidas. Publica sempre os ficheiros HD (1440p os longos, 1080x1920 os Shorts), que seguiram na conversa com o dia no nome: D01_12dez_…_HD.mp4.</p>
     </div>
     <div class="stats" id="stats"></div>
   </div>
@@ -331,7 +331,7 @@ const render = ({eps, calendar}) => {
     <div class="grid">
       <div>
         <div class="player">${e.preview === false ? `<img src="media/${esc(e.id)}_thumb.jpg" alt="Miniatura do episódio ${i + 1}; a pré-visualização ainda está a ser preparada">` : `<video controls preload="none" playsinline poster="media/${esc(e.id)}_thumb.jpg" src="media/${esc(e.id)}.mp4"></video>`}</div>
-        <p class="note">${e.preview === false ? 'Pré-visualização a caminho. O ficheiro HD para publicar segue na conversa.' : 'Pré-visualização: o primeiro minuto, em versão leve. O vídeo completo em HD segue na conversa.'}</p>
+        <p class="note">${e.preview === false ? 'Pré-visualização a caminho. O ficheiro HD para publicar segue na conversa.' : 'Pré-visualização: os primeiros 30 segundos, em versão leve. O vídeo completo em HD segue na conversa.'}</p>
         <div class="box"><div class="row"><h3>Títulos (escolhe um)</h3></div>
           <ul class="titles">${e.titles.map((t) => `<li><span>${esc(t)}</span>${copyBtn(t)}</li>`).join('')}</ul></div>
         <div class="box"><div class="row"><h3>Descrição</h3>${copyBtn(e.description)}</div><p class="txt">${esc(e.description)}</p></div>
