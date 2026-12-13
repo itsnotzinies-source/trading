@@ -1,0 +1,2939 @@
+{
+ "id": "ep41-sharks",
+ "title": "What If You Fell Into Water Full of Sharks?",
+ "voice": "am_michael",
+ "speed": 1.05,
+ "accent": "#29b6f6",
+ "captions": "long",
+ "music": {
+  "mood": "tense",
+  "seed": 341,
+  "vol": 0.07
+ },
+ "scenes": [
+  {
+   "id": "h01",
+   "bg": "beach",
+   "ground": 900,
+   "say": "You slip off the side of a boat and splash into the open ocean. You come up gasping, and then you see it: a dark fin, slicing through the water, heading your way. What if you fell into water full of sharks?",
+   "cam": {
+    "z0": 1.1,
+    "z1": 1.0
+   },
+   "sfx": [
+    {
+     "at": "@slip",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@splash",
+     "name": "splash",
+     "vol": 0.6
+    },
+    {
+     "at": "@gasping",
+     "name": "bubble",
+     "vol": 0.45
+    },
+    {
+     "at": "@slicing",
+     "name": "swish",
+     "vol": 0.45
+    },
+    {
+     "at": "@sharks",
+     "name": "drumroll",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "boat",
+     "x": 400,
+     "y": 640,
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 800,
+     "y": 780,
+     "pose": "scared",
+     "face": "shock",
+     "keys": [
+      {
+       "at": "@fin",
+       "pose": "scared",
+       "face": "scared"
+      }
+     ]
+    },
+    {
+     "type": "sea",
+     "x": 960,
+     "y": 620,
+     "in": 0
+    },
+    {
+     "type": "fin",
+     "x": 1800,
+     "y": 622,
+     "in": "@fin",
+     "to": [
+      {
+       "at": "@fin",
+       "x": 1800
+      },
+      {
+       "at": "@sharks+1",
+       "x": 1250
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "A FIN!",
+     "font": "title",
+     "size": 120,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1250,
+     "y": 300,
+     "in": "@fin",
+     "out": "@sharks"
+    },
+    {
+     "type": "text",
+     "text": "WATER FULL OF SHARKS",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1100,
+     "y": 300,
+     "in": "@sharks"
+    }
+   ]
+  },
+  {
+   "id": "h02",
+   "bg": "ocean",
+   "say": "Before you panic, we'll look at the real odds, how sharks find you, and exactly what experts say you should do. We'll meet a man who survived a great white, and a shark that might live for four hundred years.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@panic",
+     "name": "heartbeat",
+     "vol": 0.4
+    },
+    {
+     "at": "@odds",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@experts",
+     "name": "chime",
+     "vol": 0.4
+    },
+    {
+     "at": "@survived",
+     "name": "cheer",
+     "vol": 0.4
+    },
+    {
+     "at": "@four",
+     "name": "drumroll",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "shark",
+     "x": 1300,
+     "y": 600,
+     "in": 0,
+     "size": 1.1,
+     "swim": true
+    },
+    {
+     "type": "text",
+     "text": "THE REAL ODDS",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 220,
+     "in": "@odds",
+     "out": "@survived"
+    },
+    {
+     "type": "text",
+     "text": "WHAT TO DO",
+     "font": "title",
+     "size": 80,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 340,
+     "in": "@experts",
+     "out": "@survived"
+    },
+    {
+     "type": "text",
+     "text": "SURVIVED A GREAT WHITE",
+     "font": "title",
+     "size": 80,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 220,
+     "in": "@survived",
+     "out": "@four"
+    },
+    {
+     "type": "text",
+     "text": "400 YEARS OLD?!",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 220,
+     "in": "@four"
+    },
+    {
+     "type": "guy",
+     "x": 500,
+     "y": 700,
+     "pose": "float",
+     "face": "worried"
+    }
+   ]
+  },
+  {
+   "id": "h03",
+   "bg": "ocean",
+   "say": "First, the good news. There are more than five hundred species of sharks, and most of them are no danger to people at all. Some are tiny, like the dwarf lanternshark, which could fit in your hand. Only a handful of species are behind most serious bites.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@good",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@five",
+     "name": "ding",
+     "vol": 0.5
+    },
+    {
+     "at": "@danger",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@tiny",
+     "name": "boing",
+     "vol": 0.45
+    },
+    {
+     "at": "@hand",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@handful",
+     "name": "chime",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "bignum",
+     "x": 960,
+     "y": 300,
+     "value": 500,
+     "suffix": "+ species",
+     "size": 110,
+     "color": "#ffd54a",
+     "count": true,
+     "in": "@five",
+     "out": "@tiny"
+    },
+    {
+     "type": "shark",
+     "x": 600,
+     "y": 650,
+     "in": 0,
+     "size": 0.6,
+     "color": "#90a4ae"
+    },
+    {
+     "type": "shark",
+     "x": 1350,
+     "y": 520,
+     "in": 0,
+     "size": 0.4,
+     "color": "#a1887f",
+     "dir": -1
+    },
+    {
+     "type": "shark",
+     "x": 1050,
+     "y": 780,
+     "in": "@tiny",
+     "size": 0.12,
+     "color": "#455a64"
+    },
+    {
+     "type": "text",
+     "text": "SOME FIT IN YOUR HAND",
+     "font": "title",
+     "size": 80,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 300,
+     "in": "@tiny",
+     "out": "@handful"
+    },
+    {
+     "type": "text",
+     "text": "ONLY A FEW ARE DANGEROUS",
+     "font": "title",
+     "size": 80,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 300,
+     "in": "@handful"
+    }
+   ]
+  },
+  {
+   "id": "h04",
+   "bg": "paper",
+   "say": "Around the world, there are usually about seventy unprovoked shark bites a year, and fewer than ten deaths. In the United States, lightning kills far more people every year than sharks do. Your drive to the beach is much more dangerous than the swim.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@seventy",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@ten",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@lightning",
+     "name": "thud",
+     "vol": 0.5
+    },
+    {
+     "at": "@drive",
+     "name": "honk",
+     "vol": 0.45
+    },
+    {
+     "at": "@dangerous",
+     "name": "wrong",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "bignum",
+     "x": 600,
+     "y": 420,
+     "value": 70,
+     "prefix": "~",
+     "size": 130,
+     "color": "#ff7043",
+     "count": true,
+     "label": "BITES A YEAR",
+     "in": "@seventy"
+    },
+    {
+     "type": "bignum",
+     "x": 1350,
+     "y": 420,
+     "value": 10,
+     "prefix": "<",
+     "size": 130,
+     "color": "#e53935",
+     "label": "DEATHS",
+     "in": "@ten"
+    },
+    {
+     "type": "lightning",
+     "x": 960,
+     "y": 0,
+     "h": 360,
+     "in": "@lightning",
+     "out": "@drive"
+    },
+    {
+     "type": "text",
+     "text": "LIGHTNING KILLS MORE",
+     "font": "title",
+     "size": 80,
+     "color": "#1f1d1a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 720,
+     "in": "@lightning",
+     "out": "@drive"
+    },
+    {
+     "type": "car",
+     "x": 960,
+     "y": 800,
+     "moving": true,
+     "in": "@drive"
+    },
+    {
+     "type": "text",
+     "text": "THE DRIVE IS RISKIER",
+     "font": "title",
+     "size": 80,
+     "color": "#1f1d1a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 650,
+     "in": "@dangerous"
+    }
+   ]
+  },
+  {
+   "id": "h05",
+   "bg": "ocean",
+   "say": "Now flip it around. Every year, people kill tens of millions of sharks, possibly around a hundred million, mostly through fishing. Some species have lost most of their numbers. If anything, sharks have far more reason to be afraid of us.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@flip",
+     "name": "swish",
+     "vol": 0.4
+    },
+    {
+     "at": "@tens",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@hundred",
+     "name": "alarm",
+     "vol": 0.4
+    },
+    {
+     "at": "@fishing",
+     "name": "splash",
+     "vol": 0.4
+    },
+    {
+     "at": "@lost",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@afraid",
+     "name": "boing",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "bignum",
+     "x": 960,
+     "y": 300,
+     "value": 100,
+     "prefix": "~",
+     "suffix": " million",
+     "size": 120,
+     "color": "#e53935",
+     "count": true,
+     "label": "SHARKS KILLED A YEAR",
+     "in": "@hundred",
+     "out": "@afraid"
+    },
+    {
+     "type": "shark",
+     "x": 1350,
+     "y": 700,
+     "in": 0,
+     "size": 0.8,
+     "dir": -1
+    },
+    {
+     "type": "guy",
+     "x": 550,
+     "y": 820,
+     "pose": "shrug",
+     "face": "sad",
+     "keys": [
+      {
+       "at": "@afraid",
+       "pose": "point",
+       "face": "neutral"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "WHO SHOULD BE SCARED?",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 300,
+     "in": "@afraid"
+    }
+   ]
+  },
+  {
+   "id": "h06",
+   "bg": "deep",
+   "say": "Sharks have been around for an incredibly long time, more than four hundred million years. That means sharks were swimming in the oceans before there were trees on land, and they survived every mass extinction since, including the one that wiped out the dinosaurs.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@long",
+     "name": "clock",
+     "vol": 0.4
+    },
+    {
+     "at": "@four",
+     "name": "ding",
+     "vol": 0.5
+    },
+    {
+     "at": "@trees",
+     "name": "pop",
+     "vol": 0.45
+    },
+    {
+     "at": "@extinction",
+     "name": "rumble",
+     "vol": 0.45
+    },
+    {
+     "at": "@dinosaurs",
+     "name": "boing",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "shark",
+     "x": 960,
+     "y": 600,
+     "in": 0,
+     "size": 1.2
+    },
+    {
+     "type": "text",
+     "text": "400+ MILLION YEARS",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 220,
+     "in": "@four",
+     "out": "@trees"
+    },
+    {
+     "type": "text",
+     "text": "OLDER THAN TREES",
+     "font": "title",
+     "size": 100,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 220,
+     "in": "@trees",
+     "out": "@extinction"
+    },
+    {
+     "type": "text",
+     "text": "SURVIVED THE DINOSAUR KILLER",
+     "font": "title",
+     "size": 70,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 220,
+     "in": "@dinosaurs"
+    }
+   ]
+  },
+  {
+   "id": "h07",
+   "bg": "ocean",
+   "say": "So how would a shark even find you? First, smell. Sharks can pick up tiny traces of blood and other chemicals in the water, and follow the scent from hundreds of meters away. Water flows through their nostrils, which they use only for smelling, not breathing.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "sfx": [
+    {
+     "at": "@smell",
+     "name": "sparkle",
+     "vol": 0.45
+    },
+    {
+     "at": "@tiny",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@hundreds",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@nostrils",
+     "name": "bubble",
+     "vol": 0.4
+    },
+    {
+     "at": "@breathing",
+     "name": "wrong",
+     "vol": 0.35
+    }
+   ],
+   "items": [
+    {
+     "type": "shark",
+     "x": 1300,
+     "y": 600,
+     "in": 0,
+     "size": 1.1,
+     "dir": -1
+    },
+    {
+     "type": "blob",
+     "x": 450,
+     "y": 600,
+     "r": 120,
+     "color": "#e57373",
+     "opacity": 0.35,
+     "in": "@tiny"
+    },
+    {
+     "type": "arrow",
+     "x": 600,
+     "y": 560,
+     "x2": 450,
+     "y2": 0,
+     "color": "#e57373",
+     "in": "@hundreds"
+    },
+    {
+     "type": "text",
+     "text": "SUPER SMELL",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 220,
+     "in": "@smell",
+     "out": "@hundreds"
+    },
+    {
+     "type": "text",
+     "text": "HUNDREDS OF METERS",
+     "font": "title",
+     "size": 90,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 220,
+     "in": "@hundreds",
+     "out": "@nostrils"
+    },
+    {
+     "type": "text",
+     "text": "NOSTRILS: SMELL ONLY",
+     "font": "title",
+     "size": 80,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 220,
+     "in": "@nostrils"
+    }
+   ]
+  },
+  {
+   "id": "h08",
+   "bg": "ocean",
+   "say": "Second, vibrations. Along each side of a shark's body runs a line of sensors that feel movement in the water. Splashing, kicking and thrashing send out pressure waves that sound a lot like an injured fish, which is exactly what a hungry shark is looking for.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@vibrations",
+     "name": "rumble",
+     "vol": 0.4
+    },
+    {
+     "at": "@sensors",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@Splashing",
+     "name": "splash",
+     "vol": 0.5
+    },
+    {
+     "at": "@thrashing",
+     "name": "splash",
+     "vol": 0.5
+    },
+    {
+     "at": "@injured",
+     "name": "wrong",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "shark",
+     "x": 1300,
+     "y": 640,
+     "in": 0,
+     "size": 1.1,
+     "dir": -1
+    },
+    {
+     "type": "wifi",
+     "x": 700,
+     "y": 400,
+     "in": "@Splashing"
+    },
+    {
+     "type": "guy",
+     "x": 600,
+     "y": 560,
+     "pose": "float",
+     "face": "scared",
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "FEELS VIBRATIONS",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@vibrations",
+     "out": "@Splashing"
+    },
+    {
+     "type": "text",
+     "text": "SPLASHING = INJURED FISH",
+     "font": "title",
+     "size": 80,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@injured"
+    }
+   ]
+  },
+  {
+   "id": "h09",
+   "bg": "ocean",
+   "say": "Third, and strangest of all, electricity. Every living thing gives off tiny electric signals when its muscles move. Sharks have special pores on their snouts that can sense them, even a heartbeat. Hammerheads sweep the seafloor like metal detectors to find fish hiding in the sand.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "sfx": [
+    {
+     "at": "@electric",
+     "name": "glitch",
+     "vol": 0.45
+    },
+    {
+     "at": "@pores",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@heartbeat",
+     "name": "heartbeat",
+     "vol": 0.5
+    },
+    {
+     "at": "@Hammerheads",
+     "name": "boing",
+     "vol": 0.4
+    },
+    {
+     "at": "@detectors",
+     "name": "tick",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "efield",
+     "x": 700,
+     "y": 560,
+     "r": 240,
+     "in": "@electric"
+    },
+    {
+     "type": "heart",
+     "x": 700,
+     "y": 560,
+     "s": 0.35,
+     "in": "@heartbeat"
+    },
+    {
+     "type": "shark",
+     "x": 1350,
+     "y": 620,
+     "in": 0,
+     "size": 1.0,
+     "dir": -1
+    },
+    {
+     "type": "text",
+     "text": "SENSES ELECTRICITY",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@electricity",
+     "out": "@heartbeat"
+    },
+    {
+     "type": "text",
+     "text": "EVEN A HEARTBEAT",
+     "font": "title",
+     "size": 90,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@heartbeat",
+     "out": "@Hammerheads"
+    },
+    {
+     "type": "text",
+     "text": "LIVING METAL DETECTORS",
+     "font": "title",
+     "size": 80,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@detectors"
+    }
+   ]
+  },
+  {
+   "id": "h10",
+   "bg": "ocean",
+   "say": "And sharks see well in dim light, especially when looking up toward the bright surface. Many big sharks hunt by attacking from below, where their prey shows up as a dark shape against the sky. And that turns out to be important for us.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@dim",
+     "name": "chime",
+     "vol": 0.35
+    },
+    {
+     "at": "@up",
+     "name": "whooshup",
+     "vol": 0.4
+    },
+    {
+     "at": "@dark",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@important",
+     "name": "ding",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "shark",
+     "x": 800,
+     "y": 860,
+     "in": 0,
+     "size": 0.9,
+     "rot": -15
+    },
+    {
+     "type": "seal",
+     "x": 1200,
+     "y": 180,
+     "swim": true,
+     "in": 0
+    },
+    {
+     "type": "arrow",
+     "x": 900,
+     "y": 760,
+     "x2": 250,
+     "y2": -480,
+     "color": "#ffd54a",
+     "in": "@below"
+    },
+    {
+     "type": "text",
+     "text": "ATTACKS FROM BELOW",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 500,
+     "in": "@below",
+     "out": "@important"
+    },
+    {
+     "type": "text",
+     "text": "SILHOUETTE = TARGET",
+     "font": "title",
+     "size": 90,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 500,
+     "in": "@dark"
+    }
+   ]
+  },
+  {
+   "id": "h11",
+   "bg": "ocean",
+   "say": "Here's why. From below, a surfer lying on a board, paddling with arms and legs dangling, looks a lot like a seal or a sea lion, which is exactly what a great white hunts. Many experts think a lot of bites are simply cases of mistaken identity.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@surfer",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@paddling",
+     "name": "splash",
+     "vol": 0.35
+    },
+    {
+     "at": "@seal",
+     "name": "boing",
+     "vol": 0.45
+    },
+    {
+     "at": "@mistaken",
+     "name": "wrong",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "surfboard",
+     "x": 650,
+     "y": 200,
+     "in": "@surfer"
+    },
+    {
+     "type": "guy",
+     "x": 650,
+     "y": 230,
+     "pose": "float",
+     "face": "happy",
+     "rot": 90,
+     "s": 0.7,
+     "in": "@surfer"
+    },
+    {
+     "type": "seal",
+     "x": 1350,
+     "y": 200,
+     "swim": true,
+     "in": "@seal"
+    },
+    {
+     "type": "text",
+     "text": "=",
+     "font": "title",
+     "size": 120,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1000,
+     "y": 210,
+     "in": "@seal"
+    },
+    {
+     "type": "shark",
+     "x": 960,
+     "y": 800,
+     "in": "@great",
+     "size": 0.9,
+     "rot": -10
+    },
+    {
+     "type": "text",
+     "text": "MISTAKEN IDENTITY",
+     "font": "title",
+     "size": 100,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 520,
+     "in": "@mistaken"
+    }
+   ]
+  },
+  {
+   "id": "h12",
+   "bg": "ocean",
+   "say": "In many cases, the shark bites once, realizes you're not what it was looking for, and swims away. People are mostly bone and not much fat, compared to a blubbery seal. Sadly, with a shark that big, even a single exploratory bite can be very serious.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@once",
+     "name": "thud",
+     "vol": 0.45
+    },
+    {
+     "at": "@realizes",
+     "name": "think",
+     "vol": 0.4
+    },
+    {
+     "at": "@away",
+     "name": "whoosh",
+     "vol": 0.45
+    },
+    {
+     "at": "@bone",
+     "name": "knock",
+     "vol": 0.4
+    },
+    {
+     "at": "@blubbery",
+     "name": "boing",
+     "vol": 0.4
+    },
+    {
+     "at": "@serious",
+     "name": "alarm",
+     "vol": 0.35
+    }
+   ],
+   "items": [
+    {
+     "type": "shark",
+     "x": 1000,
+     "y": 600,
+     "in": 0,
+     "size": 1.0,
+     "to": [
+      {
+       "at": "@away",
+       "x": 1000
+      },
+      {
+       "at": "@bone",
+       "x": 2300
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "ONE BITE...",
+     "font": "title",
+     "size": 100,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 220,
+     "in": "@once",
+     "out": "@realizes"
+    },
+    {
+     "type": "text",
+     "text": "\"NOT A SEAL\"",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 220,
+     "in": "@realizes",
+     "out": "@bone"
+    },
+    {
+     "type": "bone",
+     "x": 700,
+     "y": 620,
+     "in": "@bone",
+     "out": "@serious"
+    },
+    {
+     "type": "seal",
+     "x": 1250,
+     "y": 620,
+     "size": 1.2,
+     "in": "@blubbery",
+     "out": "@serious"
+    },
+    {
+     "type": "text",
+     "text": "STILL VERY DANGEROUS",
+     "font": "title",
+     "size": 90,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 220,
+     "in": "@serious"
+    }
+   ]
+  },
+  {
+   "id": "h13",
+   "bg": "beach",
+   "ground": 900,
+   "say": "So, you're in the water and there's a shark nearby. What do you do? Step one: stay as calm as you can. Don't thrash or splash. Remember, frantic movement is exactly the signal that attracts sharks. Slow, steady movements are your friend.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@one",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@calm",
+     "name": "chime",
+     "vol": 0.45
+    },
+    {
+     "at": "@thrash",
+     "name": "splash",
+     "vol": 0.5
+    },
+    {
+     "at": "@attracts",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@friend",
+     "name": "ding",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "guy",
+     "x": 700,
+     "y": 780,
+     "pose": "scared",
+     "face": "scared",
+     "keys": [
+      {
+       "at": "@calm",
+       "pose": "stand",
+       "face": "determined"
+      }
+     ]
+    },
+    {
+     "type": "sea",
+     "x": 960,
+     "y": 620,
+     "in": 0
+    },
+    {
+     "type": "fin",
+     "x": 1400,
+     "y": 622,
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "STEP 1: STAY CALM",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 280,
+     "in": "@one",
+     "out": "@thrash"
+    },
+    {
+     "type": "text",
+     "text": "NO SPLASHING",
+     "font": "title",
+     "size": 100,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 280,
+     "in": "@thrash",
+     "out": "@friend"
+    },
+    {
+     "type": "text",
+     "text": "SLOW & STEADY",
+     "font": "title",
+     "size": 100,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 280,
+     "in": "@friend"
+    }
+   ]
+  },
+  {
+   "id": "h14",
+   "bg": "ocean",
+   "say": "Step two: keep your eyes on the shark, and turn to face it. Many sharks prefer surprise attacks, and an animal that's watching them is a much less appealing target. If you can, put your back against something, like a reef or a boat, so it can't come from behind.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@two",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@eyes",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@face",
+     "name": "chime",
+     "vol": 0.4
+    },
+    {
+     "at": "@surprise",
+     "name": "boing",
+     "vol": 0.4
+    },
+    {
+     "at": "@appealing",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@behind",
+     "name": "whoosh",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "coral",
+     "x": 400,
+     "y": 960,
+     "in": "@back"
+    },
+    {
+     "type": "guy",
+     "x": 560,
+     "y": 760,
+     "pose": "stand",
+     "face": "determined",
+     "dir": 1
+    },
+    {
+     "type": "shark",
+     "x": 1350,
+     "y": 560,
+     "in": 0,
+     "size": 0.9,
+     "dir": -1
+    },
+    {
+     "type": "text",
+     "text": "STEP 2: FACE IT",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@two",
+     "out": "@surprise"
+    },
+    {
+     "type": "text",
+     "text": "NO SURPRISE = LESS INTEREST",
+     "font": "title",
+     "size": 70,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@appealing",
+     "out": "@behind"
+    },
+    {
+     "type": "text",
+     "text": "PROTECT YOUR BACK",
+     "font": "title",
+     "size": 90,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@behind"
+    }
+   ]
+  },
+  {
+   "id": "h15",
+   "bg": "beach",
+   "ground": 900,
+   "say": "Step three: back away slowly toward the boat or the shore, without turning your back. Don't make a sudden dash. When you reach the boat, climb out smoothly and quickly, because the moment you leave the water can be a vulnerable one.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@three",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@slowly",
+     "name": "swish",
+     "vol": 0.35
+    },
+    {
+     "at": "@dash",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@climb",
+     "name": "whooshup",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "boat",
+     "x": 400,
+     "y": 640,
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 1000,
+     "y": 780,
+     "pose": "stand",
+     "face": "determined",
+     "keys": [
+      {
+       "at": "@climb",
+       "pose": "cheer",
+       "face": "happy"
+      }
+     ],
+     "to": [
+      {
+       "at": "@slowly",
+       "x": 1000
+      },
+      {
+       "at": "@climb",
+       "x": 560
+      }
+     ]
+    },
+    {
+     "type": "sea",
+     "x": 960,
+     "y": 620,
+     "in": 0
+    },
+    {
+     "type": "fin",
+     "x": 1500,
+     "y": 622,
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "STEP 3: BACK AWAY SLOWLY",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1150,
+     "y": 280,
+     "in": "@three",
+     "out": "@climb"
+    },
+    {
+     "type": "text",
+     "text": "OUT QUICKLY & SMOOTHLY",
+     "font": "title",
+     "size": 80,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 1150,
+     "y": 280,
+     "in": "@climb"
+    }
+   ]
+  },
+  {
+   "id": "h16",
+   "bg": "ocean",
+   "say": "And if a shark does attack, fight back. Don't play dead. Hit or jab at its most sensitive parts: the eyes, the gills, and the tip of the snout. Use anything you have, like a camera, a board or a fin. Many survivors say fighting back made the shark let go.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06,
+    "shake": 0.2
+   },
+   "sfx": [
+    {
+     "at": "@attack",
+     "name": "alarm",
+     "vol": 0.4
+    },
+    {
+     "at": "@fight",
+     "name": "thud",
+     "vol": 0.5
+    },
+    {
+     "at": "@dead",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@eyes",
+     "name": "knock",
+     "vol": 0.45
+    },
+    {
+     "at": "@gills",
+     "name": "knock",
+     "vol": 0.45
+    },
+    {
+     "at": "@snout",
+     "name": "knock",
+     "vol": 0.45
+    },
+    {
+     "at": "@go",
+     "name": "whoosh",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "shark",
+     "x": 1250,
+     "y": 600,
+     "in": 0,
+     "size": 1.1,
+     "dir": -1,
+     "bite": 0.6
+    },
+    {
+     "type": "guy",
+     "x": 650,
+     "y": 780,
+     "pose": "push",
+     "face": "determined"
+    },
+    {
+     "type": "checklist",
+     "x": 1250,
+     "y": 220,
+     "w": 520,
+     "items": [
+      "Eyes",
+      "Gills",
+      "Snout"
+     ],
+     "step": 1.0,
+     "in": "@eyes"
+    },
+    {
+     "type": "text",
+     "text": "FIGHT BACK!",
+     "font": "title",
+     "size": 100,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 700,
+     "y": 220,
+     "in": "@fight",
+     "out": "@eyes"
+    }
+   ]
+  },
+  {
+   "id": "h17",
+   "bg": "ocean",
+   "say": "In 1963, Rodney Fox was spearfishing off the coast of South Australia when a great white grabbed him around the chest. He jabbed at its eyes, broke free, and was pulled out of the water. He needed hundreds of stitches, and survived. He went on to spend his life helping people understand and protect sharks.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@1963",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@spearfishing",
+     "name": "swish",
+     "vol": 0.35
+    },
+    {
+     "at": "@chest",
+     "name": "thud",
+     "vol": 0.5
+    },
+    {
+     "at": "@jabbed",
+     "name": "knock",
+     "vol": 0.45
+    },
+    {
+     "at": "@stitches",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@survived",
+     "name": "cheer",
+     "vol": 0.4
+    },
+    {
+     "at": "@protect",
+     "name": "sparkle",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "text",
+     "text": "1963, AUSTRALIA",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@1963",
+     "out": "@chest"
+    },
+    {
+     "type": "guy",
+     "x": 650,
+     "y": 700,
+     "pose": "float",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@chest",
+       "pose": "float",
+       "face": "shock"
+      },
+      {
+       "at": "@jabbed",
+       "pose": "push",
+       "face": "determined"
+      },
+      {
+       "at": "@survived",
+       "pose": "cheer",
+       "face": "happy"
+      }
+     ]
+    },
+    {
+     "type": "shark",
+     "x": 1300,
+     "y": 620,
+     "in": "@great",
+     "size": 1.0,
+     "dir": -1,
+     "out": "@stitches"
+    },
+    {
+     "type": "text",
+     "text": "HUNDREDS OF STITCHES",
+     "font": "title",
+     "size": 80,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@stitches",
+     "out": "@protect"
+    },
+    {
+     "type": "text",
+     "text": "THEN HE PROTECTED SHARKS",
+     "font": "title",
+     "size": 80,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@protect"
+    }
+   ]
+  },
+  {
+   "id": "h18",
+   "bg": "beach",
+   "ground": 900,
+   "say": "Of course, the best plan is to avoid trouble in the first place. Experts suggest not swimming at dawn or dusk, staying out of murky water and river mouths, keeping away from people fishing, leaving shiny jewelry on shore, and never swimming alone.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@avoid",
+     "name": "chime",
+     "vol": 0.4
+    },
+    {
+     "at": "@dawn",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@murky",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@fishing",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@jewelry",
+     "name": "sparkle",
+     "vol": 0.4
+    },
+    {
+     "at": "@alone",
+     "name": "pop",
+     "vol": 0.35
+    }
+   ],
+   "items": [
+    {
+     "type": "sea",
+     "x": 960,
+     "y": 620,
+     "in": 0
+    },
+    {
+     "type": "checklist",
+     "x": 1300,
+     "y": 300,
+     "w": 560,
+     "items": [
+      "Not at dawn or dusk",
+      "No murky water",
+      "Away from fishing",
+      "No shiny jewelry",
+      "Never alone"
+     ],
+     "step": 1.3,
+     "in": "@dawn"
+    },
+    {
+     "type": "guy",
+     "x": 500,
+     "y": 600,
+     "pose": "point",
+     "face": "determined"
+    }
+   ]
+  },
+  {
+   "id": "h19",
+   "bg": "paper",
+   "say": "Now let's get to know the shark itself. Sharks lose teeth all the time, and new ones keep moving forward from the rows behind, like a conveyor belt. Some sharks go through thousands of teeth in a lifetime, which is why fossil shark teeth are so common.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "sfx": [
+    {
+     "at": "@teeth",
+     "name": "pop",
+     "vol": 0.45
+    },
+    {
+     "at": "@forward",
+     "name": "swish",
+     "vol": 0.4
+    },
+    {
+     "at": "@conveyor",
+     "name": "tick",
+     "vol": 0.45
+    },
+    {
+     "at": "@thousands",
+     "name": "ding",
+     "vol": 0.5
+    },
+    {
+     "at": "@fossil",
+     "name": "knock",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "teeth",
+     "x": 960,
+     "y": 500,
+     "in": "@teeth"
+    },
+    {
+     "type": "text",
+     "text": "TOOTH CONVEYOR BELT",
+     "font": "title",
+     "size": 90,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 220,
+     "in": "@conveyor",
+     "out": "@thousands"
+    },
+    {
+     "type": "text",
+     "text": "THOUSANDS OF TEETH",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 220,
+     "in": "@thousands"
+    }
+   ]
+  },
+  {
+   "id": "h20",
+   "bg": "ocean",
+   "say": "Their skin is covered in tiny, tooth-like scales. Rub it one way and it feels smooth; rub it the other way and it's like sandpaper. Those little scales help the water flow past more smoothly, and engineers have copied them for swimsuits and ship hulls.",
+   "cam": {
+    "z0": 1.05,
+    "z1": 1.15
+   },
+   "sfx": [
+    {
+     "at": "@skin",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@tooth",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@smooth",
+     "name": "swish",
+     "vol": 0.4
+    },
+    {
+     "at": "@sandpaper",
+     "name": "scratch",
+     "vol": 0.5
+    },
+    {
+     "at": "@flow",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@engineers",
+     "name": "ding",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "shark",
+     "x": 900,
+     "y": 600,
+     "in": 0,
+     "size": 1.3
+    },
+    {
+     "type": "text",
+     "text": "TOOTH-LIKE SKIN",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@tooth",
+     "out": "@sandpaper"
+    },
+    {
+     "type": "text",
+     "text": "LIKE SANDPAPER",
+     "font": "title",
+     "size": 100,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@sandpaper",
+     "out": "@engineers"
+    },
+    {
+     "type": "text",
+     "text": "COPIED FOR SWIMSUITS",
+     "font": "title",
+     "size": 90,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@engineers"
+    }
+   ]
+  },
+  {
+   "id": "h21",
+   "bg": "ocean",
+   "say": "Some sharks, like the great white, have to keep swimming to push water over their gills, or they can't breathe properly. Others, like the nurse shark, can pump water themselves, and spend the day resting on the seafloor.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@swimming",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@gills",
+     "name": "bubble",
+     "vol": 0.45
+    },
+    {
+     "at": "@breathe",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@nurse",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@resting",
+     "name": "snore",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "shark",
+     "x": 700,
+     "y": 400,
+     "in": 0,
+     "size": 0.9,
+     "to": [
+      {
+       "at": 0,
+       "x": 500
+      },
+      {
+       "at": "@nurse",
+       "x": 1100
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "MUST KEEP SWIMMING",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 180,
+     "in": "@swimming",
+     "out": "@nurse"
+    },
+    {
+     "type": "shark",
+     "x": 1300,
+     "y": 900,
+     "in": "@nurse",
+     "size": 0.8,
+     "color": "#a1887f",
+     "swim": false,
+     "dir": -1
+    },
+    {
+     "type": "zzz",
+     "x": 1100,
+     "y": 780,
+     "in": "@resting"
+    },
+    {
+     "type": "text",
+     "text": "NURSE SHARK: NAP TIME",
+     "font": "title",
+     "size": 90,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 180,
+     "in": "@resting"
+    }
+   ]
+  },
+  {
+   "id": "h22",
+   "bg": "deep",
+   "say": "The great white can grow to around six meters long and weigh more than two tonnes. Unlike most fish, it can keep parts of its body warmer than the surrounding water, which helps it swim fast and hunt in cold seas.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@six",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@two",
+     "name": "thud",
+     "vol": 0.45
+    },
+    {
+     "at": "@warmer",
+     "name": "fire",
+     "vol": 0.4
+    },
+    {
+     "at": "@fast",
+     "name": "zip",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "shark",
+     "x": 960,
+     "y": 600,
+     "in": 0,
+     "size": 1.6
+    },
+    {
+     "type": "guy",
+     "x": 400,
+     "y": 680,
+     "pose": "float",
+     "face": "wow",
+     "s": 0.6
+    },
+    {
+     "type": "text",
+     "text": "~6 M · 2+ TONNES",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@six",
+     "out": "@warmer"
+    },
+    {
+     "type": "text",
+     "text": "PARTLY WARM-BLOODED",
+     "font": "title",
+     "size": 90,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@warmer"
+    }
+   ]
+  },
+  {
+   "id": "h23",
+   "bg": "jungle",
+   "ground": 900,
+   "say": "Bull sharks are tough, and unusual: they can live in fresh water. They've been found far up rivers like the Mississippi, and thousands of kilometers up the Amazon. So in some places, a shark could turn up where you'd least expect it.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@Bull",
+     "name": "thud",
+     "vol": 0.45
+    },
+    {
+     "at": "@fresh",
+     "name": "bubble",
+     "vol": 0.45
+    },
+    {
+     "at": "@Mississippi",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@thousands",
+     "name": "ding",
+     "vol": 0.5
+    },
+    {
+     "at": "@expect",
+     "name": "boing",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "river",
+     "x": 960,
+     "y": 760,
+     "w": 2000,
+     "h": 300,
+     "color": "#6d8b6a",
+     "in": 0
+    },
+    {
+     "type": "fin",
+     "x": 1200,
+     "y": 762,
+     "color": "#8d9a7a",
+     "in": "@fresh",
+     "to": [
+      {
+       "at": "@fresh",
+       "x": 1500
+      },
+      {
+       "at": "@expect+1",
+       "x": 900
+      }
+     ]
+    },
+    {
+     "type": "jungletree",
+     "x": 250,
+     "y": 760,
+     "h": 460,
+     "w": 360,
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "BULL SHARKS",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 220,
+     "in": "@Bull",
+     "out": "@fresh"
+    },
+    {
+     "type": "text",
+     "text": "IN FRESH WATER",
+     "font": "title",
+     "size": 100,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 220,
+     "in": "@fresh",
+     "out": "@thousands"
+    },
+    {
+     "type": "text",
+     "text": "THOUSANDS OF KM UP THE AMAZON",
+     "font": "title",
+     "size": 64,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 220,
+     "in": "@thousands"
+    }
+   ]
+  },
+  {
+   "id": "h24",
+   "bg": "ocean",
+   "say": "Tiger sharks will eat almost anything. Scientists have found all kinds of things in their stomachs, from turtles and seabirds to tires, license plates and other junk. They're sometimes called the garbage cans of the sea.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@Tiger",
+     "name": "thud",
+     "vol": 0.45
+    },
+    {
+     "at": "@anything",
+     "name": "boing",
+     "vol": 0.4
+    },
+    {
+     "at": "@turtles",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@tires",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@plates",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@garbage",
+     "name": "boing",
+     "vol": 0.5
+    }
+   ],
+   "items": [
+    {
+     "type": "shark",
+     "x": 1100,
+     "y": 600,
+     "in": 0,
+     "size": 1.2,
+     "color": "#8d9a7a",
+     "stripes": true,
+     "bite": 1,
+     "dir": -1
+    },
+    {
+     "type": "turtle",
+     "x": 450,
+     "y": 500,
+     "in": "@turtles"
+    },
+    {
+     "type": "box",
+     "x": 450,
+     "y": 800,
+     "w": 180,
+     "h": 70,
+     "text": "ABC 123",
+     "size": 34,
+     "color": "#fff9c4",
+     "in": "@plates"
+    },
+    {
+     "type": "text",
+     "text": "EATS ANYTHING",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@anything",
+     "out": "@garbage"
+    },
+    {
+     "type": "text",
+     "text": "GARBAGE CAN OF THE SEA",
+     "font": "title",
+     "size": 80,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@garbage"
+    }
+   ]
+  },
+  {
+   "id": "h25",
+   "bg": "ocean",
+   "say": "The biggest fish in the world is a shark too: the whale shark, which can grow longer than a bus, possibly up to eighteen meters. But it's a gentle giant that eats tiny plankton, and in some places people swim right alongside them.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@biggest",
+     "name": "boing",
+     "vol": 0.45
+    },
+    {
+     "at": "@whale",
+     "name": "chime",
+     "vol": 0.45
+    },
+    {
+     "at": "@bus",
+     "name": "honk",
+     "vol": 0.4
+    },
+    {
+     "at": "@eighteen",
+     "name": "ding",
+     "vol": 0.5
+    },
+    {
+     "at": "@gentle",
+     "name": "sparkle",
+     "vol": 0.45
+    },
+    {
+     "at": "@swim",
+     "name": "bubble",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "shark",
+     "x": 1000,
+     "y": 600,
+     "in": 0,
+     "size": 2.0,
+     "color": "#5c6b7a",
+     "spots": true
+    },
+    {
+     "type": "guy",
+     "x": 300,
+     "y": 640,
+     "pose": "float",
+     "face": "wow",
+     "s": 0.55,
+     "in": "@swim"
+    },
+    {
+     "type": "text",
+     "text": "WHALE SHARK",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 160,
+     "in": "@whale",
+     "out": "@eighteen"
+    },
+    {
+     "type": "text",
+     "text": "UP TO ~18 M",
+     "font": "title",
+     "size": 100,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 160,
+     "in": "@eighteen",
+     "out": "@gentle"
+    },
+    {
+     "type": "text",
+     "text": "GENTLE GIANT",
+     "font": "title",
+     "size": 100,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 160,
+     "in": "@gentle"
+    }
+   ]
+  },
+  {
+   "id": "h26",
+   "bg": "deep",
+   "say": "And in the freezing Arctic lives the Greenland shark. It swims at about one kilometer per hour, and scientists estimate it may live for around four hundred years, longer than any other known animal with a backbone. Some alive today may have been born before the United States existed.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@Arctic",
+     "name": "freeze",
+     "vol": 0.45
+    },
+    {
+     "at": "@Greenland",
+     "name": "chime",
+     "vol": 0.4
+    },
+    {
+     "at": "@one",
+     "name": "clock",
+     "vol": 0.4
+    },
+    {
+     "at": "@four",
+     "name": "drumroll",
+     "vol": 0.45
+    },
+    {
+     "at": "@backbone",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@existed",
+     "name": "boing",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "shark",
+     "x": 1000,
+     "y": 620,
+     "in": 0,
+     "size": 1.4,
+     "color": "#5f6b6b",
+     "to": [
+      {
+       "at": 0,
+       "x": 1050
+      },
+      {
+       "at": "@existed+2",
+       "x": 900
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "GREENLAND SHARK",
+     "font": "title",
+     "size": 100,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@Greenland",
+     "out": "@four"
+    },
+    {
+     "type": "text",
+     "text": "~400 YEARS OLD",
+     "font": "title",
+     "size": 110,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@four",
+     "out": "@existed"
+    },
+    {
+     "type": "text",
+     "text": "OLDER THAN THE USA",
+     "font": "title",
+     "size": 100,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@existed"
+    }
+   ]
+  },
+  {
+   "id": "h27",
+   "bg": "ocean",
+   "say": "Sharks matter. As top predators, they keep populations of other animals in check, and help keep coral reefs and sea grass meadows healthy. Where sharks disappear, the whole ecosystem can start to fall out of balance.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@matter",
+     "name": "chime",
+     "vol": 0.45
+    },
+    {
+     "at": "@check",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@coral",
+     "name": "sparkle",
+     "vol": 0.45
+    },
+    {
+     "at": "@disappear",
+     "name": "wrong",
+     "vol": 0.45
+    },
+    {
+     "at": "@balance",
+     "name": "boing",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "coral",
+     "x": 500,
+     "y": 1000,
+     "in": 0
+    },
+    {
+     "type": "coral",
+     "x": 1450,
+     "y": 1000,
+     "s": 0.8,
+     "in": 0
+    },
+    {
+     "type": "shark",
+     "x": 1000,
+     "y": 450,
+     "in": 0,
+     "size": 0.9
+    },
+    {
+     "type": "fish",
+     "x": 700,
+     "y": 700,
+     "in": 0
+    },
+    {
+     "type": "fish",
+     "x": 1250,
+     "y": 760,
+     "color": "#ffb74d",
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "SHARKS KEEP OCEANS HEALTHY",
+     "font": "title",
+     "size": 80,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 180,
+     "in": "@matter"
+    }
+   ]
+  },
+  {
+   "id": "h28",
+   "bg": "beach",
+   "ground": 900,
+   "say": "So, if you fell into water with sharks, the most likely outcome is that nothing happens at all. You'd stay calm, keep your eyes on them, and slowly make your way back to the boat. And the shark? It would probably lose interest, and swim off into the blue.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@nothing",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@calm",
+     "name": "chime",
+     "vol": 0.4
+    },
+    {
+     "at": "@eyes",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@boat",
+     "name": "splash",
+     "vol": 0.4
+    },
+    {
+     "at": "@interest",
+     "name": "think",
+     "vol": 0.4
+    },
+    {
+     "at": "@blue",
+     "name": "whoosh",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "boat",
+     "x": 450,
+     "y": 640,
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 900,
+     "y": 780,
+     "pose": "stand",
+     "face": "determined",
+     "keys": [
+      {
+       "at": "@boat",
+       "pose": "cheer",
+       "face": "happy"
+      }
+     ],
+     "to": [
+      {
+       "at": "@eyes",
+       "x": 900
+      },
+      {
+       "at": "@boat",
+       "x": 620
+      }
+     ]
+    },
+    {
+     "type": "sea",
+     "x": 960,
+     "y": 620,
+     "in": 0
+    },
+    {
+     "type": "fin",
+     "x": 1400,
+     "y": 622,
+     "in": 0,
+     "to": [
+      {
+       "at": "@interest",
+       "x": 1400
+      },
+      {
+       "at": "@blue+1",
+       "x": 2200
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "MOST LIKELY: NOTHING HAPPENS",
+     "font": "title",
+     "size": 70,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 1150,
+     "y": 280,
+     "in": "@nothing",
+     "out": "@interest"
+    },
+    {
+     "type": "text",
+     "text": "BYE, SHARK!",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1150,
+     "y": 280,
+     "in": "@blue"
+    }
+   ]
+  },
+  {
+   "id": "h29",
+   "bg": "ocean",
+   "hold": 0.6,
+   "say": "Would you ever swim with sharks? Tell me in the comments. And if you like what-ifs like this, subscribe, so you don't miss the next one.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.04
+   },
+   "sfx": [
+    {
+     "at": "@sharks",
+     "name": "boing",
+     "vol": 0.4
+    },
+    {
+     "at": "@comments",
+     "name": "ding",
+     "vol": 0.45
+    },
+    {
+     "at": "@subscribe",
+     "name": "sparkle",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "guy",
+     "x": 550,
+     "y": 780,
+     "pose": "point",
+     "face": "grin",
+     "keys": [
+      {
+       "at": "@subscribe",
+       "pose": "wave",
+       "face": "happy"
+      }
+     ]
+    },
+    {
+     "type": "shark",
+     "x": 1450,
+     "y": 760,
+     "in": 0,
+     "size": 0.7,
+     "dir": -1
+    },
+    {
+     "type": "text",
+     "text": "WOULD YOU SWIM WITH SHARKS?",
+     "font": "title",
+     "size": 64,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1100,
+     "y": 280,
+     "in": "@sharks"
+    },
+    {
+     "type": "text",
+     "text": "TELL ME IN THE COMMENTS",
+     "font": "title",
+     "size": 56,
+     "color": "#ffffff",
+     "outline": "#1f1d1a",
+     "x": 1100,
+     "y": 400,
+     "in": "@comments"
+    }
+   ]
+  }
+ ],
+ "chapters": [
+  [
+   "h01",
+   "A fin in the water"
+  ],
+  [
+   "h03",
+   "The real odds"
+  ],
+  [
+   "h06",
+   "Older than trees"
+  ],
+  [
+   "h07",
+   "How sharks find you"
+  ],
+  [
+   "h11",
+   "Why sharks bite"
+  ],
+  [
+   "h13",
+   "What to do"
+  ],
+  [
+   "h17",
+   "Surviving a great white"
+  ],
+  [
+   "h18",
+   "Staying safe"
+  ],
+  [
+   "h19",
+   "Teeth, skin and breathing"
+  ],
+  [
+   "h22",
+   "Amazing sharks"
+  ],
+  [
+   "h27",
+   "Why sharks matter"
+  ],
+  [
+   "h28",
+   "So what would happen?"
+  ]
+ ],
+ "short": {
+  "header": "What if you fell in with sharks?",
+  "scenes": [
+   {
+    "id": "hx1",
+    "bg": "beach",
+    "ground": 900,
+    "say": "There's a shark fin heading your way. Here's what experts say you should do.",
+    "cam": {
+     "z0": 1.06,
+     "z1": 1.0
+    },
+    "sfx": [
+     {
+      "at": "@fin",
+      "name": "swish",
+      "vol": 0.45
+     },
+     {
+      "at": "@experts",
+      "name": "chime",
+      "vol": 0.45
+     }
+    ],
+    "items": [
+     {
+      "type": "guy",
+      "x": 800,
+      "y": 780,
+      "pose": "scared",
+      "face": "shock"
+     },
+     {
+      "type": "sea",
+      "x": 960,
+      "y": 620,
+      "in": 0
+     },
+     {
+      "type": "fin",
+      "x": 1300,
+      "y": 622,
+      "in": 0
+     },
+     {
+      "type": "text",
+      "text": "A FIN!",
+      "font": "title",
+      "size": 120,
+      "color": "#e53935",
+      "outline": "#1f1d1a",
+      "x": 960,
+      "y": 300,
+      "in": "@fin"
+     }
+    ]
+   },
+   "h13",
+   "h14",
+   "h15",
+   {
+    "id": "ho1",
+    "say": "Full video on the channel.",
+    "bg": "ocean",
+    "hold": 0.6,
+    "items": [
+     {
+      "type": "guy",
+      "x": 960,
+      "y": 820,
+      "pose": "wave",
+      "face": "happy"
+     },
+     {
+      "type": "text",
+      "text": "FOLLOW FOR MORE\nWHAT-IFS",
+      "font": "title",
+      "size": 90,
+      "color": "#ffd54a",
+      "outline": "#1f1d1a",
+      "x": 960,
+      "y": 300,
+      "in": 0
+     }
+    ]
+   }
+  ]
+ },
+ "extra_shorts": [
+  {
+   "header": "Older than trees 🦈",
+   "title": "Sharks are older than trees 🦈 #whatif #sharks",
+   "description": "Sharks have been around for over 400 million years, and one species may live for 400 years. Full video on the channel! #whatif #sharks #ocean #animation",
+   "scenes": [
+    "h06",
+    "h26",
+    {
+     "id": "ho2",
+     "say": "Full video on the channel.",
+     "bg": "ocean",
+     "hold": 0.6,
+     "items": [
+      {
+       "type": "guy",
+       "x": 960,
+       "y": 820,
+       "pose": "wave",
+       "face": "happy"
+      },
+      {
+       "type": "text",
+       "text": "FOLLOW FOR MORE\nWHAT-IFS",
+       "font": "title",
+       "size": 90,
+       "color": "#ffd54a",
+       "outline": "#1f1d1a",
+       "x": 960,
+       "y": 300,
+       "in": 0
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "thumb": {
+  "bg": "ocean",
+  "items": [
+   {
+    "type": "shark",
+    "x": 1250,
+    "y": 640,
+    "size": 1.7,
+    "dir": -1,
+    "bite": 1
+   },
+   {
+    "type": "guy",
+    "x": 450,
+    "y": 700,
+    "s": 1.1,
+    "pose": "scared",
+    "face": "shock"
+   },
+   {
+    "type": "text",
+    "text": "WHAT DO YOU DO?",
+    "font": "title",
+    "size": 120,
+    "color": "#ffd54a",
+    "outline": "#1f1d1a",
+    "x": 960,
+    "y": 180
+   }
+  ]
+ },
+ "meta": {
+  "titles": [
+   "What If You Fell Into Water Full of Sharks?",
+   "What To Do If a Shark Swims Toward You (Animated)",
+   "Surrounded by Sharks: What Would Really Happen?"
+  ],
+  "description": "What would really happen if you fell into water full of sharks?\n\nIn this animated what-if, we look at the real odds of a shark bite, how sharks find their prey, why they sometimes bite people, what experts say you should do, a man who survived a great white, and some of the most amazing sharks on Earth.\n\nChapters\n0:00 A fin in the water\nThis is entertainment, not safety advice. Numbers are rounded estimates.\n\nWould you ever swim with sharks? Tell me in the comments!\n\n#whatif #sharks #ocean #science #animation",
+  "tags": [
+   "what if",
+   "sharks",
+   "shark attack",
+   "what to do if you see a shark",
+   "great white shark",
+   "shark facts",
+   "greenland shark",
+   "whale shark",
+   "bull shark",
+   "tiger shark",
+   "rodney fox",
+   "ocean animals",
+   "stick figure animation",
+   "hypothetical"
+  ],
+  "short_title": "A shark is swimming toward you. What do you do? 🦈 #whatif #sharks",
+  "short_description": "Stay calm, face it and back away slowly. Here's what experts say to do if a shark swims toward you. Full video on the channel! #whatif #sharks #ocean #animation",
+  "pinned_comment": "Fun fact: sharks have been around for more than 400 million years, longer than trees. Would you ever swim with sharks? 🦈👇"
+ }
+}
