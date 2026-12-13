@@ -1,0 +1,3985 @@
+{
+ "id": "ep45-earthquake",
+ "title": "What If You Were Caught in a Giant Earthquake?",
+ "voice": "am_michael",
+ "speed": 1.05,
+ "accent": "#ff7043",
+ "captions": "long",
+ "music": {
+  "mood": "tense",
+  "seed": 345,
+  "vol": 0.07
+ },
+ "scenes": [
+  {
+   "id": "e01",
+   "bg": "room",
+   "ground": 900,
+   "say": "You're sitting at home when the water in your glass starts to ripple. Then the floor jolts. The shelves rattle, books crash to the ground, and the whole room sways like a boat on a stormy sea. And it doesn't stop. What if you were caught in a giant earthquake?",
+   "cam": {
+    "z0": 1.1,
+    "z1": 1.0,
+    "shake": [
+     {
+      "at": "@jolts",
+      "dur": 1.0,
+      "amt": 14
+     },
+     {
+      "at": "@rattle",
+      "dur": 3.0,
+      "amt": 18
+     },
+     {
+      "at": "@sways",
+      "dur": 5.0,
+      "amt": 16
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@ripple",
+     "name": "bubble",
+     "vol": 0.35
+    },
+    {
+     "at": "@jolts",
+     "name": "thud",
+     "vol": 0.55
+    },
+    {
+     "at": "@rattle",
+     "name": "rumble",
+     "vol": 0.5
+    },
+    {
+     "at": "@crash",
+     "name": "thud",
+     "vol": 0.5
+    },
+    {
+     "at": "@sways",
+     "name": "rumble",
+     "vol": 0.45
+    },
+    {
+     "at": "@earthquake",
+     "name": "drumroll",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "shelf",
+     "x": 360,
+     "y": 760,
+     "in": 0
+    },
+    {
+     "type": "books",
+     "x": 360,
+     "y": 900,
+     "n": 5,
+     "in": "@crash"
+    },
+    {
+     "type": "tv",
+     "x": 1520,
+     "y": 640,
+     "in": 0
+    },
+    {
+     "type": "lamp",
+     "x": 1800,
+     "y": 900,
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 960,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@jolts",
+       "pose": "shock",
+       "face": "shock"
+      },
+      {
+       "at": "@rattle",
+       "pose": "scared",
+       "face": "scared"
+      },
+      {
+       "at": "@sways",
+       "pose": "scared",
+       "face": "dizzy"
+      }
+     ],
+     "hold": "glass"
+    },
+    {
+     "type": "text",
+     "text": "WHAT IF A GIANT\nEARTHQUAKE HIT?",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@earthquake"
+    }
+   ]
+  },
+  {
+   "id": "e02",
+   "bg": "blue",
+   "say": "In this video, we'll find out why the ground shakes, how big earthquakes can get, the day part of Japan moved over two meters, the schoolgirl who saved a beach full of people, and exactly what you should do in the first few seconds.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@why",
+     "name": "think",
+     "vol": 0.4
+    },
+    {
+     "at": "@big",
+     "name": "thud",
+     "vol": 0.4
+    },
+    {
+     "at": "@Japan",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@schoolgirl",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@exactly",
+     "name": "drumroll",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "guy",
+     "x": 450,
+     "y": 900,
+     "pose": "present",
+     "face": "excited"
+    },
+    {
+     "type": "text",
+     "text": "WHY THE GROUND SHAKES",
+     "font": "title",
+     "size": 66,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 250,
+     "in": "@why",
+     "out": "@big"
+    },
+    {
+     "type": "text",
+     "text": "HOW BIG?",
+     "font": "title",
+     "size": 110,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 250,
+     "in": "@big",
+     "out": "@Japan"
+    },
+    {
+     "type": "seismo",
+     "x": 1300,
+     "y": 600,
+     "w": 640,
+     "h": 230,
+     "quake": 0.4,
+     "in": "@big",
+     "out": "@Japan"
+    },
+    {
+     "type": "text",
+     "text": "JAPAN MOVED 2.4 M",
+     "font": "title",
+     "size": 76,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 250,
+     "in": "@Japan",
+     "out": "@schoolgirl"
+    },
+    {
+     "type": "text",
+     "text": "THE GIRL WHO\nSAVED A BEACH",
+     "font": "title",
+     "size": 76,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 260,
+     "in": "@schoolgirl",
+     "out": "@exactly"
+    },
+    {
+     "type": "tsunami",
+     "x": 1300,
+     "y": 900,
+     "w": 760,
+     "h": 300,
+     "in": "@schoolgirl",
+     "out": "@exactly"
+    },
+    {
+     "type": "text",
+     "text": "WHAT TO DO",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 250,
+     "in": "@exactly"
+    },
+    {
+     "type": "table",
+     "x": 1300,
+     "y": 900,
+     "w": 520,
+     "h": 380,
+     "in": "@exactly"
+    }
+   ]
+  },
+  {
+   "id": "e03",
+   "bg": "space",
+   "say": "First, the ground under your feet isn't one solid piece. Earth's outer shell is cracked into about a dozen giant slabs called tectonic plates. They float on hot, slowly flowing rock, and they're always moving, a few centimeters a year, about as fast as your fingernails grow.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@solid",
+     "name": "thud",
+     "vol": 0.35
+    },
+    {
+     "at": "@cracked",
+     "name": "snap",
+     "vol": 0.45
+    },
+    {
+     "at": "@tectonic",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@moving",
+     "name": "swish",
+     "vol": 0.4
+    },
+    {
+     "at": "@fingernails",
+     "name": "pop",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "globe",
+     "x": 520,
+     "y": 540,
+     "r": 280,
+     "in": 0
+    },
+    {
+     "type": "crack",
+     "x": 520,
+     "y": 470,
+     "w": 420,
+     "in": "@cracked"
+    },
+    {
+     "type": "text",
+     "text": "~12 GIANT PLATES",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1380,
+     "y": 250,
+     "in": "@dozen",
+     "out": "@centimeters"
+    },
+    {
+     "type": "plates",
+     "x": 1380,
+     "y": 560,
+     "w": 820,
+     "h": 260,
+     "in": "@tectonic",
+     "slip": 999
+    },
+    {
+     "type": "text",
+     "text": "A FEW CM A YEAR",
+     "font": "title",
+     "size": 80,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1380,
+     "y": 250,
+     "in": "@centimeters",
+     "out": "@fingernails"
+    },
+    {
+     "type": "text",
+     "text": "AS FAST AS\nFINGERNAILS GROW",
+     "font": "title",
+     "size": 70,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 1380,
+     "y": 260,
+     "in": "@fingernails"
+    }
+   ]
+  },
+  {
+   "id": "e04",
+   "bg": "blue",
+   "say": "Where two plates meet, their edges grind against each other, and get stuck. But the plates keep pushing, so stress builds up for decades or even centuries, like bending a ruler further and further. Then, suddenly, the rocks snap and slip, and all that stored energy is released in seconds.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06,
+    "shake": [
+     {
+      "at": "@snap",
+      "dur": 1.6,
+      "amt": 18
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@grind",
+     "name": "scratch",
+     "vol": 0.45
+    },
+    {
+     "at": "@stuck",
+     "name": "thud",
+     "vol": 0.4
+    },
+    {
+     "at": "@stress",
+     "name": "tick",
+     "vol": 0.4
+    },
+    {
+     "at": "@ruler",
+     "name": "tock",
+     "vol": 0.4
+    },
+    {
+     "at": "@snap",
+     "name": "snap",
+     "vol": 0.6
+    },
+    {
+     "at": "@released",
+     "name": "rumble",
+     "vol": 0.5
+    }
+   ],
+   "items": [
+    {
+     "type": "plates",
+     "x": 960,
+     "y": 500,
+     "w": 1500,
+     "h": 420,
+     "in": 0,
+     "slip": 999,
+     "out": "@snap",
+     "exit": "none"
+    },
+    {
+     "type": "plates",
+     "x": 960,
+     "y": 500,
+     "w": 1500,
+     "h": 420,
+     "in": "@snap",
+     "slip": 0,
+     "enter": "none"
+    },
+    {
+     "type": "text",
+     "text": "STUCK!",
+     "font": "title",
+     "size": 120,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 220,
+     "in": "@stuck",
+     "out": "@stress"
+    },
+    {
+     "type": "text",
+     "text": "STRESS BUILDS",
+     "font": "title",
+     "size": 100,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 220,
+     "in": "@stress",
+     "out": "@snap"
+    },
+    {
+     "type": "text",
+     "text": "SNAP!",
+     "font": "title",
+     "size": 140,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 220,
+     "in": "@snap",
+     "out": "@released"
+    },
+    {
+     "type": "text",
+     "text": "ENERGY RELEASED",
+     "font": "title",
+     "size": 96,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 220,
+     "in": "@released"
+    }
+   ]
+  },
+  {
+   "id": "e05",
+   "bg": "paper",
+   "ground": 900,
+   "say": "That's an earthquake. And they happen all the time. Scientists record around twenty thousand earthquakes every year, about fifty-five a day. Most are too small to feel. But on average, about fifteen every year reach magnitude seven or more, and those can be devastating.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@time",
+     "name": "tick",
+     "vol": 0.35
+    },
+    {
+     "at": "@twenty",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@fifty",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@Most",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@seven",
+     "name": "thud",
+     "vol": 0.45
+    },
+    {
+     "at": "@devastating",
+     "name": "rumble",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "guy",
+     "x": 420,
+     "y": 900,
+     "pose": "stand",
+     "face": "wow",
+     "keys": [
+      {
+       "at": "@Most",
+       "pose": "shrug",
+       "face": "happy"
+      },
+      {
+       "at": "@devastating",
+       "pose": "scared",
+       "face": "worried"
+      }
+     ]
+    },
+    {
+     "type": "bignum",
+     "x": 1300,
+     "y": 280,
+     "prefix": "~",
+     "value": 20000,
+     "size": 130,
+     "color": "#ffd54a",
+     "label": "EARTHQUAKES A YEAR",
+     "in": "@twenty",
+     "out": "@fifty"
+    },
+    {
+     "type": "bignum",
+     "x": 1300,
+     "y": 280,
+     "prefix": "~",
+     "value": 55,
+     "size": 150,
+     "color": "#ff7043",
+     "label": "EVERY DAY",
+     "in": "@fifty",
+     "out": "@Most"
+    },
+    {
+     "type": "text",
+     "text": "MOST ARE TOO\nSMALL TO FEEL",
+     "font": "title",
+     "size": 76,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 280,
+     "in": "@Most",
+     "out": "@fifteen"
+    },
+    {
+     "type": "bignum",
+     "x": 1300,
+     "y": 280,
+     "prefix": "~",
+     "value": 15,
+     "size": 150,
+     "color": "#e53935",
+     "label": "MAGNITUDE 7+ A YEAR",
+     "in": "@fifteen"
+    },
+    {
+     "type": "seismo",
+     "x": 1300,
+     "y": 660,
+     "w": 640,
+     "h": 220,
+     "quake": 999,
+     "in": "@twenty",
+     "out": "@fifteen",
+     "exit": "none"
+    },
+    {
+     "type": "seismo",
+     "x": 1300,
+     "y": 660,
+     "w": 640,
+     "h": 220,
+     "quake": 0.3,
+     "in": "@fifteen",
+     "enter": "none"
+    }
+   ]
+  },
+  {
+   "id": "e06",
+   "bg": "blue",
+   "say": "The rupture starts deep underground, at a point called the focus. The spot on the surface right above it is called the epicenter. From there, the energy races outward through the rock as seismic waves, like ripples spreading across a pond after you throw in a stone.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@rupture",
+     "name": "snap",
+     "vol": 0.45
+    },
+    {
+     "at": "@focus",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@epicenter",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@races",
+     "name": "whoosh",
+     "vol": 0.45
+    },
+    {
+     "at": "@ripples",
+     "name": "bubble",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "plates",
+     "x": 960,
+     "y": 400,
+     "w": 1600,
+     "h": 560,
+     "in": 0,
+     "slip": 999,
+     "arrows": false,
+     "out": "@races",
+     "exit": "none"
+    },
+    {
+     "type": "plates",
+     "x": 960,
+     "y": 400,
+     "w": 1600,
+     "h": 560,
+     "in": "@races",
+     "slip": 0,
+     "arrows": false,
+     "enter": "none"
+    },
+    {
+     "type": "mark",
+     "kind": "star",
+     "x": 990,
+     "y": 716,
+     "in": "@focus",
+     "out": "@races"
+    },
+    {
+     "type": "text",
+     "text": "FOCUS",
+     "font": "title",
+     "size": 70,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1260,
+     "y": 760,
+     "in": "@focus"
+    },
+    {
+     "type": "mark",
+     "kind": "star",
+     "x": 990,
+     "y": 380,
+     "in": "@epicenter"
+    },
+    {
+     "type": "text",
+     "text": "EPICENTER",
+     "font": "title",
+     "size": 76,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 990,
+     "y": 290,
+     "in": "@epicenter"
+    },
+    {
+     "type": "text",
+     "text": "SEISMIC WAVES",
+     "font": "title",
+     "size": 84,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 140,
+     "in": "@seismic"
+    }
+   ]
+  },
+  {
+   "id": "e07",
+   "bg": "paper",
+   "ground": 900,
+   "say": "The first waves to arrive are P waves. They're the fastest, and they hit like a sudden jolt or a loud bang. A few seconds later, slower S waves shake the ground from side to side. Then surface waves roll the ground like the sea, and they often do the most damage.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05,
+    "shake": [
+     {
+      "at": "@jolt",
+      "dur": 0.6,
+      "amt": 14
+     },
+     {
+      "at": "@slower",
+      "dur": 2.0,
+      "amt": 10
+     },
+     {
+      "at": "@roll",
+      "dur": 3.0,
+      "amt": 14
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@P",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@jolt",
+     "name": "thud",
+     "vol": 0.5
+    },
+    {
+     "at": "@slower",
+     "name": "rumble",
+     "vol": 0.4
+    },
+    {
+     "at": "@surface",
+     "name": "rumble",
+     "vol": 0.5
+    },
+    {
+     "at": "@damage",
+     "name": "wrong",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "guy",
+     "x": 260,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@jolt",
+       "pose": "shock",
+       "face": "shock"
+      },
+      {
+       "at": "@slower",
+       "pose": "scared",
+       "face": "scared"
+      },
+      {
+       "at": "@roll",
+       "pose": "scared",
+       "face": "dizzy"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "P WAVES: FASTEST",
+     "font": "title",
+     "size": 80,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 1100,
+     "y": 200,
+     "in": "@P",
+     "out": "@slower"
+    },
+    {
+     "type": "seiswave",
+     "kind": "p",
+     "x": 1100,
+     "y": 470,
+     "w": 1200,
+     "color": "#4fc3f7",
+     "in": "@P",
+     "out": "@slower"
+    },
+    {
+     "type": "text",
+     "text": "S WAVES: SIDE TO SIDE",
+     "font": "title",
+     "size": 72,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1100,
+     "y": 200,
+     "in": "@slower",
+     "out": "@surface"
+    },
+    {
+     "type": "seiswave",
+     "kind": "s",
+     "x": 1100,
+     "y": 470,
+     "w": 1200,
+     "color": "#ff7043",
+     "in": "@slower",
+     "out": "@surface"
+    },
+    {
+     "type": "text",
+     "text": "SURFACE WAVES:\nTHE MOST DAMAGE",
+     "font": "title",
+     "size": 72,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1100,
+     "y": 220,
+     "in": "@surface"
+    },
+    {
+     "type": "seiswave",
+     "kind": "r",
+     "x": 1100,
+     "y": 520,
+     "w": 1200,
+     "color": "#e53935",
+     "in": "@surface"
+    }
+   ]
+  },
+  {
+   "id": "e08",
+   "bg": "paper",
+   "ground": 900,
+   "say": "Scientists catch these waves with thousands of seismometers around the world. Because P waves travel faster than S waves, the gap between them tells scientists how far away the earthquake was. Combine readings from three stations, and you can pinpoint exactly where it started.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@seismometers",
+     "name": "typing",
+     "vol": 0.4
+    },
+    {
+     "at": "@faster",
+     "name": "whoosh",
+     "vol": 0.35
+    },
+    {
+     "at": "@gap",
+     "name": "tick",
+     "vol": 0.4
+    },
+    {
+     "at": "@three",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@pinpoint",
+     "name": "ding",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "seismo",
+     "x": 900,
+     "y": 540,
+     "w": 980,
+     "h": 320,
+     "quake": 2.2,
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "SEISMOMETERS",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@seismometers",
+     "out": "@gap"
+    },
+    {
+     "type": "text",
+     "text": "GAP = DISTANCE",
+     "font": "title",
+     "size": 100,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@gap",
+     "out": "@three"
+    },
+    {
+     "type": "text",
+     "text": "3 STATIONS = LOCATION",
+     "font": "title",
+     "size": 76,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@three"
+    }
+   ]
+  },
+  {
+   "id": "e09",
+   "bg": "blue",
+   "say": "To compare earthquakes, scientists use magnitude. Each step up the scale means about ten times more shaking, and about thirty-two times more energy. So a magnitude nine releases about a thousand times more energy than a magnitude seven. A small step on the scale is a giant leap in power.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@magnitude",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@ten",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@thirty",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@thousand",
+     "name": "thud",
+     "vol": 0.5
+    },
+    {
+     "at": "@giant",
+     "name": "drumroll",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "text",
+     "text": "MAGNITUDE",
+     "font": "title",
+     "size": 110,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 200,
+     "in": "@magnitude",
+     "out": "@small"
+    },
+    {
+     "type": "bignum",
+     "x": 560,
+     "y": 430,
+     "prefix": "x",
+     "value": 10,
+     "size": 150,
+     "color": "#ff7043",
+     "label": "SHAKING",
+     "in": "@ten",
+     "out": "@small"
+    },
+    {
+     "type": "bignum",
+     "x": 1360,
+     "y": 430,
+     "prefix": "x",
+     "value": 32,
+     "size": 150,
+     "color": "#e53935",
+     "label": "ENERGY",
+     "in": "@thirty",
+     "out": "@small"
+    },
+    {
+     "type": "text",
+     "text": "M9 = 1,000 x M7",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 700,
+     "in": "@thousand",
+     "out": "@small"
+    },
+    {
+     "type": "text",
+     "text": "A SMALL STEP,\nA GIANT LEAP",
+     "font": "title",
+     "size": 100,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 400,
+     "in": "@small"
+    }
+   ]
+  },
+  {
+   "id": "e10",
+   "bg": "sky",
+   "ground": 900,
+   "say": "The strongest earthquake ever recorded struck Chile in 1960, with a magnitude of nine point five. The ground shook for around ten minutes. It also set off a tsunami that raced across the entire Pacific Ocean, and hit Hawaii about fifteen hours later, and Japan the next day.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05,
+    "shake": [
+     {
+      "at": "@shook",
+      "dur": 3.5,
+      "amt": 18
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@strongest",
+     "name": "drumroll",
+     "vol": 0.4
+    },
+    {
+     "at": "@Chile",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@nine",
+     "name": "thud",
+     "vol": 0.5
+    },
+    {
+     "at": "@shook",
+     "name": "rumble",
+     "vol": 0.55
+    },
+    {
+     "at": "@tsunami",
+     "name": "splash",
+     "vol": 0.5
+    },
+    {
+     "at": "@Hawaii",
+     "name": "whoosh",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "skyline",
+     "x": 520,
+     "y": 900,
+     "w": 860,
+     "n": 5,
+     "seed": 2,
+     "in": 0
+    },
+    {
+     "type": "tsunami",
+     "x": 560,
+     "y": 900,
+     "w": 900,
+     "h": 360,
+     "in": "@tsunami"
+    },
+    {
+     "type": "text",
+     "text": "CHILE, 1960",
+     "font": "title",
+     "size": 96,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 230,
+     "in": "@Chile",
+     "out": "@nine"
+    },
+    {
+     "type": "bignum",
+     "x": 1400,
+     "y": 300,
+     "value": 9.5,
+     "decimals": 1,
+     "size": 170,
+     "color": "#e53935",
+     "label": "MAGNITUDE",
+     "in": "@nine",
+     "out": "@shook"
+    },
+    {
+     "type": "text",
+     "text": "SHOOK FOR\n~10 MINUTES",
+     "font": "title",
+     "size": 84,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 260,
+     "in": "@shook",
+     "out": "@tsunami"
+    },
+    {
+     "type": "text",
+     "text": "TSUNAMI ACROSS\nTHE PACIFIC",
+     "font": "title",
+     "size": 76,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 260,
+     "in": "@tsunami",
+     "out": "@Hawaii"
+    },
+    {
+     "type": "text",
+     "text": "HAWAII: 15 H LATER\nJAPAN: NEXT DAY",
+     "font": "title",
+     "size": 62,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 260,
+     "in": "@Hawaii"
+    }
+   ]
+  },
+  {
+   "id": "e11",
+   "bg": "space",
+   "say": "In 2011, a magnitude nine earthquake struck off the coast of Japan. It was so powerful that it moved part of Japan about two point four meters to the east. It even shifted Earth's axis by around seventeen centimeters, and made our day about one point eight millionths of a second shorter.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05,
+    "shake": [
+     {
+      "at": "@nine",
+      "dur": 1.6,
+      "amt": 14
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@2011",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@nine",
+     "name": "thud",
+     "vol": 0.5
+    },
+    {
+     "at": "@moved",
+     "name": "whoosh",
+     "vol": 0.45
+    },
+    {
+     "at": "@axis",
+     "name": "magic",
+     "vol": 0.4
+    },
+    {
+     "at": "@shorter",
+     "name": "tick",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "globe",
+     "x": 560,
+     "y": 540,
+     "r": 280,
+     "in": 0
+    },
+    {
+     "type": "text",
+     "text": "JAPAN, 2011",
+     "font": "title",
+     "size": 96,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1380,
+     "y": 230,
+     "in": "@2011",
+     "out": "@moved"
+    },
+    {
+     "type": "text",
+     "text": "PART OF JAPAN\nMOVED ~2.4 M",
+     "font": "title",
+     "size": 76,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1380,
+     "y": 260,
+     "in": "@moved",
+     "out": "@axis"
+    },
+    {
+     "type": "text",
+     "text": "EARTH'S AXIS\nSHIFTED ~17 CM",
+     "font": "title",
+     "size": 76,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 1380,
+     "y": 260,
+     "in": "@axis",
+     "out": "@shorter"
+    },
+    {
+     "type": "text",
+     "text": "THE DAY GOT 1.8\nMILLIONTHS OF A\nSECOND SHORTER",
+     "font": "title",
+     "size": 60,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 1380,
+     "y": 300,
+     "in": "@shorter"
+    }
+   ]
+  },
+  {
+   "id": "e12",
+   "bg": "street",
+   "ground": 900,
+   "say": "Japan was ready, though. Its sensors detected the first P waves, and automatically sent alerts to phones, TVs and trains, seconds before the strongest shaking arrived. Bullet trains racing at high speed automatically hit the brakes, and the passenger trains came to a safe stop.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@ready",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@sensors",
+     "name": "typing",
+     "vol": 0.4
+    },
+    {
+     "at": "@alerts",
+     "name": "alarm",
+     "vol": 0.5
+    },
+    {
+     "at": "@seconds",
+     "name": "tick",
+     "vol": 0.4
+    },
+    {
+     "at": "@brakes",
+     "name": "scratch",
+     "vol": 0.45
+    },
+    {
+     "at": "@safe",
+     "name": "cheer",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "guy",
+     "x": 480,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@alerts",
+       "pose": "phone",
+       "face": "shock"
+      },
+      {
+       "at": "@safe",
+       "pose": "cheer",
+       "face": "happy"
+      }
+     ]
+    },
+    {
+     "type": "phone",
+     "x": 1050,
+     "y": 520,
+     "w": 300,
+     "h": 500,
+     "head": "EARTHQUAKE!",
+     "screen": "#ffcdd2",
+     "in": "@alerts",
+     "out": "@Bullet"
+    },
+    {
+     "type": "text",
+     "text": "EARLY WARNING",
+     "font": "title",
+     "size": 84,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1500,
+     "y": 230,
+     "in": "@sensors",
+     "out": "@Bullet"
+    },
+    {
+     "type": "text",
+     "text": "SECONDS OF\nWARNING",
+     "font": "title",
+     "size": 70,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1500,
+     "y": 400,
+     "in": "@seconds",
+     "out": "@Bullet"
+    },
+    {
+     "type": "text",
+     "text": "BULLET TRAINS\nBRAKE",
+     "font": "title",
+     "size": 90,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 260,
+     "in": "@Bullet",
+     "out": "@safe"
+    },
+    {
+     "type": "text",
+     "text": "SAFE STOP!",
+     "font": "title",
+     "size": 110,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 250,
+     "in": "@safe"
+    },
+    {
+     "type": "mark",
+     "kind": "check",
+     "x": 1300,
+     "y": 560,
+     "in": "@safe"
+    }
+   ]
+  },
+  {
+   "id": "e13",
+   "bg": "room",
+   "ground": 900,
+   "say": "So what would you actually feel? In a big quake, it's hard to even stand up. The ground lurches, things fly off shelves, and many people describe a deep roar, like a freight train. Most quakes last seconds, but the biggest can rumble on for minutes. In 2004, the rupture off Indonesia lasted around ten minutes.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05,
+    "shake": [
+     {
+      "at": "@lurches",
+      "dur": 5.0,
+      "amt": 16
+     },
+     {
+      "at": "@roar",
+      "dur": 4.0,
+      "amt": 12
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@stand",
+     "name": "thud",
+     "vol": 0.4
+    },
+    {
+     "at": "@lurches",
+     "name": "rumble",
+     "vol": 0.5
+    },
+    {
+     "at": "@fly",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@roar",
+     "name": "rumble",
+     "vol": 0.55
+    },
+    {
+     "at": "@minutes",
+     "name": "tick",
+     "vol": 0.4
+    },
+    {
+     "at": "@2004",
+     "name": "ding",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "shelf",
+     "x": 300,
+     "y": 760,
+     "in": 0
+    },
+    {
+     "type": "books",
+     "x": 300,
+     "y": 900,
+     "n": 4,
+     "in": "@fly"
+    },
+    {
+     "type": "guy",
+     "x": 720,
+     "y": 900,
+     "pose": "stand",
+     "face": "worried",
+     "keys": [
+      {
+       "at": "@stand",
+       "pose": "scared",
+       "face": "scared"
+      },
+      {
+       "at": "@lurches",
+       "pose": "fall",
+       "face": "shock"
+      },
+      {
+       "at": "@roar",
+       "pose": "kneel",
+       "face": "scared"
+      },
+      {
+       "at": "@Most",
+       "pose": "stand",
+       "face": "worried"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "HARD TO STAND",
+     "font": "title",
+     "size": 84,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1380,
+     "y": 250,
+     "in": "@stand",
+     "out": "@roar"
+    },
+    {
+     "type": "text",
+     "text": "A DEEP ROAR",
+     "font": "title",
+     "size": 96,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1380,
+     "y": 250,
+     "in": "@roar",
+     "out": "@seconds"
+    },
+    {
+     "type": "text",
+     "text": "SECONDS...\nOR MINUTES",
+     "font": "title",
+     "size": 84,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1380,
+     "y": 260,
+     "in": "@seconds",
+     "out": "@2004"
+    },
+    {
+     "type": "text",
+     "text": "2004: ~10 MINUTES",
+     "font": "title",
+     "size": 76,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1380,
+     "y": 250,
+     "in": "@2004"
+    }
+   ]
+  },
+  {
+   "id": "e14",
+   "bg": "grassland",
+   "ground": 900,
+   "say": "Here's the surprising part. The shaking itself rarely hurts anyone. If you stood in the middle of an empty field, you'd probably just fall over. What injures people is what the shaking does to things around them: falling furniture, flying glass, and collapsing buildings. As engineers say, earthquakes don't kill people, buildings do.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05,
+    "shake": [
+     {
+      "at": "@field",
+      "dur": 2.0,
+      "amt": 12
+     },
+     {
+      "at": "@collapsing",
+      "dur": 1.4,
+      "amt": 16
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@surprising",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@rarely",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@fall",
+     "name": "thud",
+     "vol": 0.4
+    },
+    {
+     "at": "@glass",
+     "name": "snap",
+     "vol": 0.4
+    },
+    {
+     "at": "@collapsing",
+     "name": "rumble",
+     "vol": 0.55
+    },
+    {
+     "at": "@buildings#2",
+     "name": "wrong",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "guy",
+     "x": 420,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@fall",
+       "pose": "sit",
+       "face": "dizzy"
+      },
+      {
+       "at": "@injures",
+       "pose": "sit",
+       "face": "think"
+      }
+     ]
+    },
+    {
+     "type": "house",
+     "x": 1380,
+     "y": 900,
+     "in": "@injures",
+     "out": "@collapsing",
+     "exit": "none"
+    },
+    {
+     "type": "rubble",
+     "x": 1380,
+     "y": 900,
+     "w": 540,
+     "in": "@collapsing",
+     "enter": "none"
+    },
+    {
+     "type": "text",
+     "text": "SHAKING ALONE:\nRARELY DEADLY",
+     "font": "title",
+     "size": 76,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 250,
+     "in": "@rarely",
+     "out": "@injures"
+    },
+    {
+     "type": "text",
+     "text": "FALLING THINGS",
+     "font": "title",
+     "size": 84,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 250,
+     "in": "@falling",
+     "out": "@engineers"
+    },
+    {
+     "type": "text",
+     "text": "EARTHQUAKES DON'T KILL,\nBUILDINGS DO",
+     "font": "title",
+     "size": 64,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 260,
+     "in": "@engineers"
+    }
+   ]
+  },
+  {
+   "id": "e15",
+   "bg": "room",
+   "ground": 900,
+   "say": "So the most important thing to remember is: drop, cover, and hold on. Drop to your hands and knees before the quake knocks you down. Cover your head and neck under a sturdy table or desk. And hold on to it until the shaking stops, because the table might move.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05,
+    "shake": [
+     {
+      "at": "@Drop#2",
+      "dur": 7.0,
+      "amt": 10
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@drop",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@Drop#2",
+     "name": "thud",
+     "vol": 0.45
+    },
+    {
+     "at": "@Cover#2",
+     "name": "swish",
+     "vol": 0.4
+    },
+    {
+     "at": "@hold#2",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@move",
+     "name": "rumble",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "table",
+     "x": 1250,
+     "y": 900,
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 620,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@Drop#2",
+       "pose": "kneel",
+       "face": "determined"
+      },
+      {
+       "at": "@hold#2",
+       "pose": "kneel",
+       "face": "scared"
+      }
+     ],
+     "to": [
+      {
+       "at": "@Cover#2",
+       "x": 620,
+       "y": 900
+      },
+      {
+       "at": "@Cover#2+0.8",
+       "x": 1250,
+       "y": 900
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "DROP, COVER,\nHOLD ON",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1250,
+     "y": 240,
+     "in": "@drop",
+     "out": "@Drop#2"
+    },
+    {
+     "type": "text",
+     "text": "DROP!",
+     "font": "title",
+     "size": 130,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1250,
+     "y": 240,
+     "in": "@Drop#2",
+     "out": "@Cover#2"
+    },
+    {
+     "type": "text",
+     "text": "COVER!",
+     "font": "title",
+     "size": 130,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1250,
+     "y": 240,
+     "in": "@Cover#2",
+     "out": "@hold#2"
+    },
+    {
+     "type": "text",
+     "text": "HOLD ON!",
+     "font": "title",
+     "size": 130,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 1250,
+     "y": 240,
+     "in": "@hold#2"
+    }
+   ]
+  },
+  {
+   "id": "e16",
+   "bg": "room",
+   "ground": 900,
+   "say": "Forget the old advice about standing in a doorway. In modern houses, doorways aren't stronger than other parts of the house, and the door can swing and hit you. And don't run outside while the ground is shaking. Many injuries happen when people try to move, and get hit by falling glass and bricks.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@Forget",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@doorway",
+     "name": "knock",
+     "vol": 0.45
+    },
+    {
+     "at": "@swing",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@run",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@glass",
+     "name": "snap",
+     "vol": 0.45
+    },
+    {
+     "at": "@bricks",
+     "name": "thud",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "door",
+     "x": 480,
+     "y": 900,
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 480,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@swing",
+       "pose": "shock",
+       "face": "shock"
+      },
+      {
+       "at": "@run",
+       "pose": "run",
+       "face": "scared"
+      }
+     ]
+    },
+    {
+     "type": "mark",
+     "kind": "x",
+     "x": 480,
+     "y": 380,
+     "in": "@stronger"
+    },
+    {
+     "type": "text",
+     "text": "DOORWAY? NO!",
+     "font": "title",
+     "size": 96,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 250,
+     "in": "@doorway",
+     "out": "@run"
+    },
+    {
+     "type": "text",
+     "text": "DON'T RUN OUTSIDE",
+     "font": "title",
+     "size": 80,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 250,
+     "in": "@run",
+     "out": "@glass"
+    },
+    {
+     "type": "text",
+     "text": "FALLING GLASS\n+ BRICKS",
+     "font": "title",
+     "size": 84,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 260,
+     "in": "@glass"
+    },
+    {
+     "type": "debris",
+     "x": 1350,
+     "y": 620,
+     "n": 10,
+     "w": 800,
+     "h": 260,
+     "speed": 900,
+     "in": "@glass"
+    }
+   ]
+  },
+  {
+   "id": "e17",
+   "bg": "paper",
+   "ground": 900,
+   "say": "If you're in bed, stay there, and cover your head with a pillow. If you're outside, move away from buildings, trees and power lines, and drop to the ground. And if you're driving, pull over somewhere clear, away from bridges, and stay inside the car until the shaking stops.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@bed",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@pillow",
+     "name": "swish",
+     "vol": 0.35
+    },
+    {
+     "at": "@outside",
+     "name": "whoosh",
+     "vol": 0.35
+    },
+    {
+     "at": "@power",
+     "name": "glitch",
+     "vol": 0.4
+    },
+    {
+     "at": "@driving",
+     "name": "honk",
+     "vol": 0.45
+    },
+    {
+     "at": "@stops",
+     "name": "ding",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "bed",
+     "x": 520,
+     "y": 900,
+     "in": 0,
+     "out": "@outside"
+    },
+    {
+     "type": "guy",
+     "x": 520,
+     "y": 900,
+     "pose": "lie",
+     "face": "scared",
+     "in": 0,
+     "out": "@outside"
+    },
+    {
+     "type": "tree",
+     "x": 300,
+     "y": 900,
+     "in": "@outside",
+     "out": "@driving"
+    },
+    {
+     "type": "streetlight",
+     "x": 800,
+     "y": 900,
+     "in": "@outside",
+     "out": "@driving"
+    },
+    {
+     "type": "guy",
+     "x": 560,
+     "y": 900,
+     "pose": "kneel",
+     "face": "scared",
+     "in": "@drop",
+     "out": "@driving"
+    },
+    {
+     "type": "car",
+     "x": 560,
+     "y": 900,
+     "in": "@driving"
+    },
+    {
+     "type": "text",
+     "text": "IN BED:\nSTAY + PILLOW",
+     "font": "title",
+     "size": 80,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 260,
+     "in": "@bed",
+     "out": "@outside"
+    },
+    {
+     "type": "text",
+     "text": "OUTSIDE:\nOPEN SPACE",
+     "font": "title",
+     "size": 84,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 260,
+     "in": "@outside",
+     "out": "@driving"
+    },
+    {
+     "type": "text",
+     "text": "DRIVING:\nPULL OVER",
+     "font": "title",
+     "size": 84,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 260,
+     "in": "@driving"
+    }
+   ]
+  },
+  {
+   "id": "e18",
+   "bg": "sky",
+   "ground": 900,
+   "say": "Sometimes the ground itself turns against you. When loose, wet sand gets shaken hard, it can suddenly act like a liquid. It's called liquefaction. In 1964, during an earthquake in Niigata, Japan, whole apartment buildings tilted and sank, and one tipped right over onto its side.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05,
+    "shake": [
+     {
+      "at": "@shaken",
+      "dur": 2.5,
+      "amt": 14
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@against",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@shaken",
+     "name": "rumble",
+     "vol": 0.5
+    },
+    {
+     "at": "@liquid",
+     "name": "splash",
+     "vol": 0.45
+    },
+    {
+     "at": "@liquefaction",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@1964",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@tipped",
+     "name": "thud",
+     "vol": 0.55
+    }
+   ],
+   "items": [
+    {
+     "type": "sinkbuilding",
+     "x": 420,
+     "y": 900,
+     "start": 999,
+     "in": 0,
+     "out": "@liquid",
+     "exit": "none"
+    },
+    {
+     "type": "sinkbuilding",
+     "x": 420,
+     "y": 900,
+     "start": 0.1,
+     "dur": 2.5,
+     "enter": "none",
+     "in": "@liquid"
+    },
+    {
+     "type": "sinkbuilding",
+     "x": 760,
+     "y": 900,
+     "start": 999,
+     "color": "#cfd8dc",
+     "in": 0,
+     "out": "@tipped",
+     "exit": "none"
+    },
+    {
+     "type": "sinkbuilding",
+     "x": 760,
+     "y": 900,
+     "start": 0,
+     "dur": 1.6,
+     "tilt": 78,
+     "sink": 40,
+     "color": "#cfd8dc",
+     "enter": "none",
+     "in": "@tipped"
+    },
+    {
+     "type": "text",
+     "text": "LIQUEFACTION",
+     "font": "title",
+     "size": 96,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 230,
+     "in": "@liquefaction",
+     "out": "@1964"
+    },
+    {
+     "type": "text",
+     "text": "NIIGATA, 1964",
+     "font": "title",
+     "size": 96,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 230,
+     "in": "@1964",
+     "out": "@tipped"
+    },
+    {
+     "type": "text",
+     "text": "TIPPED OVER\nIN ONE PIECE",
+     "font": "title",
+     "size": 80,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1450,
+     "y": 260,
+     "in": "@tipped"
+    }
+   ]
+  },
+  {
+   "id": "e19",
+   "bg": "sky",
+   "ground": 900,
+   "say": "So engineers fight back. In earthquake zones, many new buildings are designed to bend instead of break. Some even sit on giant rubber and steel pads, called base isolators. When the ground shakes, it moves back and forth underneath, while the building above barely moves at all.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@engineers",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@bend",
+     "name": "boing",
+     "vol": 0.4
+    },
+    {
+     "at": "@rubber",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@base",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@shakes",
+     "name": "rumble",
+     "vol": 0.5
+    },
+    {
+     "at": "@barely",
+     "name": "magic",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "isobuilding",
+     "x": 620,
+     "y": 900,
+     "shake": false,
+     "in": 0,
+     "out": "@shakes",
+     "exit": "none"
+    },
+    {
+     "type": "isobuilding",
+     "x": 620,
+     "y": 900,
+     "enter": "none",
+     "in": "@shakes"
+    },
+    {
+     "type": "text",
+     "text": "BEND, DON'T BREAK",
+     "font": "title",
+     "size": 80,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 230,
+     "in": "@bend",
+     "out": "@base"
+    },
+    {
+     "type": "text",
+     "text": "BASE ISOLATORS",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 230,
+     "in": "@base",
+     "out": "@shakes"
+    },
+    {
+     "type": "arrow",
+     "x": 1080,
+     "y": 840,
+     "x2": -170,
+     "y2": 20,
+     "color": "#ffd54a",
+     "in": "@rubber",
+     "out": "@shakes"
+    },
+    {
+     "type": "text",
+     "text": "GROUND MOVES,\nBUILDING STAYS",
+     "font": "title",
+     "size": 76,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 260,
+     "in": "@shakes"
+    }
+   ]
+  },
+  {
+   "id": "e20",
+   "bg": "sky",
+   "ground": 900,
+   "say": "And some skyscrapers have a secret weapon. Inside Taipei 101, one of the tallest buildings in the world, hangs a giant steel ball weighing about six hundred and sixty tonnes. When the tower sways in an earthquake or a typhoon, the ball swings the opposite way, and calms the movement.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@secret",
+     "name": "magic",
+     "vol": 0.4
+    },
+    {
+     "at": "@Taipei",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@ball",
+     "name": "boing",
+     "vol": 0.4
+    },
+    {
+     "at": "@six",
+     "name": "thud",
+     "vol": 0.45
+    },
+    {
+     "at": "@sways",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@opposite",
+     "name": "swish",
+     "vol": 0.4
+    },
+    {
+     "at": "@calms",
+     "name": "chime",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "tower",
+     "x": 480,
+     "y": 950,
+     "h": 720,
+     "in": 0
+    },
+    {
+     "type": "ball",
+     "x": 480,
+     "y": 470,
+     "d": 46,
+     "color": "#ffc107",
+     "in": "@ball"
+    },
+    {
+     "type": "damper",
+     "x": 1350,
+     "y": 320,
+     "r": 110,
+     "len": 250,
+     "swing": 60,
+     "in": "@ball"
+    },
+    {
+     "type": "text",
+     "text": "TAIPEI 101",
+     "font": "title",
+     "size": 100,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 170,
+     "in": "@Taipei",
+     "out": "@six"
+    },
+    {
+     "type": "text",
+     "text": "~660 TONNES",
+     "font": "title",
+     "size": 100,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 170,
+     "in": "@six",
+     "out": "@opposite"
+    },
+    {
+     "type": "text",
+     "text": "IT SWINGS THE OPPOSITE WAY",
+     "font": "title",
+     "size": 56,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 1300,
+     "y": 790,
+     "in": "@opposite"
+    }
+   ]
+  },
+  {
+   "id": "e21",
+   "bg": "beach",
+   "ground": 900,
+   "say": "But some of the biggest dangers come from the sea. When an earthquake lifts the seafloor, it pushes up the whole ocean above it. That creates a tsunami, a series of waves that can cross an ocean as fast as a jet plane. Near the coast, they slow down, and pile up into a wall of water.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "sfx": [
+    {
+     "at": "@sea",
+     "name": "splash",
+     "vol": 0.35
+    },
+    {
+     "at": "@lifts",
+     "name": "whooshup",
+     "vol": 0.45
+    },
+    {
+     "at": "@tsunami",
+     "name": "splash",
+     "vol": 0.5
+    },
+    {
+     "at": "@jet",
+     "name": "whoosh",
+     "vol": 0.45
+    },
+    {
+     "at": "@slow",
+     "name": "rumble",
+     "vol": 0.4
+    },
+    {
+     "at": "@wall",
+     "name": "splash",
+     "vol": 0.55
+    }
+   ],
+   "items": [
+    {
+     "type": "arrow",
+     "x": 960,
+     "y": 820,
+     "x2": 0,
+     "y2": -220,
+     "color": "#ff7043",
+     "in": "@lifts",
+     "out": "@tsunami"
+    },
+    {
+     "type": "text",
+     "text": "THE SEAFLOOR LIFTS",
+     "font": "title",
+     "size": 84,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 220,
+     "in": "@lifts",
+     "out": "@tsunami"
+    },
+    {
+     "type": "text",
+     "text": "TSUNAMI",
+     "font": "title",
+     "size": 130,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 220,
+     "in": "@tsunami",
+     "out": "@jet"
+    },
+    {
+     "type": "text",
+     "text": "AS FAST AS A JET",
+     "font": "title",
+     "size": 96,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 220,
+     "in": "@jet",
+     "out": "@slow"
+    },
+    {
+     "type": "plane",
+     "x": -200,
+     "y": 400,
+     "s": 0.7,
+     "in": "@jet",
+     "out": "@slow",
+     "to": [
+      {
+       "at": "@jet",
+       "x": -200,
+       "y": 400
+      },
+      {
+       "at": "@jet+2.5",
+       "x": 2100,
+       "y": 380
+      }
+     ]
+    },
+    {
+     "type": "tsunami",
+     "x": 960,
+     "y": 900,
+     "w": 1700,
+     "h": 480,
+     "in": "@slow"
+    },
+    {
+     "type": "text",
+     "text": "A WALL OF WATER",
+     "font": "title",
+     "size": 96,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 220,
+     "in": "@wall"
+    }
+   ]
+  },
+  {
+   "id": "e22",
+   "bg": "beach",
+   "ground": 900,
+   "say": "Sometimes there's a warning. Just before the wave arrives, the sea can suddenly pull back, leaving fish flapping on the sand. In 2004, a ten-year-old girl named Tilly Smith saw this on a beach in Thailand. She remembered it from a geography lesson, and warned her parents. The beach was cleared before the wave hit.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@warning",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@pull",
+     "name": "whoosh",
+     "vol": 0.45
+    },
+    {
+     "at": "@fish",
+     "name": "splash",
+     "vol": 0.35
+    },
+    {
+     "at": "@Tilly",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@geography",
+     "name": "think",
+     "vol": 0.4
+    },
+    {
+     "at": "@warned",
+     "name": "alarm",
+     "vol": 0.4
+    },
+    {
+     "at": "@cleared",
+     "name": "cheer",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "sea",
+     "x": 1500,
+     "y": 900,
+     "w": 1000,
+     "color": "#4fc3f7",
+     "in": 0,
+     "to": [
+      {
+       "at": "@pull",
+       "x": 1500,
+       "y": 900
+      },
+      {
+       "at": "@pull+2.5",
+       "x": 2300,
+       "y": 900
+      }
+     ]
+    },
+    {
+     "type": "fish",
+     "x": 1250,
+     "y": 870,
+     "s": 0.6,
+     "in": "@fish"
+    },
+    {
+     "type": "fish",
+     "x": 1480,
+     "y": 885,
+     "s": 0.5,
+     "color": "#81d4fa",
+     "in": "@fish+0.3"
+    },
+    {
+     "type": "guy",
+     "x": 520,
+     "y": 900,
+     "pose": "stand",
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@pull",
+       "pose": "stand",
+       "face": "wow"
+      },
+      {
+       "at": "@remembered",
+       "pose": "think",
+       "face": "think"
+      },
+      {
+       "at": "@warned",
+       "pose": "point",
+       "face": "determined"
+      },
+      {
+       "at": "@cleared",
+       "pose": "cheer",
+       "face": "proud"
+      }
+     ],
+     "acc": [
+      "hair"
+     ],
+     "s": 0.8
+    },
+    {
+     "type": "text",
+     "text": "THE SEA PULLS BACK",
+     "font": "title",
+     "size": 80,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 1100,
+     "y": 230,
+     "in": "@pull",
+     "out": "@Tilly"
+    },
+    {
+     "type": "text",
+     "text": "TILLY SMITH, AGE 10",
+     "font": "title",
+     "size": 80,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1100,
+     "y": 230,
+     "in": "@Tilly",
+     "out": "@geography"
+    },
+    {
+     "type": "text",
+     "text": "GEOGRAPHY CLASS!",
+     "font": "title",
+     "size": 84,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 1100,
+     "y": 230,
+     "in": "@geography",
+     "out": "@cleared"
+    },
+    {
+     "type": "text",
+     "text": "BEACH CLEARED\nIN TIME",
+     "font": "title",
+     "size": 84,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 1100,
+     "y": 250,
+     "in": "@cleared"
+    }
+   ]
+  },
+  {
+   "id": "e23",
+   "bg": "beach",
+   "ground": 900,
+   "say": "So if you're near the coast and you feel a strong earthquake, or one that lasts more than about twenty seconds, don't wait for an official warning. Head for high ground, or inland, right away. And stay away for hours, because the first wave is often not the biggest.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05,
+    "shake": [
+     {
+      "at": "@strong",
+      "dur": 2.0,
+      "amt": 12
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@strong",
+     "name": "rumble",
+     "vol": 0.45
+    },
+    {
+     "at": "@twenty",
+     "name": "tick",
+     "vol": 0.45
+    },
+    {
+     "at": "@wait",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@Head",
+     "name": "whoosh",
+     "vol": 0.45
+    },
+    {
+     "at": "@stay",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@biggest",
+     "name": "splash",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "hill",
+     "x": 1500,
+     "y": 900,
+     "w": 900,
+     "h": 380,
+     "color": "#7cb342",
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 480,
+     "y": 900,
+     "pose": "stand",
+     "face": "worried",
+     "keys": [
+      {
+       "at": "@Head",
+       "pose": "run",
+       "face": "determined"
+      },
+      {
+       "at": "@stay",
+       "pose": "cheer",
+       "face": "happy"
+      }
+     ],
+     "to": [
+      {
+       "at": "@Head",
+       "x": 480,
+       "y": 900
+      },
+      {
+       "at": "@Head+1.6",
+       "x": 1480,
+       "y": 540
+      }
+     ]
+    },
+    {
+     "type": "bignum",
+     "x": 760,
+     "y": 280,
+     "value": 20,
+     "suffix": "+ SECONDS",
+     "size": 110,
+     "color": "#ff7043",
+     "label": "OF SHAKING?",
+     "in": "@twenty",
+     "out": "@wait"
+    },
+    {
+     "type": "text",
+     "text": "DON'T WAIT!",
+     "font": "title",
+     "size": 110,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 760,
+     "y": 260,
+     "in": "@wait",
+     "out": "@Head"
+    },
+    {
+     "type": "text",
+     "text": "GO TO HIGH GROUND",
+     "font": "title",
+     "size": 80,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 760,
+     "y": 230,
+     "in": "@Head",
+     "out": "@stay"
+    },
+    {
+     "type": "text",
+     "text": "STAY AWAY\nFOR HOURS",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 760,
+     "y": 250,
+     "in": "@stay"
+    }
+   ]
+  },
+  {
+   "id": "e24",
+   "bg": "dusk",
+   "ground": 900,
+   "say": "When the shaking stops, the danger isn't over. Smaller quakes called aftershocks can strike for days, months, or even years. If you smell gas, get outside, and don't light anything. Fires can be a huge danger. In 1906, after the great San Francisco earthquake, the fires burned for three days.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05,
+    "shake": [
+     {
+      "at": "@aftershocks",
+      "dur": 1.0,
+      "amt": 10
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@stops",
+     "name": "ding",
+     "vol": 0.35
+    },
+    {
+     "at": "@aftershocks",
+     "name": "rumble",
+     "vol": 0.45
+    },
+    {
+     "at": "@gas",
+     "name": "wrong",
+     "vol": 0.4
+    },
+    {
+     "at": "@Fires",
+     "name": "fire",
+     "vol": 0.45
+    },
+    {
+     "at": "@1906",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@three",
+     "name": "fire",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "seismo",
+     "x": 560,
+     "y": 330,
+     "w": 640,
+     "h": 220,
+     "quake": 0.2,
+     "amp": 0.45,
+     "in": "@aftershocks",
+     "out": "@gas"
+    },
+    {
+     "type": "guy",
+     "x": 560,
+     "y": 900,
+     "pose": "stand",
+     "face": "worried",
+     "keys": [
+      {
+       "at": "@gas",
+       "pose": "shock",
+       "face": "shock"
+      },
+      {
+       "at": "@outside",
+       "pose": "run",
+       "face": "scared"
+      },
+      {
+       "at": "@Fires",
+       "pose": "stand",
+       "face": "worried"
+      }
+     ]
+    },
+    {
+     "type": "skyline",
+     "x": 1400,
+     "y": 900,
+     "w": 900,
+     "n": 5,
+     "seed": 6,
+     "in": "@1906"
+    },
+    {
+     "type": "fire",
+     "x": 1300,
+     "y": 900,
+     "s": 1.1,
+     "in": "@Fires"
+    },
+    {
+     "type": "fire",
+     "x": 1600,
+     "y": 900,
+     "s": 0.8,
+     "in": "@1906"
+    },
+    {
+     "type": "text",
+     "text": "AFTERSHOCKS",
+     "font": "title",
+     "size": 100,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 230,
+     "in": "@aftershocks",
+     "out": "@gas"
+    },
+    {
+     "type": "text",
+     "text": "SMELL GAS?\nGET OUT!",
+     "font": "title",
+     "size": 84,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 260,
+     "in": "@gas",
+     "out": "@1906"
+    },
+    {
+     "type": "text",
+     "text": "SAN FRANCISCO, 1906",
+     "font": "title",
+     "size": 70,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 230,
+     "in": "@1906",
+     "out": "@three"
+    },
+    {
+     "type": "text",
+     "text": "FIRES FOR 3 DAYS",
+     "font": "title",
+     "size": 84,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1350,
+     "y": 230,
+     "in": "@three"
+    }
+   ]
+  },
+  {
+   "id": "e25",
+   "bg": "night",
+   "ground": 900,
+   "say": "Earthquakes come with mysteries, too. People have reported strange glowing lights in the sky before and during quakes, and scientists are still trying to explain them. There are also many stories of animals acting strangely beforehand. But so far, nobody has found a reliable way to predict exactly when an earthquake will strike.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@mysteries",
+     "name": "magic",
+     "vol": 0.4
+    },
+    {
+     "at": "@glowing",
+     "name": "sparkle",
+     "vol": 0.45
+    },
+    {
+     "at": "@explain",
+     "name": "think",
+     "vol": 0.35
+    },
+    {
+     "at": "@animals",
+     "name": "bark",
+     "vol": 0.45
+    },
+    {
+     "at": "@predict",
+     "name": "wrong",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "aurora",
+     "x": 960,
+     "y": 520,
+     "w": 1900,
+     "h": 320,
+     "in": "@glowing",
+     "out": "@animals"
+    },
+    {
+     "type": "guy",
+     "x": 480,
+     "y": 900,
+     "pose": "stand",
+     "face": "think",
+     "keys": [
+      {
+       "at": "@glowing",
+       "pose": "pointUp",
+       "face": "wow"
+      },
+      {
+       "at": "@predict",
+       "pose": "shrug",
+       "face": "worried"
+      }
+     ]
+    },
+    {
+     "type": "dog",
+     "x": 820,
+     "y": 900,
+     "in": "@animals"
+    },
+    {
+     "type": "bird",
+     "x": 1650,
+     "y": 560,
+     "s": 0.6,
+     "in": "@animals+0.3"
+    },
+    {
+     "type": "text",
+     "text": "EARTHQUAKE LIGHTS?",
+     "font": "title",
+     "size": 80,
+     "color": "#ce93d8",
+     "outline": "#1f1d1a",
+     "x": 1250,
+     "y": 230,
+     "in": "@glowing",
+     "out": "@animals"
+    },
+    {
+     "type": "text",
+     "text": "ANIMALS ACTING\nSTRANGELY?",
+     "font": "title",
+     "size": 80,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1250,
+     "y": 260,
+     "in": "@animals",
+     "out": "@predict"
+    },
+    {
+     "type": "text",
+     "text": "NOBODY CAN PREDICT\nTHE EXACT TIME",
+     "font": "title",
+     "size": 70,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1250,
+     "y": 260,
+     "in": "@predict"
+    }
+   ]
+  },
+  {
+   "id": "e26",
+   "bg": "blue",
+   "say": "What scientists can do is work out where the risk is highest. For example, off the northwest coast of North America, there's a huge fault called Cascadia. We know it caused a giant earthquake in January 1700, because Japanese records describe a mysterious tsunami that arrived without any shaking.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@risk",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@Cascadia",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@January",
+     "name": "tick",
+     "vol": 0.4
+    },
+    {
+     "at": "@Japanese",
+     "name": "typing",
+     "vol": 0.4
+    },
+    {
+     "at": "@mysterious",
+     "name": "magic",
+     "vol": 0.4
+    },
+    {
+     "at": "@shaking",
+     "name": "wrong",
+     "vol": 0.35
+    }
+   ],
+   "items": [
+    {
+     "type": "plates",
+     "x": 560,
+     "y": 460,
+     "w": 900,
+     "h": 320,
+     "in": 0,
+     "slip": 999
+    },
+    {
+     "type": "text",
+     "text": "WHERE IS THE RISK?",
+     "font": "title",
+     "size": 76,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 230,
+     "in": "@risk",
+     "out": "@Cascadia"
+    },
+    {
+     "type": "text",
+     "text": "CASCADIA",
+     "font": "title",
+     "size": 110,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 230,
+     "in": "@Cascadia",
+     "out": "@January"
+    },
+    {
+     "type": "text",
+     "text": "JANUARY 1700",
+     "font": "title",
+     "size": 96,
+     "color": "#4fc3f7",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 230,
+     "in": "@January",
+     "out": "@Japanese"
+    },
+    {
+     "type": "text",
+     "text": "RECORDED IN JAPAN",
+     "font": "title",
+     "size": 76,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 230,
+     "in": "@Japanese",
+     "out": "@mysterious"
+    },
+    {
+     "type": "text",
+     "text": "A TSUNAMI WITH\nNO EARTHQUAKE",
+     "font": "title",
+     "size": 76,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 260,
+     "in": "@mysterious"
+    },
+    {
+     "type": "tsunami",
+     "x": 1400,
+     "y": 900,
+     "w": 700,
+     "h": 260,
+     "in": "@mysterious"
+    }
+   ]
+  },
+  {
+   "id": "e27",
+   "bg": "paper",
+   "ground": 900,
+   "say": "And along California's San Andreas Fault, two plates are sliding past each other, a few centimeters every year. Los Angeles is slowly creeping toward San Francisco. In about fifteen million years, they could end up as neighbors. So if you live there, you'll have plenty of time to pack.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@San",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@sliding",
+     "name": "scratch",
+     "vol": 0.4
+    },
+    {
+     "at": "@creeping",
+     "name": "tick",
+     "vol": 0.35
+    },
+    {
+     "at": "@fifteen",
+     "name": "drumroll",
+     "vol": 0.4
+    },
+    {
+     "at": "@neighbors",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@pack",
+     "name": "zip",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "sign",
+     "x": 420,
+     "y": 900,
+     "text": "SAN FRANCISCO",
+     "in": "@Francisco"
+    },
+    {
+     "type": "sign",
+     "x": 1350,
+     "y": 900,
+     "text": "LOS ANGELES",
+     "in": "@Los",
+     "to": [
+      {
+       "at": "@creeping",
+       "x": 1350,
+       "y": 900
+      },
+      {
+       "at": "@neighbors",
+       "x": 900,
+       "y": 900
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "SAN ANDREAS FAULT",
+     "font": "title",
+     "size": 84,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 230,
+     "in": "@San",
+     "out": "@fifteen"
+    },
+    {
+     "type": "text",
+     "text": "~15 MILLION YEARS",
+     "font": "title",
+     "size": 84,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 230,
+     "in": "@fifteen",
+     "out": "@pack"
+    },
+    {
+     "type": "text",
+     "text": "PLENTY OF TIME\nTO PACK!",
+     "font": "title",
+     "size": 90,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 250,
+     "in": "@pack"
+    },
+    {
+     "type": "guy",
+     "x": 1650,
+     "y": 900,
+     "pose": "stand",
+     "face": "smirk",
+     "keys": [
+      {
+       "at": "@pack",
+       "pose": "cheer",
+       "face": "happy"
+      }
+     ],
+     "hold": "briefcase",
+     "in": "@live"
+    }
+   ]
+  },
+  {
+   "id": "e28",
+   "bg": "room",
+   "ground": 900,
+   "say": "So how can you get ready? Fix tall furniture and TVs to the wall, so they can't fall on you. Keep an emergency kit with water, food, a flashlight, a first aid kit and a whistle. And agree on a meeting place with your family, in case phones stop working.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@ready",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@Fix",
+     "name": "knock",
+     "vol": 0.4
+    },
+    {
+     "at": "@kit",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@whistle",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@family",
+     "name": "pop",
+     "vol": 0.35
+    },
+    {
+     "at": "@phones",
+     "name": "glitch",
+     "vol": 0.35
+    }
+   ],
+   "items": [
+    {
+     "type": "guy",
+     "x": 460,
+     "y": 900,
+     "pose": "present",
+     "face": "determined",
+     "keys": [
+      {
+       "at": "@family",
+       "pose": "cheer",
+       "face": "happy"
+      }
+     ]
+    },
+    {
+     "type": "checklist",
+     "x": 1250,
+     "y": 250,
+     "w": 700,
+     "items": [
+      "Fix furniture to walls",
+      "Water + food",
+      "Flashlight",
+      "First aid kit",
+      "A whistle",
+      "Family meeting place"
+     ],
+     "step": 2.1,
+     "in": "@Fix"
+    }
+   ]
+  },
+  {
+   "id": "e29",
+   "bg": "space",
+   "say": "And Earth isn't the only world that shakes. Astronauts left instruments on the Moon that recorded moonquakes, some lasting up to ten minutes. And NASA's InSight lander detected more than a thousand marsquakes on Mars. So wherever humans go next, they'll need to know how to drop, cover, and hold on.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "sfx": [
+    {
+     "at": "@shakes",
+     "name": "rumble",
+     "vol": 0.4
+    },
+    {
+     "at": "@moonquakes",
+     "name": "rumble",
+     "vol": 0.45
+    },
+    {
+     "at": "@InSight",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@marsquakes",
+     "name": "rumble",
+     "vol": 0.45
+    },
+    {
+     "at": "@drop",
+     "name": "ding",
+     "vol": 0.4
+    }
+   ],
+   "items": [
+    {
+     "type": "moon",
+     "x": 520,
+     "y": 560,
+     "in": "@Moon"
+    },
+    {
+     "type": "planet",
+     "x": 1400,
+     "y": 560,
+     "r": 200,
+     "color": "#e57345",
+     "in": "@InSight"
+    },
+    {
+     "type": "text",
+     "text": "MOONQUAKES",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 520,
+     "y": 220,
+     "in": "@moonquakes",
+     "out": "@drop"
+    },
+    {
+     "type": "text",
+     "text": "1,000+ MARSQUAKES",
+     "font": "title",
+     "size": 76,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 1400,
+     "y": 220,
+     "in": "@marsquakes",
+     "out": "@drop"
+    },
+    {
+     "type": "text",
+     "text": "DROP, COVER, HOLD ON...\nEVERYWHERE!",
+     "font": "title",
+     "size": 70,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 230,
+     "in": "@drop"
+    }
+   ]
+  },
+  {
+   "id": "e30",
+   "bg": "room",
+   "ground": 900,
+   "say": "So what would happen if you were caught in a giant earthquake? The ground would roar and roll, and everything loose would start to fly. But if you drop, cover and hold on, stay away from falling things, and head for high ground near the coast, your chances of being fine are very good.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05,
+    "shake": [
+     {
+      "at": "@roar",
+      "dur": 3.5,
+      "amt": 14
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": "@giant",
+     "name": "drumroll",
+     "vol": 0.4
+    },
+    {
+     "at": "@roar",
+     "name": "rumble",
+     "vol": 0.5
+    },
+    {
+     "at": "@fly",
+     "name": "whoosh",
+     "vol": 0.4
+    },
+    {
+     "at": "@drop",
+     "name": "ding",
+     "vol": 0.4
+    },
+    {
+     "at": "@high",
+     "name": "whoosh",
+     "vol": 0.35
+    },
+    {
+     "at": "@chances",
+     "name": "cheer",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "table",
+     "x": 960,
+     "y": 900,
+     "in": 0
+    },
+    {
+     "type": "guy",
+     "x": 960,
+     "y": 900,
+     "pose": "kneel",
+     "face": "scared",
+     "keys": [
+      {
+       "at": "@drop",
+       "pose": "kneel",
+       "face": "determined"
+      },
+      {
+       "at": "@chances",
+       "pose": "cheer",
+       "face": "proud"
+      }
+     ],
+     "to": [
+      {
+       "at": "@chances",
+       "x": 960,
+       "y": 900
+      },
+      {
+       "at": "@chances+0.7",
+       "x": 1500,
+       "y": 900
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "ROAR + ROLL",
+     "font": "title",
+     "size": 100,
+     "color": "#ff7043",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 230,
+     "in": "@roar",
+     "out": "@drop"
+    },
+    {
+     "type": "text",
+     "text": "DROP · COVER · HOLD ON",
+     "font": "title",
+     "size": 76,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 230,
+     "in": "@drop",
+     "out": "@chances"
+    },
+    {
+     "type": "text",
+     "text": "YOU CAN BE OK!",
+     "font": "title",
+     "size": 100,
+     "color": "#9ccc65",
+     "outline": "#1f1d1a",
+     "x": 960,
+     "y": 230,
+     "in": "@chances"
+    }
+   ]
+  },
+  {
+   "id": "e31",
+   "bg": "sky",
+   "ground": 900,
+   "say": "Have you ever felt an earthquake? Tell me where in the comments. And if you enjoyed this, subscribe for more what-ifs. See you in the next one!",
+   "hold": 0.8,
+   "sfx": [
+    {
+     "at": "@felt",
+     "name": "rumble",
+     "vol": 0.35
+    },
+    {
+     "at": "@comments",
+     "name": "pop",
+     "vol": 0.4
+    },
+    {
+     "at": "@subscribe",
+     "name": "ding",
+     "vol": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "guy",
+     "x": 1350,
+     "y": 900,
+     "pose": "wave",
+     "face": "happy"
+    },
+    {
+     "type": "text",
+     "text": "FELT AN\nEARTHQUAKE?",
+     "font": "title",
+     "size": 90,
+     "color": "#ffd54a",
+     "outline": "#1f1d1a",
+     "x": 620,
+     "y": 330,
+     "in": "@felt"
+    },
+    {
+     "type": "text",
+     "text": "SUBSCRIBE!",
+     "font": "title",
+     "size": 110,
+     "color": "#e53935",
+     "outline": "#1f1d1a",
+     "x": 620,
+     "y": 600,
+     "in": "@subscribe"
+    }
+   ]
+  }
+ ],
+ "chapters": [
+  [
+   "e01",
+   "The ground starts to shake"
+  ],
+  [
+   "e03",
+   "Tectonic plates"
+  ],
+  [
+   "e04",
+   "Why earthquakes happen"
+  ],
+  [
+   "e06",
+   "Seismic waves"
+  ],
+  [
+   "e09",
+   "Magnitude"
+  ],
+  [
+   "e10",
+   "Chile, 1960"
+  ],
+  [
+   "e11",
+   "Japan, 2011"
+  ],
+  [
+   "e13",
+   "What you would feel"
+  ],
+  [
+   "e14",
+   "What really hurts people"
+  ],
+  [
+   "e15",
+   "Drop, cover, hold on"
+  ],
+  [
+   "e16",
+   "Myths and mistakes"
+  ],
+  [
+   "e18",
+   "Liquefaction"
+  ],
+  [
+   "e19",
+   "Earthquake-proof buildings"
+  ],
+  [
+   "e21",
+   "Tsunamis"
+  ],
+  [
+   "e22",
+   "The girl who saved a beach"
+  ],
+  [
+   "e24",
+   "After the shaking"
+  ],
+  [
+   "e25",
+   "Can we predict earthquakes?"
+  ],
+  [
+   "e28",
+   "How to get ready"
+  ],
+  [
+   "e29",
+   "Quakes on other worlds"
+  ],
+  [
+   "e30",
+   "So what would happen?"
+  ]
+ ],
+ "short": {
+  "header": "The girl who saved a beach 🌊",
+  "scenes": [
+   {
+    "id": "ex1",
+    "bg": "beach",
+    "ground": 900,
+    "say": "A ten-year-old girl once saved a whole beach from a tsunami. Here's how.",
+    "cam": {
+     "z0": 1.06,
+     "z1": 1.0
+    },
+    "sfx": [
+     {
+      "at": "@girl",
+      "name": "ding",
+      "vol": 0.45
+     },
+     {
+      "at": "@tsunami",
+      "name": "splash",
+      "vol": 0.5
+     }
+    ],
+    "items": [
+     {
+      "type": "guy",
+      "x": 960,
+      "y": 900,
+      "pose": "stand",
+      "face": "proud",
+      "acc": [
+       "hair"
+      ],
+      "s": 0.8
+     },
+     {
+      "type": "text",
+      "text": "SHE SAVED\nA BEACH",
+      "font": "title",
+      "size": 110,
+      "color": "#ffd54a",
+      "outline": "#1f1d1a",
+      "x": 960,
+      "y": 280,
+      "in": "@saved"
+     }
+    ]
+   },
+   "e22",
+   "e23",
+   {
+    "id": "eo1",
+    "say": "Full video on the channel.",
+    "bg": "sky",
+    "ground": 900,
+    "hold": 0.6,
+    "items": [
+     {
+      "type": "guy",
+      "x": 960,
+      "y": 900,
+      "pose": "wave",
+      "face": "happy"
+     },
+     {
+      "type": "text",
+      "text": "FOLLOW FOR MORE\nWHAT-IFS",
+      "font": "title",
+      "size": 90,
+      "color": "#ffd54a",
+      "outline": "#1f1d1a",
+      "x": 960,
+      "y": 300,
+      "in": 0
+     }
+    ]
+   }
+  ]
+ },
+ "extra_shorts": [
+  {
+   "header": "How skyscrapers survive earthquakes 🏙️",
+   "title": "This 660-tonne ball protects a skyscraper 🏙️ #whatif #science",
+   "description": "Some buildings sit on giant rubber pads, and Taipei 101 hides a 660-tonne steel ball that swings against the sway. Full video on the channel! #whatif #science #engineering #animation",
+   "scenes": [
+    {
+     "id": "ex2",
+     "bg": "sky",
+     "ground": 900,
+     "say": "How do buildings survive giant earthquakes? Here are two clever tricks.",
+     "cam": {
+      "z0": 1.06,
+      "z1": 1.0
+     },
+     "sfx": [
+      {
+       "at": "@survive",
+       "name": "rumble",
+       "vol": 0.45
+      },
+      {
+       "at": "@tricks",
+       "name": "magic",
+       "vol": 0.45
+      }
+     ],
+     "items": [
+      {
+       "type": "tower",
+       "x": 960,
+       "y": 950,
+       "h": 720,
+       "in": 0
+      },
+      {
+       "type": "text",
+       "text": "EARTHQUAKE\nPROOF?",
+       "font": "title",
+       "size": 110,
+       "color": "#ffd54a",
+       "outline": "#1f1d1a",
+       "x": 960,
+       "y": 260,
+       "in": "@buildings"
+      }
+     ]
+    },
+    "e19",
+    "e20",
+    {
+     "id": "eo2",
+     "say": "Full video on the channel.",
+     "bg": "sky",
+     "ground": 900,
+     "hold": 0.6,
+     "items": [
+      {
+       "type": "guy",
+       "x": 960,
+       "y": 900,
+       "pose": "wave",
+       "face": "happy"
+      },
+      {
+       "type": "text",
+       "text": "FOLLOW FOR MORE\nWHAT-IFS",
+       "font": "title",
+       "size": 90,
+       "color": "#ffd54a",
+       "outline": "#1f1d1a",
+       "x": 960,
+       "y": 300,
+       "in": 0
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "thumb": {
+  "bg": "room",
+  "items": [
+   {
+    "type": "shelf",
+    "x": 330,
+    "y": 760
+   },
+   {
+    "type": "table",
+    "x": 640,
+    "y": 960,
+    "w": 640,
+    "h": 440
+   },
+   {
+    "type": "guy",
+    "x": 640,
+    "y": 960,
+    "pose": "kneel",
+    "face": "scared"
+   },
+   {
+    "type": "crack",
+    "x": 1300,
+    "y": 960,
+    "w": 700
+   },
+   {
+    "type": "seismo",
+    "x": 1400,
+    "y": 640,
+    "w": 760,
+    "h": 240,
+    "quake": 0.6,
+    "offset": 3.2
+   },
+   {
+    "type": "text",
+    "text": "GIANT\nEARTHQUAKE!",
+    "font": "title",
+    "size": 140,
+    "color": "#ff7043",
+    "outline": "#1f1d1a",
+    "x": 1350,
+    "y": 270
+   }
+  ]
+ },
+ "meta": {
+  "titles": [
+   "What If You Were Caught in a Giant Earthquake?",
+   "What Really Happens in a Giant Earthquake? (Animated)",
+   "How to Survive a Giant Earthquake"
+  ],
+  "description": "What would really happen if you were caught in a giant earthquake?\n\nIn this animated what-if, we find out why the ground shakes, how tectonic plates and seismic waves work, what magnitude really means, the record-breaking 1960 Chile earthquake, the 2011 Japan earthquake that shortened our day, liquefaction, earthquake-proof buildings, tsunamis, the schoolgirl who saved a beach, and exactly what to do: drop, cover and hold on.\n\nChapters\n0:00 The ground starts to shake\nThis is entertainment, not official safety advice. Follow your local emergency guidance. Numbers are rounded estimates.\n\nHave you ever felt an earthquake? Tell me where in the comments!\n\n#whatif #earthquake #science #animation",
+  "tags": [
+   "what if",
+   "earthquake",
+   "giant earthquake",
+   "tectonic plates",
+   "seismic waves",
+   "magnitude",
+   "tsunami",
+   "drop cover hold on",
+   "liquefaction",
+   "taipei 101",
+   "tuned mass damper",
+   "tilly smith",
+   "survival",
+   "stick figure animation",
+   "hypothetical"
+  ],
+  "short_title": "A 10-year-old saved a whole beach from a tsunami 🌊 #whatif #science",
+  "short_description": "In 2004, Tilly Smith spotted the sea pulling back and remembered her geography lesson. Full video on the channel! #whatif #tsunami #science #animation",
+  "pinned_comment": "Fun fact: the 2011 Japan earthquake was so powerful it made Earth's day about 1.8 millionths of a second shorter. Have you ever felt an earthquake? 🌍👇"
+ }
+}

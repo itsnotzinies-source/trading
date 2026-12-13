@@ -26,7 +26,7 @@ const Windows: React.FC<{w: number; h: number; top: number; cols?: number}> = ({
   return <g>{out}</g>;
 };
 
-// ---------------- sismógrafo; (0,0) = centro. w, h, quake (seg. até ao abalo forte), amp (0..1), color ----------------
+// ---------------- sismógrafo; (0,0) = centro. w, h, quake (seg. até ao abalo forte), amp (0..1), color, offset (seg. já passados: para imagens paradas) ----------------
 // O papel corre para a esquerda e a caneta fica à direita: antes do abalo a linha quase não mexe.
 export const Seismo: PropFC = ({it, lt, k}) => {
   const w = num(it.w, 720);
@@ -43,8 +43,9 @@ export const Seismo: PropFC = ({it, lt, k}) => {
     return (raw / 2) * amp * Math.max(env, 0.05);
   };
   const pts: string[] = [];
-  for (let x = -w / 2 + 20; x <= pen; x += 4) pts.push(`${x} ${-sig(lt - (pen - x) / speed)}`);
-  const py = -sig(lt);
+  const tt = lt + num(it.offset, 0);
+  for (let x = -w / 2 + 20; x <= pen; x += 4) pts.push(`${x} ${-sig(tt - (pen - x) / speed)}`);
+  const py = -sig(tt);
   return (
     <g>
       <RRect x={-w / 2} y={-h / 2} w={w} h={h} o={SOLID('#ffffff', {strokeWidth: 5})} k={k} />
@@ -226,6 +227,35 @@ export const Rubble: PropFC = ({it, lt, k}) => {
       {dust > 0 && [0, 1, 2, 3, 4].map((i) => (
         <circle key={`d${i}`} cx={(i - 2) * w * 0.22} cy={-h * 0.6 - (1 - dust) * 90} r={70 + (1 - dust) * 60} fill="#d7ccc8" opacity={0.55 * dust} />
       ))}
+    </g>
+  );
+};
+
+// ---------------- ondas sísmicas; (0,0) = centro da faixa. kind: p (compressões: riscas que se juntam e afastam),
+// s (linha aos ziguezagues), r (ondas de superfície: ondulação larga). w, amp, len (comprimento de onda), speed (px/s), color ----------------
+export const SeisWave: PropFC = ({it, t}) => {
+  const w = num(it.w, 1200);
+  const kind = str(it.kind, 's');
+  const col = str(it.color, '#4fc3f7');
+  const speed = num(it.speed, kind === 'p' ? 420 : kind === 's' ? 260 : 160);
+  const len = num(it.len, kind === 'p' ? 160 : kind === 's' ? 120 : 360);
+  const amp = num(it.amp, kind === 'p' ? 70 : kind === 's' ? 50 : 80);
+  if (kind === 'p') {
+    const lines: React.ReactNode[] = [];
+    const n = Math.floor(w / 28);
+    for (let i = 0; i <= n; i++) {
+      const x0 = -w / 2 + i * 28;
+      const x = x0 + Math.sin(((x0 - t * speed) / len) * Math.PI * 2) * 11;
+      lines.push(<line key={i} x1={x} y1={-amp} x2={x} y2={amp} stroke={col} strokeWidth={6} strokeLinecap="round" />);
+    }
+    return <g>{lines}</g>;
+  }
+  const pts: string[] = [];
+  for (let x = -w / 2; x <= w / 2; x += 8) pts.push(`${x} ${Math.sin(((x - t * speed) / len) * Math.PI * 2) * amp}`);
+  return (
+    <g>
+      <path d={`M ${pts.join(' L ')}`} fill="none" stroke={INK} strokeWidth={14} strokeLinejoin="round" strokeLinecap="round" />
+      <path d={`M ${pts.join(' L ')}`} fill="none" stroke={col} strokeWidth={8} strokeLinejoin="round" strokeLinecap="round" />
     </g>
   );
 };
